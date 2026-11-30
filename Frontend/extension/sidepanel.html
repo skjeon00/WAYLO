@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Waylo</title>
+<style>
+  :root { --blue:#1d64d8; --ink:#1f2328; --mute:#6b7280; --line:#e2e6ee; --bg:#f6f8fb; --warn:#b42318; --warnbg:#fdf0ee; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui,'Malgun Gothic',sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:center; gap:10px; padding:10px 16px; background:#fff; border-bottom:1px solid var(--line); }
+  header b { font-weight:800; font-size:18px; color:var(--blue); margin-right:auto; }
+  header label { font-size:12px; color:var(--mute); display:flex; align-items:center; gap:4px; }
+  header select { font:inherit; font-size:12px; padding:2px 4px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  main { padding:16px; }
+  textarea { width:100%; height:220px; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; resize:vertical; }
+  button { font:inherit; font-weight:600; padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--blue); border-color:var(--blue); color:#fff; }
+  button.small { padding:4px 10px; font-size:12px; }
+  .row { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+  .hint { color:var(--mute); font-size:12px; margin:8px 0 0; }
+  ol, ul { list-style:none; padding:0; margin:0 0 12px; }
+  #steps li { display:flex; gap:10px; align-items:flex-start; padding:10px; margin-bottom:6px; background:#fff; border:1px solid var(--line); border-radius:8px; }
+  #steps li.cur { border-color:var(--blue); box-shadow:0 0 0 2px rgba(29,100,216,.15); }
+  #steps li.done { opacity:.55; }
+  .num { flex:none; width:24px; height:24px; border-radius:50%; background:#dbe6f8; color:var(--blue); font-weight:700; text-align:center; line-height:24px; font-size:12px; }
+  li.cur .num { background:var(--blue); color:#fff; }
+  #procs { margin-top:12px; display:flex; flex-direction:column; gap:6px; }
+  #procs[hidden] { display:none; }
+  button.proc { display:flex; flex-direction:column; align-items:flex-start; gap:2px; text-align:left; width:100%; padding:8px 10px; }
+  button.proc .hint { margin:0; }
+  .num { cursor:pointer; }
+  .num:hover, .num:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
+  .body { flex:1; min-width:0; }
+  .body input { width:100%; border:0; border-bottom:1px dashed var(--line); font:inherit; font-weight:600; padding:0 0 2px; background:transparent; }
+  .src { color:var(--mute); font-size:12px; overflow-wrap:anywhere; }
+  .tag { font-size:11px; padding:1px 6px; border-radius:10px; background:#fde8e8; color:var(--warn); margin-left:4px; }
+  .card { padding:10px 12px; border-radius:8px; background:#fff; border:1px solid var(--line); margin-bottom:12px; }
+  .card h3 { margin:0 0 6px; font-size:13px; }
+  .card summary { cursor:pointer; font-weight:700; font-size:13px; }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:2px 10px; margin:8px 0 0; font-size:13px; }
+  dt { color:var(--mute); white-space:nowrap; }
+  dd { margin:0; overflow-wrap:anywhere; }
+  .badge { display:inline-block; font-size:11px; font-weight:700; padding:1px 8px; border-radius:10px; background:#dbe6f8; color:var(--blue); margin-left:6px; }
+  .badge.over { background:#fde8e8; color:var(--warn); }
+  #conds label { display:flex; gap:8px; align-items:flex-start; padding:3px 0; }
+  #status { min-height:44px; }
+  #status .opts { display:flex; flex-direction:column; gap:6px; margin-top:8px; }
+  #status .opts button { text-align:left; }
+  #off { background:var(--warnbg); border-color:#f3c5bf; }
+  #progress { height:6px; background:#dbe6f8; border-radius:3px; margin-bottom:12px; overflow:hidden; }
+  #progress div { height:100%; background:var(--blue); width:0; transition:width .2s; }
+  #history li { display:flex; gap:8px; align-items:center; padding:8px 10px; margin-bottom:6px; background:var(--bg); border:1px solid var(--line); border-radius:8px; }
+  #history .t { flex:1; min-width:0; }
+  #history .t b { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<header>
+  <b>Waylo</b>
+  <label><input type="checkbox" id="voice"><span data-i18n="voice"></span></label>
+  <select id="lang" aria-label="Language"></select>
+</header>
+<main>
+  <section id="input">
+    <p data-i18n="intro"></p>
+    <div class="row" style="margin:0 0 10px">
+      <button id="pick" data-i18n="pick"></button>
+      <input type="file" id="pdf" accept="application/pdf,.pdf,.txt" hidden>
+      <span class="hint" id="pdfname" style="margin:0;align-self:center"></span>
+    </div>
+    <textarea id="notice" data-i18n-placeholder="placeholder"></textarea>
+    <div class="row">
+      <button class="primary" id="analyze" data-i18n="start"></button>
+      <button id="sample" data-i18n="sample"></button>
+    </div>
+    <p class="hint" data-i18n="privacy"></p>
+
+    <div id="procs" hidden></div>
+    <details class="card" id="histbox" style="margin-top:14px">
+      <summary data-i18n="histTitle"></summary>
+      <ul id="history" style="margin-top:8px"></ul>
+      <p class="hint" id="histempty" data-i18n="histEmpty"></p>
+      <button class="small" id="histclear" data-i18n="histClear"></button>
+    </details>
+
+    <details id="share" style="margin:14px 0">
+      <summary class="hint" style="cursor:pointer">개선에 참여하기 (선택)</summary>
+      <label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0">
+        <input type="checkbox" id="shareOn">
+        <span>익명 기록 보내기<br><span class="hint" style="margin:0">보내는 것: 안내문의 목표 문구, 내가 누른 메뉴 이름, 사이트 주소, 단계·점수.<br>보내지 않는 것: 화면 내용, 입력값, 안내문 전체.</span></span>
+      </label>
+      <input id="shareServer" placeholder="수집 서버 주소 (예: http://1.2.3.4)" style="width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;font:inherit">
+      <input id="shareKey" placeholder="참여 키 (팀에서 받은 값)" style="width:100%;padding:6px;margin-top:6px;border:1px solid var(--line);border-radius:6px;font:inherit">
+    </details>
+  </section>
+
+  <section id="guide" hidden>
+    <details class="card" id="summary" open>
+      <summary><span data-i18n="sumTitle"></span><span class="badge" id="deadline" hidden></span></summary>
+      <dl id="sumlist"></dl>
+    </details>
+    <div class="card" id="condbox" hidden>
+      <h3 data-i18n="condTitle"></h3>
+      <div id="conds"></div>
+      <p class="hint" id="condmsg"></p>
+    </div>
+    <div id="progress"><div></div></div>
+    <div class="card" id="off" hidden></div>
+    <div class="card" id="status"></div>
+    <ol id="steps"></ol>
+    <div class="row">
+      <button id="prev" data-i18n="prev"></button>
+      <button class="primary" id="next"></button>
+      <button id="reset" data-i18n="reset"></button>
+      <button id="export" data-i18n="export"></button>
+    </div>
+    <p class="hint" data-i18n="editHint"></p>
+  </section>
+</main>
+<script src="lib/i18n.js"></script>
+<script src="lib/parser.js"></script>
+<script src="pdftext.js"></script>
+<script src="sidepanel.js"></script>
+</body>
+</html>

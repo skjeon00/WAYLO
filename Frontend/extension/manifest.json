@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Waylo",
+  "version": "0.6.0",
+  "description": "신청 안내문을 넣으면, 지금 화면에서 눌러야 할 곳을 알려주는 웹 길잡이",
+  "permissions": ["storage", "sidePanel"],
+  "action": { "default_title": "Waylo 열기" },
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'" },
+  "web_accessible_resources": [
+    { "resources": ["model/model.bin", "model/model.json"], "matches": ["<all_urls>"] }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["lib/i18n.js", "lib/matcher.js", "lib/model.js", "content.js"],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
