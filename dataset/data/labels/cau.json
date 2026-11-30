@@ -1,0 +1,2498 @@
+{
+ "url": "https://www.cau.ac.kr/index.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "하단메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "CAU 중앙대학교 CHUNG-ANG UNIVERSITY",
+   "visible": true
+  },
+  {
+   "label": "홈",
+   "visible": false
+  },
+  {
+   "label": "홈",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "교육",
+   "visible": true
+  },
+  {
+   "label": "연구산학",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "CAU NEWS TODAY",
+   "visible": true
+  },
+  {
+   "label": "미래AX공학관 건립기금 참여 안내",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "이사장 인사말",
+   "visible": false
+  },
+  {
+   "label": "역대 이사장",
+   "visible": false
+  },
+  {
+   "label": "법인현황",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "CAU2030+",
+   "visible": false
+  },
+  {
+   "label": "이념 및 역사",
+   "visible": false
+  },
+  {
+   "label": "창학정신과 교훈",
+   "visible": false
+  },
+  {
+   "label": "교육이념 및 목적",
+   "visible": false
+  },
+  {
+   "label": "중앙대 역사",
+   "visible": false
+  },
+  {
+   "label": "역사 영상 아카이브",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "안전·보건목표 및 방침",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학규정/학칙",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "통계연보",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가 결과",
+   "visible": false
+  },
+  {
+   "label": "재정 정보",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "채용공고",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "등록금 심의위원회",
+   "visible": false
+  },
+  {
+   "label": "대학기관",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "기능형 부총장",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속병원",
+   "visible": false
+  },
+  {
+   "label": "부설기관",
+   "visible": false
+  },
+  {
+   "label": "대학언론",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "노동조합",
+   "visible": false
+  },
+  {
+   "label": "교수노동조합",
+   "visible": false
+  },
+  {
+   "label": "교수협의회",
+   "visible": false
+  },
+  {
+   "label": "대학교회",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스VR투어",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "주차 안내",
+   "visible": false
+  },
+  {
+   "label": "통합상황실 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어 신청",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "대학입학",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "외국인입학",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "일반대학원입학",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "전문대학원입학",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "첨단영상대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "특수대학원입학",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "커뮤니케이션대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "건설대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "첨단광고PR대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "창업경영대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "예술대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "국악교육대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "글로벌인적자원개발대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "건강간호대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "심리서비스대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "보안대학원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "국어국문학과",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "정치국제학과",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "교육학과",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "물리학과",
+   "visible": false
+  },
+  {
+   "label": "생명공학대학",
+   "visible": false
+  },
+  {
+   "label": "생명자원공학부",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "사회기반시스템공학부",
+   "visible": false
+  },
+  {
+   "label": "창의ICT공과대학",
+   "visible": false
+  },
+  {
+   "label": "전자전기공학부",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어대학",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어학부",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학",
+   "visible": false
+  },
+  {
+   "label": "경영학부",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "의학부",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "약학부",
+   "visible": false
+  },
+  {
+   "label": "적십자간호대학",
+   "visible": false
+  },
+  {
+   "label": "간호학과",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "공연영상창작학부",
+   "visible": false
+  },
+  {
+   "label": "예술공학대학",
+   "visible": false
+  },
+  {
+   "label": "예술공학부",
+   "visible": false
+  },
+  {
+   "label": "체육대학",
+   "visible": false
+  },
+  {
+   "label": "스포츠과학부",
+   "visible": false
+  },
+  {
+   "label": "교양대학",
+   "visible": false
+  },
+  {
+   "label": "가상융합대학",
+   "visible": false
+  },
+  {
+   "label": "혁신융합공과대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "다전공과정",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "장학안내",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "중앙대포탈",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "유연학기제",
+   "visible": false
+  },
+  {
+   "label": "공유대학 플랫폼(학점교류)",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "생성형 AI 활용 안내",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "연구산학",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "연구처",
+   "visible": false
+  },
+  {
+   "label": "미래융합원",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구현황",
+   "visible": false
+  },
+  {
+   "label": "연구발표현황",
+   "visible": false
+  },
+  {
+   "label": "연구과제 현황",
+   "visible": false
+  },
+  {
+   "label": "산학협력 및 기술이전",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "CAU연구자",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "학사가이드",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "교환·방문학생 파견",
+   "visible": false
+  },
+  {
+   "label": "교환학생수용",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "단기과정프로그램",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "외국인유학생",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "협정대학현황",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "한국어어학연수",
+   "visible": false
+  },
+  {
+   "label": "생활정보",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "근로장학생",
+   "visible": false
+  },
+  {
+   "label": "스포츠단 활동",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "홍보대사 중앙사랑",
+   "visible": false
+  },
+  {
+   "label": "학생군사교육단(ROTC)",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리연합회",
+   "visible": false
+  },
+  {
+   "label": "대학응원단(HURRAH-C)",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "마스코트 '푸앙'",
+   "visible": false
+  },
+  {
+   "label": "CAU 스마트 학생증",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "스마트학생증",
+   "visible": false
+  },
+  {
+   "label": "모바일학생증·신분증",
+   "visible": false
+  },
+  {
+   "label": "전자출결시스템",
+   "visible": false
+  },
+  {
+   "label": "도서관시스템",
+   "visible": false
+  },
+  {
+   "label": "CAU광장",
+   "visible": false
+  },
+  {
+   "label": "CAU Notice",
+   "visible": false
+  },
+  {
+   "label": "CAU News",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "사이버감사실",
+   "visible": false
+  },
+  {
+   "label": "Interview",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "Campus Life",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "CAU 미디어센터",
+   "visible": false
+  },
+  {
+   "label": "view",
+   "visible": false
+  },
+  {
+   "label": "SDGs Archive",
+   "visible": false
+  },
+  {
+   "label": "SDGs at 중앙",
+   "visible": false
+  },
+  {
+   "label": "SDGs-ESG 활동",
+   "visible": false
+  },
+  {
+   "label": "지속가능발전보고서",
+   "visible": false
+  },
+  {
+   "label": "CAU NEWS TODAY",
+   "visible": false
+  },
+  {
+   "label": "미래AX공학관 건립기금 참여 안내",
+   "visible": false
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "학술정보원",
+   "visible": false
+  },
+  {
+   "label": "학과정보",
+   "visible": false
+  },
+  {
+   "label": "다전공",
+   "visible": false
+  },
+  {
+   "label": "근로장학",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "검색창 닫기",
+   "visible": false
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "CHN",
+   "visible": false
+  },
+  {
+   "label": "CHN",
+   "visible": false
+  },
+  {
+   "label": "메뉴열기",
+   "visible": false
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": false
+  },
+  {
+   "label": "빠른안내",
+   "visible": false
+  },
+  {
+   "label": "빠른안내",
+   "visible": true
+  },
+  {
+   "label": "E-Class",
+   "visible": true
+  },
+  {
+   "label": "E-Advisor",
+   "visible": true
+  },
+  {
+   "label": "포탈",
+   "visible": true
+  },
+  {
+   "label": "일정",
+   "visible": true
+  },
+  {
+   "label": "학과",
+   "visible": true
+  },
+  {
+   "label": "빠른 안내",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "학과",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "전자출결",
+   "visible": false
+  },
+  {
+   "label": "국제학생증",
+   "visible": false
+  },
+  {
+   "label": "강의시간표",
+   "visible": false
+  },
+  {
+   "label": "COSY",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "사회교육처(평생교육원,언어교육원)",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "교수학습개발센터",
+   "visible": false
+  },
+  {
+   "label": "포토히스토리",
+   "visible": false
+  },
+  {
+   "label": "대외협력처(발전기금)",
+   "visible": false
+  },
+  {
+   "label": "중앙문화예술관",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "커리큘럼혁신센터",
+   "visible": false
+  },
+  {
+   "label": "학부모용 학사정보",
+   "visible": false
+  },
+  {
+   "label": "공학교육인증",
+   "visible": false
+  },
+  {
+   "label": "국제처",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터(서울)",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터(다빈치)",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "미디어센터",
+   "visible": false
+  },
+  {
+   "label": "포탈",
+   "visible": false
+  },
+  {
+   "label": "E-상담센터",
+   "visible": false
+  },
+  {
+   "label": "SW중심대학 다빈치SW교육원",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": false
+  },
+  {
+   "label": "LINC3.0사업단",
+   "visible": false
+  },
+  {
+   "label": "CAU 스마트학생증",
+   "visible": false
+  },
+  {
+   "label": "현장실습지원센터",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "다빈치캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "국어국문학과",
+   "visible": false
+  },
+  {
+   "label": "영어영문학과",
+   "visible": false
+  },
+  {
+   "label": "유럽문화학부",
+   "visible": false
+  },
+  {
+   "label": "아시아문화학부",
+   "visible": false
+  },
+  {
+   "label": "철학과",
+   "visible": false
+  },
+  {
+   "label": "역사학과",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "정치국제학과",
+   "visible": false
+  },
+  {
+   "label": "공공인재학부",
+   "visible": false
+  },
+  {
+   "label": "심리학과",
+   "visible": false
+  },
+  {
+   "label": "문헌정보학과",
+   "visible": false
+  },
+  {
+   "label": "사회복지학부",
+   "visible": false
+  },
+  {
+   "label": "미디어커뮤니케이션학부",
+   "visible": false
+  },
+  {
+   "label": "도시계획/부동산학과",
+   "visible": false
+  },
+  {
+   "label": "사회학과",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "교육학과",
+   "visible": false
+  },
+  {
+   "label": "유아교육과",
+   "visible": false
+  },
+  {
+   "label": "영어교육과",
+   "visible": false
+  },
+  {
+   "label": "체육교육과",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "물리학과",
+   "visible": false
+  },
+  {
+   "label": "화학과",
+   "visible": false
+  },
+  {
+   "label": "생명과학과",
+   "visible": false
+  },
+  {
+   "label": "수학과",
+   "visible": false
+  },
+  {
+   "label": "생명공학대학",
+   "visible": false
+  },
+  {
+   "label": "생명자원공학부",
+   "visible": false
+  },
+  {
+   "label": "식품공학부",
+   "visible": false
+  },
+  {
+   "label": "시스템생명공학과",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "사회기반시스템공학부",
+   "visible": false
+  },
+  {
+   "label": "건축학부",
+   "visible": false
+  },
+  {
+   "label": "화학공학과",
+   "visible": false
+  },
+  {
+   "label": "기계공학부",
+   "visible": false
+  },
+  {
+   "label": "에너지시스템공학부",
+   "visible": false
+  },
+  {
+   "label": "첨단소재공학과",
+   "visible": false
+  },
+  {
+   "label": "창의ICT공과대학",
+   "visible": false
+  },
+  {
+   "label": "전자전기공학부",
+   "visible": false
+  },
+  {
+   "label": "융합공학부",
+   "visible": false
+  },
+  {
+   "label": "차세대반도체학과",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어대학",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어학부",
+   "visible": false
+  },
+  {
+   "label": "AI학과",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학",
+   "visible": false
+  },
+  {
+   "label": "경영학부",
+   "visible": false
+  },
+  {
+   "label": "경제학부",
+   "visible": false
+  },
+  {
+   "label": "응용통계학과",
+   "visible": false
+  },
+  {
+   "label": "광고홍보학과",
+   "visible": false
+  },
+  {
+   "label": "국제물류학과",
+   "visible": false
+  },
+  {
+   "label": "지식경영학부",
+   "visible": false
+  },
+  {
+   "label": "산업보안학과",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "의학부",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "약학부",
+   "visible": false
+  },
+  {
+   "label": "적십자간호대학",
+   "visible": false
+  },
+  {
+   "label": "간호학과",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "공연영상창작학부",
+   "visible": false
+  },
+  {
+   "label": "미술학부",
+   "visible": false
+  },
+  {
+   "label": "디자인학부",
+   "visible": false
+  },
+  {
+   "label": "음악학부",
+   "visible": false
+  },
+  {
+   "label": "전통예술학부",
+   "visible": false
+  },
+  {
+   "label": "글로벌예술학부",
+   "visible": false
+  },
+  {
+   "label": "예술공학대학",
+   "visible": false
+  },
+  {
+   "label": "예술공학부",
+   "visible": false
+  },
+  {
+   "label": "체육대학",
+   "visible": false
+  },
+  {
+   "label": "스포츠과학부",
+   "visible": false
+  },
+  {
+   "label": "교양대학",
+   "visible": false
+  },
+  {
+   "label": "융합·연계·자기설계전공",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "첨단영상대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "커뮤니케이션대학원",
+   "visible": false
+  },
+  {
+   "label": "건설대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "창업경영대학원",
+   "visible": false
+  },
+  {
+   "label": "예술대학원",
+   "visible": false
+  },
+  {
+   "label": "국악교육대학원",
+   "visible": false
+  },
+  {
+   "label": "글로벌인적자원개발대학원",
+   "visible": false
+  },
+  {
+   "label": "건강간호대학원",
+   "visible": false
+  },
+  {
+   "label": "심리서비스대학원",
+   "visible": false
+  },
+  {
+   "label": "보안대학원",
+   "visible": false
+  },
+  {
+   "label": "첨단광고PR대학원",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "페이지 이동",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "#입학처",
+   "visible": true
+  },
+  {
+   "label": "#학술정보원",
+   "visible": true
+  },
+  {
+   "label": "#학과정보",
+   "visible": true
+  },
+  {
+   "label": "#다전공",
+   "visible": true
+  },
+  {
+   "label": "#근로장학",
+   "visible": true
+  },
+  {
+   "label": "#생활관",
+   "visible": true
+  },
+  {
+   "label": "#장학",
+   "visible": true
+  },
+  {
+   "label": "#졸업",
+   "visible": true
+  },
+  {
+   "label": "#계절학기",
+   "visible": true
+  },
+  {
+   "label": "Notice (공지사항)",
+   "visible": true
+  },
+  {
+   "label": "2026-2학기 재학생 분할등록(4차) 안내",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 동계 계절학기 시행 안내",
+   "visible": true
+  },
+  {
+   "label": "대학교 사칭 대리구매 사기 피해 예방 안내",
+   "visible": true
+  },
+  {
+   "label": "2026년 하반기 캠퍼스리크루팅 운영 안내",
+   "visible": true
+  },
+  {
+   "label": "다빈치캠퍼스 행정인턴 채용 공고 / 2학기 취업지원 프로그램",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "조제 하무스 오르타 동티모르 대통령에 ‘명예법학박사’ 학위 수여",
+   "visible": true
+  },
+  {
+   "label": "01",
+   "visible": true
+  },
+  {
+   "label": "01",
+   "visible": true
+  },
+  {
+   "label": "02",
+   "visible": true
+  },
+  {
+   "label": "02",
+   "visible": true
+  },
+  {
+   "label": "03",
+   "visible": true
+  },
+  {
+   "label": "03",
+   "visible": true
+  },
+  {
+   "label": "04",
+   "visible": true
+  },
+  {
+   "label": "04",
+   "visible": true
+  },
+  {
+   "label": "05",
+   "visible": true
+  },
+  {
+   "label": "05",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "RESEARCH",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "CAU NEWS TODAY",
+   "visible": true
+  },
+  {
+   "label": "01",
+   "visible": true
+  },
+  {
+   "label": "01",
+   "visible": true
+  },
+  {
+   "label": "02",
+   "visible": true
+  },
+  {
+   "label": "02",
+   "visible": true
+  },
+  {
+   "label": "03",
+   "visible": true
+  },
+  {
+   "label": "03",
+   "visible": true
+  },
+  {
+   "label": "04",
+   "visible": true
+  },
+  {
+   "label": "04",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "학사정보",
+   "visible": true
+  },
+  {
+   "label": "학사정보(학부모용)",
+   "visible": true
+  },
+  {
+   "label": "취업정보",
+   "visible": true
+  },
+  {
+   "label": "사회봉사",
+   "visible": true
+  },
+  {
+   "label": "중앙인 커뮤니티",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 VR 투어",
+   "visible": true
+  },
+  {
+   "label": "빠른 안내",
+   "visible": false
+  },
+  {
+   "label": "챗봇 찰리",
+   "visible": false
+  },
+  {
+   "label": "이모티콘",
+   "visible": false
+  },
+  {
+   "label": "완료",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "사이버감사실",
+   "visible": true
+  },
+  {
+   "label": "이메일수집거부",
+   "visible": true
+  },
+  {
+   "label": "윤리강령",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "입찰공고",
+   "visible": true
+  },
+  {
+   "label": "채용공고",
+   "visible": true
+  },
+  {
+   "label": "페이스북 새창 열기",
+   "visible": true
+  },
+  {
+   "label": "인스타그램 새창 열기",
+   "visible": true
+  },
+  {
+   "label": "유투브 새창 열기",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "이사장 인사말",
+   "visible": false
+  },
+  {
+   "label": "역대 이사장",
+   "visible": false
+  },
+  {
+   "label": "법인현황",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "CAU2030+",
+   "visible": false
+  },
+  {
+   "label": "이념 및 역사",
+   "visible": false
+  },
+  {
+   "label": "창학정신과 교훈",
+   "visible": false
+  },
+  {
+   "label": "교육이념 및 목적",
+   "visible": false
+  },
+  {
+   "label": "중앙대 역사",
+   "visible": false
+  },
+  {
+   "label": "역사 영상 아카이브",
+   "visible": false
+  },
+  {
+   "label": "안전·보건목표 및 방침",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학규정/학칙",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "통계연보",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가 결과",
+   "visible": false
+  },
+  {
+   "label": "재정 정보",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "채용공고",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "등록금 심의위원회",
+   "visible": false
+  },
+  {
+   "label": "대학기관",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "기능형 부총장",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속병원",
+   "visible": false
+  },
+  {
+   "label": "부설기관",
+   "visible": false
+  },
+  {
+   "label": "대학언론",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "노동조합",
+   "visible": false
+  },
+  {
+   "label": "교수노동조합",
+   "visible": false
+  },
+  {
+   "label": "교수협의회",
+   "visible": false
+  },
+  {
+   "label": "대학교회",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스VR투어",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "주차 안내",
+   "visible": false
+  },
+  {
+   "label": "통합상황실 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어 신청",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "대학입학",
+   "visible": false
+  },
+  {
+   "label": "외국인입학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원입학",
+   "visible": false
+  },
+  {
+   "label": "전문대학원입학",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "첨단영상대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원입학",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "커뮤니케이션대학원",
+   "visible": false
+  },
+  {
+   "label": "건설대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "첨단광고PR대학원",
+   "visible": false
+  },
+  {
+   "label": "창업경영대학원",
+   "visible": false
+  },
+  {
+   "label": "예술대학원",
+   "visible": false
+  },
+  {
+   "label": "국악교육대학원",
+   "visible": false
+  },
+  {
+   "label": "글로벌인적자원개발대학원",
+   "visible": false
+  },
+  {
+   "label": "건강간호대학원",
+   "visible": false
+  },
+  {
+   "label": "심리서비스대학원",
+   "visible": false
+  },
+  {
+   "label": "보안대학원",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "생명공학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "창의ICT공과대학",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어대학",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "적십자간호대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "예술공학대학",
+   "visible": false
+  },
+  {
+   "label": "체육대학",
+   "visible": false
+  },
+  {
+   "label": "교양대학",
+   "visible": false
+  },
+  {
+   "label": "가상융합대학",
+   "visible": false
+  },
+  {
+   "label": "혁신융합공과대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "다전공과정",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "장학안내",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "중앙대포탈",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "유연학기제",
+   "visible": false
+  },
+  {
+   "label": "공유대학 플랫폼(학점교류)",
+   "visible": false
+  },
+  {
+   "label": "생성형 AI 활용 안내",
+   "visible": false
+  },
+  {
+   "label": "연구산학",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "연구처",
+   "visible": false
+  },
+  {
+   "label": "미래융합원",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구현황",
+   "visible": false
+  },
+  {
+   "label": "연구발표현황",
+   "visible": false
+  },
+  {
+   "label": "연구과제 현황",
+   "visible": false
+  },
+  {
+   "label": "산학협력 및 기술이전",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "CAU연구자",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "학사가이드",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "교환·방문학생 파견",
+   "visible": false
+  },
+  {
+   "label": "교환학생수용",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "단기과정프로그램",
+   "visible": false
+  },
+  {
+   "label": "외국인유학생",
+   "visible": false
+  },
+  {
+   "label": "협정대학현황",
+   "visible": false
+  },
+  {
+   "label": "한국어어학연수",
+   "visible": false
+  },
+  {
+   "label": "생활정보",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "근로장학생",
+   "visible": false
+  },
+  {
+   "label": "스포츠단 활동",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "홍보대사 중앙사랑",
+   "visible": false
+  },
+  {
+   "label": "학생군사교육단(ROTC)",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리연합회",
+   "visible": false
+  },
+  {
+   "label": "대학응원단(HURRAH-C)",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "마스코트 '푸앙'",
+   "visible": false
+  },
+  {
+   "label": "CAU 스마트 학생증",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "스마트학생증",
+   "visible": false
+  },
+  {
+   "label": "모바일학생증·신분증",
+   "visible": false
+  },
+  {
+   "label": "전자출결시스템",
+   "visible": false
+  },
+  {
+   "label": "도서관시스템",
+   "visible": false
+  },
+  {
+   "label": "CAU광장",
+   "visible": false
+  },
+  {
+   "label": "CAU Notice",
+   "visible": false
+  },
+  {
+   "label": "CAU News",
+   "visible": false
+  },
+  {
+   "label": "사이버감사실",
+   "visible": false
+  },
+  {
+   "label": "Interview",
+   "visible": false
+  },
+  {
+   "label": "Campus Life",
+   "visible": false
+  },
+  {
+   "label": "CAU 미디어센터",
+   "visible": false
+  },
+  {
+   "label": "SDGs Archive",
+   "visible": false
+  },
+  {
+   "label": "SDGs at 중앙",
+   "visible": false
+  },
+  {
+   "label": "SDGs-ESG 활동",
+   "visible": false
+  },
+  {
+   "label": "지속가능발전보고서",
+   "visible": false
+  },
+  {
+   "label": "CAU NEWS TODAY",
+   "visible": false
+  },
+  {
+   "label": "미래AX공학관 건립기금 참여 안내",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  }
+ ]
+}

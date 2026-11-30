@@ -1,0 +1,1282 @@
+{
+ "url": "https://www.passport.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "크게",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": true
+  },
+  {
+   "label": "초기화",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "여권신청·발급",
+   "visible": true
+  },
+  {
+   "label": "최초 발급",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "18세 이상",
+   "visible": false
+  },
+  {
+   "label": "18세 미만",
+   "visible": false
+  },
+  {
+   "label": "재발급",
+   "visible": false
+  },
+  {
+   "label": "유효기간 만료에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "여권 수록 정보의 정정·변경에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "여권 훼손 · 분실에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "온라인 재발급",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인용 사진파일 안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "긴급여권",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "48시간내 발급여권(전자여권)",
+   "visible": false
+  },
+  {
+   "label": "긴급여권 국가별 인정현황",
+   "visible": false
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "여행증명서",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "여행증명서 국가별 인정 현황",
+   "visible": false
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "visible": false
+  },
+  {
+   "label": "관용·외교관 여권",
+   "visible": false
+  },
+  {
+   "label": "여권 분실·습득",
+   "visible": false
+  },
+  {
+   "label": "접수기관 안내",
+   "visible": false
+  },
+  {
+   "label": "국내 대행기관",
+   "visible": false
+  },
+  {
+   "label": "재외공관",
+   "visible": false
+  },
+  {
+   "label": "여권기본사항",
+   "visible": true
+  },
+  {
+   "label": "여권 사진",
+   "visible": false
+  },
+  {
+   "label": "여권 사진",
+   "visible": false
+  },
+  {
+   "label": "온라인 여권 사진 검증",
+   "visible": false
+  },
+  {
+   "label": "온라인 여권 사진 크기 조정",
+   "visible": false
+  },
+  {
+   "label": "로마자 성명 표기 규정",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기 제도",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기의 기본방법",
+   "visible": false
+  },
+  {
+   "label": "추천 로마자 성명 검색",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기의 변경 허용 요건",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "수수료 안내",
+   "visible": false
+  },
+  {
+   "label": "신청서식 모음",
+   "visible": false
+  },
+  {
+   "label": "기재사항 변경제도",
+   "visible": false
+  },
+  {
+   "label": "여권 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "개별 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "묶음 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "문자알림서비스",
+   "visible": false
+  },
+  {
+   "label": "여권사용안내",
+   "visible": false
+  },
+  {
+   "label": "사실증명·조회",
+   "visible": true
+  },
+  {
+   "label": "사실증명·조회",
+   "visible": false
+  },
+  {
+   "label": "차세대 전자여권",
+   "visible": true
+  },
+  {
+   "label": "전자여권이란?",
+   "visible": false
+  },
+  {
+   "label": "차세대 전자여권 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인 체험관",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "여권의 역사이야기",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "알림·공시·자료",
+   "visible": true
+  },
+  {
+   "label": "알림사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "발행물",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "법령·지침",
+   "visible": false
+  },
+  {
+   "label": "여권법령정보",
+   "visible": false
+  },
+  {
+   "label": "공시",
+   "visible": false
+  },
+  {
+   "label": "해외출입국정보",
+   "visible": false
+  },
+  {
+   "label": "해외 안전 정보",
+   "visible": false
+  },
+  {
+   "label": "국가별 입국허가 요건",
+   "visible": false
+  },
+  {
+   "label": "국가별 입출국 유의 사항",
+   "visible": false
+  },
+  {
+   "label": "여권과 소개",
+   "visible": true
+  },
+  {
+   "label": "업무 안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": false
+  },
+  {
+   "label": "장애인 이용안내",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "여권신청·발급",
+   "visible": false
+  },
+  {
+   "label": "최초 발급",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "18세 이상",
+   "visible": false
+  },
+  {
+   "label": "18세 미만",
+   "visible": false
+  },
+  {
+   "label": "재발급",
+   "visible": false
+  },
+  {
+   "label": "유효기간 만료에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "여권 수록 정보의 정정·변경에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "여권 훼손 · 분실에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "온라인 재발급",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인용 사진파일 안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "긴급여권",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "48시간내 발급여권(전자여권)",
+   "visible": false
+  },
+  {
+   "label": "긴급여권 국가별 인정현황",
+   "visible": false
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "여행증명서",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "여행증명서 국가별 인정 현황",
+   "visible": false
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "visible": false
+  },
+  {
+   "label": "관용·외교관 여권",
+   "visible": false
+  },
+  {
+   "label": "여권 분실·습득",
+   "visible": false
+  },
+  {
+   "label": "접수기관 안내",
+   "visible": false
+  },
+  {
+   "label": "국내 대행기관",
+   "visible": false
+  },
+  {
+   "label": "재외공관",
+   "visible": false
+  },
+  {
+   "label": "여권기본사항",
+   "visible": false
+  },
+  {
+   "label": "여권 사진",
+   "visible": false
+  },
+  {
+   "label": "여권 사진",
+   "visible": false
+  },
+  {
+   "label": "온라인 여권 사진 검증",
+   "visible": false
+  },
+  {
+   "label": "온라인 여권 사진 크기 조정",
+   "visible": false
+  },
+  {
+   "label": "로마자 성명 표기 규정",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기 제도",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기의 기본방법",
+   "visible": false
+  },
+  {
+   "label": "추천 로마자 성명 검색",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기의 변경 허용 요건",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "수수료 안내",
+   "visible": false
+  },
+  {
+   "label": "신청서식 모음",
+   "visible": false
+  },
+  {
+   "label": "기재사항 변경제도",
+   "visible": false
+  },
+  {
+   "label": "여권 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "개별 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "묶음 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "문자알림서비스",
+   "visible": false
+  },
+  {
+   "label": "여권사용안내",
+   "visible": false
+  },
+  {
+   "label": "사실증명·조회",
+   "visible": false
+  },
+  {
+   "label": "사실증명·조회",
+   "visible": false
+  },
+  {
+   "label": "차세대 전자여권",
+   "visible": false
+  },
+  {
+   "label": "전자여권이란?",
+   "visible": false
+  },
+  {
+   "label": "차세대 전자여권 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인 체험관",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "여권의 역사이야기",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "알림·공시·자료",
+   "visible": false
+  },
+  {
+   "label": "알림사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "발행물",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "법령·지침",
+   "visible": false
+  },
+  {
+   "label": "여권법령정보",
+   "visible": false
+  },
+  {
+   "label": "공시",
+   "visible": false
+  },
+  {
+   "label": "해외출입국정보",
+   "visible": false
+  },
+  {
+   "label": "해외 안전 정보",
+   "visible": false
+  },
+  {
+   "label": "국가별 입국허가 요건",
+   "visible": false
+  },
+  {
+   "label": "국가별 입출국 유의 사항",
+   "visible": false
+  },
+  {
+   "label": "여권과 소개",
+   "visible": false
+  },
+  {
+   "label": "업무 안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": false
+  },
+  {
+   "label": "장애인 이용안내",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "모바일 주 메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "여권신청·발급",
+   "visible": false
+  },
+  {
+   "label": "최초 발급",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "18세 이상",
+   "visible": false
+  },
+  {
+   "label": "18세 미만",
+   "visible": false
+  },
+  {
+   "label": "재발급",
+   "visible": false
+  },
+  {
+   "label": "유효기간 만료에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "여권 수록 정보의 정정·변경에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "여권 훼손 · 분실에 따른 재발급",
+   "visible": false
+  },
+  {
+   "label": "온라인 재발급",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인용 사진파일 안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "긴급여권",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "48시간내 발급여권(전자여권)",
+   "visible": false
+  },
+  {
+   "label": "긴급여권 국가별 인정현황",
+   "visible": false
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "여행증명서",
+   "visible": false
+  },
+  {
+   "label": "기본사항 안내",
+   "visible": false
+  },
+  {
+   "label": "여행증명서 국가별 인정 현황",
+   "visible": false
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "visible": false
+  },
+  {
+   "label": "관용·외교관 여권",
+   "visible": false
+  },
+  {
+   "label": "여권 분실·습득",
+   "visible": false
+  },
+  {
+   "label": "접수기관 안내",
+   "visible": false
+  },
+  {
+   "label": "국내 대행기관",
+   "visible": false
+  },
+  {
+   "label": "재외공관",
+   "visible": false
+  },
+  {
+   "label": "여권기본사항",
+   "visible": false
+  },
+  {
+   "label": "여권 사진",
+   "visible": false
+  },
+  {
+   "label": "여권 사진",
+   "visible": false
+  },
+  {
+   "label": "온라인 여권 사진 검증",
+   "visible": false
+  },
+  {
+   "label": "온라인 여권 사진 크기 조정",
+   "visible": false
+  },
+  {
+   "label": "로마자 성명 표기 규정",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기 제도",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기의 기본방법",
+   "visible": false
+  },
+  {
+   "label": "추천 로마자 성명 검색",
+   "visible": false
+  },
+  {
+   "label": "로마자성명 표기의 변경 허용 요건",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "수수료 안내",
+   "visible": false
+  },
+  {
+   "label": "신청서식 모음",
+   "visible": false
+  },
+  {
+   "label": "기재사항 변경제도",
+   "visible": false
+  },
+  {
+   "label": "여권 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "개별 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "묶음 우편배송서비스",
+   "visible": false
+  },
+  {
+   "label": "문자알림서비스",
+   "visible": false
+  },
+  {
+   "label": "여권사용안내",
+   "visible": false
+  },
+  {
+   "label": "사실증명·조회",
+   "visible": false
+  },
+  {
+   "label": "사실증명·조회",
+   "visible": false
+  },
+  {
+   "label": "차세대 전자여권",
+   "visible": false
+  },
+  {
+   "label": "전자여권이란?",
+   "visible": false
+  },
+  {
+   "label": "차세대 전자여권 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인 체험관",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "여권의 역사이야기",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "알림·공시·자료",
+   "visible": false
+  },
+  {
+   "label": "알림사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "발행물",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "법령·지침",
+   "visible": false
+  },
+  {
+   "label": "여권법령정보",
+   "visible": false
+  },
+  {
+   "label": "공시",
+   "visible": false
+  },
+  {
+   "label": "해외출입국정보",
+   "visible": false
+  },
+  {
+   "label": "해외 안전 정보",
+   "visible": false
+  },
+  {
+   "label": "국가별 입국허가 요건",
+   "visible": false
+  },
+  {
+   "label": "국가별 입출국 유의 사항",
+   "visible": false
+  },
+  {
+   "label": "여권과 소개",
+   "visible": false
+  },
+  {
+   "label": "업무 안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": false
+  },
+  {
+   "label": "장애인 이용안내",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "1번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "2번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "3번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "4번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "5번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "여권발급 수수료",
+   "visible": true
+  },
+  {
+   "label": "신청서 및 민원서식",
+   "visible": true
+  },
+  {
+   "label": "여권사진규격",
+   "visible": true
+  },
+  {
+   "label": "로마자성명규정",
+   "visible": true
+  },
+  {
+   "label": "여권법령정보",
+   "visible": true
+  },
+  {
+   "label": "여권분실·습득",
+   "visible": true
+  },
+  {
+   "label": "재발급 재발급 대상과 접수처, 비용, 구비서류를 안내해드립니다.",
+   "visible": true
+  },
+  {
+   "label": "여권사실증명·조회 여권발급사실에 대한 증명, 조회 서비스 안내입니다.",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "온라인 체험관",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "+ 전체보기",
+   "visible": true
+  },
+  {
+   "label": "공지 여권발급수수료 2천원 인상 안내(2026.3.1.(일) 시행)",
+   "visible": true
+  },
+  {
+   "label": "공지 여권 종류 코드가 변경됩니다.",
+   "visible": true
+  },
+  {
+   "label": "공지 시각장애인을 위한 여권발급신청서 음성안내 서비스 시행 안내",
+   "visible": true
+  },
+  {
+   "label": "공지 온라인 여권사진 검증 서비스 개편 안내",
+   "visible": true
+  },
+  {
+   "label": "공지 여권 유효기간 만료 사전알림서비스 피싱 관련 안내사항",
+   "visible": true
+  },
+  {
+   "label": "보도 N 여권 이제 한꺼번에 받으세요!",
+   "visible": false
+  },
+  {
+   "label": "보도 공공외교대사, 인천 검단구 여권기관 방문... 지방 민생외교 강화",
+   "visible": false
+  },
+  {
+   "label": "보도 여권 묶음 우편배송서비스 7월1일부터 시범 시행",
+   "visible": false
+  },
+  {
+   "label": "보도 미성년자 여권 재발급, 부모가 온라인으로 신청",
+   "visible": false
+  },
+  {
+   "label": "보도 기존 유효여권 안 가져가도 새 여권 신청 가능",
+   "visible": false
+  },
+  {
+   "label": "Previous",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "#차세대 전자여권",
+   "visible": true
+  },
+  {
+   "label": "#여권발급",
+   "visible": true
+  },
+  {
+   "label": "#여권사진 규정",
+   "visible": true
+  },
+  {
+   "label": "#로마자성명 표기",
+   "visible": true
+  },
+  {
+   "label": "#여권관련 기본사항",
+   "visible": true
+  },
+  {
+   "label": "#여권분실",
+   "visible": true
+  },
+  {
+   "label": "#병역의무자의 여권",
+   "visible": true
+  },
+  {
+   "label": "#18세 미만 미성년자의 여권",
+   "visible": true
+  },
+  {
+   "label": "#온라인여권 간편서비스",
+   "visible": true
+  },
+  {
+   "label": "#전자여권",
+   "visible": true
+  },
+  {
+   "label": "#여권 사실증명",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "Previous",
+   "visible": true
+  },
+  {
+   "label": "#전자여권 여권이란? 자세히보기",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "1번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "2번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "3번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "4번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "5번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "6번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "7번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "8번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "국내 접수처 258곳",
+   "visible": true
+  },
+  {
+   "label": "재외공관 188곳",
+   "visible": true
+  },
+  {
+   "label": "내 주변 여권민원실 찾기",
+   "visible": true
+  },
+  {
+   "label": "1번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "2번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "3번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "4번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "5번 슬라이드 보기",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "여권과 업무소개",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "새창열림",
+   "visible": true
+  },
+  {
+   "label": "관련사이트 바로가기",
+   "visible": true
+  },
+  {
+   "label": "외교부",
+   "visible": false
+  },
+  {
+   "label": "외교부 해외안전여행",
+   "visible": false
+  },
+  {
+   "label": "영사안전콜센터",
+   "visible": false
+  },
+  {
+   "label": "정부24",
+   "visible": false
+  },
+  {
+   "label": "재외동포 365민원포털",
+   "visible": false
+  },
+  {
+   "label": "위로",
+   "visible": true
+  }
+ ]
+}

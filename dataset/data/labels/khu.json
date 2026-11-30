@@ -1,0 +1,1446 @@
+{
+ "url": "https://www.khu.ac.kr/",
+ "split": "test",
+ "labels": [
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "search",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "경희정신",
+   "visible": false
+  },
+  {
+   "label": "경희정신",
+   "visible": false
+  },
+  {
+   "label": "설립자",
+   "visible": false
+  },
+  {
+   "label": "창학정신",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "미래전략",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "학교법인 경희학원",
+   "visible": false
+  },
+  {
+   "label": "학교법인 경희학원",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "이사회 회의록",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "대학운영기조",
+   "visible": false
+  },
+  {
+   "label": "연설",
+   "visible": false
+  },
+  {
+   "label": "영상",
+   "visible": false
+  },
+  {
+   "label": "뉴스클리핑",
+   "visible": false
+  },
+  {
+   "label": "동정",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "대학행정",
+   "visible": false
+  },
+  {
+   "label": "기구표",
+   "visible": false
+  },
+  {
+   "label": "부총장실",
+   "visible": false
+  },
+  {
+   "label": "교무위원",
+   "visible": false
+  },
+  {
+   "label": "대학본부",
+   "visible": false
+  },
+  {
+   "label": "부속기관/연구소/기타기관",
+   "visible": false
+  },
+  {
+   "label": "부속병원",
+   "visible": false
+  },
+  {
+   "label": "위원회",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "대학정보공개",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "예결산공고",
+   "visible": false
+  },
+  {
+   "label": "적립금공시",
+   "visible": false
+  },
+  {
+   "label": "업무추진비",
+   "visible": false
+  },
+  {
+   "label": "기부금 모금액 및 활용실적",
+   "visible": false
+  },
+  {
+   "label": "규정/요람",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "국제캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "광릉캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "신규 서울 캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "신규 국제 캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "신규 광릉 캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "Space 21",
+   "visible": false
+  },
+  {
+   "label": "교내 전화번호",
+   "visible": false
+  },
+  {
+   "label": "부서 소개",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "대학 입학/편입학",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학",
+   "visible": false
+  },
+  {
+   "label": "언어·문화교육",
+   "visible": false
+  },
+  {
+   "label": "언어·문화교육",
+   "visible": false
+  },
+  {
+   "label": "교육기관",
+   "visible": false
+  },
+  {
+   "label": "평생교육",
+   "visible": false
+  },
+  {
+   "label": "평생교육",
+   "visible": false
+  },
+  {
+   "label": "교육기관",
+   "visible": false
+  },
+  {
+   "label": "연구/산학",
+   "visible": true
+  },
+  {
+   "label": "학술진흥",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "위원회",
+   "visible": false
+  },
+  {
+   "label": "국가지원연구센터",
+   "visible": false
+  },
+  {
+   "label": "부설연구소",
+   "visible": false
+  },
+  {
+   "label": "대형연구",
+   "visible": false
+  },
+  {
+   "label": "BK21 플러스 사업",
+   "visible": false
+  },
+  {
+   "label": "WCU사업",
+   "visible": false
+  },
+  {
+   "label": "BK21 사업",
+   "visible": false
+  },
+  {
+   "label": "HK 사업",
+   "visible": false
+  },
+  {
+   "label": "TLO 사업",
+   "visible": false
+  },
+  {
+   "label": "명예의 전당",
+   "visible": false
+  },
+  {
+   "label": "연구포털",
+   "visible": false
+  },
+  {
+   "label": "연구자 연구정보 (PURE)",
+   "visible": false
+  },
+  {
+   "label": "교류/실천",
+   "visible": true
+  },
+  {
+   "label": "경희와 인류평화",
+   "visible": false
+  },
+  {
+   "label": "경희와 인류평화",
+   "visible": false
+  },
+  {
+   "label": "World Civic Forum",
+   "visible": false
+  },
+  {
+   "label": "UNAI-경희 국제회의",
+   "visible": false
+  },
+  {
+   "label": "UN평화공원",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "지구사회봉사단",
+   "visible": false
+  },
+  {
+   "label": "봉사단체",
+   "visible": false
+  },
+  {
+   "label": "국제 교류",
+   "visible": false
+  },
+  {
+   "label": "국제 교류",
+   "visible": false
+  },
+  {
+   "label": "국제 교류 프로그램",
+   "visible": false
+  },
+  {
+   "label": "해외 자매대학",
+   "visible": false
+  },
+  {
+   "label": "특별강연",
+   "visible": false
+  },
+  {
+   "label": "미원렉처",
+   "visible": false
+  },
+  {
+   "label": "석학초청특강",
+   "visible": false
+  },
+  {
+   "label": "21세기 미래대학을 말한다",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": false
+  },
+  {
+   "label": "Peace BAR Festival",
+   "visible": false
+  },
+  {
+   "label": "목련회의",
+   "visible": false
+  },
+  {
+   "label": "목련예술제",
+   "visible": false
+  },
+  {
+   "label": "졸업식",
+   "visible": false
+  },
+  {
+   "label": "입학식",
+   "visible": false
+  },
+  {
+   "label": "매그놀리아 아너스 클럽",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "커뮤니케이션 21",
+   "visible": false
+  },
+  {
+   "label": "경희포럼",
+   "visible": false
+  },
+  {
+   "label": "대학안전관리",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "미래인재센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "국제처 글로벌교육지원팀",
+   "visible": false
+  },
+  {
+   "label": "의료기관 진료혜택",
+   "visible": false
+  },
+  {
+   "label": "제증명 서비스",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "네오르네상스장학",
+   "visible": false
+  },
+  {
+   "label": "도서관/박물관",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "중앙박물관",
+   "visible": false
+  },
+  {
+   "label": "자연사박물관",
+   "visible": false
+  },
+  {
+   "label": "혜정박물관",
+   "visible": false
+  },
+  {
+   "label": "경희 역사 갤러리",
+   "visible": false
+  },
+  {
+   "label": "정보서비스",
+   "visible": false
+  },
+  {
+   "label": "경희미디어",
+   "visible": false
+  },
+  {
+   "label": "경희미디어",
+   "visible": false
+  },
+  {
+   "label": "Focus",
+   "visible": false
+  },
+  {
+   "label": "Focus(old)",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "경희뉴스",
+   "visible": false
+  },
+  {
+   "label": "홍보물",
+   "visible": false
+  },
+  {
+   "label": "교내언론",
+   "visible": false
+  },
+  {
+   "label": "영상",
+   "visible": false
+  },
+  {
+   "label": "포토갤러리",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "후마니타스칼리지",
+   "visible": false
+  },
+  {
+   "label": "교원검색",
+   "visible": false
+  },
+  {
+   "label": "교원검색",
+   "visible": false
+  },
+  {
+   "label": "신임교원",
+   "visible": false
+  },
+  {
+   "label": "학사",
+   "visible": false
+  },
+  {
+   "label": "교육지원사업",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": false
+  },
+  {
+   "label": "수도권 대학특성화 사업",
+   "visible": false
+  },
+  {
+   "label": "학부교육 선진화 선도대학 지원사업",
+   "visible": false
+  },
+  {
+   "label": "교육역량강화 지원사업",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "웹메일",
+   "visible": true
+  },
+  {
+   "label": "인포21",
+   "visible": true
+  },
+  {
+   "label": "채용시스템",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": true
+  },
+  {
+   "label": "Sitemap",
+   "visible": true
+  },
+  {
+   "label": "Login",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": false
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "일반",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "More",
+   "visible": true
+  },
+  {
+   "label": "More",
+   "visible": true
+  },
+  {
+   "label": "More",
+   "visible": true
+  },
+  {
+   "label": "More",
+   "visible": true
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "More",
+   "visible": false
+  },
+  {
+   "label": "2027-1(2차) 학부 외국인 전형 원서 접수 안내",
+   "visible": true
+  },
+  {
+   "label": "2026년 10월 한국어시험 접수",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 전기 일반대학원 외국인 신입학전형 입학지원 바로가기",
+   "visible": true
+  },
+  {
+   "label": "2027 전기 일반대학원 외국인전형 모집요강",
+   "visible": true
+  },
+  {
+   "label": "2026-2학기 학부 수강신청 바로가기",
+   "visible": true
+  },
+  {
+   "label": "2027-1 학부 외국인 신편입학 전형 모집요강",
+   "visible": true
+  },
+  {
+   "label": "자기주도적 학사제도",
+   "visible": true
+  },
+  {
+   "label": "경희대학교 복지몰",
+   "visible": true
+  },
+  {
+   "label": "ChatGPT 활용 가이드라인",
+   "visible": true
+  },
+  {
+   "label": "대학안전관리",
+   "visible": true
+  },
+  {
+   "label": "후마니타스칼리지 가이드북",
+   "visible": true
+  },
+  {
+   "label": "BK21 대학원혁신",
+   "visible": true
+  },
+  {
+   "label": "취업진로정보",
+   "visible": true
+  },
+  {
+   "label": "교내장학 신청",
+   "visible": true
+  },
+  {
+   "label": "학자금대출/국가장학금 신청",
+   "visible": true
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": true
+  },
+  {
+   "label": "경희옴부즈/통합민원",
+   "visible": true
+  },
+  {
+   "label": "국가 R&D사업 공고",
+   "visible": true
+  },
+  {
+   "label": "LINC3.0 사업단",
+   "visible": true
+  },
+  {
+   "label": "발전기금(GIVE경희)",
+   "visible": true
+  },
+  {
+   "label": "글쓰기센터",
+   "visible": true
+  },
+  {
+   "label": "KHU SDGs / KHU ESG",
+   "visible": true
+  },
+  {
+   "label": "명예의전당 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "김현태 모교 사랑하는 마음, 후배들에게 희망을 전하고 싶다.",
+   "visible": true
+  },
+  {
+   "label": "김현태 모교 사랑하는 마음, 후배들에게 희망을 전하고 싶다.",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "Slide 1",
+   "visible": true
+  },
+  {
+   "label": "Slide 1",
+   "visible": false
+  },
+  {
+   "label": "Slide 2",
+   "visible": true
+  },
+  {
+   "label": "Slide 2",
+   "visible": false
+  },
+  {
+   "label": "Application",
+   "visible": true
+  },
+  {
+   "label": "영상",
+   "visible": true
+  },
+  {
+   "label": "카드뉴스",
+   "visible": true
+  },
+  {
+   "label": "포토갤러리",
+   "visible": true
+  },
+  {
+   "label": "동영상재생하기",
+   "visible": true
+  },
+  {
+   "label": "동영상재생하기",
+   "visible": true
+  },
+  {
+   "label": "동영상재생하기",
+   "visible": true
+  },
+  {
+   "label": "동영상재생하기",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "Start",
+   "visible": false
+  },
+  {
+   "label": "Stop",
+   "visible": true
+  },
+  {
+   "label": "학생(서울)",
+   "visible": true
+  },
+  {
+   "label": "학생(국제)",
+   "visible": true
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "예비경희인",
+   "visible": true
+  },
+  {
+   "label": "일반인",
+   "visible": true
+  },
+  {
+   "label": "동문",
+   "visible": true
+  },
+  {
+   "label": "학생회",
+   "visible": true
+  },
+  {
+   "label": "e-campus",
+   "visible": true
+  },
+  {
+   "label": "인터넷 증명발급센터",
+   "visible": true
+  },
+  {
+   "label": "장학/융자",
+   "visible": true
+  },
+  {
+   "label": "건강센터(서울)",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": true
+  },
+  {
+   "label": "미래인재센터",
+   "visible": true
+  },
+  {
+   "label": "심리상담센터(서울)",
+   "visible": true
+  },
+  {
+   "label": "인권센터",
+   "visible": true
+  },
+  {
+   "label": "학생회",
+   "visible": false
+  },
+  {
+   "label": "e-campus",
+   "visible": false
+  },
+  {
+   "label": "인터넷 증명발급센터",
+   "visible": false
+  },
+  {
+   "label": "장학/융자",
+   "visible": false
+  },
+  {
+   "label": "건강센터(국제)",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "미래인재센터",
+   "visible": false
+  },
+  {
+   "label": "심리상담센터(국제)",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "경희옴부즈",
+   "visible": false
+  },
+  {
+   "label": "교내전화번호",
+   "visible": false
+  },
+  {
+   "label": "교수학습지원센터",
+   "visible": false
+  },
+  {
+   "label": "교직원 증명발급센터",
+   "visible": false
+  },
+  {
+   "label": "규정관리시스템",
+   "visible": false
+  },
+  {
+   "label": "노동조합",
+   "visible": false
+  },
+  {
+   "label": "장소예약시스템",
+   "visible": false
+  },
+  {
+   "label": "채용시스템",
+   "visible": false
+  },
+  {
+   "label": "공동기기원",
+   "visible": false
+  },
+  {
+   "label": "GIVE경희",
+   "visible": false
+  },
+  {
+   "label": "경희뉴스",
+   "visible": false
+  },
+  {
+   "label": "교내전화번호",
+   "visible": false
+  },
+  {
+   "label": "대학주보",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "중앙박물관",
+   "visible": false
+  },
+  {
+   "label": "출판문화원",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "GIVE경희",
+   "visible": false
+  },
+  {
+   "label": "중앙박물관",
+   "visible": false
+  },
+  {
+   "label": "자연사박물관",
+   "visible": false
+  },
+  {
+   "label": "평생교육원",
+   "visible": false
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": false
+  },
+  {
+   "label": "국제교육원",
+   "visible": false
+  },
+  {
+   "label": "교내전화번호",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "공동기기원",
+   "visible": false
+  },
+  {
+   "label": "GIVE경희",
+   "visible": false
+  },
+  {
+   "label": "국제교류처",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "인터넷 증명발급센터",
+   "visible": false
+  },
+  {
+   "label": "평생교육원",
+   "visible": false
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": false
+  },
+  {
+   "label": "국제교육원",
+   "visible": false
+  },
+  {
+   "label": "경희옴부즈",
+   "visible": false
+  },
+  {
+   "label": "공동기기원",
+   "visible": false
+  },
+  {
+   "label": "투어신청하기",
+   "visible": true
+  },
+  {
+   "label": "Experience Kyung Hee",
+   "visible": true
+  },
+  {
+   "label": "교내전화번호",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "입찰공고",
+   "visible": true
+  },
+  {
+   "label": "교내주요사이트",
+   "visible": true
+  },
+  {
+   "label": "KHU SDGs/KHU ESG",
+   "visible": false
+  },
+  {
+   "label": "e-Campus",
+   "visible": false
+  },
+  {
+   "label": "경희기록관",
+   "visible": false
+  },
+  {
+   "label": "경희옴부즈",
+   "visible": false
+  },
+  {
+   "label": "공학교육혁신센터",
+   "visible": false
+  },
+  {
+   "label": "교수의회",
+   "visible": false
+  },
+  {
+   "label": "교수학습개발원",
+   "visible": false
+  },
+  {
+   "label": "교수학습개발원 예약관리 시스템",
+   "visible": false
+  },
+  {
+   "label": "국제교류처",
+   "visible": false
+  },
+  {
+   "label": "국제교육원(국제)",
+   "visible": false
+  },
+  {
+   "label": "국제교육원(서울)",
+   "visible": false
+  },
+  {
+   "label": "국제지역연구원",
+   "visible": false
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": false
+  },
+  {
+   "label": "노동조합",
+   "visible": false
+  },
+  {
+   "label": "대외협력처",
+   "visible": false
+  },
+  {
+   "label": "미래문명원",
+   "visible": false
+  },
+  {
+   "label": "미래전략",
+   "visible": false
+  },
+  {
+   "label": "미래혁신원 미래인재센터",
+   "visible": false
+  },
+  {
+   "label": "미원평화상",
+   "visible": false
+  },
+  {
+   "label": "생활관(국제-우정원)",
+   "visible": false
+  },
+  {
+   "label": "생활관(국제-제2기숙사)",
+   "visible": false
+  },
+  {
+   "label": "생활관(서울-세화원)",
+   "visible": false
+  },
+  {
+   "label": "생활관(서울-행복기숙사)",
+   "visible": false
+  },
+  {
+   "label": "신문방송국",
+   "visible": false
+  },
+  {
+   "label": "언어교육원",
+   "visible": false
+  },
+  {
+   "label": "연구실 안전관리 시스템",
+   "visible": false
+  },
+  {
+   "label": "연구실험지원센터",
+   "visible": false
+  },
+  {
+   "label": "우주과학교육관",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "인류사회재건연구원",
+   "visible": false
+  },
+  {
+   "label": "자연사박물관",
+   "visible": false
+  },
+  {
+   "label": "정보처",
+   "visible": false
+  },
+  {
+   "label": "중앙기기센터",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "중앙박물관",
+   "visible": false
+  },
+  {
+   "label": "지구사회봉사단",
+   "visible": false
+  },
+  {
+   "label": "창업지원단",
+   "visible": false
+  },
+  {
+   "label": "출판문화원",
+   "visible": false
+  },
+  {
+   "label": "평생교육원",
+   "visible": false
+  },
+  {
+   "label": "평화의 전당",
+   "visible": false
+  },
+  {
+   "label": "학군단(국제)",
+   "visible": false
+  },
+  {
+   "label": "학군단(서울)",
+   "visible": false
+  },
+  {
+   "label": "한방재료가공 학교기업",
+   "visible": false
+  },
+  {
+   "label": "현장실습지원센터",
+   "visible": false
+  },
+  {
+   "label": "혜정박물관",
+   "visible": false
+  },
+  {
+   "label": "경희대학교 관련기관",
+   "visible": true
+  },
+  {
+   "label": "강동경희대학교병원",
+   "visible": false
+  },
+  {
+   "label": "경희고등학교",
+   "visible": false
+  },
+  {
+   "label": "경희사이버대학교",
+   "visible": false
+  },
+  {
+   "label": "경희여자고등학교",
+   "visible": false
+  },
+  {
+   "label": "경희여자중학교",
+   "visible": false
+  },
+  {
+   "label": "경희유치원",
+   "visible": false
+  },
+  {
+   "label": "경희의료원",
+   "visible": false
+  },
+  {
+   "label": "경희중학교",
+   "visible": false
+  },
+  {
+   "label": "경희초등학교",
+   "visible": false
+  },
+  {
+   "label": "경희한약",
+   "visible": false
+  },
+  {
+   "label": "미원평화상",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "학교법인 경희학원",
+   "visible": false
+  }
+ ]
+}

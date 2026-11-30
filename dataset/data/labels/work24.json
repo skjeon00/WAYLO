@@ -1,0 +1,1530 @@
+{
+ "url": "https://www.work24.go.kr/cm/main.do",
+ "frames": 1,
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "개인",
+   "visible": true
+  },
+  {
+   "label": "기업",
+   "visible": true
+  },
+  {
+   "label": "자세히 보기",
+   "visible": true
+  },
+  {
+   "label": "멈춤",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  },
+  {
+   "label": "글자·화면 설정",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장 크게",
+   "visible": false
+  },
+  {
+   "label": "기본 (밝은 배경)",
+   "visible": false
+  },
+  {
+   "label": "선명하게 (어두운 배경)",
+   "visible": false
+  },
+  {
+   "label": "시스템 설정",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": false
+  },
+  {
+   "label": "전체",
+   "visible": false
+  },
+  {
+   "label": "신고·신청",
+   "visible": false
+  },
+  {
+   "label": "정책",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "기업",
+   "visible": false
+  },
+  {
+   "label": "훈련",
+   "visible": false
+  },
+  {
+   "label": "뉴스·자료",
+   "visible": false
+  },
+  {
+   "label": "직업·진로",
+   "visible": false
+  },
+  {
+   "label": "자격",
+   "visible": false
+  },
+  {
+   "label": "기타",
+   "visible": false
+  },
+  {
+   "label": "검색어 삭제",
+   "visible": false
+  },
+  {
+   "label": "가상키보드 실행",
+   "visible": false
+  },
+  {
+   "label": "통합 검색",
+   "visible": false
+  },
+  {
+   "label": "일간",
+   "visible": false
+  },
+  {
+   "label": "주간",
+   "visible": false
+  },
+  {
+   "label": "1 안산",
+   "visible": false
+  },
+  {
+   "label": "2 전기",
+   "visible": false
+  },
+  {
+   "label": "3 담엔지니어링",
+   "visible": false
+  },
+  {
+   "label": "4 cctv시흥",
+   "visible": false
+  },
+  {
+   "label": "5 국민취업지원제도",
+   "visible": false
+  },
+  {
+   "label": "6 군산 원에이치",
+   "visible": false
+  },
+  {
+   "label": "7 김천시 생산직",
+   "visible": false
+  },
+  {
+   "label": "8 김해시 주촌면",
+   "visible": false
+  },
+  {
+   "label": "9 내일배움카드",
+   "visible": false
+  },
+  {
+   "label": "10 산후조리",
+   "visible": false
+  },
+  {
+   "label": "1 내일배움카드",
+   "visible": false
+  },
+  {
+   "label": "2 실업급여",
+   "visible": false
+  },
+  {
+   "label": "3 요양보호사",
+   "visible": false
+  },
+  {
+   "label": "4 이직확인서",
+   "visible": false
+  },
+  {
+   "label": "5 구직신청",
+   "visible": false
+  },
+  {
+   "label": "6 국민취업지원제도",
+   "visible": false
+  },
+  {
+   "label": "7 육아휴직",
+   "visible": false
+  },
+  {
+   "label": "8 경비원",
+   "visible": false
+  },
+  {
+   "label": "9 사회복지사",
+   "visible": false
+  },
+  {
+   "label": "10 고용보험",
+   "visible": false
+  },
+  {
+   "label": "검색어 전체 삭제",
+   "visible": false
+  },
+  {
+   "label": "창닫기",
+   "visible": false
+  },
+  {
+   "label": "채용정보",
+   "visible": true
+  },
+  {
+   "label": "일자리 찾기",
+   "visible": false
+  },
+  {
+   "label": "채용정보 상세검색",
+   "visible": false
+  },
+  {
+   "label": "직종별",
+   "visible": false
+  },
+  {
+   "label": "지역별",
+   "visible": false
+  },
+  {
+   "label": "AI 일자리추천",
+   "visible": false
+  },
+  {
+   "label": "테마별",
+   "visible": false
+  },
+  {
+   "label": "채용 캘린더",
+   "visible": false
+  },
+  {
+   "label": "4차산업혁명 채용관",
+   "visible": false
+  },
+  {
+   "label": "e-채용마당",
+   "visible": false
+  },
+  {
+   "label": "통합기업정보",
+   "visible": false
+  },
+  {
+   "label": "해외취업",
+   "visible": false
+  },
+  {
+   "label": "내 주변 채용정보",
+   "visible": false
+  },
+  {
+   "label": "구직(이력서) 관리",
+   "visible": false
+  },
+  {
+   "label": "구직신청",
+   "visible": false
+  },
+  {
+   "label": "이력서/자기소개서 관리",
+   "visible": false
+  },
+  {
+   "label": "알선/입사지원 내역",
+   "visible": false
+  },
+  {
+   "label": "채용행사",
+   "visible": false
+  },
+  {
+   "label": "채용행사",
+   "visible": false
+  },
+  {
+   "label": "채용박람회",
+   "visible": false
+  },
+  {
+   "label": "청년일자리 강소기업",
+   "visible": false
+  },
+  {
+   "label": "취업지원",
+   "visible": true
+  },
+  {
+   "label": "청년 취업역량강화",
+   "visible": false
+  },
+  {
+   "label": "취업지원 프로그램 통합검색",
+   "visible": false
+  },
+  {
+   "label": "청년취업역량 강화 프로그램",
+   "visible": false
+  },
+  {
+   "label": "청년도전지원사업",
+   "visible": false
+  },
+  {
+   "label": "청년성장프로젝트",
+   "visible": false
+  },
+  {
+   "label": "청년미래플러스",
+   "visible": false
+  },
+  {
+   "label": "우리학교 취업지원실",
+   "visible": false
+  },
+  {
+   "label": "대학 재학생 맞춤형 고용서비스",
+   "visible": false
+  },
+  {
+   "label": "청년일자리도약장려금",
+   "visible": false
+  },
+  {
+   "label": "졸업생 특화프로그램",
+   "visible": false
+  },
+  {
+   "label": "고교생 맞춤형 고용서비스",
+   "visible": false
+  },
+  {
+   "label": "미래내일 일경험",
+   "visible": false
+  },
+  {
+   "label": "취업역량강화",
+   "visible": false
+  },
+  {
+   "label": "구직자취업역량 강화프로그램",
+   "visible": false
+  },
+  {
+   "label": "중장년내일센터",
+   "visible": false
+  },
+  {
+   "label": "중장년 경력지원제",
+   "visible": false
+  },
+  {
+   "label": "취업가이드",
+   "visible": false
+  },
+  {
+   "label": "이력서, 자소서 작성가이드",
+   "visible": false
+  },
+  {
+   "label": "직무별 자소서 작성가이드",
+   "visible": false
+  },
+  {
+   "label": "직업심리검사",
+   "visible": false
+  },
+  {
+   "label": "취업똑똑 온라인 취업상담",
+   "visible": false
+  },
+  {
+   "label": "사이버진로교육센터",
+   "visible": false
+  },
+  {
+   "label": "취업동향 모아보기",
+   "visible": false
+  },
+  {
+   "label": "취업뉴스",
+   "visible": false
+  },
+  {
+   "label": "직업정보",
+   "visible": false
+  },
+  {
+   "label": "학과정보",
+   "visible": false
+  },
+  {
+   "label": "통합경력증명",
+   "visible": false
+  },
+  {
+   "label": "통합경력증명 소개",
+   "visible": false
+  },
+  {
+   "label": "발급·관리",
+   "visible": false
+  },
+  {
+   "label": "진위확인",
+   "visible": false
+  },
+  {
+   "label": "국민취업지원제도",
+   "visible": false
+  },
+  {
+   "label": "국취이야기",
+   "visible": false
+  },
+  {
+   "label": "취업지원신청",
+   "visible": false
+  },
+  {
+   "label": "Ⅰ유형 구직촉진수당 신청",
+   "visible": false
+  },
+  {
+   "label": "Ⅱ유형 취업활동비용 신청",
+   "visible": false
+  },
+  {
+   "label": "유예·재참여 신청",
+   "visible": false
+  },
+  {
+   "label": "취업성공수당 신청",
+   "visible": false
+  },
+  {
+   "label": "운영기관 찾기",
+   "visible": false
+  },
+  {
+   "label": "실업급여",
+   "visible": true
+  },
+  {
+   "label": "수급자격",
+   "visible": false
+  },
+  {
+   "label": "수급자격 신청자 온라인 교육",
+   "visible": false
+  },
+  {
+   "label": "수급자격 신청서 인터넷 제출",
+   "visible": false
+  },
+  {
+   "label": "수급자격증 기재사항 변경 신고",
+   "visible": false
+  },
+  {
+   "label": "수급기간 연기(변경) 신고",
+   "visible": false
+  },
+  {
+   "label": "수급자격증 재교부 신청",
+   "visible": false
+  },
+  {
+   "label": "수급자격 인정명세서 발급청구",
+   "visible": false
+  },
+  {
+   "label": "실업인정",
+   "visible": false
+  },
+  {
+   "label": "온라인 취업드림수첩 조회",
+   "visible": false
+  },
+  {
+   "label": "실업인정 인터넷 신청",
+   "visible": false
+  },
+  {
+   "label": "온라인 취업특강(1차 실업인정 교육 포함)",
+   "visible": false
+  },
+  {
+   "label": "취업사실 신고",
+   "visible": false
+  },
+  {
+   "label": "상병급여(일반)청구",
+   "visible": false
+  },
+  {
+   "label": "상병급여(출산시)청구",
+   "visible": false
+  },
+  {
+   "label": "개별연장급여 신청",
+   "visible": false
+  },
+  {
+   "label": "반복수급자 재취업계획서 작성",
+   "visible": false
+  },
+  {
+   "label": "실업인정 특례 신청",
+   "visible": false
+  },
+  {
+   "label": "실업인정 마일리지",
+   "visible": false
+  },
+  {
+   "label": "취업촉진수당",
+   "visible": false
+  },
+  {
+   "label": "조기재취업수당 청구",
+   "visible": false
+  },
+  {
+   "label": "이주비 청구",
+   "visible": false
+  },
+  {
+   "label": "광역구직활동비 청구",
+   "visible": false
+  },
+  {
+   "label": "이직확인서",
+   "visible": false
+  },
+  {
+   "label": "이직확인서",
+   "visible": false
+  },
+  {
+   "label": "직업 능력 개발",
+   "visible": true
+  },
+  {
+   "label": "훈련 찾기·신청",
+   "visible": false
+  },
+  {
+   "label": "훈련 통합검색",
+   "visible": false
+  },
+  {
+   "label": "국민내일배움카드 훈련과정",
+   "visible": false
+  },
+  {
+   "label": "K-디지털 훈련",
+   "visible": false
+  },
+  {
+   "label": "사업주 훈련과정",
+   "visible": false
+  },
+  {
+   "label": "일학습병행과정",
+   "visible": false
+  },
+  {
+   "label": "유관기관 훈련과정",
+   "visible": false
+  },
+  {
+   "label": "정부부처별 훈련과정",
+   "visible": false
+  },
+  {
+   "label": "STEP 이러닝",
+   "visible": false
+  },
+  {
+   "label": "국가인적자원개발컨소시엄훈련",
+   "visible": false
+  },
+  {
+   "label": "K-뉴딜 아카데미 훈련과정",
+   "visible": false
+  },
+  {
+   "label": "국민내일배움카드",
+   "visible": false
+  },
+  {
+   "label": "발급 신청",
+   "visible": false
+  },
+  {
+   "label": "지원대상 및 휴직기간변경",
+   "visible": false
+  },
+  {
+   "label": "계좌한도 추가지원 안내",
+   "visible": false
+  },
+  {
+   "label": "직업훈련이력",
+   "visible": false
+  },
+  {
+   "label": "본인부담금 결제처리(KDC)",
+   "visible": false
+  },
+  {
+   "label": "돌봄서비스 환급신청",
+   "visible": false
+  },
+  {
+   "label": "훈련 기관·강사",
+   "visible": false
+  },
+  {
+   "label": "훈련교사관리",
+   "visible": false
+  },
+  {
+   "label": "훈련기관평가정보",
+   "visible": false
+  },
+  {
+   "label": "훈련교강사조회",
+   "visible": false
+  },
+  {
+   "label": "스타훈련교사조회",
+   "visible": false
+  },
+  {
+   "label": "NCS확인강사 신청",
+   "visible": false
+  },
+  {
+   "label": "K-DT 교강사 신청",
+   "visible": false
+  },
+  {
+   "label": "인재뱅크신청",
+   "visible": false
+  },
+  {
+   "label": "출산휴가·육아휴직",
+   "visible": true
+  },
+  {
+   "label": "출산휴가",
+   "visible": false
+  },
+  {
+   "label": "출산전후(유산·사산·난임치료, 배우자 출산·유산·사산)휴가 급여 신청",
+   "visible": false
+  },
+  {
+   "label": "기간제·파견근로자 출산전후휴가 급여등에 상당하는 금액 신청",
+   "visible": false
+  },
+  {
+   "label": "예술인·노무제공자 출산전후급여등 신청",
+   "visible": false
+  },
+  {
+   "label": "고용보험 미적용자 출산(유산·사산) 급여 신청",
+   "visible": false
+  },
+  {
+   "label": "출산휴가 사용현황",
+   "visible": false
+  },
+  {
+   "label": "육아휴직",
+   "visible": false
+  },
+  {
+   "label": "육아휴직급여 신청",
+   "visible": false
+  },
+  {
+   "label": "육아기 근로시간 단축 급여 신청",
+   "visible": false
+  },
+  {
+   "label": "육아휴직/육아기 근로시간 단축 사용현황",
+   "visible": false
+  },
+  {
+   "label": "육아휴직 급여 사후지급금 확인 요청",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": false
+  },
+  {
+   "label": "신고·신청",
+   "visible": false
+  },
+  {
+   "label": "정책",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "기업",
+   "visible": false
+  },
+  {
+   "label": "훈련",
+   "visible": false
+  },
+  {
+   "label": "뉴스·자료",
+   "visible": false
+  },
+  {
+   "label": "직업·진로",
+   "visible": false
+  },
+  {
+   "label": "자격",
+   "visible": false
+  },
+  {
+   "label": "기타",
+   "visible": false
+  },
+  {
+   "label": "검색어 삭제",
+   "visible": false
+  },
+  {
+   "label": "가상키보드 실행",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "취업준비",
+   "visible": true
+  },
+  {
+   "label": "일자리 찾기",
+   "visible": true
+  },
+  {
+   "label": "훈련 역량 강화",
+   "visible": true
+  },
+  {
+   "label": "실업·육아휴직",
+   "visible": true
+  },
+  {
+   "label": "이력서 작성가이드",
+   "visible": false
+  },
+  {
+   "label": "구직자취업역량 강화프로그램",
+   "visible": false
+  },
+  {
+   "label": "잡케어(AI진로·경력설계)",
+   "visible": false
+  },
+  {
+   "label": "취업똑똑 온라인 취업상담",
+   "visible": false
+  },
+  {
+   "label": "직업심리검사",
+   "visible": false
+  },
+  {
+   "label": "재학생 맞춤형 고용서비스",
+   "visible": false
+  },
+  {
+   "label": "국민취업지원제도 신청",
+   "visible": false
+  },
+  {
+   "label": "구직촉진수당 신청",
+   "visible": false
+  },
+  {
+   "label": "취업동향 모아보기",
+   "visible": false
+  },
+  {
+   "label": "우리학교 취업지원실",
+   "visible": false
+  },
+  {
+   "label": "이전 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "일자리 찾기",
+   "visible": true
+  },
+  {
+   "label": "구직(이력서) 관리",
+   "visible": true
+  },
+  {
+   "label": "맞춤채용정보",
+   "visible": true
+  },
+  {
+   "label": "AI추천(일자리)",
+   "visible": true
+  },
+  {
+   "label": "채용행사",
+   "visible": true
+  },
+  {
+   "label": "통합경력증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "중장년 내일센터",
+   "visible": true
+  },
+  {
+   "label": "거짓구인광고 사례조회",
+   "visible": true
+  },
+  {
+   "label": "1 페이지로 이동",
+   "visible": true
+  },
+  {
+   "label": "2 페이지로 이동",
+   "visible": true
+  },
+  {
+   "label": "이전 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 항목으로 이동",
+   "visible": true
+  },
+  {
+   "label": "국민내일배움카드",
+   "visible": false
+  },
+  {
+   "label": "훈련찾기·신청",
+   "visible": false
+  },
+  {
+   "label": "훈련관리",
+   "visible": false
+  },
+  {
+   "label": "맞춤훈련정보",
+   "visible": false
+  },
+  {
+   "label": "AI추천(훈련)",
+   "visible": false
+  },
+  {
+   "label": "미래내일 일경험",
+   "visible": false
+  },
+  {
+   "label": "청년성장프로젝트",
+   "visible": false
+  },
+  {
+   "label": "청년일자리 도약장려금",
+   "visible": false
+  },
+  {
+   "label": "청년도전지원사업",
+   "visible": false
+  },
+  {
+   "label": "직장적응지원",
+   "visible": false
+  },
+  {
+   "label": "이전 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "수급자격 신청자 온라인 교육",
+   "visible": false
+  },
+  {
+   "label": "실업인정 인터넷 신청",
+   "visible": false
+  },
+  {
+   "label": "취업특강(1차 실업 인정교육 포함)",
+   "visible": false
+  },
+  {
+   "label": "취업드림수첩",
+   "visible": false
+  },
+  {
+   "label": "육아휴직 급여 신청",
+   "visible": false
+  },
+  {
+   "label": "출산전후휴가 급여신청",
+   "visible": false
+  },
+  {
+   "label": "수급자격신청서 인터넷 제출",
+   "visible": false
+  },
+  {
+   "label": "취업사실신고",
+   "visible": false
+  },
+  {
+   "label": "고용정책",
+   "visible": false
+  },
+  {
+   "label": "수혜가능정보",
+   "visible": false
+  },
+  {
+   "label": "이전 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "건 사용자 님의 신청현황",
+   "visible": false
+  },
+  {
+   "label": "메뉴 추가/설정",
+   "visible": false
+  },
+  {
+   "label": "메뉴 추가/설정",
+   "visible": false
+  },
+  {
+   "label": "메뉴 추가/설정",
+   "visible": false
+  },
+  {
+   "label": "메뉴 추가/설정",
+   "visible": false
+  },
+  {
+   "label": "메뉴 추가/설정",
+   "visible": false
+  },
+  {
+   "label": "이전 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 항목으로 이동",
+   "visible": false
+  },
+  {
+   "label": "설정",
+   "visible": false
+  },
+  {
+   "label": "채용공고 수 134,319건",
+   "visible": true
+  },
+  {
+   "label": "지역별 일자리 정보 찾기",
+   "visible": true
+  },
+  {
+   "label": "직종별 일자리 정보 찾기",
+   "visible": true
+  },
+  {
+   "label": "테마별 일자리 정보 찾기",
+   "visible": true
+  },
+  {
+   "label": "교육·훈련 수 20,735건",
+   "visible": true
+  },
+  {
+   "label": "국민내일배움카드 훈련과정",
+   "visible": true
+  },
+  {
+   "label": "K-디지털 아카데미 훈련과정",
+   "visible": true
+  },
+  {
+   "label": "정부부처별 훈련과정",
+   "visible": true
+  },
+  {
+   "label": "취업준비 취업은 하고 싶은데, 어떻게 해야 할지 모르겠어요 바로가기",
+   "visible": true
+  },
+  {
+   "label": "일자리 찾기 내게 맞는 일자리를 찾고 싶어요 바로가기",
+   "visible": true
+  },
+  {
+   "label": "교육훈련 취업하기 위해 공부하거나 자격증을 따고 싶어요 바로가기",
+   "visible": true
+  },
+  {
+   "label": "고용정책 정보 더보기",
+   "visible": true
+  },
+  {
+   "label": "이용가이드 더보기",
+   "visible": true
+  },
+  {
+   "label": "고용뉴스 더보기",
+   "visible": true
+  },
+  {
+   "label": "간편인증 서비스 점검 안내(11.22) 2026-11-19",
+   "visible": true
+  },
+  {
+   "label": "고용24 학과정보 서비스 종료 안내 2026-11-10",
+   "visible": true
+  },
+  {
+   "label": "공지사항 더보기",
+   "visible": true
+  },
+  {
+   "label": "멈춤",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "이전 배너로 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 배너로 이동",
+   "visible": false
+  },
+  {
+   "label": "기업 서비스로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "챗봇",
+   "visible": false
+  },
+  {
+   "label": "고용24길잡이",
+   "visible": false
+  },
+  {
+   "label": "용어사전",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "도우미",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "내 신청 조회",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "놓치고 있는 혜택 확인",
+   "visible": false
+  },
+  {
+   "label": "일자리, 교육훈련, 자격증 추천",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "맨위로",
+   "visible": true
+  },
+  {
+   "label": "패밀리사이트",
+   "visible": true
+  },
+  {
+   "label": "외국인고용(외국인전용)",
+   "visible": false
+  },
+  {
+   "label": "고용행정통계",
+   "visible": false
+  },
+  {
+   "label": "고용복지센터",
+   "visible": false
+  },
+  {
+   "label": "장애인고용포털",
+   "visible": false
+  },
+  {
+   "label": "사이버진로교육센터",
+   "visible": false
+  },
+  {
+   "label": "여성새로일하기센터",
+   "visible": false
+  },
+  {
+   "label": "가사랑",
+   "visible": false
+  },
+  {
+   "label": "고용형태공시제",
+   "visible": false
+  },
+  {
+   "label": "임금직업포털",
+   "visible": false
+  },
+  {
+   "label": "특화고용센터",
+   "visible": false
+  },
+  {
+   "label": "유관기관",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험정보연계센터",
+   "visible": false
+  },
+  {
+   "label": "근로복지공단",
+   "visible": false
+  },
+  {
+   "label": "한국산업인력공단",
+   "visible": false
+  },
+  {
+   "label": "직무능력표준",
+   "visible": false
+  },
+  {
+   "label": "CQ넷",
+   "visible": false
+  },
+  {
+   "label": "한국기술교육대학교",
+   "visible": false
+  },
+  {
+   "label": "한국폴리텍대학",
+   "visible": false
+  },
+  {
+   "label": "하이코리아",
+   "visible": false
+  },
+  {
+   "label": "외국국적동포(H-2)취업교육홈페이지",
+   "visible": false
+  },
+  {
+   "label": "외국인력상담센터",
+   "visible": false
+  },
+  {
+   "label": "안전보건공단",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "저작권보호정책",
+   "visible": true
+  },
+  {
+   "label": "오픈API 서비스",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "챗봇",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "저장",
+   "visible": false
+  },
+  {
+   "label": "미사용",
+   "visible": false
+  },
+  {
+   "label": "팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "비밀번호재설정",
+   "visible": false
+  },
+  {
+   "label": "비밀번호초기화",
+   "visible": false
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "변경",
+   "visible": false
+  },
+  {
+   "label": "팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "로그인 연장",
+   "visible": false
+  },
+  {
+   "label": "로그인 하기",
+   "visible": false
+  },
+  {
+   "label": "정책 정보 PDF 다운로드",
+   "visible": false
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "minimum",
+   "visible": false
+  },
+  {
+   "label": "처음으로",
+   "visible": false
+  },
+  {
+   "label": "고용24로그인",
+   "visible": false
+  },
+  {
+   "label": "도움말",
+   "visible": false
+  },
+  {
+   "label": "전송",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "챗봇 도움말 닫기",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "minimum",
+   "visible": false
+  },
+  {
+   "label": "채용정보",
+   "visible": false
+  },
+  {
+   "label": "처음으로",
+   "visible": false
+  },
+  {
+   "label": "구직신청",
+   "visible": false
+  },
+  {
+   "label": "도움말",
+   "visible": false
+  },
+  {
+   "label": "전송",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  }
+ ]
+}

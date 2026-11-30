@@ -1,0 +1,1306 @@
+{
+ "url": "https://apply.lh.or.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문으로 바로가기",
+   "visible": true
+  },
+  {
+   "label": "(https://www.wa.or.kr/)",
+   "visible": false
+  },
+  {
+   "label": "(http://validator.w3.org/)",
+   "visible": false
+  },
+  {
+   "label": "(https://jigsaw.w3.org/css-validator/)",
+   "visible": false
+  },
+  {
+   "label": "웹접근성 활성화 전환",
+   "visible": false
+  },
+  {
+   "label": "웹접근성 비활성화 전환",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "메인페이지로 이동",
+   "visible": false
+  },
+  {
+   "label": "뒤로가기",
+   "visible": false
+  },
+  {
+   "label": "청약",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "임대가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "임대주택검색",
+   "visible": false
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "분양가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "visible": false
+  },
+  {
+   "label": "청약자격확인",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "분양/임대가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "대표자선임계",
+   "visible": false
+  },
+  {
+   "label": "보증서 유효성 사전검증",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "분양/임대가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "대표자선임계",
+   "visible": false
+  },
+  {
+   "label": "주택매도",
+   "visible": false
+  },
+  {
+   "label": "주택매입공고",
+   "visible": false
+  },
+  {
+   "label": "주택매입절차",
+   "visible": false
+  },
+  {
+   "label": "주택매도연습하기",
+   "visible": false
+  },
+  {
+   "label": "주택매도신청",
+   "visible": false
+  },
+  {
+   "label": "주택매도신청내역",
+   "visible": false
+  },
+  {
+   "label": "주택매도진행상태(기축)",
+   "visible": false
+  },
+  {
+   "label": "주택매도진행상태(신축)",
+   "visible": false
+  },
+  {
+   "label": "청약결과 확인",
+   "visible": false
+  },
+  {
+   "label": "청약신청 내역조회",
+   "visible": false
+  },
+  {
+   "label": "당첨/낙찰 결과조회",
+   "visible": false
+  },
+  {
+   "label": "서류제출대상자 명단",
+   "visible": false
+  },
+  {
+   "label": "당첨/낙찰자 명단",
+   "visible": false
+  },
+  {
+   "label": "알려드려요",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "입주안내",
+   "visible": false
+  },
+  {
+   "label": "입주계획",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "청약캘린더",
+   "visible": false
+  },
+  {
+   "label": "최소보장(전세피해)",
+   "visible": false
+  },
+  {
+   "label": "최소보장 공고",
+   "visible": false
+  },
+  {
+   "label": "(신청 전)셀프 검증하기(대상 및 신청방법 확인)",
+   "visible": false
+  },
+  {
+   "label": "최소지원금/선지급금 신청하기",
+   "visible": false
+  },
+  {
+   "label": "최소지원금/선지급금 신청내역 조회",
+   "visible": false
+  },
+  {
+   "label": "사전청약",
+   "visible": false
+  },
+  {
+   "label": "모집공고문",
+   "visible": false
+  },
+  {
+   "label": "모집공고문",
+   "visible": false
+  },
+  {
+   "label": "인터넷 청약",
+   "visible": false
+  },
+  {
+   "label": "청약신청내역",
+   "visible": false
+  },
+  {
+   "label": "당첨자 서비스",
+   "visible": false
+  },
+  {
+   "label": "당첨 조회",
+   "visible": false
+  },
+  {
+   "label": "당첨자 연락처 변경",
+   "visible": false
+  },
+  {
+   "label": "당첨 포기 신청",
+   "visible": false
+  },
+  {
+   "label": "선호도 조사",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": false
+  },
+  {
+   "label": "본청약 일정(변경) 안내문",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "부동산맵",
+   "visible": false
+  },
+  {
+   "label": "부동산맵",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "공급계획",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "선착순(수의)계약",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "분양전환임대주택",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "임대상가",
+   "visible": false
+  },
+  {
+   "label": "공사진행현황",
+   "visible": false
+  },
+  {
+   "label": "공사진행현황",
+   "visible": false
+  },
+  {
+   "label": "고객서비스",
+   "visible": false
+  },
+  {
+   "label": "나의 정보",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "관심공고 알리미",
+   "visible": false
+  },
+  {
+   "label": "청약신청내역 및 결과조회",
+   "visible": false
+  },
+  {
+   "label": "계약정보조회",
+   "visible": false
+  },
+  {
+   "label": "개인정보변경",
+   "visible": false
+  },
+  {
+   "label": "예비입주자 순위",
+   "visible": false
+  },
+  {
+   "label": "전세임대 지원 진행내역",
+   "visible": false
+  },
+  {
+   "label": "유스타트 지원 진행내역",
+   "visible": false
+  },
+  {
+   "label": "온라인 신청",
+   "visible": false
+  },
+  {
+   "label": "온라인서류제출",
+   "visible": false
+  },
+  {
+   "label": "대출추천서 신청",
+   "visible": false
+  },
+  {
+   "label": "전환보증금 신청",
+   "visible": false
+  },
+  {
+   "label": "임대료 자동이체 신청/해지",
+   "visible": false
+  },
+  {
+   "label": "임대료 청구서 고지방식 변경",
+   "visible": false
+  },
+  {
+   "label": "LH입주민안내서비스 신청",
+   "visible": false
+  },
+  {
+   "label": "임대주택 해약신청",
+   "visible": false
+  },
+  {
+   "label": "환불계좌 등록 및 조회",
+   "visible": false
+  },
+  {
+   "label": "공간옵션 및 선택품목 결정",
+   "visible": false
+  },
+  {
+   "label": "예비입주자 동호수 추첨신청",
+   "visible": false
+  },
+  {
+   "label": "설문조사",
+   "visible": false
+  },
+  {
+   "label": "주택브랜드",
+   "visible": false
+  },
+  {
+   "label": "국공립어린이집",
+   "visible": false
+  },
+  {
+   "label": "증명서 관리",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급내역조회",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": false
+  },
+  {
+   "label": "공동인증센터",
+   "visible": false
+  },
+  {
+   "label": "공동인증서발급 안내",
+   "visible": false
+  },
+  {
+   "label": "공동인증서 복사",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "관심공고 알리미",
+   "visible": false
+  },
+  {
+   "label": "원격지원 서비스",
+   "visible": false
+  },
+  {
+   "label": "웹접근성 안내",
+   "visible": false
+  },
+  {
+   "label": "LH홈페이지",
+   "visible": false
+  },
+  {
+   "label": "점자뷰어",
+   "visible": false
+  },
+  {
+   "label": "점자음성",
+   "visible": false
+  },
+  {
+   "label": "통합검색버튼",
+   "visible": false
+  },
+  {
+   "label": "임대주택 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "분양주택 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "토지 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "상가 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "통합검색 열기",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 바로가기",
+   "visible": false
+  },
+  {
+   "label": "메인페이지로 이동",
+   "visible": false
+  },
+  {
+   "label": "on",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "관심공고 알리미",
+   "visible": false
+  },
+  {
+   "label": "원격지원 서비스",
+   "visible": false
+  },
+  {
+   "label": "웹접근성 안내",
+   "visible": false
+  },
+  {
+   "label": "LH홈페이지",
+   "visible": false
+  },
+  {
+   "label": "점자뷰어",
+   "visible": false
+  },
+  {
+   "label": "점자음성",
+   "visible": false
+  },
+  {
+   "label": "청약",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "임대가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "임대주택검색",
+   "visible": false
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "분양가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "visible": false
+  },
+  {
+   "label": "청약자격확인",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "분양/임대가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "대표자선임계",
+   "visible": false
+  },
+  {
+   "label": "보증서 유효성 사전검증",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "공고문",
+   "visible": false
+  },
+  {
+   "label": "분양/임대가이드",
+   "visible": false
+  },
+  {
+   "label": "청약연습하기",
+   "visible": false
+  },
+  {
+   "label": "청약신청",
+   "visible": false
+  },
+  {
+   "label": "대표자선임계",
+   "visible": false
+  },
+  {
+   "label": "주택매도",
+   "visible": false
+  },
+  {
+   "label": "주택매입공고",
+   "visible": false
+  },
+  {
+   "label": "주택매입절차",
+   "visible": false
+  },
+  {
+   "label": "주택매도연습하기",
+   "visible": false
+  },
+  {
+   "label": "주택매도신청",
+   "visible": false
+  },
+  {
+   "label": "주택매도신청내역",
+   "visible": false
+  },
+  {
+   "label": "주택매도진행상태(기축)",
+   "visible": false
+  },
+  {
+   "label": "주택매도진행상태(신축)",
+   "visible": false
+  },
+  {
+   "label": "청약결과 확인",
+   "visible": false
+  },
+  {
+   "label": "청약신청 내역조회",
+   "visible": false
+  },
+  {
+   "label": "당첨/낙찰 결과조회",
+   "visible": false
+  },
+  {
+   "label": "서류제출대상자 명단",
+   "visible": false
+  },
+  {
+   "label": "당첨/낙찰자 명단",
+   "visible": false
+  },
+  {
+   "label": "알려드려요",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "입주안내",
+   "visible": false
+  },
+  {
+   "label": "입주계획",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "청약캘린더",
+   "visible": false
+  },
+  {
+   "label": "최소보장(전세피해)",
+   "visible": false
+  },
+  {
+   "label": "최소보장 공고",
+   "visible": false
+  },
+  {
+   "label": "(신청 전)셀프 검증하기(대상 및 신청방법 확인)",
+   "visible": false
+  },
+  {
+   "label": "최소지원금/선지급금 신청하기",
+   "visible": false
+  },
+  {
+   "label": "최소지원금/선지급금 신청내역 조회",
+   "visible": false
+  },
+  {
+   "label": "사전청약",
+   "visible": false
+  },
+  {
+   "label": "모집공고문",
+   "visible": false
+  },
+  {
+   "label": "모집공고문",
+   "visible": false
+  },
+  {
+   "label": "인터넷 청약",
+   "visible": false
+  },
+  {
+   "label": "청약신청내역",
+   "visible": false
+  },
+  {
+   "label": "당첨자 서비스",
+   "visible": false
+  },
+  {
+   "label": "당첨 조회",
+   "visible": false
+  },
+  {
+   "label": "당첨자 연락처 변경",
+   "visible": false
+  },
+  {
+   "label": "당첨 포기 신청",
+   "visible": false
+  },
+  {
+   "label": "선호도 조사",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": false
+  },
+  {
+   "label": "본청약 일정(변경) 안내문",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "부동산맵",
+   "visible": false
+  },
+  {
+   "label": "부동산맵",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "공급계획",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "선착순(수의)계약",
+   "visible": false
+  },
+  {
+   "label": "토지",
+   "visible": false
+  },
+  {
+   "label": "임대주택",
+   "visible": false
+  },
+  {
+   "label": "분양주택",
+   "visible": false
+  },
+  {
+   "label": "분양전환임대주택",
+   "visible": false
+  },
+  {
+   "label": "상가",
+   "visible": false
+  },
+  {
+   "label": "임대상가",
+   "visible": false
+  },
+  {
+   "label": "공사진행현황",
+   "visible": false
+  },
+  {
+   "label": "공사진행현황",
+   "visible": false
+  },
+  {
+   "label": "고객서비스",
+   "visible": false
+  },
+  {
+   "label": "나의 정보",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "관심공고 알리미",
+   "visible": false
+  },
+  {
+   "label": "청약신청내역 및 결과조회",
+   "visible": false
+  },
+  {
+   "label": "계약정보조회",
+   "visible": false
+  },
+  {
+   "label": "개인정보변경",
+   "visible": false
+  },
+  {
+   "label": "예비입주자 순위",
+   "visible": false
+  },
+  {
+   "label": "전세임대 지원 진행내역",
+   "visible": false
+  },
+  {
+   "label": "유스타트 지원 진행내역",
+   "visible": false
+  },
+  {
+   "label": "온라인 신청",
+   "visible": false
+  },
+  {
+   "label": "온라인서류제출",
+   "visible": false
+  },
+  {
+   "label": "대출추천서 신청",
+   "visible": false
+  },
+  {
+   "label": "전환보증금 신청",
+   "visible": false
+  },
+  {
+   "label": "임대료 자동이체 신청/해지",
+   "visible": false
+  },
+  {
+   "label": "임대료 청구서 고지방식 변경",
+   "visible": false
+  },
+  {
+   "label": "LH입주민안내서비스 신청",
+   "visible": false
+  },
+  {
+   "label": "임대주택 해약신청",
+   "visible": false
+  },
+  {
+   "label": "환불계좌 등록 및 조회",
+   "visible": false
+  },
+  {
+   "label": "공간옵션 및 선택품목 결정",
+   "visible": false
+  },
+  {
+   "label": "예비입주자 동호수 추첨신청",
+   "visible": false
+  },
+  {
+   "label": "설문조사",
+   "visible": false
+  },
+  {
+   "label": "주택브랜드",
+   "visible": false
+  },
+  {
+   "label": "국공립어린이집",
+   "visible": false
+  },
+  {
+   "label": "증명서 관리",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급내역조회",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": false
+  },
+  {
+   "label": "공동인증센터",
+   "visible": false
+  },
+  {
+   "label": "공동인증서발급 안내",
+   "visible": false
+  },
+  {
+   "label": "공동인증서 복사",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "연장하기",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "홈",
+   "visible": false
+  },
+  {
+   "label": "청약",
+   "visible": false
+  },
+  {
+   "label": "사전청약",
+   "visible": false
+  },
+  {
+   "label": "부동산맵",
+   "visible": false
+  },
+  {
+   "label": "MY",
+   "visible": false
+  },
+  {
+   "label": "메인페이지로 이동",
+   "visible": true
+  },
+  {
+   "label": "점자뷰어",
+   "visible": true
+  },
+  {
+   "label": "점자음성",
+   "visible": true
+  },
+  {
+   "label": "퀵메뉴 접기",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "증명서발급",
+   "visible": true
+  },
+  {
+   "label": "예비입주자 순위 조회",
+   "visible": true
+  },
+  {
+   "label": "사전청약",
+   "visible": true
+  },
+  {
+   "label": "통합검색버튼",
+   "visible": true
+  },
+  {
+   "label": "임대주택 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "분양주택 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "토지 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "상가 > 분양/임대공고문",
+   "visible": false
+  },
+  {
+   "label": "청약 바로가기",
+   "visible": true
+  },
+  {
+   "label": "선착순(수의)계약 선착순(수의)계약",
+   "visible": true
+  },
+  {
+   "label": "토지",
+   "visible": true
+  },
+  {
+   "label": "임대주택",
+   "visible": true
+  },
+  {
+   "label": "분양주택",
+   "visible": true
+  },
+  {
+   "label": "상가",
+   "visible": true
+  },
+  {
+   "label": "부동산맵 바로가기",
+   "visible": true
+  },
+  {
+   "label": "고객서비스 바로가기",
+   "visible": true
+  },
+  {
+   "label": "임대주택",
+   "visible": true
+  },
+  {
+   "label": "분양주택",
+   "visible": true
+  },
+  {
+   "label": "토지",
+   "visible": true
+  },
+  {
+   "label": "상가",
+   "visible": true
+  },
+  {
+   "label": "주택매도",
+   "visible": true
+  },
+  {
+   "label": "최소보장 (전세피해)",
+   "visible": true
+  },
+  {
+   "label": "전체일정보기",
+   "visible": true
+  },
+  {
+   "label": "임대주택 10건",
+   "visible": true
+  },
+  {
+   "label": "분양주택 7건",
+   "visible": true
+  },
+  {
+   "label": "토지 5건",
+   "visible": true
+  },
+  {
+   "label": "상가 5건",
+   "visible": true
+  },
+  {
+   "label": "사전청약0건",
+   "visible": false
+  },
+  {
+   "label": "임대주택 2건",
+   "visible": true
+  },
+  {
+   "label": "분양주택 0건",
+   "visible": true
+  },
+  {
+   "label": "토지 3건",
+   "visible": true
+  },
+  {
+   "label": "상가 0건",
+   "visible": true
+  },
+  {
+   "label": "사전청약0건",
+   "visible": false
+  },
+  {
+   "label": "이전달",
+   "visible": false
+  },
+  {
+   "label": "다음달",
+   "visible": false
+  },
+  {
+   "label": "청약일정 달력 더보기",
+   "visible": false
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": true
+  },
+  {
+   "label": "1600-1004",
+   "visible": false
+  }
+ ]
+}

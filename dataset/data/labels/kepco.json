@@ -1,0 +1,1870 @@
+{
+ "url": "https://online.kepco.co.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "추천메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "앱 다운로드",
+   "visible": false
+  },
+  {
+   "label": "배너닫기",
+   "visible": false
+  },
+  {
+   "label": "한전ON",
+   "visible": true
+  },
+  {
+   "label": "슬기로운전기생활",
+   "visible": false
+  },
+  {
+   "label": "합리적인 소비▼",
+   "visible": false
+  },
+  {
+   "label": "전기요금 진단",
+   "visible": false
+  },
+  {
+   "label": "전기요금 절감",
+   "visible": false
+  },
+  {
+   "label": "에너지 보상",
+   "visible": false
+  },
+  {
+   "label": "친환경e생산거래▼",
+   "visible": false
+  },
+  {
+   "label": "재생e 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "지원정보 찾기",
+   "visible": false
+  },
+  {
+   "label": "거래정보 찾기",
+   "visible": false
+  },
+  {
+   "label": "전력시장 참여▼",
+   "visible": false
+  },
+  {
+   "label": "계절·시간별 요금제 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "플러스DR 안내",
+   "visible": false
+  },
+  {
+   "label": "출력제어 확인",
+   "visible": false
+  },
+  {
+   "label": "슬전생 라운지 ▼",
+   "visible": false
+  },
+  {
+   "label": "플랫폼 소개",
+   "visible": false
+  },
+  {
+   "label": "캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "홍보 자료",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "공모 게시판",
+   "visible": false
+  },
+  {
+   "label": "이벤트 게시판",
+   "visible": false
+  },
+  {
+   "label": "마이",
+   "visible": false
+  },
+  {
+   "label": "MY한전",
+   "visible": false
+  },
+  {
+   "label": "내정보",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록 / 조회",
+   "visible": false
+  },
+  {
+   "label": "민원/상담내역",
+   "visible": false
+  },
+  {
+   "label": "요금조회",
+   "visible": false
+  },
+  {
+   "label": "요금납부",
+   "visible": false
+  },
+  {
+   "label": "회사/직원정보 관리",
+   "visible": false
+  },
+  {
+   "label": "기업서비스이용",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "서식자료실",
+   "visible": false
+  },
+  {
+   "label": "즐겨찾기",
+   "visible": false
+  },
+  {
+   "label": "전기요금",
+   "visible": false
+  },
+  {
+   "label": "전기요금표",
+   "visible": false
+  },
+  {
+   "label": "전기요금계산/비교",
+   "visible": false
+  },
+  {
+   "label": "전기요금제도",
+   "visible": false
+  },
+  {
+   "label": "요금 상계거래제도",
+   "visible": false
+  },
+  {
+   "label": "제도약관",
+   "visible": false
+  },
+  {
+   "label": "전력서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "전력거래약관",
+   "visible": false
+  },
+  {
+   "label": "전기공급약관",
+   "visible": false
+  },
+  {
+   "label": "보완공급약관",
+   "visible": false
+  },
+  {
+   "label": "송배전용 전기설비 이용규정",
+   "visible": false
+  },
+  {
+   "label": "배전망관리방침",
+   "visible": false
+  },
+  {
+   "label": "분산에너지 특화지역 보완전력거래약관",
+   "visible": false
+  },
+  {
+   "label": "개인정보보호정책",
+   "visible": false
+  },
+  {
+   "label": "고객지원사업/제도",
+   "visible": false
+  },
+  {
+   "label": "효율향상수요관리",
+   "visible": false
+  },
+  {
+   "label": "에너지캐시백",
+   "visible": false
+  },
+  {
+   "label": "고효율가전",
+   "visible": false
+  },
+  {
+   "label": "소상공인지원",
+   "visible": false
+  },
+  {
+   "label": "고효율기기보급",
+   "visible": false
+  },
+  {
+   "label": "수요관리",
+   "visible": false
+  },
+  {
+   "label": "부하관리기기",
+   "visible": false
+  },
+  {
+   "label": "전력계통통합정보",
+   "visible": false
+  },
+  {
+   "label": "제도 안내▼",
+   "visible": false
+  },
+  {
+   "label": "·공지사항",
+   "visible": false
+  },
+  {
+   "label": "·계통연계 기술기준",
+   "visible": false
+  },
+  {
+   "label": "·연계유형별 업무처리절차",
+   "visible": false
+  },
+  {
+   "label": "·계통관리변전소",
+   "visible": false
+  },
+  {
+   "label": "·전력계통 영향평가",
+   "visible": false
+  },
+  {
+   "label": "계통여유정보 공개 ▼",
+   "visible": false
+  },
+  {
+   "label": "·송전망 계통여유정보",
+   "visible": false
+  },
+  {
+   "label": "·배전망 계통여유정보",
+   "visible": false
+  },
+  {
+   "label": "입지정보 조회 ▼",
+   "visible": false
+  },
+  {
+   "label": "·지역별 계통관리변전소",
+   "visible": false
+  },
+  {
+   "label": "·인근변전소 조회",
+   "visible": false
+  },
+  {
+   "label": "송변전 건설 정보공개",
+   "visible": false
+  },
+  {
+   "label": "재생e 출력제어(접속차단) 현황",
+   "visible": false
+  },
+  {
+   "label": "재분배/유연접속 정보 ▼",
+   "visible": false
+  },
+  {
+   "label": "·회수용량 재분배 정보",
+   "visible": false
+  },
+  {
+   "label": "·유연 접속 공지",
+   "visible": false
+  },
+  {
+   "label": "배전연계 공사비 정보 ▼",
+   "visible": false
+  },
+  {
+   "label": "·공사비 산정기준",
+   "visible": false
+  },
+  {
+   "label": "·표준시설부담금",
+   "visible": false
+  },
+  {
+   "label": "·설계(조정)시설부담금",
+   "visible": false
+  },
+  {
+   "label": "·지능형 인프라 설치 부담금",
+   "visible": false
+  },
+  {
+   "label": "전력계통영향평가 현황",
+   "visible": false
+  },
+  {
+   "label": "위치찾기",
+   "visible": false
+  },
+  {
+   "label": "전국 사업소",
+   "visible": false
+  },
+  {
+   "label": "전기차 충전소",
+   "visible": false
+  },
+  {
+   "label": "전기공사업체",
+   "visible": false
+  },
+  {
+   "label": "휴전·정전지역",
+   "visible": false
+  },
+  {
+   "label": "고객지원",
+   "visible": false
+  },
+  {
+   "label": "전기공사안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "1:1상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "챗봇상담",
+   "visible": false
+  },
+  {
+   "label": "메뉴 MY한전",
+   "visible": false
+  },
+  {
+   "label": "메뉴 MY한전",
+   "visible": false
+  },
+  {
+   "label": "마이",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "입력값 초기화",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "전기사용신청",
+   "visible": false
+  },
+  {
+   "label": "이사신고",
+   "visible": false
+  },
+  {
+   "label": "명의변경",
+   "visible": false
+  },
+  {
+   "label": "청구서변경",
+   "visible": false
+  },
+  {
+   "label": "전기고장신고",
+   "visible": false
+  },
+  {
+   "label": "자동이체신청",
+   "visible": false
+  },
+  {
+   "label": "이사정산",
+   "visible": false
+  },
+  {
+   "label": "미납요금확인",
+   "visible": false
+  },
+  {
+   "label": "개인정보",
+   "visible": false
+  },
+  {
+   "label": "주택용 e캐시백",
+   "visible": false
+  },
+  {
+   "label": "전기요금조회",
+   "visible": false
+  },
+  {
+   "label": "요금납부",
+   "visible": false
+  },
+  {
+   "label": "명의변경",
+   "visible": false
+  },
+  {
+   "label": "이사",
+   "visible": false
+  },
+  {
+   "label": "배전선로 여유용량 조회",
+   "visible": false
+  },
+  {
+   "label": "개인정보유출",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴열기",
+   "visible": true
+  },
+  {
+   "label": "슬기로운전기생활",
+   "visible": false
+  },
+  {
+   "label": "합리적인 소비",
+   "visible": false
+  },
+  {
+   "label": "전기요금 진단",
+   "visible": false
+  },
+  {
+   "label": "전기요금 절감",
+   "visible": false
+  },
+  {
+   "label": "에너지 보상",
+   "visible": false
+  },
+  {
+   "label": "친환경e 생산거래",
+   "visible": false
+  },
+  {
+   "label": "재생e 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "지원정보 찾기",
+   "visible": false
+  },
+  {
+   "label": "거래유형 찾기",
+   "visible": false
+  },
+  {
+   "label": "전력시장 참여",
+   "visible": false
+  },
+  {
+   "label": "계절·시간별 요금제 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "플러스DR 안내",
+   "visible": false
+  },
+  {
+   "label": "출력제어 확인",
+   "visible": false
+  },
+  {
+   "label": "슬전생 라운지",
+   "visible": false
+  },
+  {
+   "label": "플랫폼 소개",
+   "visible": false
+  },
+  {
+   "label": "캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "이벤트 게시판",
+   "visible": false
+  },
+  {
+   "label": "마이",
+   "visible": false
+  },
+  {
+   "label": "MY한전",
+   "visible": false
+  },
+  {
+   "label": "내정보",
+   "visible": false
+  },
+  {
+   "label": "회원정보 수정",
+   "visible": false
+  },
+  {
+   "label": "비밀번호 변경",
+   "visible": false
+  },
+  {
+   "label": "환경설정",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록 / 조회",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록 / 조회",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록",
+   "visible": false
+  },
+  {
+   "label": "아파트(오피스텔) 세대계약번호 등록",
+   "visible": false
+  },
+  {
+   "label": "민원/상담내역",
+   "visible": false
+  },
+  {
+   "label": "한전ON 민원",
+   "visible": false
+  },
+  {
+   "label": "전화/방문 민원",
+   "visible": false
+  },
+  {
+   "label": "1:1상담",
+   "visible": false
+  },
+  {
+   "label": "관람예약",
+   "visible": false
+  },
+  {
+   "label": "요금조회",
+   "visible": false
+  },
+  {
+   "label": "요금조회",
+   "visible": false
+  },
+  {
+   "label": "통합청구조회",
+   "visible": false
+  },
+  {
+   "label": "납기선택청구서",
+   "visible": false
+  },
+  {
+   "label": "요금납부",
+   "visible": false
+  },
+  {
+   "label": "요금납부안내",
+   "visible": false
+  },
+  {
+   "label": "자동이체",
+   "visible": false
+  },
+  {
+   "label": "신용카드납부",
+   "visible": false
+  },
+  {
+   "label": "편의점 QR코드 결제",
+   "visible": false
+  },
+  {
+   "label": "납부내역",
+   "visible": false
+  },
+  {
+   "label": "청구서유형 관리",
+   "visible": false
+  },
+  {
+   "label": "회사/직원정보관리",
+   "visible": false
+  },
+  {
+   "label": "기업서비스 이용",
+   "visible": false
+  },
+  {
+   "label": "기업서비스 이용신청",
+   "visible": false
+  },
+  {
+   "label": "서비스 신청현황·해지",
+   "visible": false
+  },
+  {
+   "label": "이용권한 이양 및 승계",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "서식자료실",
+   "visible": false
+  },
+  {
+   "label": "즐겨찾기",
+   "visible": false
+  },
+  {
+   "label": "전기요금",
+   "visible": false
+  },
+  {
+   "label": "전기요금표",
+   "visible": false
+  },
+  {
+   "label": "한글 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "영어 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "과거 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "전기요금계산/비교",
+   "visible": false
+  },
+  {
+   "label": "우리집 예상 전기요금 미리보기",
+   "visible": false
+  },
+  {
+   "label": "계약종별 전기요금계산",
+   "visible": false
+  },
+  {
+   "label": "전기요금계산기",
+   "visible": false
+  },
+  {
+   "label": "(제주)주택용 선택요금비교",
+   "visible": false
+  },
+  {
+   "label": "주택용 이사요금 계산",
+   "visible": false
+  },
+  {
+   "label": "아파트·오피스텔 계약별 전기요금 비교",
+   "visible": false
+  },
+  {
+   "label": "단일아파트 요금계산",
+   "visible": false
+  },
+  {
+   "label": "소용량고객 계약별 요금비교",
+   "visible": false
+  },
+  {
+   "label": "선택요금 비교",
+   "visible": false
+  },
+  {
+   "label": "사용제품 요금계산",
+   "visible": false
+  },
+  {
+   "label": "표준시설부담금 계산",
+   "visible": false
+  },
+  {
+   "label": "(초·중·고) 할인액 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "전기요금제도",
+   "visible": false
+  },
+  {
+   "label": "일반현황",
+   "visible": false
+  },
+  {
+   "label": "주요 전기요금제도",
+   "visible": false
+  },
+  {
+   "label": "외국 전기요금제도 정보",
+   "visible": false
+  },
+  {
+   "label": "이슈&트랜드",
+   "visible": false
+  },
+  {
+   "label": "요금상계거래제도",
+   "visible": false
+  },
+  {
+   "label": "요금상계거래 개요",
+   "visible": false
+  },
+  {
+   "label": "요금상계거래 신청방법",
+   "visible": false
+  },
+  {
+   "label": "요금상계업무 업무처리절차",
+   "visible": false
+  },
+  {
+   "label": "전기요금계산 방법",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 신고방법",
+   "visible": false
+  },
+  {
+   "label": "발전설비 유지관리법",
+   "visible": false
+  },
+  {
+   "label": "제도·약관",
+   "visible": false
+  },
+  {
+   "label": "전력서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "전력거래약관",
+   "visible": false
+  },
+  {
+   "label": "전기공급약관",
+   "visible": false
+  },
+  {
+   "label": "보완공급약관",
+   "visible": false
+  },
+  {
+   "label": "송배전용 전기설비 이용규정",
+   "visible": false
+  },
+  {
+   "label": "수요관리제도",
+   "visible": false
+  },
+  {
+   "label": "수요관리일반",
+   "visible": false
+  },
+  {
+   "label": "비상시 수급조절",
+   "visible": false
+  },
+  {
+   "label": "부하관리 기기",
+   "visible": false
+  },
+  {
+   "label": "EERS개요",
+   "visible": false
+  },
+  {
+   "label": "효율향상 기기",
+   "visible": false
+  },
+  {
+   "label": "심야전력(축열설비)",
+   "visible": false
+  },
+  {
+   "label": "에너지 보고서",
+   "visible": false
+  },
+  {
+   "label": "에너지효율 협력사업",
+   "visible": false
+  },
+  {
+   "label": "위치찾기",
+   "visible": false
+  },
+  {
+   "label": "전국 사업소",
+   "visible": false
+  },
+  {
+   "label": "전기차 충전소",
+   "visible": false
+  },
+  {
+   "label": "전기공사업체",
+   "visible": false
+  },
+  {
+   "label": "휴전·정전지역",
+   "visible": false
+  },
+  {
+   "label": "고객지원",
+   "visible": false
+  },
+  {
+   "label": "고객지원",
+   "visible": false
+  },
+  {
+   "label": "챗봇상담",
+   "visible": false
+  },
+  {
+   "label": "1:1상담",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "이용가이드",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "인터넷빌링 통계",
+   "visible": false
+  },
+  {
+   "label": "e뉴스레터",
+   "visible": false
+  },
+  {
+   "label": "효율향상수요관리",
+   "visible": false
+  },
+  {
+   "label": "에너지캐시백",
+   "visible": false
+  },
+  {
+   "label": "고효율가전",
+   "visible": false
+  },
+  {
+   "label": "소상공인 지원",
+   "visible": false
+  },
+  {
+   "label": "고효율기기보급",
+   "visible": false
+  },
+  {
+   "label": "수요관리",
+   "visible": false
+  },
+  {
+   "label": "내정보 수정",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "추천메뉴",
+   "visible": false
+  },
+  {
+   "label": "민원/상담내역",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록 / 조회",
+   "visible": false
+  },
+  {
+   "label": "명의변경",
+   "visible": false
+  },
+  {
+   "label": "이사정산",
+   "visible": false
+  },
+  {
+   "label": "요금조회/납부",
+   "visible": false
+  },
+  {
+   "label": "전기고장신고",
+   "visible": false
+  },
+  {
+   "label": "1:1상담",
+   "visible": false
+  },
+  {
+   "label": "슬기로운전기생활",
+   "visible": false
+  },
+  {
+   "label": "합리적인 소비",
+   "visible": false
+  },
+  {
+   "label": "전기요금 진단",
+   "visible": false
+  },
+  {
+   "label": "전기요금 절감",
+   "visible": false
+  },
+  {
+   "label": "에너지 보상",
+   "visible": false
+  },
+  {
+   "label": "친환경e 생산거래",
+   "visible": false
+  },
+  {
+   "label": "재생e 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "지원정보 찾기",
+   "visible": false
+  },
+  {
+   "label": "거래유형 찾기",
+   "visible": false
+  },
+  {
+   "label": "전력시장 참여",
+   "visible": false
+  },
+  {
+   "label": "계절·시간별 요금제 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "플러스DR 안내",
+   "visible": false
+  },
+  {
+   "label": "출력제어 확인",
+   "visible": false
+  },
+  {
+   "label": "슬전생 라운지",
+   "visible": false
+  },
+  {
+   "label": "플랫폼 소개",
+   "visible": false
+  },
+  {
+   "label": "캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "이벤트 게시판",
+   "visible": false
+  },
+  {
+   "label": "마이",
+   "visible": false
+  },
+  {
+   "label": "MY한전",
+   "visible": false
+  },
+  {
+   "label": "내정보",
+   "visible": false
+  },
+  {
+   "label": "회원정보 수정",
+   "visible": false
+  },
+  {
+   "label": "비밀번호 변경",
+   "visible": false
+  },
+  {
+   "label": "환경설정",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록 / 조회",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록 / 조회",
+   "visible": false
+  },
+  {
+   "label": "고객번호 등록",
+   "visible": false
+  },
+  {
+   "label": "아파트(오피스텔) 세대계약번호 등록",
+   "visible": false
+  },
+  {
+   "label": "민원/상담내역",
+   "visible": false
+  },
+  {
+   "label": "한전ON 민원",
+   "visible": false
+  },
+  {
+   "label": "전화/방문 민원",
+   "visible": false
+  },
+  {
+   "label": "1:1상담",
+   "visible": false
+  },
+  {
+   "label": "관람예약",
+   "visible": false
+  },
+  {
+   "label": "요금조회",
+   "visible": false
+  },
+  {
+   "label": "요금조회",
+   "visible": false
+  },
+  {
+   "label": "통합청구조회",
+   "visible": false
+  },
+  {
+   "label": "납기선택청구서",
+   "visible": false
+  },
+  {
+   "label": "요금납부",
+   "visible": false
+  },
+  {
+   "label": "요금납부 안내",
+   "visible": false
+  },
+  {
+   "label": "자동이체",
+   "visible": false
+  },
+  {
+   "label": "신용카드납부",
+   "visible": false
+  },
+  {
+   "label": "편의점 QR코드 결제",
+   "visible": false
+  },
+  {
+   "label": "납부내역",
+   "visible": false
+  },
+  {
+   "label": "청구서유형 관리",
+   "visible": false
+  },
+  {
+   "label": "회사/직원정보관리",
+   "visible": false
+  },
+  {
+   "label": "기업서비스 이용",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "서식자료실",
+   "visible": false
+  },
+  {
+   "label": "즐겨찾기",
+   "visible": false
+  },
+  {
+   "label": "전기요금",
+   "visible": false
+  },
+  {
+   "label": "전기요금표",
+   "visible": false
+  },
+  {
+   "label": "한글 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "영문 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "과거 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "영어 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "과거 전기요금표",
+   "visible": false
+  },
+  {
+   "label": "전기요금계산/비교",
+   "visible": false
+  },
+  {
+   "label": "우리집 전기요금 미리보기",
+   "visible": false
+  },
+  {
+   "label": "계약종별 전기요금계산",
+   "visible": false
+  },
+  {
+   "label": "(제주)주택용 선택요금비교",
+   "visible": false
+  },
+  {
+   "label": "주택용 이사요금 계산",
+   "visible": false
+  },
+  {
+   "label": "아파트·오피스텔 계약별 전기요금 비교",
+   "visible": false
+  },
+  {
+   "label": "단일아파트 요금 계산",
+   "visible": false
+  },
+  {
+   "label": "소용량고객 계약별 요금비교",
+   "visible": false
+  },
+  {
+   "label": "선택요금 비교",
+   "visible": false
+  },
+  {
+   "label": "사용제품 요금계산",
+   "visible": false
+  },
+  {
+   "label": "표준시설부담금 계산",
+   "visible": false
+  },
+  {
+   "label": "초·중·고 할인액 시뮬레이션",
+   "visible": false
+  },
+  {
+   "label": "전기요금제도",
+   "visible": false
+  },
+  {
+   "label": "일반현황",
+   "visible": false
+  },
+  {
+   "label": "주요 전기요금제도",
+   "visible": false
+  },
+  {
+   "label": "외국 전기요금제도 정보",
+   "visible": false
+  },
+  {
+   "label": "이슈&트렌드",
+   "visible": false
+  },
+  {
+   "label": "요금 상계거래제도",
+   "visible": false
+  },
+  {
+   "label": "요금상계거래 개요",
+   "visible": false
+  },
+  {
+   "label": "요금상계거래 신청방법",
+   "visible": false
+  },
+  {
+   "label": "요금상계업무 업무처리절차",
+   "visible": false
+  },
+  {
+   "label": "전기요금계산 방법",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 신고방법",
+   "visible": false
+  },
+  {
+   "label": "발전설비 유지관리법",
+   "visible": false
+  },
+  {
+   "label": "제도·약관",
+   "visible": false
+  },
+  {
+   "label": "전력서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "전력서비스헌장 전문",
+   "visible": false
+  },
+  {
+   "label": "전력서비스 헌장 이행실적",
+   "visible": false
+  },
+  {
+   "label": "전력거래약관",
+   "visible": false
+  },
+  {
+   "label": "전기공급약관",
+   "visible": false
+  },
+  {
+   "label": "보완공급약관",
+   "visible": false
+  },
+  {
+   "label": "송배전용 전기설비 이용규정",
+   "visible": false
+  },
+  {
+   "label": "배전망관리방침",
+   "visible": false
+  },
+  {
+   "label": "분산에너지 특화지역 보완전력거래약관",
+   "visible": false
+  },
+  {
+   "label": "전력계통통합정보",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "계통연계 기술기준",
+   "visible": false
+  },
+  {
+   "label": "연계유형별 업무처리 절차",
+   "visible": false
+  },
+  {
+   "label": "계통관리변전소",
+   "visible": false
+  },
+  {
+   "label": "전력계통 영향평가",
+   "visible": false
+  },
+  {
+   "label": "계통여유정보 공개",
+   "visible": false
+  },
+  {
+   "label": "송전망 계통여유정보",
+   "visible": false
+  },
+  {
+   "label": "배전망 계통여유정보",
+   "visible": false
+  },
+  {
+   "label": "입지정보 조회",
+   "visible": false
+  },
+  {
+   "label": "지역별 계통관리변전소",
+   "visible": false
+  },
+  {
+   "label": "인근변전소 조회",
+   "visible": false
+  },
+  {
+   "label": "송변전 건설 정보공개",
+   "visible": false
+  },
+  {
+   "label": "재생e 출력제어(접속차단) 현황",
+   "visible": false
+  },
+  {
+   "label": "재분배/유연 접속 정보",
+   "visible": false
+  },
+  {
+   "label": "회수용량 재분배 정보",
+   "visible": false
+  },
+  {
+   "label": "유연 접속 공지",
+   "visible": false
+  },
+  {
+   "label": "배전연계 공사비 정보",
+   "visible": false
+  },
+  {
+   "label": "공사비 산정기준",
+   "visible": false
+  },
+  {
+   "label": "표준시설부담금",
+   "visible": false
+  },
+  {
+   "label": "설계(조정)시설부담금",
+   "visible": false
+  },
+  {
+   "label": "지능형 인프라 설치 부담금",
+   "visible": false
+  },
+  {
+   "label": "전력계통영향평가 현황",
+   "visible": false
+  },
+  {
+   "label": "위치찾기",
+   "visible": false
+  },
+  {
+   "label": "전국 사업소",
+   "visible": false
+  },
+  {
+   "label": "전기차 충전소",
+   "visible": false
+  },
+  {
+   "label": "전기공사업체",
+   "visible": false
+  },
+  {
+   "label": "휴전·정전지역",
+   "visible": false
+  },
+  {
+   "label": "고객지원",
+   "visible": false
+  },
+  {
+   "label": "전기공사안내",
+   "visible": false
+  },
+  {
+   "label": "고객안내",
+   "visible": false
+  },
+  {
+   "label": "1:1상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "챗봇상담",
+   "visible": false
+  },
+  {
+   "label": "효율향상수요관리",
+   "visible": false
+  },
+  {
+   "label": "에너지캐시백",
+   "visible": false
+  },
+  {
+   "label": "고효율가전",
+   "visible": false
+  },
+  {
+   "label": "소상공인지원",
+   "visible": false
+  },
+  {
+   "label": "고효율기기보급",
+   "visible": false
+  },
+  {
+   "label": "수요관리",
+   "visible": false
+  },
+  {
+   "label": "부하관리기기",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 닫기",
+   "visible": false
+  },
+  {
+   "label": "간편간편",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴열기",
+   "visible": false
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "신청하러 가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "이동",
+   "visible": false
+  },
+  {
+   "label": "이동",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "고객번호 등록/조회",
+   "visible": false
+  },
+  {
+   "label": "청구요금 상세",
+   "visible": false
+  },
+  {
+   "label": "요금납부하기",
+   "visible": false
+  },
+  {
+   "label": "요금정보 확인하기",
+   "visible": false
+  },
+  {
+   "label": "회사 직원정보 관리 바로가기",
+   "visible": false
+  },
+  {
+   "label": "회사 직원정보 관리 바로가기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "선택",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "영상정보처리기기운영관리방침",
+   "visible": true
+  },
+  {
+   "label": "신용정보활용제재공시",
+   "visible": true
+  },
+  {
+   "label": "이메일주소무단수집금지",
+   "visible": true
+  },
+  {
+   "label": "KEPCO소개",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "ESG경영",
+   "visible": false
+  },
+  {
+   "label": "고객소통",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "IR정보",
+   "visible": false
+  },
+  {
+   "label": "홍보센터",
+   "visible": false
+  },
+  {
+   "label": "한국수력원자력(주)",
+   "visible": false
+  },
+  {
+   "label": "한전KDN(주)",
+   "visible": false
+  },
+  {
+   "label": "한국남동발전(주)",
+   "visible": false
+  },
+  {
+   "label": "한전전력기술(주)",
+   "visible": false
+  },
+  {
+   "label": "한국중부발전(주)",
+   "visible": false
+  },
+  {
+   "label": "한전KPS(주)",
+   "visible": false
+  },
+  {
+   "label": "한국서부발전(주)",
+   "visible": false
+  },
+  {
+   "label": "한전원자력원료(주)",
+   "visible": false
+  },
+  {
+   "label": "한국남부발전(주)",
+   "visible": false
+  },
+  {
+   "label": "한전산업개발(주)",
+   "visible": false
+  },
+  {
+   "label": "한국동서발전(주)",
+   "visible": false
+  },
+  {
+   "label": "한전병원",
+   "visible": false
+  },
+  {
+   "label": "인재개발원",
+   "visible": false
+  },
+  {
+   "label": "한전아트센터",
+   "visible": false
+  },
+  {
+   "label": "전우회",
+   "visible": false
+  },
+  {
+   "label": "전력연구원",
+   "visible": false
+  },
+  {
+   "label": "KEPCO스포츠단",
+   "visible": false
+  },
+  {
+   "label": "경영연구원",
+   "visible": false
+  },
+  {
+   "label": "HOME",
+   "visible": true
+  },
+  {
+   "label": "MY한전",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "위치",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "Top",
+   "visible": false
+  },
+  {
+   "label": "쳇봇열기",
+   "visible": false
+  },
+  {
+   "label": "챗봇닫기",
+   "visible": false
+  },
+  {
+   "label": "창닫기",
+   "visible": true
+  },
+  {
+   "label": "뒤로가기",
+   "visible": false
+  },
+  {
+   "label": "유출대상 여부 및 유출항목 조회",
+   "visible": true
+  },
+  {
+   "label": "개인정보 유출 피해예방 가이드",
+   "visible": true
+  },
+  {
+   "label": "개인정보 유출 피해접수 및 문의",
+   "visible": true
+  },
+  {
+   "label": "개인정보 유출 관련 공지사항",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 보지 않기",
+   "visible": true
+  },
+  {
+   "label": "창닫기",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 보지 않기",
+   "visible": true
+  }
+ ]
+}

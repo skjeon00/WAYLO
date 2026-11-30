@@ -1,0 +1,1914 @@
+{
+ "url": "https://www.pusan.ac.kr/kor/Main.do",
+ "split": "test",
+ "labels": [
+  {
+   "label": "본문바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴바로가기",
+   "visible": true
+  },
+  {
+   "label": "prev",
+   "visible": false
+  },
+  {
+   "label": "next",
+   "visible": false
+  },
+  {
+   "label": "팝업존 정지",
+   "visible": true
+  },
+  {
+   "label": "팝업존 재생",
+   "visible": false
+  },
+  {
+   "label": "팝업닫기",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "취업",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "링크드인",
+   "visible": true
+  },
+  {
+   "label": "메뉴보기",
+   "visible": false
+  },
+  {
+   "label": "홈",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "LANGUAGE",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "中文",
+   "visible": false
+  },
+  {
+   "label": "언어별 바로가기 닫기",
+   "visible": false
+  },
+  {
+   "label": "팝업존 닫기",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴열기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴닫기",
+   "visible": false
+  },
+  {
+   "label": "홈",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "대학/대학원",
+   "visible": true
+  },
+  {
+   "label": "대학·학부",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "경제통상대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "나노과학기술대학",
+   "visible": false
+  },
+  {
+   "label": "생명자원과학대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "정보의생명공학대학",
+   "visible": false
+  },
+  {
+   "label": "학부대학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "자연과학계열",
+   "visible": false
+  },
+  {
+   "label": "공학계열",
+   "visible": false
+  },
+  {
+   "label": "의학계열",
+   "visible": false
+  },
+  {
+   "label": "예·체능계열",
+   "visible": false
+  },
+  {
+   "label": "학과 간 협동과정",
+   "visible": false
+  },
+  {
+   "label": "학·연 협동과정",
+   "visible": false
+  },
+  {
+   "label": "계약학과",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "국제해양전문대학원",
+   "visible": false
+  },
+  {
+   "label": "치의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "한의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "경영대학원",
+   "visible": false
+  },
+  {
+   "label": "경제통상대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "환경대학원",
+   "visible": false
+  },
+  {
+   "label": "기술창업대학원",
+   "visible": false
+  },
+  {
+   "label": "금융대학원",
+   "visible": false
+  },
+  {
+   "label": "융합의생명과학대학원",
+   "visible": false
+  },
+  {
+   "label": "간호과학대학원",
+   "visible": false
+  },
+  {
+   "label": "해사국제상사법무대학원",
+   "visible": false
+  },
+  {
+   "label": "교양교육원",
+   "visible": false
+  },
+  {
+   "label": "교양교육원",
+   "visible": false
+  },
+  {
+   "label": "입학/취업",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "대학ㆍ학부 입학홈페이지",
+   "visible": false
+  },
+  {
+   "label": "대학원입학홈페이지",
+   "visible": false
+  },
+  {
+   "label": "전문대학원입학홈페이지",
+   "visible": false
+  },
+  {
+   "label": "특수대학원입학홈페이지",
+   "visible": false
+  },
+  {
+   "label": "취업",
+   "visible": false
+  },
+  {
+   "label": "학생성공개발원(진로,취업)",
+   "visible": false
+  },
+  {
+   "label": "일반채용",
+   "visible": false
+  },
+  {
+   "label": "추천채용",
+   "visible": false
+  },
+  {
+   "label": "진로ㆍ취업상담",
+   "visible": false
+  },
+  {
+   "label": "진로설계",
+   "visible": false
+  },
+  {
+   "label": "연구/산학",
+   "visible": true
+  },
+  {
+   "label": "PNU 리서치",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구처",
+   "visible": false
+  },
+  {
+   "label": "연구원",
+   "visible": false
+  },
+  {
+   "label": "연구소",
+   "visible": false
+  },
+  {
+   "label": "센터",
+   "visible": false
+  },
+  {
+   "label": "연구성과분석플랫폼(PNU Scholar)",
+   "visible": false
+  },
+  {
+   "label": "연구동향분석(SciVal)",
+   "visible": false
+  },
+  {
+   "label": "평판도 조사 참여",
+   "visible": false
+  },
+  {
+   "label": "산학협력",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "산학협력DB",
+   "visible": false
+  },
+  {
+   "label": "PNU 원스톱플랫폼",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "학생지원기관",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "부산대언론사",
+   "visible": false
+  },
+  {
+   "label": "대학생활원",
+   "visible": false
+  },
+  {
+   "label": "AX·정보화혁신본부",
+   "visible": false
+  },
+  {
+   "label": "취업전략과",
+   "visible": false
+  },
+  {
+   "label": "경암체육관 스포츠센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "효원상담원",
+   "visible": false
+  },
+  {
+   "label": "정보서비스",
+   "visible": false
+  },
+  {
+   "label": "장학.학자금",
+   "visible": false
+  },
+  {
+   "label": "학생지원시스템",
+   "visible": false
+  },
+  {
+   "label": "웹메일",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명",
+   "visible": false
+  },
+  {
+   "label": "스마트교육플랫폼 PLATO",
+   "visible": false
+  },
+  {
+   "label": "교육공간 예약시스템",
+   "visible": false
+  },
+  {
+   "label": "학생역량지원시스템",
+   "visible": false
+  },
+  {
+   "label": "학사/학술",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학술행사",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스라이프",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "상남국제관",
+   "visible": false
+  },
+  {
+   "label": "효원장터",
+   "visible": false
+  },
+  {
+   "label": "분실물정보",
+   "visible": false
+  },
+  {
+   "label": "숙박정보",
+   "visible": false
+  },
+  {
+   "label": "식단안내",
+   "visible": false
+  },
+  {
+   "label": "기타지원",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "공지/참여",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "PNU 건의함",
+   "visible": false
+  },
+  {
+   "label": "PNU 건의함",
+   "visible": false
+  },
+  {
+   "label": "시민정책제안",
+   "visible": false
+  },
+  {
+   "label": "시민정책제안",
+   "visible": false
+  },
+  {
+   "label": "교수초빙/직원채용",
+   "visible": false
+  },
+  {
+   "label": "교수초빙/직원채용",
+   "visible": false
+  },
+  {
+   "label": "홍보센터",
+   "visible": true
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "메인뉴스",
+   "visible": false
+  },
+  {
+   "label": "PNU 포커스",
+   "visible": false
+  },
+  {
+   "label": "언론에 비친 PNU",
+   "visible": false
+  },
+  {
+   "label": "교수칼럼 및 기고글",
+   "visible": false
+  },
+  {
+   "label": "부산대소식",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "자랑스러운 부산대인",
+   "visible": false
+  },
+  {
+   "label": "PNU 갤러리",
+   "visible": false
+  },
+  {
+   "label": "행사사진",
+   "visible": false
+  },
+  {
+   "label": "전경사진",
+   "visible": false
+  },
+  {
+   "label": "캘린더사진",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "영상자료",
+   "visible": false
+  },
+  {
+   "label": "PNU SCREEN",
+   "visible": false
+  },
+  {
+   "label": "홍보책자",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "투어신청",
+   "visible": false
+  },
+  {
+   "label": "투어코스",
+   "visible": false
+  },
+  {
+   "label": "투어사진",
+   "visible": false
+  },
+  {
+   "label": "홍보대사",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "주차 요금",
+   "visible": false
+  },
+  {
+   "label": "학교소개",
+   "visible": true
+  },
+  {
+   "label": "이념/비전",
+   "visible": false
+  },
+  {
+   "label": "교육이념",
+   "visible": false
+  },
+  {
+   "label": "비전",
+   "visible": false
+  },
+  {
+   "label": "핵심역량",
+   "visible": false
+  },
+  {
+   "label": "열린총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "말과 글",
+   "visible": false
+  },
+  {
+   "label": "최근활동",
+   "visible": false
+  },
+  {
+   "label": "소통365",
+   "visible": false
+  },
+  {
+   "label": "공약박스",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "상징 & UI",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "학교상징물",
+   "visible": false
+  },
+  {
+   "label": "UI 마스코트",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "부산대학교 80년사",
+   "visible": false
+  },
+  {
+   "label": "건학스토리",
+   "visible": false
+  },
+  {
+   "label": "'부산大정신'을 찾아서",
+   "visible": false
+  },
+  {
+   "label": "부산대 70년, 공감스토리",
+   "visible": false
+  },
+  {
+   "label": "사진으로 보는 역사",
+   "visible": false
+  },
+  {
+   "label": "학교조직",
+   "visible": false
+  },
+  {
+   "label": "학교조직",
+   "visible": false
+  },
+  {
+   "label": "학교통계",
+   "visible": false
+  },
+  {
+   "label": "통계연보",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스현황",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 마스터플랜",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 명소",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "부산캠퍼스 오시는길",
+   "visible": false
+  },
+  {
+   "label": "양산캠퍼스 오시는길",
+   "visible": false
+  },
+  {
+   "label": "밀양캠퍼스 오시는길",
+   "visible": false
+  },
+  {
+   "label": "아미캠퍼스 오시는길",
+   "visible": false
+  },
+  {
+   "label": "행정서비스",
+   "visible": false
+  },
+  {
+   "label": "시설미리미리서비스",
+   "visible": false
+  },
+  {
+   "label": "청렴센터",
+   "visible": false
+  },
+  {
+   "label": "규정집",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어하우스",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스교통관리방",
+   "visible": false
+  },
+  {
+   "label": "학교요람",
+   "visible": false
+  },
+  {
+   "label": "대학회계 세입ㆍ세출 예산서",
+   "visible": false
+  },
+  {
+   "label": "대학회계 세입ㆍ세출 결산서",
+   "visible": false
+  },
+  {
+   "label": "대학회계 예산 편성 지침",
+   "visible": false
+  },
+  {
+   "label": "대학회계 예산 집행 지침",
+   "visible": false
+  },
+  {
+   "label": "등록금 심의위원회 회의록공개",
+   "visible": false
+  },
+  {
+   "label": "교육, 연구 및 학생지도 비용",
+   "visible": false
+  },
+  {
+   "label": "재정위원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가(대학원자체평가)",
+   "visible": false
+  },
+  {
+   "label": "성평등계획",
+   "visible": false
+  },
+  {
+   "label": "Why PNU",
+   "visible": false
+  },
+  {
+   "label": "Why PNU",
+   "visible": false
+  },
+  {
+   "label": "글로컬대학30",
+   "visible": false
+  },
+  {
+   "label": "개교80주년",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "80주년 기념 사업 소개",
+   "visible": false
+  },
+  {
+   "label": "발전성과 인포그래픽",
+   "visible": false
+  },
+  {
+   "label": "엠블럼",
+   "visible": false
+  },
+  {
+   "label": "발전기금 안내",
+   "visible": false
+  },
+  {
+   "label": "80주년 홍보영상",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "Play",
+   "visible": true
+  },
+  {
+   "label": "Pause",
+   "visible": true
+  },
+  {
+   "label": "부산대 80주년 기념 특별기획전 '명작'",
+   "visible": true
+  },
+  {
+   "label": "부산대 최우수 3관왕 달성",
+   "visible": true
+  },
+  {
+   "label": "부산대 대한민국 국가대표 거점국립대 선정",
+   "visible": true
+  },
+  {
+   "label": "「2027 QS 세계대학평가」 거점국립대 1위, 종...",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년, 인포그래픽으로 보는 부산대학교 발전...",
+   "visible": true
+  },
+  {
+   "label": "2026 부산대학교 개교 80주년",
+   "visible": true
+  },
+  {
+   "label": "play_arrow",
+   "visible": true
+  },
+  {
+   "label": "pause",
+   "visible": true
+  },
+  {
+   "label": "play_arrow",
+   "visible": true
+  },
+  {
+   "label": "pause",
+   "visible": true
+  },
+  {
+   "label": "일반인",
+   "visible": true
+  },
+  {
+   "label": "Why PNU",
+   "visible": false
+  },
+  {
+   "label": "시민정책제안",
+   "visible": false
+  },
+  {
+   "label": "미래시민교육원",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "법률상담소",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "부산대몰",
+   "visible": false
+  },
+  {
+   "label": "학생",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "학생지원시스템",
+   "visible": false
+  },
+  {
+   "label": "스마트교육플랫폼 PLATO",
+   "visible": false
+  },
+  {
+   "label": "학생역량지원시스템",
+   "visible": false
+  },
+  {
+   "label": "PNU-연구실안전정보망",
+   "visible": false
+  },
+  {
+   "label": "취업정보",
+   "visible": false
+  },
+  {
+   "label": "미리미리서비스",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "식단",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "교수학습지원센터",
+   "visible": false
+  },
+  {
+   "label": "미래시민교육원",
+   "visible": false
+  },
+  {
+   "label": "웹메일",
+   "visible": false
+  },
+  {
+   "label": "교육정보시스템",
+   "visible": false
+  },
+  {
+   "label": "교직원 증명서발급",
+   "visible": false
+  },
+  {
+   "label": "PNU 건의함",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": true
+  },
+  {
+   "label": "인터넷 증명발급",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "부산대소식",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "홍보센터",
+   "visible": false
+  },
+  {
+   "label": "아이디(학번) 찾기",
+   "visible": false
+  },
+  {
+   "label": "교수초빙",
+   "visible": true
+  },
+  {
+   "label": "교수초빙",
+   "visible": false
+  },
+  {
+   "label": "교원채용 홈페이지",
+   "visible": false
+  },
+  {
+   "label": "지역사회협력",
+   "visible": true
+  },
+  {
+   "label": "국립대학육성사업",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": true
+  },
+  {
+   "label": "홍보",
+   "visible": true
+  },
+  {
+   "label": "커뮤니티",
+   "visible": true
+  },
+  {
+   "label": "주요서비스",
+   "visible": true
+  },
+  {
+   "label": "기관보기",
+   "visible": true
+  },
+  {
+   "label": "글로컬대학30",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 정지",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 시작",
+   "visible": false
+  },
+  {
+   "label": "행사분과 개교 80주년 기념 공연 <여든, 피어나다> 완료 MORE",
+   "visible": true
+  },
+  {
+   "label": "역사분과 부산대학교 80년사 편찬 완료 MORE",
+   "visible": true
+  },
+  {
+   "label": "동행분과 부산시민 동행 걷기대회 추진중 MORE",
+   "visible": true
+  },
+  {
+   "label": "행사분과 개교 80주년 기념 공연 <여든, 피어나다> 완료 MORE",
+   "visible": true
+  },
+  {
+   "label": "역사분과 부산대학교 80년사 편찬 완료 MORE",
+   "visible": true
+  },
+  {
+   "label": "동행분과 부산시민 동행 걷기대회 추진중 MORE",
+   "visible": true
+  },
+  {
+   "label": "80주년 기념사업 더보기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 정지",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 시작",
+   "visible": false
+  },
+  {
+   "label": "PNU Research 더보기",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "[학생과]★2027학년도 1학기 국가장학금 1차 신청 기간 안내★",
+   "visible": true
+  },
+  {
+   "label": "[학생과] 2026학년도 동계 너의 재능이 보여 추가 모집 공고",
+   "visible": true
+  },
+  {
+   "label": "[국립대학육성사업] 제7회 국립대학육성사업 영상 콘텐츠 공모전 개최 안내",
+   "visible": true
+  },
+  {
+   "label": "[학생과] 2026학년도 동계 전공봉사단 추가 모집 공고",
+   "visible": true
+  },
+  {
+   "label": "「오늘, 마음의 날씨를 체크해 보세요!」 마음체크 참여 안내",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 2학기 교양교육 만족도 조사 실시 안내",
+   "visible": true
+  },
+  {
+   "label": "공지사항 더보기",
+   "visible": true
+  },
+  {
+   "label": "교수초빙직원채용",
+   "visible": true
+  },
+  {
+   "label": "부산대학교 대학회계계약직원 신규채용 서류전형 합격자 공고",
+   "visible": false
+  },
+  {
+   "label": "부산대학교 산학협력단 대체직원 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학 블루푸드테크계약학과 학과사무실 행정직원(사무보조)",
+   "visible": false
+  },
+  {
+   "label": "[앵커] 동남권 공유대학 사업 추진을 위한 계약직원 공개경쟁 공고",
+   "visible": false
+  },
+  {
+   "label": "부산대학교 부속의원 자체계약직원 공개채용 서류전형 합격자 공고",
+   "visible": false
+  },
+  {
+   "label": "부산대학교 대학원혁신실 자체직원[사무원] 공개경쟁채용 공고",
+   "visible": false
+  },
+  {
+   "label": "부산대학교 교육대학원 계약학과 미래교육혁신전공 사무원 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "교수초빙 / 채용공고 더보기",
+   "visible": false
+  },
+  {
+   "label": "학술행사",
+   "visible": true
+  },
+  {
+   "label": "2026 하반기 희망의 인문학 · 고전과 인간",
+   "visible": false
+  },
+  {
+   "label": "[도서관] 2026년 하반기 저자와의 만남",
+   "visible": false
+  },
+  {
+   "label": "학술행사 더보기",
+   "visible": false
+  },
+  {
+   "label": "취업정보",
+   "visible": true
+  },
+  {
+   "label": "취업정보 더보기",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "학사일정 더보기",
+   "visible": false
+  },
+  {
+   "label": "자동롤링 정지",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 시작",
+   "visible": false
+  },
+  {
+   "label": "[G-LAMP사업단] 강요셉 박사 우수 신진연구자 교육부장관상 수상",
+   "visible": true
+  },
+  {
+   "label": "[G-LAMP사업단] 강요셉 박사 우수 신진연구자 교육부장관상 수상",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "PNU FOCUS 더보기",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 정지",
+   "visible": true
+  },
+  {
+   "label": "자동롤링 시작",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "PNU 카드뉴스 더보기",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "PNU NEWSLETTER",
+   "visible": true
+  },
+  {
+   "label": "열린 총장실",
+   "visible": true
+  },
+  {
+   "label": "소통365",
+   "visible": true
+  },
+  {
+   "label": "최근 활동",
+   "visible": true
+  },
+  {
+   "label": "말과 글",
+   "visible": true
+  },
+  {
+   "label": "공약박스",
+   "visible": true
+  },
+  {
+   "label": "(재)부산대학교 발전재단",
+   "visible": true
+  },
+  {
+   "label": "부산대학교 총동문회",
+   "visible": true
+  },
+  {
+   "label": "PNU OIA",
+   "visible": true
+  },
+  {
+   "label": "부산대학교 산학협력단",
+   "visible": true
+  },
+  {
+   "label": "‹",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "›",
+   "visible": false
+  },
+  {
+   "label": "효원 커뮤니티 바로가기",
+   "visible": true
+  },
+  {
+   "label": "효원장터",
+   "visible": false
+  },
+  {
+   "label": "교수회",
+   "visible": false
+  },
+  {
+   "label": "분실물센터",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "식단안내",
+   "visible": false
+  },
+  {
+   "label": "부산대언론사",
+   "visible": false
+  },
+  {
+   "label": "‹",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "›",
+   "visible": true
+  },
+  {
+   "label": "BUSAN CAMPUS",
+   "visible": false
+  },
+  {
+   "label": "YANGSAN CAMPUS",
+   "visible": false
+  },
+  {
+   "label": "PNU GALLERY",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어 신청",
+   "visible": true
+  },
+  {
+   "label": "홍보대사 PURM",
+   "visible": true
+  },
+  {
+   "label": "MIRYANG CAMPUS",
+   "visible": false
+  },
+  {
+   "label": "AMI CAMPUS",
+   "visible": false
+  },
+  {
+   "label": "prev",
+   "visible": false
+  },
+  {
+   "label": "next",
+   "visible": false
+  },
+  {
+   "label": "stop",
+   "visible": false
+  },
+  {
+   "label": "play",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명발급",
+   "visible": true
+  },
+  {
+   "label": "학생지원시스템",
+   "visible": true
+  },
+  {
+   "label": "스마트 교육플랫폼 PLATO",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "언어교육원",
+   "visible": true
+  },
+  {
+   "label": "교육정보시스템",
+   "visible": true
+  },
+  {
+   "label": "KORUS",
+   "visible": true
+  },
+  {
+   "label": "웹메일",
+   "visible": true
+  },
+  {
+   "label": "미리미리서비스",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "PNU LINK (부산대학교 기관 보기)",
+   "visible": true
+  },
+  {
+   "label": "교무처",
+   "visible": false
+  },
+  {
+   "label": "교육혁신본부",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스기획본부",
+   "visible": false
+  },
+  {
+   "label": "학생처",
+   "visible": false
+  },
+  {
+   "label": "기획처",
+   "visible": false
+  },
+  {
+   "label": "연구처",
+   "visible": false
+  },
+  {
+   "label": "국제처",
+   "visible": false
+  },
+  {
+   "label": "사무국",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "AX·정보화혁신본부",
+   "visible": false
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": false
+  },
+  {
+   "label": "교수회",
+   "visible": false
+  },
+  {
+   "label": "교수학습지원센터",
+   "visible": false
+  },
+  {
+   "label": "교양교육원",
+   "visible": false
+  },
+  {
+   "label": "교육인증원",
+   "visible": false
+  },
+  {
+   "label": "기록관",
+   "visible": false
+  },
+  {
+   "label": "대학생활원",
+   "visible": false
+  },
+  {
+   "label": "동물실험윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "법률상담소",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "보육종합센터",
+   "visible": false
+  },
+  {
+   "label": "부산대몰",
+   "visible": false
+  },
+  {
+   "label": "부산대언론사",
+   "visible": false
+  },
+  {
+   "label": "부산대총동문회",
+   "visible": false
+  },
+  {
+   "label": "부산대학교병원",
+   "visible": false
+  },
+  {
+   "label": "부산대학교치과병원",
+   "visible": false
+  },
+  {
+   "label": "상남국제관",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "생명윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "소비자생활협동조합",
+   "visible": false
+  },
+  {
+   "label": "언어교육원",
+   "visible": false
+  },
+  {
+   "label": "연구실안전관리센터",
+   "visible": false
+  },
+  {
+   "label": "예비군대대",
+   "visible": false
+  },
+  {
+   "label": "예비군연대",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "직장어린이집",
+   "visible": false
+  },
+  {
+   "label": "체육부",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "학생성공개발원",
+   "visible": false
+  },
+  {
+   "label": "미래시민교육원",
+   "visible": false
+  },
+  {
+   "label": "학부교육선도대학육성사업(ACE)",
+   "visible": false
+  },
+  {
+   "label": "현장실습지원센터",
+   "visible": false
+  },
+  {
+   "label": "홍보실",
+   "visible": false
+  },
+  {
+   "label": "효원상담원",
+   "visible": false
+  },
+  {
+   "label": "부산대학교출판문화원",
+   "visible": false
+  },
+  {
+   "label": "(재)부산대학교발전재단",
+   "visible": false
+  },
+  {
+   "label": "Employment",
+   "visible": false
+  },
+  {
+   "label": "국립대학육성사업(REN)",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업(PNUi)",
+   "visible": false
+  },
+  {
+   "label": "AI융합교육원",
+   "visible": false
+  },
+  {
+   "label": "지역협력",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업 총괄협의회",
+   "visible": false
+  },
+  {
+   "label": "지역선도대학 육성사업",
+   "visible": false
+  },
+  {
+   "label": "양산부산대학교병원",
+   "visible": false
+  },
+  {
+   "label": "지역사회기여센터",
+   "visible": false
+  },
+  {
+   "label": "외국인유학생총동문회",
+   "visible": false
+  },
+  {
+   "label": "학군단",
+   "visible": false
+  },
+  {
+   "label": "금정구어린이급식관리지원센터",
+   "visible": false
+  },
+  {
+   "label": "부산대학교한방병원",
+   "visible": false
+  },
+  {
+   "label": "대학원격교육지원센터",
+   "visible": false
+  },
+  {
+   "label": "에너지신산업 부산대학교 사업단",
+   "visible": false
+  },
+  {
+   "label": "정기주차관리시스템",
+   "visible": false
+  },
+  {
+   "label": "3단계 산학연협력 선도대학 육성사업(LINC 3.0)",
+   "visible": false
+  },
+  {
+   "label": "이차전지 혁신융합대학 사업단",
+   "visible": false
+  },
+  {
+   "label": "부산대학교기술지주(주)",
+   "visible": false
+  },
+  {
+   "label": "연구윤리센터",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법",
+   "visible": true
+  },
+  {
+   "label": "청렴센터",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "정보공개(청구)",
+   "visible": true
+  },
+  {
+   "label": "행정서비스헌장",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "부산캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "양산캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "밀양캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "아미캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "부산대학교 페이스븍",
+   "visible": true
+  },
+  {
+   "label": "부산대학교 유튜브",
+   "visible": true
+  }
+ ]
+}

@@ -1,0 +1,2366 @@
+{
+ "url": "https://www.hrdkorea.or.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "큐넷 로그인 하러가기(새 창 열기)",
+   "visible": false
+  },
+  {
+   "label": "공단 소속기관 위치안내",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 5",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 6",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 팝업창은 그만 보겠습니다",
+   "visible": true
+  },
+  {
+   "label": "×",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": false
+  },
+  {
+   "label": "검색 입력폼 열기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "HRDK 한국산업인력공단",
+   "visible": true
+  },
+  {
+   "label": "온라인홍보센터",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "전체 메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "능력개발",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "직업능력개발훈련 지원",
+   "visible": false
+  },
+  {
+   "label": "능력개발전담주치의",
+   "visible": false
+  },
+  {
+   "label": "사업주 직업능력개발훈련",
+   "visible": false
+  },
+  {
+   "label": "체계적 현장 훈련(S-OJT)",
+   "visible": false
+  },
+  {
+   "label": "일학습병행",
+   "visible": false
+  },
+  {
+   "label": "국가인적자원개발컨소시엄",
+   "visible": false
+  },
+  {
+   "label": "HRD 확산·인프라 지원",
+   "visible": false
+  },
+  {
+   "label": "직업능력개발 디지털콘텐츠",
+   "visible": false
+  },
+  {
+   "label": "인적자원개발 우수기관 인증",
+   "visible": false
+  },
+  {
+   "label": "직업능력의 달 행사",
+   "visible": false
+  },
+  {
+   "label": "능력개발포털 HRD4U",
+   "visible": false
+  },
+  {
+   "label": "훈련품질향상 모니터링",
+   "visible": false
+  },
+  {
+   "label": "산업별 인적자원 개발위원회(ISC) 운영 지원",
+   "visible": false
+  },
+  {
+   "label": "대한민국산업현장교수",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "능력평가",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "국가기술자격시험",
+   "visible": false
+  },
+  {
+   "label": "시험 소개",
+   "visible": false
+  },
+  {
+   "label": "취득자 관리",
+   "visible": false
+  },
+  {
+   "label": "국가전문자격시험",
+   "visible": false
+  },
+  {
+   "label": "과정평가형자격",
+   "visible": false
+  },
+  {
+   "label": "일학습병행 외부평가",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "외국인고용지원",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "사업주 지원",
+   "visible": false
+  },
+  {
+   "label": "지원",
+   "visible": false
+  },
+  {
+   "label": "가입 보험",
+   "visible": false
+  },
+  {
+   "label": "외국인근로자지원",
+   "visible": false
+  },
+  {
+   "label": "입국/귀국절차",
+   "visible": false
+  },
+  {
+   "label": "EPS-TOPIK",
+   "visible": false
+  },
+  {
+   "label": "보험가입",
+   "visible": false
+  },
+  {
+   "label": "외국인력상담센터",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "해외취업지원",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "지원/프로그램",
+   "visible": false
+  },
+  {
+   "label": "해외취업 연수",
+   "visible": false
+  },
+  {
+   "label": "해외취업 알선",
+   "visible": false
+  },
+  {
+   "label": "해외취업 정착지원금",
+   "visible": false
+  },
+  {
+   "label": "해외일경험지원사업(WELL)",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국제교류협력",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "교류협력",
+   "visible": false
+  },
+  {
+   "label": "국가",
+   "visible": false
+  },
+  {
+   "label": "국제기구",
+   "visible": false
+  },
+  {
+   "label": "국가 간 자격상호인정 지원",
+   "visible": false
+  },
+  {
+   "label": "개발협력",
+   "visible": false
+  },
+  {
+   "label": "국제 HRD 위탁사업",
+   "visible": false
+  },
+  {
+   "label": "외국인 초청연수",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "숙련기술",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "숙련기술진흥",
+   "visible": false
+  },
+  {
+   "label": "선정",
+   "visible": false
+  },
+  {
+   "label": "기능한국인 발굴/홍보",
+   "visible": false
+  },
+  {
+   "label": "숙련기술전수",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "멘토링 운영",
+   "visible": false
+  },
+  {
+   "label": "기능경기대회",
+   "visible": false
+  },
+  {
+   "label": "국내기능경기대회",
+   "visible": false
+  },
+  {
+   "label": "국제기능올림픽대회",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국가직무능력표준(NCS)",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "청년미래플러스",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "사업 연구보고서",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국민참여",
+   "visible": false
+  },
+  {
+   "label": "고객감동경영",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "서비스이행표준",
+   "visible": false
+  },
+  {
+   "label": "고객칭찬사례",
+   "visible": false
+  },
+  {
+   "label": "국민의 소리",
+   "visible": false
+  },
+  {
+   "label": "국민의 소리 반영함",
+   "visible": false
+  },
+  {
+   "label": "내가 쓴 민원",
+   "visible": false
+  },
+  {
+   "label": "민원 신청하기",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": false
+  },
+  {
+   "label": "일반민원 신청하기",
+   "visible": false
+  },
+  {
+   "label": "자격증 불법대여 신고",
+   "visible": false
+  },
+  {
+   "label": "직업훈련 부정 신고",
+   "visible": false
+  },
+  {
+   "label": "고객 제안하기",
+   "visible": false
+  },
+  {
+   "label": "직원 칭찬하기",
+   "visible": false
+  },
+  {
+   "label": "시민e이사회",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "의견 제시",
+   "visible": false
+  },
+  {
+   "label": "진행 안건",
+   "visible": false
+  },
+  {
+   "label": "종료 안건",
+   "visible": false
+  },
+  {
+   "label": "부패·공익신고",
+   "visible": false
+  },
+  {
+   "label": "부패·공익신고(청렴포털)",
+   "visible": false
+  },
+  {
+   "label": "클린신고센터(익명신고)",
+   "visible": false
+  },
+  {
+   "label": "안심제보변호사 신고",
+   "visible": false
+  },
+  {
+   "label": "내부규정",
+   "visible": false
+  },
+  {
+   "label": "규정 제·개정 예고",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "공공기관 협력 ICT 직무 가이드",
+   "visible": false
+  },
+  {
+   "label": "기업 직원 대상 설문조사 결과",
+   "visible": false
+  },
+  {
+   "label": "직무 가이드 개요",
+   "visible": false
+  },
+  {
+   "label": "직무 면접과 시험 문제 질의와 답변",
+   "visible": false
+  },
+  {
+   "label": "직무 분야 취업을 위한 현업 담당자의 조언",
+   "visible": false
+  },
+  {
+   "label": "협력 ICT 기업 AI 활용 현안",
+   "visible": false
+  },
+  {
+   "label": "설문 개요",
+   "visible": false
+  },
+  {
+   "label": "설문 결과",
+   "visible": false
+  },
+  {
+   "label": "창업/경제활성화 지원센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK 수출·수주 지원단",
+   "visible": false
+  },
+  {
+   "label": "HRDK 특허 활용 지원센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK 소식·홍보",
+   "visible": false
+  },
+  {
+   "label": "소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "인재채용",
+   "visible": false
+  },
+  {
+   "label": "채용제도",
+   "visible": false
+  },
+  {
+   "label": "채용공고",
+   "visible": false
+  },
+  {
+   "label": "인재상",
+   "visible": false
+  },
+  {
+   "label": "인사교육제도",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "홍보",
+   "visible": false
+  },
+  {
+   "label": "HRDK 발자취",
+   "visible": false
+  },
+  {
+   "label": "HRDK 홍보",
+   "visible": false
+  },
+  {
+   "label": "CI소개",
+   "visible": false
+  },
+  {
+   "label": "캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "온라인 홍보 센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK ESG",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영",
+   "visible": false
+  },
+  {
+   "label": "ESG 뉴스",
+   "visible": false
+  },
+  {
+   "label": "E(Environment) 환경",
+   "visible": false
+  },
+  {
+   "label": "E(Environment) 환경",
+   "visible": false
+  },
+  {
+   "label": "S(Social)사회",
+   "visible": false
+  },
+  {
+   "label": "HRDK 사회공헌",
+   "visible": false
+  },
+  {
+   "label": "사회 공헌 소개",
+   "visible": false
+  },
+  {
+   "label": "사회 공헌 활동",
+   "visible": false
+  },
+  {
+   "label": "나누미 봉사단",
+   "visible": false
+  },
+  {
+   "label": "사랑나누미 기금",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "적극행정 소개",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": false
+  },
+  {
+   "label": "G(Governance)지배구조",
+   "visible": false
+  },
+  {
+   "label": "윤리인권",
+   "visible": false
+  },
+  {
+   "label": "경영소개",
+   "visible": false
+  },
+  {
+   "label": "윤리인권 경영",
+   "visible": false
+  },
+  {
+   "label": "경영실천",
+   "visible": false
+  },
+  {
+   "label": "신고물품처리결과 공개 게시판",
+   "visible": false
+  },
+  {
+   "label": "반부패 청렴제도",
+   "visible": false
+  },
+  {
+   "label": "패널마당",
+   "visible": false
+  },
+  {
+   "label": "이사회 커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영공시",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영공시",
+   "visible": false
+  },
+  {
+   "label": "공단소개",
+   "visible": false
+  },
+  {
+   "label": "HRDK 소개",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "미션과 비전",
+   "visible": false
+  },
+  {
+   "label": "중장기 경영전략 체계",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "전체 조직도",
+   "visible": false
+  },
+  {
+   "label": "직원 연락처",
+   "visible": false
+  },
+  {
+   "label": "주요 수상내역",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개 안내",
+   "visible": false
+  },
+  {
+   "label": "정보공개 제도",
+   "visible": false
+  },
+  {
+   "label": "정보공개 소개",
+   "visible": false
+  },
+  {
+   "label": "정보공개 목록",
+   "visible": false
+  },
+  {
+   "label": "처리절차 및 신청",
+   "visible": false
+  },
+  {
+   "label": "처리절차",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표상세정보",
+   "visible": false
+  },
+  {
+   "label": "공공데이터",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "개방 목록",
+   "visible": false
+  },
+  {
+   "label": "HRDKorea MCP",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "사업실명제",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "일반현황 및 기관운영",
+   "visible": false
+  },
+  {
+   "label": "주요사업 및 경영성과",
+   "visible": false
+  },
+  {
+   "label": "대내외평가",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "기타정보",
+   "visible": false
+  },
+  {
+   "label": "종합 청렴도 평가결과",
+   "visible": false
+  },
+  {
+   "label": "내부경영평가결과",
+   "visible": false
+  },
+  {
+   "label": "주요 수상내역",
+   "visible": false
+  },
+  {
+   "label": "우수사례",
+   "visible": false
+  },
+  {
+   "label": "MOU 체결현황",
+   "visible": false
+  },
+  {
+   "label": "주요사업별 보고서",
+   "visible": false
+  },
+  {
+   "label": "주요사업 업무처리절차",
+   "visible": false
+  },
+  {
+   "label": "주요사업별 통계",
+   "visible": false
+  },
+  {
+   "label": "법인카드인센티브",
+   "visible": false
+  },
+  {
+   "label": "업무추진비 내역",
+   "visible": false
+  },
+  {
+   "label": "위원회 회의 결과",
+   "visible": false
+  },
+  {
+   "label": "친인척 채용인원 공개",
+   "visible": false
+  },
+  {
+   "label": "제안서 평가결과",
+   "visible": false
+  },
+  {
+   "label": "해외연수출장",
+   "visible": false
+  },
+  {
+   "label": "국민인식도 조사결과",
+   "visible": false
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "청년",
+   "visible": true
+  },
+  {
+   "label": "기업",
+   "visible": true
+  },
+  {
+   "label": "근로자",
+   "visible": true
+  },
+  {
+   "label": "교육 훈련기관",
+   "visible": true
+  },
+  {
+   "label": "해외 취업",
+   "visible": true
+  },
+  {
+   "label": "국가직무능력표준 (NCS)",
+   "visible": true
+  },
+  {
+   "label": "일학습병행",
+   "visible": true
+  },
+  {
+   "label": "HRD 컨퍼런스",
+   "visible": true
+  },
+  {
+   "label": "국가자격시험 (Q-Net)",
+   "visible": true
+  },
+  {
+   "label": "과정평가형 자격",
+   "visible": true
+  },
+  {
+   "label": "예비숙련기술인 전수",
+   "visible": true
+  },
+  {
+   "label": "청년미래플러스",
+   "visible": true
+  },
+  {
+   "label": "국가직무능력표준(NCS)",
+   "visible": false
+  },
+  {
+   "label": "일학습병행",
+   "visible": false
+  },
+  {
+   "label": "국가인적자원개발 컨소시엄",
+   "visible": false
+  },
+  {
+   "label": "사업주 직업능력개발훈련",
+   "visible": false
+  },
+  {
+   "label": "현장 맞춤형체계적 훈련(S-OJT)",
+   "visible": false
+  },
+  {
+   "label": "인적자원개발우수기관인증",
+   "visible": false
+  },
+  {
+   "label": "외국인 근로자 고용관리 시스템(EPS)",
+   "visible": false
+  },
+  {
+   "label": "숙련기술장려 모범사업체 선정",
+   "visible": false
+  },
+  {
+   "label": "사업주 직업능력개발훈련",
+   "visible": false
+  },
+  {
+   "label": "능력개발 전문가 인력풀",
+   "visible": false
+  },
+  {
+   "label": "대한민국산업현장교수",
+   "visible": false
+  },
+  {
+   "label": "국가자격시험 (Q-Net)",
+   "visible": false
+  },
+  {
+   "label": "우수숙련기술자 선정",
+   "visible": false
+  },
+  {
+   "label": "JOBPLUSTV",
+   "visible": false
+  },
+  {
+   "label": "국가직무능력표준(NCS)",
+   "visible": false
+  },
+  {
+   "label": "국가인적자원개발컨소시엄",
+   "visible": false
+  },
+  {
+   "label": "지역산업 맞춤형인력양성 사업",
+   "visible": false
+  },
+  {
+   "label": "훈련품질향상 모니터링",
+   "visible": false
+  },
+  {
+   "label": "HRD 컨퍼런스",
+   "visible": false
+  },
+  {
+   "label": "국가자격시험 (Q-Net)",
+   "visible": false
+  },
+  {
+   "label": "과정평가형자격",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": true
+  },
+  {
+   "label": "능력개발",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "직업능력개발훈련 지원",
+   "visible": false
+  },
+  {
+   "label": "HRD 확산·인프라 지원",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "외국인고용지원",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "사업주 지원",
+   "visible": false
+  },
+  {
+   "label": "외국인근로자지원",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국제교류협력",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "교류협력",
+   "visible": false
+  },
+  {
+   "label": "개발협력",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국가직무능력표준(NCS)",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "능력평가",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "국가기술자격시험",
+   "visible": false
+  },
+  {
+   "label": "국가전문자격시험",
+   "visible": false
+  },
+  {
+   "label": "과정평가형자격",
+   "visible": false
+  },
+  {
+   "label": "일학습병행 외부평가",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "해외취업지원",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "지원/프로그램",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "숙련기술",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "숙련기술진흥",
+   "visible": false
+  },
+  {
+   "label": "숙련기술전수",
+   "visible": false
+  },
+  {
+   "label": "기능경기대회",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "청년미래플러스",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "사업 연구보고서",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국민참여",
+   "visible": true
+  },
+  {
+   "label": "고객감동경영",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객칭찬사례",
+   "visible": false
+  },
+  {
+   "label": "국민의 소리",
+   "visible": false
+  },
+  {
+   "label": "국민의 소리 반영함",
+   "visible": false
+  },
+  {
+   "label": "내가 쓴 민원",
+   "visible": false
+  },
+  {
+   "label": "민원 신청하기",
+   "visible": false
+  },
+  {
+   "label": "시민e이사회",
+   "visible": false
+  },
+  {
+   "label": "부패·공익신고",
+   "visible": false
+  },
+  {
+   "label": "내부규정",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "공공기관 협력 ICT 직무 가이드",
+   "visible": false
+  },
+  {
+   "label": "협력 ICT 기업 AI 활용 현안",
+   "visible": false
+  },
+  {
+   "label": "창업/경제활성화 지원센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK 수출·수주 지원단",
+   "visible": false
+  },
+  {
+   "label": "HRDK 특허 활용 지원센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK 소식·홍보",
+   "visible": true
+  },
+  {
+   "label": "소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "인재채용",
+   "visible": false
+  },
+  {
+   "label": "홍보",
+   "visible": false
+  },
+  {
+   "label": "HRDK 발자취",
+   "visible": false
+  },
+  {
+   "label": "HRDK 홍보",
+   "visible": false
+  },
+  {
+   "label": "HRDK ESG",
+   "visible": true
+  },
+  {
+   "label": "ESG 경영",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영",
+   "visible": false
+  },
+  {
+   "label": "ESG 뉴스",
+   "visible": false
+  },
+  {
+   "label": "E(Environment) 환경",
+   "visible": false
+  },
+  {
+   "label": "E(Environment) 환경",
+   "visible": false
+  },
+  {
+   "label": "S(Social)사회",
+   "visible": false
+  },
+  {
+   "label": "HRDK 사회공헌",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "G(Governance)지배구조",
+   "visible": false
+  },
+  {
+   "label": "윤리인권",
+   "visible": false
+  },
+  {
+   "label": "패널마당",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영공시",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영공시",
+   "visible": false
+  },
+  {
+   "label": "공단소개",
+   "visible": true
+  },
+  {
+   "label": "HRDK 소개",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "주요 수상내역",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": true
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개 안내",
+   "visible": false
+  },
+  {
+   "label": "정보공개 제도",
+   "visible": false
+  },
+  {
+   "label": "처리절차 및 신청",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표상세정보",
+   "visible": false
+  },
+  {
+   "label": "공공데이터",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "개방 목록",
+   "visible": false
+  },
+  {
+   "label": "HRDKorea MCP",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "사업실명제",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "일반현황 및 기관운영",
+   "visible": false
+  },
+  {
+   "label": "주요사업 및 경영성과",
+   "visible": false
+  },
+  {
+   "label": "대내외평가",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "기타정보",
+   "visible": false
+  },
+  {
+   "label": "검색 입력폼 열기",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "youtube로 새창이동",
+   "visible": false
+  },
+  {
+   "label": "facebook으로 새창이동",
+   "visible": false
+  },
+  {
+   "label": "instagram으로 새창이동",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "능력개발",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "직업능력개발훈련 지원",
+   "visible": false
+  },
+  {
+   "label": "HRD 확산·인프라 지원",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "외국인고용지원",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "사업주 지원",
+   "visible": false
+  },
+  {
+   "label": "외국인근로자지원",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국제교류협력",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "교류협력",
+   "visible": false
+  },
+  {
+   "label": "개발협력",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국가직무능력표준(NCS)",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "능력평가",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "국가기술자격시험",
+   "visible": false
+  },
+  {
+   "label": "국가전문자격시험",
+   "visible": false
+  },
+  {
+   "label": "과정평가형자격",
+   "visible": false
+  },
+  {
+   "label": "일학습병행 외부평가",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "해외취업지원",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "지원/프로그램",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "숙련기술",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "숙련기술진흥",
+   "visible": false
+  },
+  {
+   "label": "숙련기술전수",
+   "visible": false
+  },
+  {
+   "label": "기능경기대회",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "청년미래플러스",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "사업 연구보고서",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "국민참여",
+   "visible": false
+  },
+  {
+   "label": "고객감동경영",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객칭찬사례",
+   "visible": false
+  },
+  {
+   "label": "국민의 소리",
+   "visible": false
+  },
+  {
+   "label": "국민의 소리 반영함",
+   "visible": false
+  },
+  {
+   "label": "내가 쓴 민원",
+   "visible": false
+  },
+  {
+   "label": "민원 신청하기",
+   "visible": false
+  },
+  {
+   "label": "시민e이사회",
+   "visible": false
+  },
+  {
+   "label": "부패·공익신고",
+   "visible": false
+  },
+  {
+   "label": "내부규정",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "공공기관 협력 ICT 직무 가이드",
+   "visible": false
+  },
+  {
+   "label": "협력 ICT 기업 AI 활용 현안",
+   "visible": false
+  },
+  {
+   "label": "창업/경제활성화 지원센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK 수출·수주 지원단",
+   "visible": false
+  },
+  {
+   "label": "HRDK 특허 활용 지원센터",
+   "visible": false
+  },
+  {
+   "label": "HRDK 소식·홍보",
+   "visible": false
+  },
+  {
+   "label": "소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "인재채용",
+   "visible": false
+  },
+  {
+   "label": "홍보",
+   "visible": false
+  },
+  {
+   "label": "HRDK 발자취",
+   "visible": false
+  },
+  {
+   "label": "HRDK 홍보",
+   "visible": false
+  },
+  {
+   "label": "HRDK ESG",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영",
+   "visible": false
+  },
+  {
+   "label": "ESG 뉴스",
+   "visible": false
+  },
+  {
+   "label": "E(Environment) 환경",
+   "visible": false
+  },
+  {
+   "label": "E(Environment) 환경",
+   "visible": false
+  },
+  {
+   "label": "S(Social)사회",
+   "visible": false
+  },
+  {
+   "label": "HRDK 사회공헌",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "G(Governance)지배구조",
+   "visible": false
+  },
+  {
+   "label": "윤리인권",
+   "visible": false
+  },
+  {
+   "label": "패널마당",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영공시",
+   "visible": false
+  },
+  {
+   "label": "ESG 경영공시",
+   "visible": false
+  },
+  {
+   "label": "공단소개",
+   "visible": false
+  },
+  {
+   "label": "HRDK 소개",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "주요 수상내역",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "지역본부·지사",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개 안내",
+   "visible": false
+  },
+  {
+   "label": "정보공개 제도",
+   "visible": false
+  },
+  {
+   "label": "처리절차 및 신청",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표상세정보",
+   "visible": false
+  },
+  {
+   "label": "공공데이터",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "개방 목록",
+   "visible": false
+  },
+  {
+   "label": "HRDKorea MCP",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "사업실명제",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "일반현황 및 기관운영",
+   "visible": false
+  },
+  {
+   "label": "주요사업 및 경영성과",
+   "visible": false
+  },
+  {
+   "label": "대내외평가",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "기타정보",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 5",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 6",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 7",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 8",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "능력개발 능력이 기회를 만드는 세상을 열다.",
+   "visible": true
+  },
+  {
+   "label": "능력평가 적합한 능력평가 체계로 효율적 인재를 양성하다.",
+   "visible": true
+  },
+  {
+   "label": "외국인고용지원 중소기업 성장의 밑거름이자 인력난을 해소하다.",
+   "visible": true
+  },
+  {
+   "label": "국제교류협력 인적자원개발을 선도하는 국제교류의 허브가 되다.",
+   "visible": true
+  },
+  {
+   "label": "해외취업지원 해외노동시장 진출을 위한 글로벌 인재를 양성하다.",
+   "visible": true
+  },
+  {
+   "label": "숙련기술진흥 숙련된 기술로 산업경쟁력을 높이다.",
+   "visible": true
+  },
+  {
+   "label": "국가직무능력표준 능력 중심을 위한 사회로의 이행, NCS를 개발하다.",
+   "visible": true
+  },
+  {
+   "label": "능력개발 능력이 기회를 만드는 세상을 열다.",
+   "visible": true
+  },
+  {
+   "label": "능력평가 적합한 능력평가 체계로 효율적 인재를 양성하다.",
+   "visible": true
+  },
+  {
+   "label": "외국인고용지원 중소기업 성장의 밑거름이자 인력난을 해소하다.",
+   "visible": true
+  },
+  {
+   "label": "국제교류협력 인적자원개발을 선도하는 국제교류의 허브가 되다.",
+   "visible": true
+  },
+  {
+   "label": "해외취업지원 해외노동시장 진출을 위한 글로벌 인재를 양성하다.",
+   "visible": true
+  },
+  {
+   "label": "숙련기술진흥 숙련된 기술로 산업경쟁력을 높이다.",
+   "visible": true
+  },
+  {
+   "label": "국가직무능력표준 능력 중심을 위한 사회로의 이행, NCS를 개발하다.",
+   "visible": true
+  },
+  {
+   "label": "능력개발 능력이 기회를 만드는 세상을 열다.",
+   "visible": true
+  },
+  {
+   "label": "능력평가 적합한 능력평가 체계로 효율적 인재를 양성하다.",
+   "visible": true
+  },
+  {
+   "label": "외국인고용지원 중소기업 성장의 밑거름이자 인력난을 해소하다.",
+   "visible": true
+  },
+  {
+   "label": "국제교류협력 인적자원개발을 선도하는 국제교류의 허브가 되다.",
+   "visible": true
+  },
+  {
+   "label": "해외취업지원 해외노동시장 진출을 위한 글로벌 인재를 양성하다.",
+   "visible": true
+  },
+  {
+   "label": "숙련기술진흥 숙련된 기술로 산업경쟁력을 높이다.",
+   "visible": true
+  },
+  {
+   "label": "국가직무능력표준 능력 중심을 위한 사회로의 이행, NCS를 개발하다.",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "HRDK 홍보센터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "고객센터 1644-8000 운영시간 평일 09:00~18:00",
+   "visible": true
+  },
+  {
+   "label": "산업인력공단 지역본부 및 지사 찾아보기 6개지역본부 26개지사",
+   "visible": true
+  },
+  {
+   "label": "HRDK ESG 청렴의 가치 최우선 윤리·인권경영 선도기관",
+   "visible": true
+  },
+  {
+   "label": "민원 신청하기",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "직원 칭찬하기",
+   "visible": true
+  },
+  {
+   "label": "고객 제안하기",
+   "visible": true
+  },
+  {
+   "label": "부패·공익신고",
+   "visible": true
+  },
+  {
+   "label": "시민e이사회",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": true
+  },
+  {
+   "label": "저작권보호정책",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "도로명주소안내",
+   "visible": true
+  },
+  {
+   "label": "youtube",
+   "visible": true
+  },
+  {
+   "label": "instagram",
+   "visible": true
+  },
+  {
+   "label": "facebook",
+   "visible": true
+  },
+  {
+   "label": "한국산업인력공단",
+   "visible": true
+  },
+  {
+   "label": "1644-8000",
+   "visible": true
+  },
+  {
+   "label": "유관기관 사이트",
+   "visible": true
+  },
+  {
+   "label": "고용노동부",
+   "visible": false
+  },
+  {
+   "label": "한국노동연구원",
+   "visible": false
+  },
+  {
+   "label": "한국고용노동교육원",
+   "visible": false
+  },
+  {
+   "label": "한국기술교육대학교",
+   "visible": false
+  },
+  {
+   "label": "한국고용정보원",
+   "visible": false
+  },
+  {
+   "label": "중앙노동위원회",
+   "visible": false
+  },
+  {
+   "label": "고용24",
+   "visible": false
+  },
+  {
+   "label": "근로복지공단",
+   "visible": false
+  },
+  {
+   "label": "한국폴리텍대학",
+   "visible": false
+  },
+  {
+   "label": "한국직업능력연구원",
+   "visible": false
+  },
+  {
+   "label": "한국장애인고용공단",
+   "visible": false
+  },
+  {
+   "label": "안전보건공단",
+   "visible": false
+  },
+  {
+   "label": "직업능력심사평가원",
+   "visible": false
+  },
+  {
+   "label": "2025년도 종합 청렴도 평가결과",
+   "visible": true
+  },
+  {
+   "label": "한국산업인력공단 반부패 청렴기반",
+   "visible": true
+  },
+  {
+   "label": "탭하여 음소거 해제",
+   "visible": false
+  },
+  {
+   "label": "동영상 재생",
+   "visible": true
+  },
+  {
+   "label": "재생 컨트롤 숨기기",
+   "visible": true
+  },
+  {
+   "label": "한국산업인력공단 공식 홍보영상",
+   "visible": true
+  },
+  {
+   "label": "한국산업인력공단",
+   "visible": true
+  },
+  {
+   "label": "Close",
+   "visible": true
+  },
+  {
+   "label": "공유",
+   "visible": true
+  },
+  {
+   "label": "다음에서 보기:",
+   "visible": true
+  }
+ ]
+}

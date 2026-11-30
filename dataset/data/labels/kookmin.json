@@ -1,0 +1,1970 @@
+{
+ "url": "https://www.kookmin.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "본문내용 바로가기",
+   "visible": false
+  },
+  {
+   "label": "푸터 바로가기",
+   "visible": false
+  },
+  {
+   "label": "국민대학교",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "Make the Rule,Break the Rule",
+   "visible": true
+  },
+  {
+   "label": "교육이념ㆍ비전",
+   "visible": true
+  },
+  {
+   "label": "건학이념",
+   "visible": true
+  },
+  {
+   "label": "육영이념",
+   "visible": true
+  },
+  {
+   "label": "인재상 및 교육목표",
+   "visible": true
+  },
+  {
+   "label": "국민*역량",
+   "visible": true
+  },
+  {
+   "label": "KMU VISION 2035: EDGE",
+   "visible": true
+  },
+  {
+   "label": "국민 인공지능 윤리강령",
+   "visible": true
+  },
+  {
+   "label": "국민상징",
+   "visible": true
+  },
+  {
+   "label": "상징",
+   "visible": true
+  },
+  {
+   "label": "UI",
+   "visible": true
+  },
+  {
+   "label": "KMU 두들 서비스",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "총장 프로필",
+   "visible": true
+  },
+  {
+   "label": "총장 동정",
+   "visible": true
+  },
+  {
+   "label": "역대총장",
+   "visible": true
+  },
+  {
+   "label": "주요사업",
+   "visible": true
+  },
+  {
+   "label": "대학현황",
+   "visible": true
+  },
+  {
+   "label": "기본현황",
+   "visible": true
+  },
+  {
+   "label": "대학조직",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "국민학원",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가 결과",
+   "visible": true
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": true
+  },
+  {
+   "label": "대학평의원회",
+   "visible": true
+  },
+  {
+   "label": "요람/규정집",
+   "visible": true
+  },
+  {
+   "label": "국민역사",
+   "visible": true
+  },
+  {
+   "label": "연혁",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년",
+   "visible": true
+  },
+  {
+   "label": "사이버역사관",
+   "visible": true
+  },
+  {
+   "label": "사진으로 보는 국민역사",
+   "visible": true
+  },
+  {
+   "label": "사진 아카이브",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "북악 캠퍼스 안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스투어 신청하기",
+   "visible": true
+  },
+  {
+   "label": "찾아오는 길",
+   "visible": true
+  },
+  {
+   "label": "K*힐링코스 안내",
+   "visible": true
+  },
+  {
+   "label": "K-shop(기념품 샵)",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "KMU VISION2035: EDGE",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "대학입학안내",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "대학원 입학 안내",
+   "visible": true
+  },
+  {
+   "label": "대학원 입학 공지",
+   "visible": true
+  },
+  {
+   "label": "외국인 입학",
+   "visible": true
+  },
+  {
+   "label": "International Admissions",
+   "visible": true
+  },
+  {
+   "label": "外国人招生指南",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "대학ㆍ대학원",
+   "visible": true
+  },
+  {
+   "label": "Make the Rule,Break the Rule",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "대학 안내",
+   "visible": true
+  },
+  {
+   "label": "글로벌인문∙지역대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "법과대학",
+   "visible": true
+  },
+  {
+   "label": "경상대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "조형대학",
+   "visible": true
+  },
+  {
+   "label": "과학기술대학",
+   "visible": true
+  },
+  {
+   "label": "예술대학",
+   "visible": true
+  },
+  {
+   "label": "체육대학",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "소프트웨어융합대학",
+   "visible": true
+  },
+  {
+   "label": "건축대학",
+   "visible": true
+  },
+  {
+   "label": "자동차모빌리티대학",
+   "visible": true
+  },
+  {
+   "label": "미래융합대학",
+   "visible": true
+  },
+  {
+   "label": "KMU International Business School",
+   "visible": true
+  },
+  {
+   "label": "교양대학",
+   "visible": true
+  },
+  {
+   "label": "교직과정부",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "전문대학원",
+   "visible": true
+  },
+  {
+   "label": "전문대학원 안내",
+   "visible": true
+  },
+  {
+   "label": "테크노디자인전문대학원",
+   "visible": true
+  },
+  {
+   "label": "자동차모빌리티대학원",
+   "visible": true
+  },
+  {
+   "label": "비즈니스IT대학원",
+   "visible": true
+  },
+  {
+   "label": "AIㆍSW대학원",
+   "visible": true
+  },
+  {
+   "label": "건축전문대학원",
+   "visible": true
+  },
+  {
+   "label": "특수대학원",
+   "visible": true
+  },
+  {
+   "label": "특수대학원 안내",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "경영대학원",
+   "visible": true
+  },
+  {
+   "label": "행정대학원",
+   "visible": true
+  },
+  {
+   "label": "자동차산업대학원",
+   "visible": true
+  },
+  {
+   "label": "디자인대학원",
+   "visible": true
+  },
+  {
+   "label": "정치대학원",
+   "visible": true
+  },
+  {
+   "label": "스포츠산업대학원",
+   "visible": true
+  },
+  {
+   "label": "법무대학원",
+   "visible": true
+  },
+  {
+   "label": "종합예술대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌창업벤처대학원",
+   "visible": true
+  },
+  {
+   "label": "소프트웨어융합대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌평화ㆍ통일 대학원",
+   "visible": true
+  },
+  {
+   "label": "아시아올림픽대학원",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "산학ㆍ연구",
+   "visible": true
+  },
+  {
+   "label": "KMU VISION2035: EDGE",
+   "visible": true
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "KMU 연구소식",
+   "visible": true
+  },
+  {
+   "label": "연구성과",
+   "visible": true
+  },
+  {
+   "label": "연구 현황",
+   "visible": true
+  },
+  {
+   "label": "교수연구",
+   "visible": true
+  },
+  {
+   "label": "연구실/실험실 안내",
+   "visible": true
+  },
+  {
+   "label": "산학협력단소개",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "연혁",
+   "visible": true
+  },
+  {
+   "label": "조직도",
+   "visible": true
+  },
+  {
+   "label": "업무분장",
+   "visible": true
+  },
+  {
+   "label": "산학협력체결",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "연구지원",
+   "visible": true
+  },
+  {
+   "label": "연구비중앙관리",
+   "visible": true
+  },
+  {
+   "label": "연구사업 수행 절차",
+   "visible": true
+  },
+  {
+   "label": "연구원 임용",
+   "visible": true
+  },
+  {
+   "label": "연구진흥제도",
+   "visible": true
+  },
+  {
+   "label": "서식 및 양식",
+   "visible": true
+  },
+  {
+   "label": "연구공동활용장비",
+   "visible": true
+  },
+  {
+   "label": "재활용기자재확인/신청",
+   "visible": true
+  },
+  {
+   "label": "연구통합검색시스템",
+   "visible": true
+  },
+  {
+   "label": "지식재산/기술이전",
+   "visible": true
+  },
+  {
+   "label": "지원제도 안내",
+   "visible": true
+  },
+  {
+   "label": "지식재산 보유현황",
+   "visible": true
+  },
+  {
+   "label": "기술이전현황",
+   "visible": true
+  },
+  {
+   "label": "양식함",
+   "visible": true
+  },
+  {
+   "label": "창업지원",
+   "visible": true
+  },
+  {
+   "label": "사업화지원",
+   "visible": true
+  },
+  {
+   "label": "창업교육",
+   "visible": true
+  },
+  {
+   "label": "자율특화프로그램",
+   "visible": true
+  },
+  {
+   "label": "창업보육센터",
+   "visible": true
+  },
+  {
+   "label": "지암Innovators' Studio",
+   "visible": true
+  },
+  {
+   "label": "게시판",
+   "visible": true
+  },
+  {
+   "label": "연구윤리",
+   "visible": true
+  },
+  {
+   "label": "생명윤리위원회",
+   "visible": true
+  },
+  {
+   "label": "동물실험윤리위원회",
+   "visible": true
+  },
+  {
+   "label": "생명윤리자료실",
+   "visible": true
+  },
+  {
+   "label": "생명윤리 FAQ",
+   "visible": true
+  },
+  {
+   "label": "정보광장",
+   "visible": true
+  },
+  {
+   "label": "행사 및 일정캘린더",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "국가R&D 신규사업공고(NTIS)",
+   "visible": true
+  },
+  {
+   "label": "기타신규사업공지",
+   "visible": true
+  },
+  {
+   "label": "뉴스/보도자료",
+   "visible": true
+  },
+  {
+   "label": "규정 및 지침",
+   "visible": true
+  },
+  {
+   "label": "연구비 부당집행유형",
+   "visible": true
+  },
+  {
+   "label": "Q&A",
+   "visible": true
+  },
+  {
+   "label": "관련사이트",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "Make the Rule,Break the Rule",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "교육과정",
+   "visible": true
+  },
+  {
+   "label": "전공/교과/교직",
+   "visible": true
+  },
+  {
+   "label": "1전공/다전공/부전공",
+   "visible": true
+  },
+  {
+   "label": "심화전공/세부전공",
+   "visible": true
+  },
+  {
+   "label": "대학원사전이수",
+   "visible": true
+  },
+  {
+   "label": "교직",
+   "visible": true
+  },
+  {
+   "label": "수강신청",
+   "visible": true
+  },
+  {
+   "label": "수업시간표",
+   "visible": true
+  },
+  {
+   "label": "수강신청안내",
+   "visible": true
+  },
+  {
+   "label": "성적/계절학기/현장실습",
+   "visible": true
+  },
+  {
+   "label": "성적/성적경고/성적포기",
+   "visible": true
+  },
+  {
+   "label": "계절학기",
+   "visible": true
+  },
+  {
+   "label": "현장실습",
+   "visible": true
+  },
+  {
+   "label": "등록/학적변동",
+   "visible": true
+  },
+  {
+   "label": "등록",
+   "visible": true
+  },
+  {
+   "label": "휴학/복학",
+   "visible": true
+  },
+  {
+   "label": "자퇴/재입학",
+   "visible": true
+  },
+  {
+   "label": "전부(과)",
+   "visible": true
+  },
+  {
+   "label": "졸업",
+   "visible": true
+  },
+  {
+   "label": "졸업요건",
+   "visible": true
+  },
+  {
+   "label": "수료요건",
+   "visible": true
+  },
+  {
+   "label": "조기졸업",
+   "visible": true
+  },
+  {
+   "label": "졸업논문",
+   "visible": true
+  },
+  {
+   "label": "졸업인증제",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "교내장학금",
+   "visible": true
+  },
+  {
+   "label": "교외장학금",
+   "visible": true
+  },
+  {
+   "label": "국가장학금 Ⅰ, Ⅱ유형",
+   "visible": true
+  },
+  {
+   "label": "학자금 대출",
+   "visible": true
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": true
+  },
+  {
+   "label": "국내대학 학점교환",
+   "visible": true
+  },
+  {
+   "label": "정규학기",
+   "visible": true
+  },
+  {
+   "label": "계절학기",
+   "visible": true
+  },
+  {
+   "label": "문화예술교육사",
+   "visible": true
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": true
+  },
+  {
+   "label": "오메가교육시스템",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "KMU VISION2035: EDGE",
+   "visible": true
+  },
+  {
+   "label": "학생지원",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "학생증 안내",
+   "visible": true
+  },
+  {
+   "label": "학적부 정정",
+   "visible": true
+  },
+  {
+   "label": "학생보험",
+   "visible": true
+  },
+  {
+   "label": "학생생활상담",
+   "visible": true
+  },
+  {
+   "label": "학군단 생활/모집",
+   "visible": true
+  },
+  {
+   "label": "병무/예비군",
+   "visible": true
+  },
+  {
+   "label": "교수학습개발센터",
+   "visible": true
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": true
+  },
+  {
+   "label": "진로ㆍ취업",
+   "visible": true
+  },
+  {
+   "label": "경력개발지원단",
+   "visible": true
+  },
+  {
+   "label": "동문 멘토 상담",
+   "visible": true
+  },
+  {
+   "label": "전공별 로드맵",
+   "visible": true
+  },
+  {
+   "label": "경력개발지원단 로드맵",
+   "visible": true
+  },
+  {
+   "label": "대학일자리플러스센터",
+   "visible": true
+  },
+  {
+   "label": "취업초년생 적응프로그램",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "국제교류팀",
+   "visible": true
+  },
+  {
+   "label": "외국인유학생지원센터",
+   "visible": true
+  },
+  {
+   "label": "국제교육원",
+   "visible": true
+  },
+  {
+   "label": "생활지원",
+   "visible": true
+  },
+  {
+   "label": "오늘의 메뉴",
+   "visible": true
+  },
+  {
+   "label": "교내복지시설",
+   "visible": true
+  },
+  {
+   "label": "공동전산실",
+   "visible": true
+  },
+  {
+   "label": "웰니스센터",
+   "visible": true
+  },
+  {
+   "label": "생활관(기숙사)",
+   "visible": true
+  },
+  {
+   "label": "공간활용시스템",
+   "visible": true
+  },
+  {
+   "label": "도서관 열람석",
+   "visible": true
+  },
+  {
+   "label": "ITㆍ기술지원",
+   "visible": true
+  },
+  {
+   "label": "KMU Net",
+   "visible": true
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "학생자치기구",
+   "visible": true
+  },
+  {
+   "label": "학생동아리",
+   "visible": true
+  },
+  {
+   "label": "국민대학교 미디어센터",
+   "visible": true
+  },
+  {
+   "label": "입학홍보대사",
+   "visible": true
+  },
+  {
+   "label": "전공알림단",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "KMU 소식",
+   "visible": true
+  },
+  {
+   "label": "Make the Rule,Break the Rule",
+   "visible": true
+  },
+  {
+   "label": "KMU 주요소식",
+   "visible": true
+  },
+  {
+   "label": "국민NEW&HOT",
+   "visible": true
+  },
+  {
+   "label": "뉴스플러스",
+   "visible": true
+  },
+  {
+   "label": "국민인!국민인!!",
+   "visible": true
+  },
+  {
+   "label": "K*Tube",
+   "visible": true
+  },
+  {
+   "label": "언론속의 국민",
+   "visible": true
+  },
+  {
+   "label": "홍보아이템 제보",
+   "visible": true
+  },
+  {
+   "label": "국민대 Hotissue",
+   "visible": true
+  },
+  {
+   "label": "KMU 교육",
+   "visible": true
+  },
+  {
+   "label": "팀팀Class",
+   "visible": true
+  },
+  {
+   "label": "알파프로젝트",
+   "visible": true
+  },
+  {
+   "label": "HOT TEAM Class",
+   "visible": true
+  },
+  {
+   "label": "유레카프로젝트",
+   "visible": true
+  },
+  {
+   "label": "자기설계연계·융합전공",
+   "visible": true
+  },
+  {
+   "label": "특강 및 행사",
+   "visible": true
+  },
+  {
+   "label": "목요특강",
+   "visible": true
+  },
+  {
+   "label": "북악정치포럼",
+   "visible": true
+  },
+  {
+   "label": "교내행사",
+   "visible": true
+  },
+  {
+   "label": "온라인 홍보실",
+   "visible": true
+  },
+  {
+   "label": "홍보영상",
+   "visible": true
+  },
+  {
+   "label": "홍보 브로슈어",
+   "visible": true
+  },
+  {
+   "label": "홍보자료실",
+   "visible": true
+  },
+  {
+   "label": "출판부 도서",
+   "visible": true
+  },
+  {
+   "label": "웹진 uniK",
+   "visible": true
+  },
+  {
+   "label": "KMU SNS",
+   "visible": true
+  },
+  {
+   "label": "KMU SNS 소개",
+   "visible": true
+  },
+  {
+   "label": "SNS이벤트",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "대학입학공지",
+   "visible": true
+  },
+  {
+   "label": "대학원입학공지",
+   "visible": true
+  },
+  {
+   "label": "학사공지",
+   "visible": true
+  },
+  {
+   "label": "행정공지",
+   "visible": true
+  },
+  {
+   "label": "특강공지",
+   "visible": true
+  },
+  {
+   "label": "장학공지",
+   "visible": true
+  },
+  {
+   "label": "사회봉사",
+   "visible": true
+  },
+  {
+   "label": "공모∙행사",
+   "visible": true
+  },
+  {
+   "label": "교내채용",
+   "visible": true
+  },
+  {
+   "label": "교외채용",
+   "visible": true
+  },
+  {
+   "label": "도서관 공지",
+   "visible": true
+  },
+  {
+   "label": "생활관 공지",
+   "visible": true
+  },
+  {
+   "label": "시스템공지",
+   "visible": true
+  },
+  {
+   "label": "교원채용",
+   "visible": true
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": true
+  },
+  {
+   "label": "english",
+   "visible": false
+  },
+  {
+   "label": "chinese",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "검색팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "개교80주년",
+   "visible": false
+  },
+  {
+   "label": "기념품",
+   "visible": false
+  },
+  {
+   "label": "K-shop",
+   "visible": false
+  },
+  {
+   "label": "등록금 납부",
+   "visible": false
+  },
+  {
+   "label": "등록금 분납",
+   "visible": false
+  },
+  {
+   "label": "중앙일보 대학평가",
+   "visible": false
+  },
+  {
+   "label": "셔틀버스",
+   "visible": false
+  },
+  {
+   "label": "전공자유선택제",
+   "visible": false
+  },
+  {
+   "label": "오메가교육시스템",
+   "visible": false
+  },
+  {
+   "label": "증명서",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "CHINESE",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "KMU SERVICE 모바일 버튼",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": true
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "졸업생",
+   "visible": true
+  },
+  {
+   "label": "학부모",
+   "visible": true
+  },
+  {
+   "label": "예비 국민인",
+   "visible": true
+  },
+  {
+   "label": "퀵메뉴 열기",
+   "visible": true
+  },
+  {
+   "label": "홍보아이템제보",
+   "visible": true
+  },
+  {
+   "label": "국민 UI",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "가상대학",
+   "visible": true
+  },
+  {
+   "label": "포털",
+   "visible": true
+  },
+  {
+   "label": "대표 SNS",
+   "visible": true
+  },
+  {
+   "label": "웹진 uniK",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년 기념 홈페이지 바로가기",
+   "visible": true
+  },
+  {
+   "label": "모두의 가슴에 국민대학교 기부 캠페인 바로가기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "뉴스플러스",
+   "visible": true
+  },
+  {
+   "label": "국민인!국민인!",
+   "visible": true
+  },
+  {
+   "label": "K*Tube",
+   "visible": true
+  },
+  {
+   "label": "언론속의 국민",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "로봇 로봇에 대한 모든 것 기계공학부 조백규 교수",
+   "visible": true
+  },
+  {
+   "label": "화학 에너지를 바꾸는 나노 혁신 응용화학부 이찬우 교수",
+   "visible": true
+  },
+  {
+   "label": "경영 데이터로 행복한 조직을 설계하다 경영학부 김철영 교수",
+   "visible": true
+  },
+  {
+   "label": "수학 역으로 추적하는 문제 해결사 정보보안암호수학과 박원광 교수",
+   "visible": true
+  },
+  {
+   "label": "화학 화학과 인공지능의 만남 응용화학부 정준영 교수",
+   "visible": true
+  },
+  {
+   "label": "신소재 컴퓨터로 ‘새로운 소재’를 설계한다고? 신소재공학부 차필령 교수",
+   "visible": true
+  },
+  {
+   "label": "자동차 자동차IT융합학과의 진짜 실력! 자동차IT융합학과 이근호 교수",
+   "visible": true
+  },
+  {
+   "label": "반도체 반도체부터 디지털 헬스케어까지 전자공학부 김대환 교수",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "#인공지능",
+   "visible": true
+  },
+  {
+   "label": "#박테리오파지",
+   "visible": true
+  },
+  {
+   "label": "#바이오",
+   "visible": true
+  },
+  {
+   "label": "#디지털정부",
+   "visible": true
+  },
+  {
+   "label": "#자율주행",
+   "visible": true
+  },
+  {
+   "label": "109호 WEBZINE 더보기",
+   "visible": true
+  },
+  {
+   "label": "WELCOME 소프트웨어학부 (22학번 이동규 학생)",
+   "visible": true
+  },
+  {
+   "label": "CAREER 오뚜기 Retail 사업부 (사회학과 20학번 서원재 동문)",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "행정",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "특강",
+   "visible": true
+  },
+  {
+   "label": "교원",
+   "visible": true
+  },
+  {
+   "label": "[학생지원팀] 계약직원 모집",
+   "visible": true
+  },
+  {
+   "label": "[성북구청] 「성북구 전구민 온실가스 1인1톤 줄이기 실천서약」 안내",
+   "visible": true
+  },
+  {
+   "label": "[경영대학 교학팀] 계약직원 모집",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "인공지능 시대의 인재상 일시 2026-10-29 장소 본부관 학술회의장",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "인스타",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "링크드인",
+   "visible": true
+  },
+  {
+   "label": "카페",
+   "visible": true
+  },
+  {
+   "label": "트위터",
+   "visible": true
+  },
+  {
+   "label": "홍보아이템 제보",
+   "visible": true
+  },
+  {
+   "label": "사진 아카이브",
+   "visible": true
+  },
+  {
+   "label": "WiFi",
+   "visible": true
+  },
+  {
+   "label": "K CARD+",
+   "visible": true
+  },
+  {
+   "label": "통학버스",
+   "visible": true
+  },
+  {
+   "label": "K-Shop",
+   "visible": true
+  },
+  {
+   "label": "교내 주요 서비스",
+   "visible": true
+  },
+  {
+   "label": "웹메일",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "K-Card안내",
+   "visible": false
+  },
+  {
+   "label": "교내 Smart Infra 안내",
+   "visible": false
+  },
+  {
+   "label": "공간활용시스템",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "사이버역사관",
+   "visible": false
+  },
+  {
+   "label": "연구실안전관리시스템",
+   "visible": false
+  },
+  {
+   "label": "전자입찰시스템",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 가이드",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "통학버스",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "사이버 홍보",
+   "visible": true
+  },
+  {
+   "label": "홍보아이템 제보",
+   "visible": false
+  },
+  {
+   "label": "웹진uniK",
+   "visible": false
+  },
+  {
+   "label": "SNS",
+   "visible": false
+  },
+  {
+   "label": "사진 아카이브",
+   "visible": false
+  },
+  {
+   "label": "교내 뉴스",
+   "visible": false
+  },
+  {
+   "label": "콘텐츠 놀이터",
+   "visible": false
+  },
+  {
+   "label": "기구 및 기관",
+   "visible": true
+  },
+  {
+   "label": "경력개발지원단",
+   "visible": false
+  },
+  {
+   "label": "국민대학교 미디어센터",
+   "visible": false
+  },
+  {
+   "label": "국제교류팀",
+   "visible": false
+  },
+  {
+   "label": "국제교육원",
+   "visible": false
+  },
+  {
+   "label": "명원박물관",
+   "visible": false
+  },
+  {
+   "label": "법률상담(인권)센터",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "대학혁신추진단",
+   "visible": false
+  },
+  {
+   "label": "생활관(기숙사)",
+   "visible": false
+  },
+  {
+   "label": "성곡도서관",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "정보통신처",
+   "visible": false
+  },
+  {
+   "label": "창업교육센터",
+   "visible": false
+  },
+  {
+   "label": "평생교육원",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터",
+   "visible": false
+  },
+  {
+   "label": "관련기관",
+   "visible": true
+  },
+  {
+   "label": "노동조합",
+   "visible": false
+  },
+  {
+   "label": "생활협동조합",
+   "visible": false
+  },
+  {
+   "label": "졸업준비위원회",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "글로벌인문∙지역대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "법과대학",
+   "visible": true
+  },
+  {
+   "label": "경상대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "조형대학",
+   "visible": true
+  },
+  {
+   "label": "과학기술대학",
+   "visible": true
+  },
+  {
+   "label": "예술대학",
+   "visible": true
+  },
+  {
+   "label": "체육대학",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "소프트웨어융합대학",
+   "visible": true
+  },
+  {
+   "label": "건축대학",
+   "visible": true
+  },
+  {
+   "label": "자동차모빌리티대학",
+   "visible": true
+  },
+  {
+   "label": "미래융합대학",
+   "visible": true
+  },
+  {
+   "label": "KIBS",
+   "visible": true
+  },
+  {
+   "label": "교양대학",
+   "visible": true
+  },
+  {
+   "label": "교직과정부",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "테크노디자인전문대학원",
+   "visible": true
+  },
+  {
+   "label": "자동차모빌리티대학원",
+   "visible": true
+  },
+  {
+   "label": "비즈니스IT대학원",
+   "visible": true
+  },
+  {
+   "label": "AIㆍSW대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "경영대학원",
+   "visible": true
+  },
+  {
+   "label": "행정대학원",
+   "visible": true
+  },
+  {
+   "label": "자동차산업대학원",
+   "visible": true
+  },
+  {
+   "label": "디자인대학원",
+   "visible": true
+  },
+  {
+   "label": "정치대학원",
+   "visible": true
+  },
+  {
+   "label": "스포츠산업대학원",
+   "visible": true
+  },
+  {
+   "label": "법무대학원",
+   "visible": true
+  },
+  {
+   "label": "종합예술대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌창업벤처대학원",
+   "visible": true
+  },
+  {
+   "label": "소프트웨어융합대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌평화ㆍ통일 대학원",
+   "visible": true
+  },
+  {
+   "label": "아시아올림픽대학원",
+   "visible": true
+  },
+  {
+   "label": "국민대학교",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "pdf 파일보기",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "인스타",
+   "visible": true
+  },
+  {
+   "label": "틱톡",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "링크드인",
+   "visible": true
+  },
+  {
+   "label": "카페",
+   "visible": true
+  },
+  {
+   "label": "트위터",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "챗봇 콘텐츠 닫기",
+   "visible": true
+  },
+  {
+   "label": "동참하기",
+   "visible": true
+  }
+ ]
+}

@@ -1,0 +1,7226 @@
+{
+ "url": "https://www.gg.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "경기도의회",
+   "visible": true
+  },
+  {
+   "label": "조직도",
+   "visible": true
+  },
+  {
+   "label": "날씨",
+   "visible": true
+  },
+  {
+   "label": "대기정보",
+   "visible": true
+  },
+  {
+   "label": "글자크기 확대",
+   "visible": true
+  },
+  {
+   "label": "글자크기 축소",
+   "visible": true
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "中國語",
+   "visible": false
+  },
+  {
+   "label": "Tiếng việt",
+   "visible": false
+  },
+  {
+   "label": "日本語",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": true
+  },
+  {
+   "label": "경기도 소식",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "사실은 이렇습니다",
+   "visible": false
+  },
+  {
+   "label": "경기뉴스광장",
+   "visible": false
+  },
+  {
+   "label": "GTV도정뉴스",
+   "visible": false
+  },
+  {
+   "label": "경기도청 YouTube",
+   "visible": false
+  },
+  {
+   "label": "경기도의회 웹진",
+   "visible": false
+  },
+  {
+   "label": "공공기관 소식지",
+   "visible": false
+  },
+  {
+   "label": "시군 소식지",
+   "visible": false
+  },
+  {
+   "label": "경기도보",
+   "visible": false
+  },
+  {
+   "label": "경기도보",
+   "visible": false
+  },
+  {
+   "label": "일제강점기 도보",
+   "visible": false
+  },
+  {
+   "label": "전자관보",
+   "visible": false
+  },
+  {
+   "label": "경기도는 오늘",
+   "visible": false
+  },
+  {
+   "label": "오늘의 경기",
+   "visible": false
+  },
+  {
+   "label": "경기도소식지(나의 경기도)",
+   "visible": false
+  },
+  {
+   "label": "경기도 뉴스레터(나의 경기도 Hot!)",
+   "visible": false
+  },
+  {
+   "label": "분야별 소식",
+   "visible": false
+  },
+  {
+   "label": "분야별 게시판",
+   "visible": false
+  },
+  {
+   "label": "이벤트 소식",
+   "visible": false
+  },
+  {
+   "label": "주요 업무일정",
+   "visible": false
+  },
+  {
+   "label": "인사발령",
+   "visible": false
+  },
+  {
+   "label": "공무원 인사교류",
+   "visible": false
+  },
+  {
+   "label": "공고ㆍ입법예고",
+   "visible": false
+  },
+  {
+   "label": "고시ㆍ공고",
+   "visible": false
+  },
+  {
+   "label": "공시ㆍ송달",
+   "visible": false
+  },
+  {
+   "label": "입법예고",
+   "visible": false
+  },
+  {
+   "label": "계약ㆍ입찰",
+   "visible": false
+  },
+  {
+   "label": "발주계획현황",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "공사",
+   "visible": false
+  },
+  {
+   "label": "용역",
+   "visible": false
+  },
+  {
+   "label": "물품",
+   "visible": false
+  },
+  {
+   "label": "기타(민간위탁)",
+   "visible": false
+  },
+  {
+   "label": "입찰공고 자료실",
+   "visible": false
+  },
+  {
+   "label": "개찰결과",
+   "visible": false
+  },
+  {
+   "label": "공사",
+   "visible": false
+  },
+  {
+   "label": "용역",
+   "visible": false
+  },
+  {
+   "label": "물품",
+   "visible": false
+  },
+  {
+   "label": "계약현황",
+   "visible": false
+  },
+  {
+   "label": "대가지급",
+   "visible": false
+  },
+  {
+   "label": "계약법규 및 서식",
+   "visible": false
+  },
+  {
+   "label": "계약입찰 관련사이트",
+   "visible": false
+  },
+  {
+   "label": "신기술·특허 열린창구",
+   "visible": false
+  },
+  {
+   "label": "건설공사(자재‧부재) 정보공개",
+   "visible": false
+  },
+  {
+   "label": "하자검사",
+   "visible": false
+  },
+  {
+   "label": "공무원 임용시험",
+   "visible": false
+  },
+  {
+   "label": "2026년 시험일정",
+   "visible": false
+  },
+  {
+   "label": "공개 경쟁임용",
+   "visible": false
+  },
+  {
+   "label": "경력 경쟁임용",
+   "visible": false
+  },
+  {
+   "label": "임기제ㆍ개방형 직위",
+   "visible": false
+  },
+  {
+   "label": "경기도 전입시험",
+   "visible": false
+  },
+  {
+   "label": "성적조회",
+   "visible": false
+  },
+  {
+   "label": "시험통계",
+   "visible": false
+  },
+  {
+   "label": "(구)시험정보",
+   "visible": false
+  },
+  {
+   "label": "채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 기간제 채용",
+   "visible": false
+  },
+  {
+   "label": "경기도 공무직원·청원경찰 채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공기관 채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 기타 채용정보",
+   "visible": false
+  },
+  {
+   "label": "타기관 채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도일자리포털",
+   "visible": false
+  },
+  {
+   "label": "고용24(워크넷)",
+   "visible": false
+  },
+  {
+   "label": "취업ㆍ채용 민원",
+   "visible": false
+  },
+  {
+   "label": "경기Free:way",
+   "visible": false
+  },
+  {
+   "label": "자격시험",
+   "visible": false
+  },
+  {
+   "label": "수렵면허",
+   "visible": false
+  },
+  {
+   "label": "가축인공수정사",
+   "visible": false
+  },
+  {
+   "label": "간호사",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": true
+  },
+  {
+   "label": "민원 신청",
+   "visible": false
+  },
+  {
+   "label": "민원 신청",
+   "visible": false
+  },
+  {
+   "label": "민원 신청",
+   "visible": false
+  },
+  {
+   "label": "요건면제",
+   "visible": false
+  },
+  {
+   "label": "자격증 재발급",
+   "visible": false
+  },
+  {
+   "label": "정부 24",
+   "visible": false
+  },
+  {
+   "label": "문서24",
+   "visible": false
+  },
+  {
+   "label": "정보공개포털",
+   "visible": false
+  },
+  {
+   "label": "민원서식/민원사무편람",
+   "visible": false
+  },
+  {
+   "label": "청원 신청",
+   "visible": false
+  },
+  {
+   "label": "무인민원발급기",
+   "visible": false
+  },
+  {
+   "label": "열린민원실 이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원수수료 감면",
+   "visible": false
+  },
+  {
+   "label": "민원 결과",
+   "visible": false
+  },
+  {
+   "label": "민원상담 처리결과",
+   "visible": false
+  },
+  {
+   "label": "법정민원 처리결과",
+   "visible": false
+  },
+  {
+   "label": "민원 신고",
+   "visible": false
+  },
+  {
+   "label": "교통불편신고",
+   "visible": false
+  },
+  {
+   "label": "과속방지턱불편신고",
+   "visible": false
+  },
+  {
+   "label": "부실공사신고",
+   "visible": false
+  },
+  {
+   "label": "불량식품신고",
+   "visible": false
+  },
+  {
+   "label": "환경신문고",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고",
+   "visible": false
+  },
+  {
+   "label": "지방보조금 부정수급 신고센터",
+   "visible": false
+  },
+  {
+   "label": "기업SOS 신청",
+   "visible": false
+  },
+  {
+   "label": "건설업 페이퍼컴퍼니ㆍ하도급부조리신고",
+   "visible": false
+  },
+  {
+   "label": "특별사법경찰단신고˙제보",
+   "visible": false
+  },
+  {
+   "label": "다중이용업소 안전교육",
+   "visible": false
+  },
+  {
+   "label": "다중이용업소 소방시설",
+   "visible": false
+  },
+  {
+   "label": "경기도 불법사금융 피해신고센터",
+   "visible": false
+  },
+  {
+   "label": "고충민원 신고",
+   "visible": false
+  },
+  {
+   "label": "반도체 ALL-CARE 민원 접수",
+   "visible": false
+  },
+  {
+   "label": "민원 시책",
+   "visible": false
+  },
+  {
+   "label": "민원조정관 제도",
+   "visible": false
+  },
+  {
+   "label": "민원 만족도 조사",
+   "visible": false
+  },
+  {
+   "label": "안전한 민원실 환경 조성",
+   "visible": false
+  },
+  {
+   "label": "지연처리민원 보상",
+   "visible": false
+  },
+  {
+   "label": "행정정보 공동이용",
+   "visible": false
+  },
+  {
+   "label": "행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "본인서명사실확인제",
+   "visible": false
+  },
+  {
+   "label": "무료법률상담",
+   "visible": false
+  },
+  {
+   "label": "주택 및 상가 임대차 분쟁조정",
+   "visible": false
+  },
+  {
+   "label": "공인중개사 자격증 교부",
+   "visible": false
+  },
+  {
+   "label": "경기사랑 도민 참여단",
+   "visible": false
+  },
+  {
+   "label": "참여단 소개",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "120 경기도콜센터",
+   "visible": false
+  },
+  {
+   "label": "120경기도콜센터 안내",
+   "visible": false
+  },
+  {
+   "label": "120경기도콜센터 연혁",
+   "visible": false
+  },
+  {
+   "label": "위반업소 공개",
+   "visible": false
+  },
+  {
+   "label": "원산지종합관리 시스템",
+   "visible": false
+  },
+  {
+   "label": "식품위생법위반업소",
+   "visible": false
+  },
+  {
+   "label": "환경위반업소공개",
+   "visible": false
+  },
+  {
+   "label": "부정유류위반업소 공개",
+   "visible": false
+  },
+  {
+   "label": "위반 업소 신고",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "주요정책",
+   "visible": false
+  },
+  {
+   "label": "더 좋아지는 경기도",
+   "visible": false
+  },
+  {
+   "label": "업무계획",
+   "visible": false
+  },
+  {
+   "label": "중장기계획",
+   "visible": false
+  },
+  {
+   "label": "경기도 소속인력",
+   "visible": false
+  },
+  {
+   "label": "후원명칭 사용승인 내역",
+   "visible": false
+  },
+  {
+   "label": "정보공개 제공",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도 안내",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표 제안 게시판",
+   "visible": false
+  },
+  {
+   "label": "재정정보",
+   "visible": false
+  },
+  {
+   "label": "재정정보 공개",
+   "visible": false
+  },
+  {
+   "label": "지방재정통합공개시스템",
+   "visible": false
+  },
+  {
+   "label": "원문정보",
+   "visible": false
+  },
+  {
+   "label": "정보(문서)목록(2013년 이전)",
+   "visible": false
+  },
+  {
+   "label": "정보공개청구",
+   "visible": false
+  },
+  {
+   "label": "비공개 세부기준",
+   "visible": false
+  },
+  {
+   "label": "정보공개 고객관리",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "국외출장연수정보시스템",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 개방",
+   "visible": false
+  },
+  {
+   "label": "행정재산 관리위탁 현황",
+   "visible": false
+  },
+  {
+   "label": "예산ㆍ결산",
+   "visible": false
+  },
+  {
+   "label": "예산이란",
+   "visible": false
+  },
+  {
+   "label": "세입세출예산서",
+   "visible": false
+  },
+  {
+   "label": "결산정보",
+   "visible": false
+  },
+  {
+   "label": "기금운용계획",
+   "visible": false
+  },
+  {
+   "label": "지방재정공시",
+   "visible": false
+  },
+  {
+   "label": "성인지예산서",
+   "visible": false
+  },
+  {
+   "label": "예산절감 및 낭비사례집",
+   "visible": false
+  },
+  {
+   "label": "중기지방재정계획",
+   "visible": false
+  },
+  {
+   "label": "투자출자출연기관 예산,결산",
+   "visible": false
+  },
+  {
+   "label": "경기도 예산개요",
+   "visible": false
+  },
+  {
+   "label": "지방재정 투자심사",
+   "visible": false
+  },
+  {
+   "label": "민간투자사업",
+   "visible": false
+  },
+  {
+   "label": "성과계획서 및 성과보고서",
+   "visible": false
+  },
+  {
+   "label": "업무추진비 공개",
+   "visible": false
+  },
+  {
+   "label": "월별",
+   "visible": false
+  },
+  {
+   "label": "도지사",
+   "visible": false
+  },
+  {
+   "label": "행정1부지사",
+   "visible": false
+  },
+  {
+   "label": "행정2부지사",
+   "visible": false
+  },
+  {
+   "label": "경제부지사",
+   "visible": false
+  },
+  {
+   "label": "감사위원장",
+   "visible": false
+  },
+  {
+   "label": "감사2과",
+   "visible": false
+  },
+  {
+   "label": "감사총괄과",
+   "visible": false
+  },
+  {
+   "label": "감사1과",
+   "visible": false
+  },
+  {
+   "label": "계약심사과",
+   "visible": false
+  },
+  {
+   "label": "2022.6월 이전",
+   "visible": false
+  },
+  {
+   "label": "분기별",
+   "visible": false
+  },
+  {
+   "label": "본청",
+   "visible": false
+  },
+  {
+   "label": "직속기관.사업소",
+   "visible": false
+  },
+  {
+   "label": "소방",
+   "visible": false
+  },
+  {
+   "label": "감사",
+   "visible": false
+  },
+  {
+   "label": "경기도 감사위원회(홈페이지)",
+   "visible": false
+  },
+  {
+   "label": "감사계획",
+   "visible": false
+  },
+  {
+   "label": "감사결과",
+   "visible": false
+  },
+  {
+   "label": "경기도 도민권익위원회",
+   "visible": false
+  },
+  {
+   "label": "지방공공기관",
+   "visible": false
+  },
+  {
+   "label": "지방공기업이란",
+   "visible": false
+  },
+  {
+   "label": "지방공공기관통합공시",
+   "visible": false
+  },
+  {
+   "label": "지방출자출연기관이란",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공기관 고용평등임금 공시",
+   "visible": false
+  },
+  {
+   "label": "경기도 현황",
+   "visible": false
+  },
+  {
+   "label": "월별 주민등록인구",
+   "visible": false
+  },
+  {
+   "label": "자동차 등록현황",
+   "visible": false
+  },
+  {
+   "label": "도시계획현황",
+   "visible": false
+  },
+  {
+   "label": "경제˙고용동향",
+   "visible": false
+  },
+  {
+   "label": "미분양정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 자료실",
+   "visible": false
+  },
+  {
+   "label": "도정자료실",
+   "visible": false
+  },
+  {
+   "label": "건축통계자료실",
+   "visible": false
+  },
+  {
+   "label": "업무제휴 및 협약",
+   "visible": false
+  },
+  {
+   "label": "국내외훈련보고서",
+   "visible": false
+  },
+  {
+   "label": "행정도서관",
+   "visible": false
+  },
+  {
+   "label": "멀티미디어자료실",
+   "visible": false
+  },
+  {
+   "label": "소통ㆍ참여",
+   "visible": true
+  },
+  {
+   "label": "경기도민 참여",
+   "visible": false
+  },
+  {
+   "label": "경기도고향사랑기부제",
+   "visible": false
+  },
+  {
+   "label": "알기쉬운 경기 자치",
+   "visible": false
+  },
+  {
+   "label": "주민참여예산",
+   "visible": false
+  },
+  {
+   "label": "여론조사",
+   "visible": false
+  },
+  {
+   "label": "규제입증요청",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "경기공무원대상",
+   "visible": false
+  },
+  {
+   "label": "경기도 도민참여 공론화",
+   "visible": false
+  },
+  {
+   "label": "이주민 영상콘텐츠 공모전",
+   "visible": false
+  },
+  {
+   "label": "민관협치위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도민 정책축제",
+   "visible": false
+  },
+  {
+   "label": "경기도민 정책축제 소개",
+   "visible": false
+  },
+  {
+   "label": "행사안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "지난축제정보",
+   "visible": false
+  },
+  {
+   "label": "경기도청원",
+   "visible": false
+  },
+  {
+   "label": "경기도민 발안",
+   "visible": false
+  },
+  {
+   "label": "경기도 통합공모",
+   "visible": false
+  },
+  {
+   "label": "통합공모",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사알림",
+   "visible": false
+  },
+  {
+   "label": "경기도여성기관협의회 소식·홍보",
+   "visible": false
+  },
+  {
+   "label": "경기도민 제안",
+   "visible": false
+  },
+  {
+   "label": "경기도민 공유",
+   "visible": false
+  },
+  {
+   "label": "공유시설 예약",
+   "visible": false
+  },
+  {
+   "label": "경기평화광장",
+   "visible": false
+  },
+  {
+   "label": "경기데이터 드림",
+   "visible": false
+  },
+  {
+   "label": "경기도민 소통",
+   "visible": false
+  },
+  {
+   "label": "경기도민 표창",
+   "visible": false
+  },
+  {
+   "label": "경기도민 표창 추천",
+   "visible": false
+  },
+  {
+   "label": "포상제도 안내",
+   "visible": false
+  },
+  {
+   "label": "역대 수상자",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "기회기자단",
+   "visible": false
+  },
+  {
+   "label": "후쿠시마 오염수 방류대응",
+   "visible": false
+  },
+  {
+   "label": "경기도민 상담",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법 상담",
+   "visible": false
+  },
+  {
+   "label": "노무법률˙산재보험 상담",
+   "visible": false
+  },
+  {
+   "label": "북한이탈주민돌봄센터",
+   "visible": false
+  },
+  {
+   "label": "상담안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "온라인 접수",
+   "visible": false
+  },
+  {
+   "label": "디지털 저장매체 파기 신청",
+   "visible": false
+  },
+  {
+   "label": "디지털 저장매체 파기 서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "디지털 저장매체 파기 신청",
+   "visible": false
+  },
+  {
+   "label": "공동주택 시설 보수공사 기술자문 신청",
+   "visible": false
+  },
+  {
+   "label": "공동주택 관리지원 자문 신청",
+   "visible": false
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": false
+  },
+  {
+   "label": "경기도 찾아가는 규제신고센터",
+   "visible": false
+  },
+  {
+   "label": "경기도민 인권",
+   "visible": false
+  },
+  {
+   "label": "경기도 인권센터",
+   "visible": false
+  },
+  {
+   "label": "경기도노동권익센터",
+   "visible": false
+  },
+  {
+   "label": "경기도청 성희롱·성폭력·스토킹 상담신고센터",
+   "visible": false
+  },
+  {
+   "label": "경기도민 센터",
+   "visible": false
+  },
+  {
+   "label": "경제",
+   "visible": false
+  },
+  {
+   "label": "노동/일자리",
+   "visible": false
+  },
+  {
+   "label": "공정/공동체/공익",
+   "visible": false
+  },
+  {
+   "label": "공공의료",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "보육/돌봄",
+   "visible": false
+  },
+  {
+   "label": "노인/복지/여성안전",
+   "visible": false
+  },
+  {
+   "label": "주거/문화/교통",
+   "visible": false
+  },
+  {
+   "label": "환경/농정/산림",
+   "visible": false
+  },
+  {
+   "label": "장애인/외국인/탈북민/인권",
+   "visible": false
+  },
+  {
+   "label": "공유시설 예약",
+   "visible": true
+  },
+  {
+   "label": "분야별 정보",
+   "visible": true
+  },
+  {
+   "label": "내게 맞는 정보찾기",
+   "visible": false
+  },
+  {
+   "label": "내게 맞는 정보찾기",
+   "visible": false
+  },
+  {
+   "label": "경기도민 복지",
+   "visible": false
+  },
+  {
+   "label": "아동",
+   "visible": false
+  },
+  {
+   "label": "청소년",
+   "visible": false
+  },
+  {
+   "label": "청소년 헌장",
+   "visible": false
+  },
+  {
+   "label": "청소년 시ㆍ군 부서안내",
+   "visible": false
+  },
+  {
+   "label": "e-청소년안전망",
+   "visible": false
+  },
+  {
+   "label": "경기도 청소년 생활장학금 지원",
+   "visible": false
+  },
+  {
+   "label": "청소년 시설",
+   "visible": false
+  },
+  {
+   "label": "경기도 여성청소년 생리용품 보편지원사업",
+   "visible": false
+  },
+  {
+   "label": "학교 밖 청소년",
+   "visible": false
+  },
+  {
+   "label": "가정 밖 청소년 지원",
+   "visible": false
+  },
+  {
+   "label": "청년",
+   "visible": false
+  },
+  {
+   "label": "중장년",
+   "visible": false
+  },
+  {
+   "label": "일자리지원",
+   "visible": false
+  },
+  {
+   "label": "생애전환 지원",
+   "visible": false
+  },
+  {
+   "label": "여성",
+   "visible": false
+  },
+  {
+   "label": "경기도 일생활균형 정책",
+   "visible": false
+  },
+  {
+   "label": "기지촌 여성 인권 기록 아카이브",
+   "visible": false
+  },
+  {
+   "label": "여성고용 안정지원",
+   "visible": false
+  },
+  {
+   "label": "경기 가족친화 일하기 좋은 기업",
+   "visible": false
+  },
+  {
+   "label": "경기도여성비전센터",
+   "visible": false
+  },
+  {
+   "label": "여성 폭력 피해자 지원",
+   "visible": false
+  },
+  {
+   "label": "도민을 위한 공공생리대",
+   "visible": false
+  },
+  {
+   "label": "육아",
+   "visible": false
+  },
+  {
+   "label": "아이돌봄지원사업 안내",
+   "visible": false
+  },
+  {
+   "label": "출산·양육 지원사업",
+   "visible": false
+  },
+  {
+   "label": "보육교사",
+   "visible": false
+  },
+  {
+   "label": "보육정책",
+   "visible": false
+  },
+  {
+   "label": "육아종합지원센터(남부)",
+   "visible": false
+  },
+  {
+   "label": "육아종합지원센터(북부)",
+   "visible": false
+  },
+  {
+   "label": "아이사랑 보육 포털",
+   "visible": false
+  },
+  {
+   "label": "어르신",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "복지시책·복지시설",
+   "visible": false
+  },
+  {
+   "label": "요양보호사 교육기관 및 자격증",
+   "visible": false
+  },
+  {
+   "label": "노인 인구 통계",
+   "visible": false
+  },
+  {
+   "label": "장사·장례",
+   "visible": false
+  },
+  {
+   "label": "대한노인회 경기도 연합회",
+   "visible": false
+  },
+  {
+   "label": "경기도노인일자리지원센터",
+   "visible": false
+  },
+  {
+   "label": "노인일자리 검색",
+   "visible": false
+  },
+  {
+   "label": "경기도 간병 SOS 프로젝트",
+   "visible": false
+  },
+  {
+   "label": "장애인",
+   "visible": false
+  },
+  {
+   "label": "가족",
+   "visible": false
+  },
+  {
+   "label": "다문화 가족복지",
+   "visible": false
+  },
+  {
+   "label": "가족지원 서비스",
+   "visible": false
+  },
+  {
+   "label": "1인가구 지원",
+   "visible": false
+  },
+  {
+   "label": "경기도1인가구 포털",
+   "visible": false
+  },
+  {
+   "label": "한부모가족 지원",
+   "visible": false
+  },
+  {
+   "label": "청소년 부모 가정 지원",
+   "visible": false
+  },
+  {
+   "label": "부모학습",
+   "visible": false
+  },
+  {
+   "label": "위기임산부 지원",
+   "visible": false
+  },
+  {
+   "label": "다문화",
+   "visible": false
+  },
+  {
+   "label": "다문화가족 지원",
+   "visible": false
+  },
+  {
+   "label": "복지행정",
+   "visible": false
+  },
+  {
+   "label": "사회복지",
+   "visible": false
+  },
+  {
+   "label": "희망복지",
+   "visible": false
+  },
+  {
+   "label": "복지안전망",
+   "visible": false
+  },
+  {
+   "label": "긴급복지 핫라인",
+   "visible": false
+  },
+  {
+   "label": "서민금융복지",
+   "visible": false
+  },
+  {
+   "label": "법인지원",
+   "visible": false
+  },
+  {
+   "label": "마을공동체",
+   "visible": false
+  },
+  {
+   "label": "취약계층",
+   "visible": false
+  },
+  {
+   "label": "자활지원",
+   "visible": false
+  },
+  {
+   "label": "기부식품등",
+   "visible": false
+  },
+  {
+   "label": "360도 돌봄 사업",
+   "visible": false
+  },
+  {
+   "label": "누구나돌봄",
+   "visible": false
+  },
+  {
+   "label": "어디나돌봄",
+   "visible": false
+  },
+  {
+   "label": "언제나돌봄",
+   "visible": false
+  },
+  {
+   "label": "보훈",
+   "visible": false
+  },
+  {
+   "label": "의사상자",
+   "visible": false
+  },
+  {
+   "label": "의사상자 예우",
+   "visible": false
+  },
+  {
+   "label": "건강·의료·식품",
+   "visible": false
+  },
+  {
+   "label": "보건의료",
+   "visible": false
+  },
+  {
+   "label": "통합돌봄의료",
+   "visible": false
+  },
+  {
+   "label": "치매예방관리",
+   "visible": false
+  },
+  {
+   "label": "심뇌혈관질환 예방관리",
+   "visible": false
+  },
+  {
+   "label": "의료비 지원",
+   "visible": false
+  },
+  {
+   "label": "공공의료사업",
+   "visible": false
+  },
+  {
+   "label": "의료산업",
+   "visible": false
+  },
+  {
+   "label": "보건의료시설",
+   "visible": false
+  },
+  {
+   "label": "보건소",
+   "visible": false
+  },
+  {
+   "label": "의료기관 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공심야 약국",
+   "visible": false
+  },
+  {
+   "label": "경기도 의료원",
+   "visible": false
+  },
+  {
+   "label": "경기도립노인전문병원",
+   "visible": false
+  },
+  {
+   "label": "새로운경기도립정신병원",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공보건의료지원단",
+   "visible": false
+  },
+  {
+   "label": "경기도 감염병관리지원단",
+   "visible": false
+  },
+  {
+   "label": "응급의료",
+   "visible": false
+  },
+  {
+   "label": "응급의료분야 등 취약지 지원 사업",
+   "visible": false
+  },
+  {
+   "label": "구조 및 응급처치 교육안내",
+   "visible": false
+  },
+  {
+   "label": "응급의료 정보검색",
+   "visible": false
+  },
+  {
+   "label": "응급의료민원",
+   "visible": false
+  },
+  {
+   "label": "응급의료기관",
+   "visible": false
+  },
+  {
+   "label": "소아 야간·휴일 진료기관",
+   "visible": false
+  },
+  {
+   "label": "지역외상협력병원",
+   "visible": false
+  },
+  {
+   "label": "휴일지킴이 약국",
+   "visible": false
+  },
+  {
+   "label": "자동심장충격기(AED) 찾기",
+   "visible": false
+  },
+  {
+   "label": "심뇌혈관질환센터 현황",
+   "visible": false
+  },
+  {
+   "label": "건강증진",
+   "visible": false
+  },
+  {
+   "label": "임신·출산 지원(총괄)",
+   "visible": false
+  },
+  {
+   "label": "건강관리",
+   "visible": false
+  },
+  {
+   "label": "장애인건강관리",
+   "visible": false
+  },
+  {
+   "label": "감염병",
+   "visible": false
+  },
+  {
+   "label": "법정감염병 정보",
+   "visible": false
+  },
+  {
+   "label": "방역관리",
+   "visible": false
+  },
+  {
+   "label": "예방접종",
+   "visible": false
+  },
+  {
+   "label": "감염병 예방 홍보",
+   "visible": false
+  },
+  {
+   "label": "정신건강",
+   "visible": false
+  },
+  {
+   "label": "상담정보",
+   "visible": false
+  },
+  {
+   "label": "치료지원",
+   "visible": false
+  },
+  {
+   "label": "재활 및 사회복귀",
+   "visible": false
+  },
+  {
+   "label": "정신질환자 권익보호",
+   "visible": false
+  },
+  {
+   "label": "정신건강증진시설 현황",
+   "visible": false
+  },
+  {
+   "label": "식품위생",
+   "visible": false
+  },
+  {
+   "label": "시설개선자금 등 융자",
+   "visible": false
+  },
+  {
+   "label": "식품 안전정보",
+   "visible": false
+  },
+  {
+   "label": "위해식품 회수정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 비유전자변형식품 인증 및 관리사업",
+   "visible": false
+  },
+  {
+   "label": "경기도 식중독 현황",
+   "visible": false
+  },
+  {
+   "label": "식중독 예방 정보",
+   "visible": false
+  },
+  {
+   "label": "어린이 식생활 안전관리",
+   "visible": false
+  },
+  {
+   "label": "반려동물 동반출입 음식점 제도",
+   "visible": false
+  },
+  {
+   "label": "음식점 위생등급제",
+   "visible": false
+  },
+  {
+   "label": "음식문화 개선사업",
+   "visible": false
+  },
+  {
+   "label": "공중위생",
+   "visible": false
+  },
+  {
+   "label": "농림ㆍ축산 ㆍ해양",
+   "visible": false
+  },
+  {
+   "label": "농정지원 사업",
+   "visible": false
+  },
+  {
+   "label": "친환경 급식 사업",
+   "visible": false
+  },
+  {
+   "label": "축산물 안전관리",
+   "visible": false
+  },
+  {
+   "label": "구제역",
+   "visible": false
+  },
+  {
+   "label": "주요 가축전염병 정보",
+   "visible": false
+  },
+  {
+   "label": "동물보호",
+   "visible": false
+  },
+  {
+   "label": "농식품 유통",
+   "visible": false
+  },
+  {
+   "label": "G마크",
+   "visible": false
+  },
+  {
+   "label": "로컬푸드",
+   "visible": false
+  },
+  {
+   "label": "경기 농식품",
+   "visible": false
+  },
+  {
+   "label": "농산물 안전관리",
+   "visible": false
+  },
+  {
+   "label": "축산일반",
+   "visible": false
+  },
+  {
+   "label": "경기도 명품수산물 인증",
+   "visible": false
+  },
+  {
+   "label": "경기도 로컬푸드 등록 직매장",
+   "visible": false
+  },
+  {
+   "label": "수산물 안전성조사 결과",
+   "visible": false
+  },
+  {
+   "label": "경기도축산진흥대회",
+   "visible": false
+  },
+  {
+   "label": "교육ㆍ취업",
+   "visible": false
+  },
+  {
+   "label": "평생학습",
+   "visible": false
+  },
+  {
+   "label": "평생교육 사업",
+   "visible": false
+  },
+  {
+   "label": "경기도평생교육진흥원",
+   "visible": false
+  },
+  {
+   "label": "온라인평생학습 지식(GSEEK)",
+   "visible": false
+  },
+  {
+   "label": "경기미래교육파주캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "경기미래교육양평캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "경기인재개발원",
+   "visible": false
+  },
+  {
+   "label": "경기권 통일플러스센터",
+   "visible": false
+  },
+  {
+   "label": "여성취업ㆍ교육",
+   "visible": false
+  },
+  {
+   "label": "어르신 취업",
+   "visible": false
+  },
+  {
+   "label": "도서관 이용",
+   "visible": false
+  },
+  {
+   "label": "일자리 정보",
+   "visible": false
+  },
+  {
+   "label": "경기도일자리포털(잡아바)",
+   "visible": false
+  },
+  {
+   "label": "일자리맵(잡아바)",
+   "visible": false
+  },
+  {
+   "label": "워크넷",
+   "visible": false
+  },
+  {
+   "label": "경기도 지역워크넷",
+   "visible": false
+  },
+  {
+   "label": "교통ㆍ건설ㆍ환경",
+   "visible": false
+  },
+  {
+   "label": "교통정보센터",
+   "visible": false
+  },
+  {
+   "label": "센터소개",
+   "visible": false
+  },
+  {
+   "label": "교통정보시스템",
+   "visible": false
+  },
+  {
+   "label": "버스정보시스템",
+   "visible": false
+  },
+  {
+   "label": "가상전시관",
+   "visible": false
+  },
+  {
+   "label": "G-Bus",
+   "visible": false
+  },
+  {
+   "label": "G-Bus 소개",
+   "visible": false
+  },
+  {
+   "label": "시내버스 민원 관련 안내",
+   "visible": false
+  },
+  {
+   "label": "수도권통합 요금제",
+   "visible": false
+  },
+  {
+   "label": "우대용 교통카드",
+   "visible": false
+  },
+  {
+   "label": "버스정보시스템",
+   "visible": false
+  },
+  {
+   "label": "The 경기패스",
+   "visible": false
+  },
+  {
+   "label": "태그리스 결제시스템",
+   "visible": false
+  },
+  {
+   "label": "도로",
+   "visible": false
+  },
+  {
+   "label": "제2차 고속도로 건설계획(2021~2025)",
+   "visible": false
+  },
+  {
+   "label": "제5차 국도·국지도 건설계획(2021~2025)",
+   "visible": false
+  },
+  {
+   "label": "제4차 경기도 도로건설계획(2026~2030)",
+   "visible": false
+  },
+  {
+   "label": "경기도 민자도로 운영 현황",
+   "visible": false
+  },
+  {
+   "label": "고속도로 계획",
+   "visible": false
+  },
+  {
+   "label": "철도",
+   "visible": false
+  },
+  {
+   "label": "경기도 건설본부",
+   "visible": false
+  },
+  {
+   "label": "본부소개",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "도로건설관리",
+   "visible": false
+  },
+  {
+   "label": "과적차량 단속",
+   "visible": false
+  },
+  {
+   "label": "공공건축물",
+   "visible": false
+  },
+  {
+   "label": "경기도 수자원본부",
+   "visible": false
+  },
+  {
+   "label": "본부소개",
+   "visible": false
+  },
+  {
+   "label": "물환경시책",
+   "visible": false
+  },
+  {
+   "label": "수자원백서",
+   "visible": false
+  },
+  {
+   "label": "팔당호",
+   "visible": false
+  },
+  {
+   "label": "팔당전망대",
+   "visible": false
+  },
+  {
+   "label": "경기도 물정보시스템(우리동네 약수터, 물놀이시설, 물길)",
+   "visible": false
+  },
+  {
+   "label": "경기융합타운",
+   "visible": false
+  },
+  {
+   "label": "환경",
+   "visible": false
+  },
+  {
+   "label": "환경정책",
+   "visible": false
+  },
+  {
+   "label": "생활환경",
+   "visible": false
+  },
+  {
+   "label": "교통환경",
+   "visible": false
+  },
+  {
+   "label": "대기환경",
+   "visible": false
+  },
+  {
+   "label": "환경보건",
+   "visible": false
+  },
+  {
+   "label": "환경안전",
+   "visible": false
+  },
+  {
+   "label": "환경영향평가",
+   "visible": false
+  },
+  {
+   "label": "청정계곡 지킴이",
+   "visible": false
+  },
+  {
+   "label": "건설",
+   "visible": false
+  },
+  {
+   "label": "건설분야 법령모음",
+   "visible": false
+  },
+  {
+   "label": "건설기준정보",
+   "visible": false
+  },
+  {
+   "label": "건설자료모음",
+   "visible": false
+  },
+  {
+   "label": "경기RE100",
+   "visible": false
+  },
+  {
+   "label": "경기RE100 이야기",
+   "visible": false
+  },
+  {
+   "label": "경기RE100 홈페이지",
+   "visible": false
+  },
+  {
+   "label": "배출사업장 관리",
+   "visible": false
+  },
+  {
+   "label": "경기국제공항추진단",
+   "visible": false
+  },
+  {
+   "label": "자원순환마을 만들기",
+   "visible": false
+  },
+  {
+   "label": "경기 기후보험",
+   "visible": false
+  },
+  {
+   "label": "경기기후플랫폼",
+   "visible": false
+  },
+  {
+   "label": "정원·공원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "정원",
+   "visible": false
+  },
+  {
+   "label": "공원",
+   "visible": false
+  },
+  {
+   "label": "경기 흙향기 맨발길",
+   "visible": false
+  },
+  {
+   "label": "도시ㆍ주택ㆍ토지",
+   "visible": false
+  },
+  {
+   "label": "도시계획",
+   "visible": false
+  },
+  {
+   "label": "경기도시정책 포럼",
+   "visible": false
+  },
+  {
+   "label": "경기도 집합건물 표준관리규약",
+   "visible": false
+  },
+  {
+   "label": "개발제한구역(GB)",
+   "visible": false
+  },
+  {
+   "label": "주택",
+   "visible": false
+  },
+  {
+   "label": "주거종합계획",
+   "visible": false
+  },
+  {
+   "label": "주거복지",
+   "visible": false
+  },
+  {
+   "label": "민간 임대 주택",
+   "visible": false
+  },
+  {
+   "label": "공동주택",
+   "visible": false
+  },
+  {
+   "label": "가격열람ㆍ이의신청",
+   "visible": false
+  },
+  {
+   "label": "부동산",
+   "visible": false
+  },
+  {
+   "label": "부동산 공시지가",
+   "visible": false
+  },
+  {
+   "label": "부동산개발업",
+   "visible": false
+  },
+  {
+   "label": "부동산 관련 공고",
+   "visible": false
+  },
+  {
+   "label": "부동산 중개",
+   "visible": false
+  },
+  {
+   "label": "부동산 거래관리시스템",
+   "visible": false
+  },
+  {
+   "label": "부동산 거래신고",
+   "visible": false
+  },
+  {
+   "label": "기획부동산 불법행위 대처",
+   "visible": false
+  },
+  {
+   "label": "전세사기 예방 및 피해지원 안내",
+   "visible": false
+  },
+  {
+   "label": "토지정보",
+   "visible": false
+  },
+  {
+   "label": "토지거래 허가제도",
+   "visible": false
+  },
+  {
+   "label": "토지정보서비스",
+   "visible": false
+  },
+  {
+   "label": "측량업 등록",
+   "visible": false
+  },
+  {
+   "label": "토지이용규제정보",
+   "visible": false
+  },
+  {
+   "label": "토지민원 발급",
+   "visible": false
+  },
+  {
+   "label": "토지 수용제도",
+   "visible": false
+  },
+  {
+   "label": "조상 땅 찾기",
+   "visible": false
+  },
+  {
+   "label": "토지정보 관련사이트",
+   "visible": false
+  },
+  {
+   "label": "지적의 이해",
+   "visible": false
+  },
+  {
+   "label": "주소정보시설 안전신문고",
+   "visible": false
+  },
+  {
+   "label": "경기건축포털",
+   "visible": false
+  },
+  {
+   "label": "디자인 경기",
+   "visible": false
+  },
+  {
+   "label": "도시재생",
+   "visible": false
+  },
+  {
+   "label": "소규모 노후주택 집수리 지원",
+   "visible": false
+  },
+  {
+   "label": "빈집정비 지원사업",
+   "visible": false
+  },
+  {
+   "label": "경기도 도시재생지원센터",
+   "visible": false
+  },
+  {
+   "label": "산업ㆍ경제ㆍ투자",
+   "visible": false
+  },
+  {
+   "label": "경제정책",
+   "visible": false
+  },
+  {
+   "label": "서민경제 지원",
+   "visible": false
+  },
+  {
+   "label": "전통시장 시설현대화",
+   "visible": false
+  },
+  {
+   "label": "소비자정보센터",
+   "visible": false
+  },
+  {
+   "label": "경기지역화폐",
+   "visible": false
+  },
+  {
+   "label": "소비자물가정보",
+   "visible": false
+  },
+  {
+   "label": "착한가격업소 현황",
+   "visible": false
+  },
+  {
+   "label": "기술개발 지원",
+   "visible": false
+  },
+  {
+   "label": "기업지원",
+   "visible": false
+  },
+  {
+   "label": "소상공인 생애단계별 지원",
+   "visible": false
+  },
+  {
+   "label": "공장등록 현황",
+   "visible": false
+  },
+  {
+   "label": "지식산업센터 현황",
+   "visible": false
+  },
+  {
+   "label": "산업입지정보시스템",
+   "visible": false
+  },
+  {
+   "label": "중소기업제품등구매실적",
+   "visible": false
+  },
+  {
+   "label": "경기도 섬유산업 지원 현황",
+   "visible": false
+  },
+  {
+   "label": "중소기업 ESG 경영 활성화",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "국제교류지역 현황",
+   "visible": false
+  },
+  {
+   "label": "국제개발 협력사업",
+   "visible": false
+  },
+  {
+   "label": "중소기업 수출지원",
+   "visible": false
+  },
+  {
+   "label": "수출애로 통합지원센터",
+   "visible": false
+  },
+  {
+   "label": "경기경제자유구역청",
+   "visible": false
+  },
+  {
+   "label": "경기도 공무국외출장 운영 계획",
+   "visible": false
+  },
+  {
+   "label": "규제합리화",
+   "visible": false
+  },
+  {
+   "label": "경기도 규제합리화 사례",
+   "visible": false
+  },
+  {
+   "label": "규제합리화로 달라진 경기도",
+   "visible": false
+  },
+  {
+   "label": "규제합리화 자료실",
+   "visible": false
+  },
+  {
+   "label": "규제정보포털",
+   "visible": false
+  },
+  {
+   "label": "국무조정실 규제신문고",
+   "visible": false
+  },
+  {
+   "label": "중소기업 규제애로 신고센터",
+   "visible": false
+  },
+  {
+   "label": "에너지 정책",
+   "visible": false
+  },
+  {
+   "label": "에너지비전 2030",
+   "visible": false
+  },
+  {
+   "label": "에너지 정책 사업",
+   "visible": false
+  },
+  {
+   "label": "에너지절약 실천방법",
+   "visible": false
+  },
+  {
+   "label": "경기도 에너지센터",
+   "visible": false
+  },
+  {
+   "label": "수소에너지",
+   "visible": false
+  },
+  {
+   "label": "투자유치",
+   "visible": false
+  },
+  {
+   "label": "프리랜서 플랫폼",
+   "visible": false
+  },
+  {
+   "label": "경기도 가맹정보제공",
+   "visible": false
+  },
+  {
+   "label": "반환공여구역",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공배달앱",
+   "visible": false
+  },
+  {
+   "label": "공공배달앱 소개",
+   "visible": false
+  },
+  {
+   "label": "공공배달앱 알림마당",
+   "visible": false
+  },
+  {
+   "label": "반도체·양자산업 지원",
+   "visible": false
+  },
+  {
+   "label": "문화ㆍ관광ㆍ체육",
+   "visible": false
+  },
+  {
+   "label": "경기옛길",
+   "visible": false
+  },
+  {
+   "label": "문화예술",
+   "visible": false
+  },
+  {
+   "label": "건축물미술작품",
+   "visible": false
+  },
+  {
+   "label": "문화예술소식",
+   "visible": false
+  },
+  {
+   "label": "문화유산 자료실",
+   "visible": false
+  },
+  {
+   "label": "문화유산 갤러리",
+   "visible": false
+  },
+  {
+   "label": "시군별 문화유산",
+   "visible": false
+  },
+  {
+   "label": "국가유산 공간정보",
+   "visible": false
+  },
+  {
+   "label": "경기문화재단",
+   "visible": false
+  },
+  {
+   "label": "체육",
+   "visible": false
+  },
+  {
+   "label": "경기도체육회",
+   "visible": false
+  },
+  {
+   "label": "경기도장애인체육회",
+   "visible": false
+  },
+  {
+   "label": "수원월드컵경기장",
+   "visible": false
+  },
+  {
+   "label": "관광",
+   "visible": false
+  },
+  {
+   "label": "경기관광공사",
+   "visible": false
+  },
+  {
+   "label": "관광 홍보물 신청",
+   "visible": false
+  },
+  {
+   "label": "경기도 DMZ 비무장지대",
+   "visible": false
+  },
+  {
+   "label": "DMZ 체험관 예약",
+   "visible": false
+  },
+  {
+   "label": "경기도 인증 웰니스 관광지",
+   "visible": false
+  },
+  {
+   "label": "경기관광플랫폼",
+   "visible": false
+  },
+  {
+   "label": "경기도 둘레길",
+   "visible": false
+  },
+  {
+   "label": "소방ㆍ재난ㆍ안전",
+   "visible": false
+  },
+  {
+   "label": "민방위",
+   "visible": false
+  },
+  {
+   "label": "소방민원",
+   "visible": false
+  },
+  {
+   "label": "소방시설업",
+   "visible": false
+  },
+  {
+   "label": "소방시설관리업",
+   "visible": false
+  },
+  {
+   "label": "건축물소방시설",
+   "visible": false
+  },
+  {
+   "label": "소방안전관리자",
+   "visible": false
+  },
+  {
+   "label": "소방안전 교육",
+   "visible": false
+  },
+  {
+   "label": "응급상황대처요령",
+   "visible": false
+  },
+  {
+   "label": "화재사고대처요령",
+   "visible": false
+  },
+  {
+   "label": "소방안전 방송",
+   "visible": false
+  },
+  {
+   "label": "소방월간 뉴스",
+   "visible": false
+  },
+  {
+   "label": "119현장 포커스",
+   "visible": false
+  },
+  {
+   "label": "소방서비스",
+   "visible": false
+  },
+  {
+   "label": "소방서 견학신청",
+   "visible": false
+  },
+  {
+   "label": "119이동안전체험신청",
+   "visible": false
+  },
+  {
+   "label": "소방안전체험관",
+   "visible": false
+  },
+  {
+   "label": "안전교육신청(CPR)",
+   "visible": false
+  },
+  {
+   "label": "특별사법경찰단",
+   "visible": false
+  },
+  {
+   "label": "특별사법경찰단 소개",
+   "visible": false
+  },
+  {
+   "label": "신고제보",
+   "visible": false
+  },
+  {
+   "label": "안전특별점검단",
+   "visible": false
+  },
+  {
+   "label": "영조물배상공제",
+   "visible": false
+  },
+  {
+   "label": "경기도남부자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도북부자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "산업재해 예방 강화",
+   "visible": false
+  },
+  {
+   "label": "재난별 행동요령",
+   "visible": false
+  },
+  {
+   "label": "무더위·한파쉼터",
+   "visible": false
+  },
+  {
+   "label": "풍수해·지진재해보험",
+   "visible": false
+  },
+  {
+   "label": "보험 개요",
+   "visible": false
+  },
+  {
+   "label": "가입안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "지반침하(지하안전정보시스템)",
+   "visible": false
+  },
+  {
+   "label": "조세ㆍ법무",
+   "visible": false
+  },
+  {
+   "label": "조세",
+   "visible": false
+  },
+  {
+   "label": "지방세안내",
+   "visible": false
+  },
+  {
+   "label": "신고납부안내",
+   "visible": false
+  },
+  {
+   "label": "지방세 구제제도",
+   "visible": false
+  },
+  {
+   "label": "지방세상담",
+   "visible": false
+  },
+  {
+   "label": "세무정보자료실",
+   "visible": false
+  },
+  {
+   "label": "경기도 성실납세자",
+   "visible": false
+  },
+  {
+   "label": "지방세/세외수입 고액·상습체납자 명단공개",
+   "visible": false
+  },
+  {
+   "label": "민간인 징수포상금 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "법무",
+   "visible": false
+  },
+  {
+   "label": "소청사무",
+   "visible": false
+  },
+  {
+   "label": "행정심판",
+   "visible": false
+  },
+  {
+   "label": "최신재결례(경기도)",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": false
+  },
+  {
+   "label": "무료법률상담실",
+   "visible": false
+  },
+  {
+   "label": "무료법률 상담",
+   "visible": false
+  },
+  {
+   "label": "상담일정",
+   "visible": false
+  },
+  {
+   "label": "비영리법인·민간단체",
+   "visible": false
+  },
+  {
+   "label": "인공지능 AI",
+   "visible": false
+  },
+  {
+   "label": "AI 교육",
+   "visible": false
+  },
+  {
+   "label": "AI·디지털 배움터",
+   "visible": false
+  },
+  {
+   "label": "AI 전문인력 양성교육",
+   "visible": false
+  },
+  {
+   "label": "AI 도민서비스",
+   "visible": false
+  },
+  {
+   "label": "365 안부확인 AI케어",
+   "visible": false
+  },
+  {
+   "label": "경기똑D",
+   "visible": false
+  },
+  {
+   "label": "AI 공공의료원",
+   "visible": false
+  },
+  {
+   "label": "AI챌린지 프로그램",
+   "visible": false
+  },
+  {
+   "label": "AI 산업육성",
+   "visible": false
+  },
+  {
+   "label": "경기 AI 혁신 클러스터 조성",
+   "visible": false
+  },
+  {
+   "label": "경기 피지컬 AI Lab 구축 및 운영",
+   "visible": false
+  },
+  {
+   "label": "AI글로벌 역량강화",
+   "visible": false
+  },
+  {
+   "label": "제조 AI 솔루션 개발지원센터",
+   "visible": false
+  },
+  {
+   "label": "디지털 오픈랩 운영",
+   "visible": false
+  },
+  {
+   "label": "AI 데이터활용",
+   "visible": false
+  },
+  {
+   "label": "창업경진대회",
+   "visible": false
+  },
+  {
+   "label": "데이터 개방·분석",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스란(AI등록제)",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스 현황",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스 통계",
+   "visible": false
+  },
+  {
+   "label": "신뢰할 수 있는 AI발전을 위한 선언문",
+   "visible": false
+  },
+  {
+   "label": "경기도 소개",
+   "visible": true
+  },
+  {
+   "label": "경기도청 안내",
+   "visible": false
+  },
+  {
+   "label": "청사안내",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "조직운영 6대 지표",
+   "visible": false
+  },
+  {
+   "label": "경기도의회",
+   "visible": false
+  },
+  {
+   "label": "시군 안내",
+   "visible": false
+  },
+  {
+   "label": "유관기관 안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "경기도 도정슬로건",
+   "visible": false
+  },
+  {
+   "label": "경기도 도정슬로건",
+   "visible": false
+  },
+  {
+   "label": "경기도 상징물",
+   "visible": false
+  },
+  {
+   "label": "대표상징물",
+   "visible": false
+  },
+  {
+   "label": "캐릭터",
+   "visible": false
+  },
+  {
+   "label": "경기도 서체",
+   "visible": false
+  },
+  {
+   "label": "나무ㆍ새 ㆍ꽃",
+   "visible": false
+  },
+  {
+   "label": "경기도 노래",
+   "visible": false
+  },
+  {
+   "label": "경기도 역사",
+   "visible": false
+  },
+  {
+   "label": "역대 도지사",
+   "visible": false
+  },
+  {
+   "label": "도 및 시군 유래",
+   "visible": false
+  },
+  {
+   "label": "도 연혁",
+   "visible": false
+  },
+  {
+   "label": "시대별 경기도 역사",
+   "visible": false
+  },
+  {
+   "label": "행정구역 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 독립유공자 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 행정역사관",
+   "visible": false
+  },
+  {
+   "label": "경기도 산하",
+   "visible": false
+  },
+  {
+   "label": "지리와 기후",
+   "visible": false
+  },
+  {
+   "label": "산천",
+   "visible": false
+  },
+  {
+   "label": "자연환경",
+   "visible": false
+  },
+  {
+   "label": "경기도의 역할",
+   "visible": false
+  },
+  {
+   "label": "경기도가 하는 일",
+   "visible": false
+  },
+  {
+   "label": "지방자치단체란",
+   "visible": false
+  },
+  {
+   "label": "지방자치단체 선거는 이렇게",
+   "visible": false
+  },
+  {
+   "label": "경기도 통계",
+   "visible": false
+  },
+  {
+   "label": "인사통계",
+   "visible": false
+  },
+  {
+   "label": "경기통계",
+   "visible": false
+  },
+  {
+   "label": "위원회 안내",
+   "visible": false
+  },
+  {
+   "label": "경기도 위원회 안내",
+   "visible": false
+  },
+  {
+   "label": "위원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "경기도 위원회 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 건축위원회",
+   "visible": false
+  },
+  {
+   "label": "도시계획위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도유산위원회",
+   "visible": false
+  },
+  {
+   "label": "경관위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 건설기술심의위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 공직자윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "교통영향평가심의위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 수자원관리위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 도시재생위원회",
+   "visible": false
+  },
+  {
+   "label": "민관협치위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 재해영향평가 심의위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 먹거리위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도민헌장",
+   "visible": false
+  },
+  {
+   "label": "경기도민헌장",
+   "visible": false
+  },
+  {
+   "label": "경기도 홍보대사",
+   "visible": false
+  },
+  {
+   "label": "경기도 홍보대사 소개",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "검색창 이동",
+   "visible": false
+  },
+  {
+   "label": "검색창 이동",
+   "visible": false
+  },
+  {
+   "label": "전체 메뉴 열기",
+   "visible": true
+  },
+  {
+   "label": "홈페이지 개선요청",
+   "visible": false
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": false
+  },
+  {
+   "label": "뷰어 다운로드",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "소통ㆍ참여",
+   "visible": false
+  },
+  {
+   "label": "공유서비스",
+   "visible": false
+  },
+  {
+   "label": "분야별 정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 소개",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "경기도 소식",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "사실은 이렇습니다",
+   "visible": false
+  },
+  {
+   "label": "경기뉴스광장",
+   "visible": false
+  },
+  {
+   "label": "GTV도정뉴스",
+   "visible": false
+  },
+  {
+   "label": "경기도청 YouTube",
+   "visible": false
+  },
+  {
+   "label": "경기도의회 웹진",
+   "visible": false
+  },
+  {
+   "label": "공공기관 소식지",
+   "visible": false
+  },
+  {
+   "label": "시군 소식지",
+   "visible": false
+  },
+  {
+   "label": "경기도보",
+   "visible": false
+  },
+  {
+   "label": "경기도보",
+   "visible": false
+  },
+  {
+   "label": "일제강점기 도보",
+   "visible": false
+  },
+  {
+   "label": "전자관보",
+   "visible": false
+  },
+  {
+   "label": "경기도는 오늘",
+   "visible": false
+  },
+  {
+   "label": "오늘의 경기",
+   "visible": false
+  },
+  {
+   "label": "경기도소식지(나의 경기도)",
+   "visible": false
+  },
+  {
+   "label": "경기도 뉴스레터(나의 경기도 Hot!)",
+   "visible": false
+  },
+  {
+   "label": "분야별 소식",
+   "visible": false
+  },
+  {
+   "label": "분야별 게시판",
+   "visible": false
+  },
+  {
+   "label": "이벤트 소식",
+   "visible": false
+  },
+  {
+   "label": "주요 업무일정",
+   "visible": false
+  },
+  {
+   "label": "인사발령",
+   "visible": false
+  },
+  {
+   "label": "공무원 인사교류",
+   "visible": false
+  },
+  {
+   "label": "공고ㆍ입법예고",
+   "visible": false
+  },
+  {
+   "label": "고시ㆍ공고",
+   "visible": false
+  },
+  {
+   "label": "공시ㆍ송달",
+   "visible": false
+  },
+  {
+   "label": "입법예고",
+   "visible": false
+  },
+  {
+   "label": "계약ㆍ입찰",
+   "visible": false
+  },
+  {
+   "label": "발주계획현황",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "공사",
+   "visible": false
+  },
+  {
+   "label": "용역",
+   "visible": false
+  },
+  {
+   "label": "물품",
+   "visible": false
+  },
+  {
+   "label": "기타(민간위탁)",
+   "visible": false
+  },
+  {
+   "label": "입찰공고 자료실",
+   "visible": false
+  },
+  {
+   "label": "개찰결과",
+   "visible": false
+  },
+  {
+   "label": "공사",
+   "visible": false
+  },
+  {
+   "label": "용역",
+   "visible": false
+  },
+  {
+   "label": "물품",
+   "visible": false
+  },
+  {
+   "label": "계약현황",
+   "visible": false
+  },
+  {
+   "label": "대가지급",
+   "visible": false
+  },
+  {
+   "label": "계약법규 및 서식",
+   "visible": false
+  },
+  {
+   "label": "계약입찰 관련사이트",
+   "visible": false
+  },
+  {
+   "label": "신기술·특허 열린창구",
+   "visible": false
+  },
+  {
+   "label": "건설공사(자재‧부재) 정보공개",
+   "visible": false
+  },
+  {
+   "label": "하자검사",
+   "visible": false
+  },
+  {
+   "label": "공무원 임용시험",
+   "visible": false
+  },
+  {
+   "label": "2026년 시험일정",
+   "visible": false
+  },
+  {
+   "label": "공개 경쟁임용",
+   "visible": false
+  },
+  {
+   "label": "경력 경쟁임용",
+   "visible": false
+  },
+  {
+   "label": "임기제ㆍ개방형 직위",
+   "visible": false
+  },
+  {
+   "label": "경기도 전입시험",
+   "visible": false
+  },
+  {
+   "label": "성적조회",
+   "visible": false
+  },
+  {
+   "label": "시험통계",
+   "visible": false
+  },
+  {
+   "label": "(구)시험정보",
+   "visible": false
+  },
+  {
+   "label": "채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 기간제 채용",
+   "visible": false
+  },
+  {
+   "label": "경기도 공무직원·청원경찰 채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공기관 채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 기타 채용정보",
+   "visible": false
+  },
+  {
+   "label": "타기관 채용정보",
+   "visible": false
+  },
+  {
+   "label": "경기도일자리포털",
+   "visible": false
+  },
+  {
+   "label": "고용24(워크넷)",
+   "visible": false
+  },
+  {
+   "label": "취업ㆍ채용 민원",
+   "visible": false
+  },
+  {
+   "label": "경기Free:way",
+   "visible": false
+  },
+  {
+   "label": "자격시험",
+   "visible": false
+  },
+  {
+   "label": "수렵면허",
+   "visible": false
+  },
+  {
+   "label": "가축인공수정사",
+   "visible": false
+  },
+  {
+   "label": "간호사",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "민원 신청",
+   "visible": false
+  },
+  {
+   "label": "민원 신청",
+   "visible": false
+  },
+  {
+   "label": "민원 신청",
+   "visible": false
+  },
+  {
+   "label": "요건면제",
+   "visible": false
+  },
+  {
+   "label": "자격증 재발급",
+   "visible": false
+  },
+  {
+   "label": "정부 24",
+   "visible": false
+  },
+  {
+   "label": "문서24",
+   "visible": false
+  },
+  {
+   "label": "정보공개포털",
+   "visible": false
+  },
+  {
+   "label": "민원서식/민원사무편람",
+   "visible": false
+  },
+  {
+   "label": "청원 신청",
+   "visible": false
+  },
+  {
+   "label": "무인민원발급기",
+   "visible": false
+  },
+  {
+   "label": "열린민원실 이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원수수료 감면",
+   "visible": false
+  },
+  {
+   "label": "민원 결과",
+   "visible": false
+  },
+  {
+   "label": "민원상담 처리결과",
+   "visible": false
+  },
+  {
+   "label": "법정민원 처리결과",
+   "visible": false
+  },
+  {
+   "label": "민원 신고",
+   "visible": false
+  },
+  {
+   "label": "교통불편신고",
+   "visible": false
+  },
+  {
+   "label": "과속방지턱불편신고",
+   "visible": false
+  },
+  {
+   "label": "부실공사신고",
+   "visible": false
+  },
+  {
+   "label": "불량식품신고",
+   "visible": false
+  },
+  {
+   "label": "환경신문고",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고",
+   "visible": false
+  },
+  {
+   "label": "지방보조금 부정수급 신고센터",
+   "visible": false
+  },
+  {
+   "label": "기업SOS 신청",
+   "visible": false
+  },
+  {
+   "label": "건설업 페이퍼컴퍼니ㆍ하도급부조리신고",
+   "visible": false
+  },
+  {
+   "label": "특별사법경찰단신고˙제보",
+   "visible": false
+  },
+  {
+   "label": "다중이용업소 안전교육",
+   "visible": false
+  },
+  {
+   "label": "다중이용업소 소방시설",
+   "visible": false
+  },
+  {
+   "label": "경기도 불법사금융 피해신고센터",
+   "visible": false
+  },
+  {
+   "label": "고충민원 신고",
+   "visible": false
+  },
+  {
+   "label": "반도체 ALL-CARE 민원 접수",
+   "visible": false
+  },
+  {
+   "label": "민원 시책",
+   "visible": false
+  },
+  {
+   "label": "민원조정관 제도",
+   "visible": false
+  },
+  {
+   "label": "민원 만족도 조사",
+   "visible": false
+  },
+  {
+   "label": "안전한 민원실 환경 조성",
+   "visible": false
+  },
+  {
+   "label": "지연처리민원 보상",
+   "visible": false
+  },
+  {
+   "label": "행정정보 공동이용",
+   "visible": false
+  },
+  {
+   "label": "행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "본인서명사실확인제",
+   "visible": false
+  },
+  {
+   "label": "무료법률상담",
+   "visible": false
+  },
+  {
+   "label": "주택 및 상가 임대차 분쟁조정",
+   "visible": false
+  },
+  {
+   "label": "공인중개사 자격증 교부",
+   "visible": false
+  },
+  {
+   "label": "경기사랑 도민 참여단",
+   "visible": false
+  },
+  {
+   "label": "참여단 소개",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "120 경기도콜센터",
+   "visible": false
+  },
+  {
+   "label": "120경기도콜센터 안내",
+   "visible": false
+  },
+  {
+   "label": "120경기도콜센터 연혁",
+   "visible": false
+  },
+  {
+   "label": "위반업소 공개",
+   "visible": false
+  },
+  {
+   "label": "원산지종합관리 시스템",
+   "visible": false
+  },
+  {
+   "label": "식품위생법위반업소",
+   "visible": false
+  },
+  {
+   "label": "환경위반업소공개",
+   "visible": false
+  },
+  {
+   "label": "부정유류위반업소 공개",
+   "visible": false
+  },
+  {
+   "label": "위반 업소 신고",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "주요정책",
+   "visible": false
+  },
+  {
+   "label": "더 좋아지는 경기도",
+   "visible": false
+  },
+  {
+   "label": "업무계획",
+   "visible": false
+  },
+  {
+   "label": "중장기계획",
+   "visible": false
+  },
+  {
+   "label": "경기도 소속인력",
+   "visible": false
+  },
+  {
+   "label": "후원명칭 사용승인 내역",
+   "visible": false
+  },
+  {
+   "label": "정보공개 제공",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도 안내",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표 제안 게시판",
+   "visible": false
+  },
+  {
+   "label": "재정정보",
+   "visible": false
+  },
+  {
+   "label": "재정정보 공개",
+   "visible": false
+  },
+  {
+   "label": "지방재정통합공개시스템",
+   "visible": false
+  },
+  {
+   "label": "원문정보",
+   "visible": false
+  },
+  {
+   "label": "정보(문서)목록(2013년 이전)",
+   "visible": false
+  },
+  {
+   "label": "정보공개청구",
+   "visible": false
+  },
+  {
+   "label": "비공개 세부기준",
+   "visible": false
+  },
+  {
+   "label": "정보공개 고객관리",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "국외출장연수정보시스템",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 개방",
+   "visible": false
+  },
+  {
+   "label": "행정재산 관리위탁 현황",
+   "visible": false
+  },
+  {
+   "label": "예산ㆍ결산",
+   "visible": false
+  },
+  {
+   "label": "예산이란",
+   "visible": false
+  },
+  {
+   "label": "세입세출예산서",
+   "visible": false
+  },
+  {
+   "label": "결산정보",
+   "visible": false
+  },
+  {
+   "label": "기금운용계획",
+   "visible": false
+  },
+  {
+   "label": "지방재정공시",
+   "visible": false
+  },
+  {
+   "label": "성인지예산서",
+   "visible": false
+  },
+  {
+   "label": "예산절감 및 낭비사례집",
+   "visible": false
+  },
+  {
+   "label": "중기지방재정계획",
+   "visible": false
+  },
+  {
+   "label": "투자출자출연기관 예산,결산",
+   "visible": false
+  },
+  {
+   "label": "경기도 예산개요",
+   "visible": false
+  },
+  {
+   "label": "지방재정 투자심사",
+   "visible": false
+  },
+  {
+   "label": "민간투자사업",
+   "visible": false
+  },
+  {
+   "label": "성과계획서 및 성과보고서",
+   "visible": false
+  },
+  {
+   "label": "업무추진비 공개",
+   "visible": false
+  },
+  {
+   "label": "월별",
+   "visible": false
+  },
+  {
+   "label": "도지사",
+   "visible": false
+  },
+  {
+   "label": "행정1부지사",
+   "visible": false
+  },
+  {
+   "label": "행정2부지사",
+   "visible": false
+  },
+  {
+   "label": "경제부지사",
+   "visible": false
+  },
+  {
+   "label": "감사위원장",
+   "visible": false
+  },
+  {
+   "label": "감사2과",
+   "visible": false
+  },
+  {
+   "label": "감사총괄과",
+   "visible": false
+  },
+  {
+   "label": "감사1과",
+   "visible": false
+  },
+  {
+   "label": "계약심사과",
+   "visible": false
+  },
+  {
+   "label": "2022.6월 이전",
+   "visible": false
+  },
+  {
+   "label": "분기별",
+   "visible": false
+  },
+  {
+   "label": "본청",
+   "visible": false
+  },
+  {
+   "label": "직속기관.사업소",
+   "visible": false
+  },
+  {
+   "label": "소방",
+   "visible": false
+  },
+  {
+   "label": "감사",
+   "visible": false
+  },
+  {
+   "label": "경기도 감사위원회(홈페이지)",
+   "visible": false
+  },
+  {
+   "label": "감사계획",
+   "visible": false
+  },
+  {
+   "label": "감사결과",
+   "visible": false
+  },
+  {
+   "label": "경기도 도민권익위원회",
+   "visible": false
+  },
+  {
+   "label": "지방공공기관",
+   "visible": false
+  },
+  {
+   "label": "지방공기업이란",
+   "visible": false
+  },
+  {
+   "label": "지방공공기관통합공시",
+   "visible": false
+  },
+  {
+   "label": "지방출자출연기관이란",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공기관 고용평등임금 공시",
+   "visible": false
+  },
+  {
+   "label": "경기도 현황",
+   "visible": false
+  },
+  {
+   "label": "월별 주민등록인구",
+   "visible": false
+  },
+  {
+   "label": "자동차 등록현황",
+   "visible": false
+  },
+  {
+   "label": "도시계획현황",
+   "visible": false
+  },
+  {
+   "label": "경제˙고용동향",
+   "visible": false
+  },
+  {
+   "label": "미분양정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 자료실",
+   "visible": false
+  },
+  {
+   "label": "도정자료실",
+   "visible": false
+  },
+  {
+   "label": "건축통계자료실",
+   "visible": false
+  },
+  {
+   "label": "업무제휴 및 협약",
+   "visible": false
+  },
+  {
+   "label": "국내외훈련보고서",
+   "visible": false
+  },
+  {
+   "label": "행정도서관",
+   "visible": false
+  },
+  {
+   "label": "멀티미디어자료실",
+   "visible": false
+  },
+  {
+   "label": "소통ㆍ참여",
+   "visible": false
+  },
+  {
+   "label": "경기도민 참여",
+   "visible": false
+  },
+  {
+   "label": "경기도고향사랑기부제",
+   "visible": false
+  },
+  {
+   "label": "알기쉬운 경기 자치",
+   "visible": false
+  },
+  {
+   "label": "주민참여예산",
+   "visible": false
+  },
+  {
+   "label": "여론조사",
+   "visible": false
+  },
+  {
+   "label": "규제입증요청",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "경기공무원대상",
+   "visible": false
+  },
+  {
+   "label": "경기도 도민참여 공론화",
+   "visible": false
+  },
+  {
+   "label": "이주민 영상콘텐츠 공모전",
+   "visible": false
+  },
+  {
+   "label": "민관협치위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도민 정책축제",
+   "visible": false
+  },
+  {
+   "label": "경기도민 정책축제 소개",
+   "visible": false
+  },
+  {
+   "label": "행사안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "지난축제정보",
+   "visible": false
+  },
+  {
+   "label": "경기도청원",
+   "visible": false
+  },
+  {
+   "label": "경기도민 발안",
+   "visible": false
+  },
+  {
+   "label": "경기도 통합공모",
+   "visible": false
+  },
+  {
+   "label": "통합공모",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사알림",
+   "visible": false
+  },
+  {
+   "label": "경기도여성기관협의회 소식·홍보",
+   "visible": false
+  },
+  {
+   "label": "경기도민 제안",
+   "visible": false
+  },
+  {
+   "label": "경기도민 공유",
+   "visible": false
+  },
+  {
+   "label": "공유시설 예약",
+   "visible": false
+  },
+  {
+   "label": "경기평화광장",
+   "visible": false
+  },
+  {
+   "label": "경기데이터 드림",
+   "visible": false
+  },
+  {
+   "label": "경기도민 소통",
+   "visible": false
+  },
+  {
+   "label": "경기도민 표창",
+   "visible": false
+  },
+  {
+   "label": "경기도민 표창 추천",
+   "visible": false
+  },
+  {
+   "label": "포상제도 안내",
+   "visible": false
+  },
+  {
+   "label": "역대 수상자",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "기회기자단",
+   "visible": false
+  },
+  {
+   "label": "후쿠시마 오염수 방류대응",
+   "visible": false
+  },
+  {
+   "label": "경기도민 상담",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법 상담",
+   "visible": false
+  },
+  {
+   "label": "노무법률˙산재보험 상담",
+   "visible": false
+  },
+  {
+   "label": "북한이탈주민돌봄센터",
+   "visible": false
+  },
+  {
+   "label": "상담안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "온라인 접수",
+   "visible": false
+  },
+  {
+   "label": "디지털 저장매체 파기 신청",
+   "visible": false
+  },
+  {
+   "label": "디지털 저장매체 파기 서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "디지털 저장매체 파기 신청",
+   "visible": false
+  },
+  {
+   "label": "공동주택 시설 보수공사 기술자문 신청",
+   "visible": false
+  },
+  {
+   "label": "공동주택 관리지원 자문 신청",
+   "visible": false
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": false
+  },
+  {
+   "label": "경기도 찾아가는 규제신고센터",
+   "visible": false
+  },
+  {
+   "label": "경기도민 인권",
+   "visible": false
+  },
+  {
+   "label": "경기도 인권센터",
+   "visible": false
+  },
+  {
+   "label": "경기도노동권익센터",
+   "visible": false
+  },
+  {
+   "label": "경기도청 성희롱·성폭력·스토킹 상담신고센터",
+   "visible": false
+  },
+  {
+   "label": "경기도민 센터",
+   "visible": false
+  },
+  {
+   "label": "경제",
+   "visible": false
+  },
+  {
+   "label": "노동/일자리",
+   "visible": false
+  },
+  {
+   "label": "공정/공동체/공익",
+   "visible": false
+  },
+  {
+   "label": "공공의료",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "보육/돌봄",
+   "visible": false
+  },
+  {
+   "label": "노인/복지/여성안전",
+   "visible": false
+  },
+  {
+   "label": "주거/문화/교통",
+   "visible": false
+  },
+  {
+   "label": "환경/농정/산림",
+   "visible": false
+  },
+  {
+   "label": "장애인/외국인/탈북민/인권",
+   "visible": false
+  },
+  {
+   "label": "공유시설 예약",
+   "visible": false
+  },
+  {
+   "label": "분야별 정보",
+   "visible": false
+  },
+  {
+   "label": "내게 맞는 정보찾기",
+   "visible": false
+  },
+  {
+   "label": "내게 맞는 정보찾기",
+   "visible": false
+  },
+  {
+   "label": "경기도민 복지",
+   "visible": false
+  },
+  {
+   "label": "아동",
+   "visible": false
+  },
+  {
+   "label": "청소년",
+   "visible": false
+  },
+  {
+   "label": "청소년 헌장",
+   "visible": false
+  },
+  {
+   "label": "청소년 시ㆍ군 부서안내",
+   "visible": false
+  },
+  {
+   "label": "e-청소년안전망",
+   "visible": false
+  },
+  {
+   "label": "경기도 청소년 생활장학금 지원",
+   "visible": false
+  },
+  {
+   "label": "청소년 시설",
+   "visible": false
+  },
+  {
+   "label": "경기도 여성청소년 생리용품 보편지원사업",
+   "visible": false
+  },
+  {
+   "label": "학교 밖 청소년",
+   "visible": false
+  },
+  {
+   "label": "가정 밖 청소년 지원",
+   "visible": false
+  },
+  {
+   "label": "청년",
+   "visible": false
+  },
+  {
+   "label": "중장년",
+   "visible": false
+  },
+  {
+   "label": "일자리지원",
+   "visible": false
+  },
+  {
+   "label": "생애전환 지원",
+   "visible": false
+  },
+  {
+   "label": "여성",
+   "visible": false
+  },
+  {
+   "label": "경기도 일생활균형 정책",
+   "visible": false
+  },
+  {
+   "label": "기지촌 여성 인권 기록 아카이브",
+   "visible": false
+  },
+  {
+   "label": "여성고용 안정지원",
+   "visible": false
+  },
+  {
+   "label": "경기 가족친화 일하기 좋은 기업",
+   "visible": false
+  },
+  {
+   "label": "경기도여성비전센터",
+   "visible": false
+  },
+  {
+   "label": "여성 폭력 피해자 지원",
+   "visible": false
+  },
+  {
+   "label": "도민을 위한 공공생리대",
+   "visible": false
+  },
+  {
+   "label": "육아",
+   "visible": false
+  },
+  {
+   "label": "아이돌봄지원사업 안내",
+   "visible": false
+  },
+  {
+   "label": "출산·양육 지원사업",
+   "visible": false
+  },
+  {
+   "label": "보육교사",
+   "visible": false
+  },
+  {
+   "label": "보육정책",
+   "visible": false
+  },
+  {
+   "label": "육아종합지원센터(남부)",
+   "visible": false
+  },
+  {
+   "label": "육아종합지원센터(북부)",
+   "visible": false
+  },
+  {
+   "label": "아이사랑 보육 포털",
+   "visible": false
+  },
+  {
+   "label": "어르신",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "복지시책·복지시설",
+   "visible": false
+  },
+  {
+   "label": "요양보호사 교육기관 및 자격증",
+   "visible": false
+  },
+  {
+   "label": "노인 인구 통계",
+   "visible": false
+  },
+  {
+   "label": "장사·장례",
+   "visible": false
+  },
+  {
+   "label": "대한노인회 경기도 연합회",
+   "visible": false
+  },
+  {
+   "label": "경기도노인일자리지원센터",
+   "visible": false
+  },
+  {
+   "label": "노인일자리 검색",
+   "visible": false
+  },
+  {
+   "label": "경기도 간병 SOS 프로젝트",
+   "visible": false
+  },
+  {
+   "label": "장애인",
+   "visible": false
+  },
+  {
+   "label": "가족",
+   "visible": false
+  },
+  {
+   "label": "다문화 가족복지",
+   "visible": false
+  },
+  {
+   "label": "가족지원 서비스",
+   "visible": false
+  },
+  {
+   "label": "1인가구 지원",
+   "visible": false
+  },
+  {
+   "label": "경기도1인가구 포털",
+   "visible": false
+  },
+  {
+   "label": "한부모가족 지원",
+   "visible": false
+  },
+  {
+   "label": "청소년 부모 가정 지원",
+   "visible": false
+  },
+  {
+   "label": "부모학습",
+   "visible": false
+  },
+  {
+   "label": "위기임산부 지원",
+   "visible": false
+  },
+  {
+   "label": "다문화",
+   "visible": false
+  },
+  {
+   "label": "다문화가족 지원",
+   "visible": false
+  },
+  {
+   "label": "복지행정",
+   "visible": false
+  },
+  {
+   "label": "사회복지",
+   "visible": false
+  },
+  {
+   "label": "희망복지",
+   "visible": false
+  },
+  {
+   "label": "복지안전망",
+   "visible": false
+  },
+  {
+   "label": "긴급복지 핫라인",
+   "visible": false
+  },
+  {
+   "label": "서민금융복지",
+   "visible": false
+  },
+  {
+   "label": "법인지원",
+   "visible": false
+  },
+  {
+   "label": "마을공동체",
+   "visible": false
+  },
+  {
+   "label": "취약계층",
+   "visible": false
+  },
+  {
+   "label": "자활지원",
+   "visible": false
+  },
+  {
+   "label": "기부식품등",
+   "visible": false
+  },
+  {
+   "label": "360도 돌봄 사업",
+   "visible": false
+  },
+  {
+   "label": "누구나돌봄",
+   "visible": false
+  },
+  {
+   "label": "어디나돌봄",
+   "visible": false
+  },
+  {
+   "label": "언제나돌봄",
+   "visible": false
+  },
+  {
+   "label": "보훈",
+   "visible": false
+  },
+  {
+   "label": "의사상자",
+   "visible": false
+  },
+  {
+   "label": "의사상자 예우",
+   "visible": false
+  },
+  {
+   "label": "건강·의료·식품",
+   "visible": false
+  },
+  {
+   "label": "보건의료",
+   "visible": false
+  },
+  {
+   "label": "통합돌봄의료",
+   "visible": false
+  },
+  {
+   "label": "치매예방관리",
+   "visible": false
+  },
+  {
+   "label": "심뇌혈관질환 예방관리",
+   "visible": false
+  },
+  {
+   "label": "의료비 지원",
+   "visible": false
+  },
+  {
+   "label": "공공의료사업",
+   "visible": false
+  },
+  {
+   "label": "의료산업",
+   "visible": false
+  },
+  {
+   "label": "보건의료시설",
+   "visible": false
+  },
+  {
+   "label": "보건소",
+   "visible": false
+  },
+  {
+   "label": "의료기관 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공심야 약국",
+   "visible": false
+  },
+  {
+   "label": "경기도 의료원",
+   "visible": false
+  },
+  {
+   "label": "경기도립노인전문병원",
+   "visible": false
+  },
+  {
+   "label": "새로운경기도립정신병원",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공보건의료지원단",
+   "visible": false
+  },
+  {
+   "label": "경기도 감염병관리지원단",
+   "visible": false
+  },
+  {
+   "label": "응급의료",
+   "visible": false
+  },
+  {
+   "label": "응급의료분야 등 취약지 지원 사업",
+   "visible": false
+  },
+  {
+   "label": "구조 및 응급처치 교육안내",
+   "visible": false
+  },
+  {
+   "label": "응급의료 정보검색",
+   "visible": false
+  },
+  {
+   "label": "응급의료민원",
+   "visible": false
+  },
+  {
+   "label": "응급의료기관",
+   "visible": false
+  },
+  {
+   "label": "소아 야간·휴일 진료기관",
+   "visible": false
+  },
+  {
+   "label": "지역외상협력병원",
+   "visible": false
+  },
+  {
+   "label": "휴일지킴이 약국",
+   "visible": false
+  },
+  {
+   "label": "자동심장충격기(AED) 찾기",
+   "visible": false
+  },
+  {
+   "label": "심뇌혈관질환센터 현황",
+   "visible": false
+  },
+  {
+   "label": "건강증진",
+   "visible": false
+  },
+  {
+   "label": "임신·출산 지원(총괄)",
+   "visible": false
+  },
+  {
+   "label": "건강관리",
+   "visible": false
+  },
+  {
+   "label": "장애인건강관리",
+   "visible": false
+  },
+  {
+   "label": "감염병",
+   "visible": false
+  },
+  {
+   "label": "법정감염병 정보",
+   "visible": false
+  },
+  {
+   "label": "방역관리",
+   "visible": false
+  },
+  {
+   "label": "예방접종",
+   "visible": false
+  },
+  {
+   "label": "감염병 예방 홍보",
+   "visible": false
+  },
+  {
+   "label": "정신건강",
+   "visible": false
+  },
+  {
+   "label": "상담정보",
+   "visible": false
+  },
+  {
+   "label": "치료지원",
+   "visible": false
+  },
+  {
+   "label": "재활 및 사회복귀",
+   "visible": false
+  },
+  {
+   "label": "정신질환자 권익보호",
+   "visible": false
+  },
+  {
+   "label": "정신건강증진시설 현황",
+   "visible": false
+  },
+  {
+   "label": "식품위생",
+   "visible": false
+  },
+  {
+   "label": "시설개선자금 등 융자",
+   "visible": false
+  },
+  {
+   "label": "식품 안전정보",
+   "visible": false
+  },
+  {
+   "label": "위해식품 회수정보",
+   "visible": false
+  },
+  {
+   "label": "경기도 비유전자변형식품 인증 및 관리사업",
+   "visible": false
+  },
+  {
+   "label": "경기도 식중독 현황",
+   "visible": false
+  },
+  {
+   "label": "식중독 예방 정보",
+   "visible": false
+  },
+  {
+   "label": "어린이 식생활 안전관리",
+   "visible": false
+  },
+  {
+   "label": "반려동물 동반출입 음식점 제도",
+   "visible": false
+  },
+  {
+   "label": "음식점 위생등급제",
+   "visible": false
+  },
+  {
+   "label": "음식문화 개선사업",
+   "visible": false
+  },
+  {
+   "label": "공중위생",
+   "visible": false
+  },
+  {
+   "label": "농림ㆍ축산 ㆍ해양",
+   "visible": false
+  },
+  {
+   "label": "농정지원 사업",
+   "visible": false
+  },
+  {
+   "label": "친환경 급식 사업",
+   "visible": false
+  },
+  {
+   "label": "축산물 안전관리",
+   "visible": false
+  },
+  {
+   "label": "구제역",
+   "visible": false
+  },
+  {
+   "label": "주요 가축전염병 정보",
+   "visible": false
+  },
+  {
+   "label": "동물보호",
+   "visible": false
+  },
+  {
+   "label": "농식품 유통",
+   "visible": false
+  },
+  {
+   "label": "G마크",
+   "visible": false
+  },
+  {
+   "label": "로컬푸드",
+   "visible": false
+  },
+  {
+   "label": "경기 농식품",
+   "visible": false
+  },
+  {
+   "label": "농산물 안전관리",
+   "visible": false
+  },
+  {
+   "label": "축산일반",
+   "visible": false
+  },
+  {
+   "label": "경기도 명품수산물 인증",
+   "visible": false
+  },
+  {
+   "label": "경기도 로컬푸드 등록 직매장",
+   "visible": false
+  },
+  {
+   "label": "수산물 안전성조사 결과",
+   "visible": false
+  },
+  {
+   "label": "경기도축산진흥대회",
+   "visible": false
+  },
+  {
+   "label": "교육ㆍ취업",
+   "visible": false
+  },
+  {
+   "label": "평생학습",
+   "visible": false
+  },
+  {
+   "label": "평생교육 사업",
+   "visible": false
+  },
+  {
+   "label": "경기도평생교육진흥원",
+   "visible": false
+  },
+  {
+   "label": "온라인평생학습 지식(GSEEK)",
+   "visible": false
+  },
+  {
+   "label": "경기미래교육파주캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "경기미래교육양평캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "경기인재개발원",
+   "visible": false
+  },
+  {
+   "label": "경기권 통일플러스센터",
+   "visible": false
+  },
+  {
+   "label": "여성취업ㆍ교육",
+   "visible": false
+  },
+  {
+   "label": "어르신 취업",
+   "visible": false
+  },
+  {
+   "label": "도서관 이용",
+   "visible": false
+  },
+  {
+   "label": "일자리 정보",
+   "visible": false
+  },
+  {
+   "label": "경기도일자리포털(잡아바)",
+   "visible": false
+  },
+  {
+   "label": "일자리맵(잡아바)",
+   "visible": false
+  },
+  {
+   "label": "워크넷",
+   "visible": false
+  },
+  {
+   "label": "경기도 지역워크넷",
+   "visible": false
+  },
+  {
+   "label": "교통ㆍ건설ㆍ환경",
+   "visible": false
+  },
+  {
+   "label": "교통정보센터",
+   "visible": false
+  },
+  {
+   "label": "센터소개",
+   "visible": false
+  },
+  {
+   "label": "교통정보시스템",
+   "visible": false
+  },
+  {
+   "label": "버스정보시스템",
+   "visible": false
+  },
+  {
+   "label": "가상전시관",
+   "visible": false
+  },
+  {
+   "label": "G-Bus",
+   "visible": false
+  },
+  {
+   "label": "G-Bus 소개",
+   "visible": false
+  },
+  {
+   "label": "시내버스 민원 관련 안내",
+   "visible": false
+  },
+  {
+   "label": "수도권통합 요금제",
+   "visible": false
+  },
+  {
+   "label": "우대용 교통카드",
+   "visible": false
+  },
+  {
+   "label": "버스정보시스템",
+   "visible": false
+  },
+  {
+   "label": "The 경기패스",
+   "visible": false
+  },
+  {
+   "label": "태그리스 결제시스템",
+   "visible": false
+  },
+  {
+   "label": "도로",
+   "visible": false
+  },
+  {
+   "label": "제2차 고속도로 건설계획(2021~2025)",
+   "visible": false
+  },
+  {
+   "label": "제5차 국도·국지도 건설계획(2021~2025)",
+   "visible": false
+  },
+  {
+   "label": "제4차 경기도 도로건설계획(2026~2030)",
+   "visible": false
+  },
+  {
+   "label": "경기도 민자도로 운영 현황",
+   "visible": false
+  },
+  {
+   "label": "고속도로 계획",
+   "visible": false
+  },
+  {
+   "label": "철도",
+   "visible": false
+  },
+  {
+   "label": "경기도 건설본부",
+   "visible": false
+  },
+  {
+   "label": "본부소개",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "도로건설관리",
+   "visible": false
+  },
+  {
+   "label": "과적차량 단속",
+   "visible": false
+  },
+  {
+   "label": "공공건축물",
+   "visible": false
+  },
+  {
+   "label": "경기도 수자원본부",
+   "visible": false
+  },
+  {
+   "label": "본부소개",
+   "visible": false
+  },
+  {
+   "label": "물환경시책",
+   "visible": false
+  },
+  {
+   "label": "수자원백서",
+   "visible": false
+  },
+  {
+   "label": "팔당호",
+   "visible": false
+  },
+  {
+   "label": "팔당전망대",
+   "visible": false
+  },
+  {
+   "label": "경기도 물정보시스템(우리동네 약수터, 물놀이시설, 물길)",
+   "visible": false
+  },
+  {
+   "label": "경기융합타운",
+   "visible": false
+  },
+  {
+   "label": "환경",
+   "visible": false
+  },
+  {
+   "label": "환경정책",
+   "visible": false
+  },
+  {
+   "label": "생활환경",
+   "visible": false
+  },
+  {
+   "label": "교통환경",
+   "visible": false
+  },
+  {
+   "label": "대기환경",
+   "visible": false
+  },
+  {
+   "label": "환경보건",
+   "visible": false
+  },
+  {
+   "label": "환경안전",
+   "visible": false
+  },
+  {
+   "label": "환경영향평가",
+   "visible": false
+  },
+  {
+   "label": "청정계곡 지킴이",
+   "visible": false
+  },
+  {
+   "label": "건설",
+   "visible": false
+  },
+  {
+   "label": "건설분야 법령모음",
+   "visible": false
+  },
+  {
+   "label": "건설기준정보",
+   "visible": false
+  },
+  {
+   "label": "건설자료모음",
+   "visible": false
+  },
+  {
+   "label": "경기RE100",
+   "visible": false
+  },
+  {
+   "label": "경기RE100 이야기",
+   "visible": false
+  },
+  {
+   "label": "경기RE100 홈페이지",
+   "visible": false
+  },
+  {
+   "label": "배출사업장 관리",
+   "visible": false
+  },
+  {
+   "label": "경기국제공항추진단",
+   "visible": false
+  },
+  {
+   "label": "자원순환마을 만들기",
+   "visible": false
+  },
+  {
+   "label": "경기 기후보험",
+   "visible": false
+  },
+  {
+   "label": "경기기후플랫폼",
+   "visible": false
+  },
+  {
+   "label": "정원·공원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "정원",
+   "visible": false
+  },
+  {
+   "label": "공원",
+   "visible": false
+  },
+  {
+   "label": "경기 흙향기 맨발길",
+   "visible": false
+  },
+  {
+   "label": "도시ㆍ주택ㆍ토지",
+   "visible": false
+  },
+  {
+   "label": "도시계획",
+   "visible": false
+  },
+  {
+   "label": "경기도시정책 포럼",
+   "visible": false
+  },
+  {
+   "label": "경기도 집합건물 표준관리규약",
+   "visible": false
+  },
+  {
+   "label": "개발제한구역(GB)",
+   "visible": false
+  },
+  {
+   "label": "주택",
+   "visible": false
+  },
+  {
+   "label": "주거종합계획",
+   "visible": false
+  },
+  {
+   "label": "주거복지",
+   "visible": false
+  },
+  {
+   "label": "민간 임대 주택",
+   "visible": false
+  },
+  {
+   "label": "공동주택",
+   "visible": false
+  },
+  {
+   "label": "가격열람ㆍ이의신청",
+   "visible": false
+  },
+  {
+   "label": "부동산",
+   "visible": false
+  },
+  {
+   "label": "부동산 공시지가",
+   "visible": false
+  },
+  {
+   "label": "부동산개발업",
+   "visible": false
+  },
+  {
+   "label": "부동산 관련 공고",
+   "visible": false
+  },
+  {
+   "label": "부동산 중개",
+   "visible": false
+  },
+  {
+   "label": "부동산 거래관리시스템",
+   "visible": false
+  },
+  {
+   "label": "부동산 거래신고",
+   "visible": false
+  },
+  {
+   "label": "기획부동산 불법행위 대처",
+   "visible": false
+  },
+  {
+   "label": "전세사기 예방 및 피해지원 안내",
+   "visible": false
+  },
+  {
+   "label": "토지정보",
+   "visible": false
+  },
+  {
+   "label": "토지거래 허가제도",
+   "visible": false
+  },
+  {
+   "label": "토지정보서비스",
+   "visible": false
+  },
+  {
+   "label": "측량업 등록",
+   "visible": false
+  },
+  {
+   "label": "토지이용규제정보",
+   "visible": false
+  },
+  {
+   "label": "토지민원 발급",
+   "visible": false
+  },
+  {
+   "label": "토지 수용제도",
+   "visible": false
+  },
+  {
+   "label": "조상 땅 찾기",
+   "visible": false
+  },
+  {
+   "label": "토지정보 관련사이트",
+   "visible": false
+  },
+  {
+   "label": "지적의 이해",
+   "visible": false
+  },
+  {
+   "label": "주소정보시설 안전신문고",
+   "visible": false
+  },
+  {
+   "label": "경기건축포털",
+   "visible": false
+  },
+  {
+   "label": "디자인 경기",
+   "visible": false
+  },
+  {
+   "label": "도시재생",
+   "visible": false
+  },
+  {
+   "label": "소규모 노후주택 집수리 지원",
+   "visible": false
+  },
+  {
+   "label": "빈집정비 지원사업",
+   "visible": false
+  },
+  {
+   "label": "경기도 도시재생지원센터",
+   "visible": false
+  },
+  {
+   "label": "산업ㆍ경제ㆍ투자",
+   "visible": false
+  },
+  {
+   "label": "경제정책",
+   "visible": false
+  },
+  {
+   "label": "서민경제 지원",
+   "visible": false
+  },
+  {
+   "label": "전통시장 시설현대화",
+   "visible": false
+  },
+  {
+   "label": "소비자정보센터",
+   "visible": false
+  },
+  {
+   "label": "경기지역화폐",
+   "visible": false
+  },
+  {
+   "label": "소비자물가정보",
+   "visible": false
+  },
+  {
+   "label": "착한가격업소 현황",
+   "visible": false
+  },
+  {
+   "label": "기술개발 지원",
+   "visible": false
+  },
+  {
+   "label": "기업지원",
+   "visible": false
+  },
+  {
+   "label": "소상공인 생애단계별 지원",
+   "visible": false
+  },
+  {
+   "label": "공장등록 현황",
+   "visible": false
+  },
+  {
+   "label": "지식산업센터 현황",
+   "visible": false
+  },
+  {
+   "label": "산업입지정보시스템",
+   "visible": false
+  },
+  {
+   "label": "중소기업제품등구매실적",
+   "visible": false
+  },
+  {
+   "label": "경기도 섬유산업 지원 현황",
+   "visible": false
+  },
+  {
+   "label": "중소기업 ESG 경영 활성화",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "국제교류지역 현황",
+   "visible": false
+  },
+  {
+   "label": "국제개발 협력사업",
+   "visible": false
+  },
+  {
+   "label": "중소기업 수출지원",
+   "visible": false
+  },
+  {
+   "label": "수출애로 통합지원센터",
+   "visible": false
+  },
+  {
+   "label": "경기경제자유구역청",
+   "visible": false
+  },
+  {
+   "label": "경기도 공무국외출장 운영 계획",
+   "visible": false
+  },
+  {
+   "label": "규제합리화",
+   "visible": false
+  },
+  {
+   "label": "경기도 규제합리화 사례",
+   "visible": false
+  },
+  {
+   "label": "규제합리화로 달라진 경기도",
+   "visible": false
+  },
+  {
+   "label": "규제합리화 자료실",
+   "visible": false
+  },
+  {
+   "label": "규제정보포털",
+   "visible": false
+  },
+  {
+   "label": "국무조정실 규제신문고",
+   "visible": false
+  },
+  {
+   "label": "중소기업 규제애로 신고센터",
+   "visible": false
+  },
+  {
+   "label": "에너지 정책",
+   "visible": false
+  },
+  {
+   "label": "에너지비전 2030",
+   "visible": false
+  },
+  {
+   "label": "에너지 정책 사업",
+   "visible": false
+  },
+  {
+   "label": "에너지절약 실천방법",
+   "visible": false
+  },
+  {
+   "label": "경기도 에너지센터",
+   "visible": false
+  },
+  {
+   "label": "수소에너지",
+   "visible": false
+  },
+  {
+   "label": "투자유치",
+   "visible": false
+  },
+  {
+   "label": "프리랜서 플랫폼",
+   "visible": false
+  },
+  {
+   "label": "경기도 가맹정보제공",
+   "visible": false
+  },
+  {
+   "label": "반환공여구역",
+   "visible": false
+  },
+  {
+   "label": "경기도 공공배달앱",
+   "visible": false
+  },
+  {
+   "label": "공공배달앱 소개",
+   "visible": false
+  },
+  {
+   "label": "공공배달앱 알림마당",
+   "visible": false
+  },
+  {
+   "label": "반도체·양자산업 지원",
+   "visible": false
+  },
+  {
+   "label": "문화ㆍ관광ㆍ체육",
+   "visible": false
+  },
+  {
+   "label": "경기옛길",
+   "visible": false
+  },
+  {
+   "label": "문화예술",
+   "visible": false
+  },
+  {
+   "label": "건축물미술작품",
+   "visible": false
+  },
+  {
+   "label": "문화예술소식",
+   "visible": false
+  },
+  {
+   "label": "문화유산 자료실",
+   "visible": false
+  },
+  {
+   "label": "문화유산 갤러리",
+   "visible": false
+  },
+  {
+   "label": "시군별 문화유산",
+   "visible": false
+  },
+  {
+   "label": "국가유산 공간정보",
+   "visible": false
+  },
+  {
+   "label": "경기문화재단",
+   "visible": false
+  },
+  {
+   "label": "체육",
+   "visible": false
+  },
+  {
+   "label": "경기도체육회",
+   "visible": false
+  },
+  {
+   "label": "경기도장애인체육회",
+   "visible": false
+  },
+  {
+   "label": "수원월드컵경기장",
+   "visible": false
+  },
+  {
+   "label": "관광",
+   "visible": false
+  },
+  {
+   "label": "경기관광공사",
+   "visible": false
+  },
+  {
+   "label": "관광 홍보물 신청",
+   "visible": false
+  },
+  {
+   "label": "경기도 DMZ 비무장지대",
+   "visible": false
+  },
+  {
+   "label": "DMZ 체험관 예약",
+   "visible": false
+  },
+  {
+   "label": "경기도 인증 웰니스 관광지",
+   "visible": false
+  },
+  {
+   "label": "경기관광플랫폼",
+   "visible": false
+  },
+  {
+   "label": "경기도 둘레길",
+   "visible": false
+  },
+  {
+   "label": "소방ㆍ재난ㆍ안전",
+   "visible": false
+  },
+  {
+   "label": "민방위",
+   "visible": false
+  },
+  {
+   "label": "소방민원",
+   "visible": false
+  },
+  {
+   "label": "소방시설업",
+   "visible": false
+  },
+  {
+   "label": "소방시설관리업",
+   "visible": false
+  },
+  {
+   "label": "건축물소방시설",
+   "visible": false
+  },
+  {
+   "label": "소방안전관리자",
+   "visible": false
+  },
+  {
+   "label": "소방안전 교육",
+   "visible": false
+  },
+  {
+   "label": "응급상황대처요령",
+   "visible": false
+  },
+  {
+   "label": "화재사고대처요령",
+   "visible": false
+  },
+  {
+   "label": "소방안전 방송",
+   "visible": false
+  },
+  {
+   "label": "소방월간 뉴스",
+   "visible": false
+  },
+  {
+   "label": "119현장 포커스",
+   "visible": false
+  },
+  {
+   "label": "소방서비스",
+   "visible": false
+  },
+  {
+   "label": "소방서 견학신청",
+   "visible": false
+  },
+  {
+   "label": "119이동안전체험신청",
+   "visible": false
+  },
+  {
+   "label": "소방안전체험관",
+   "visible": false
+  },
+  {
+   "label": "안전교육신청(CPR)",
+   "visible": false
+  },
+  {
+   "label": "특별사법경찰단",
+   "visible": false
+  },
+  {
+   "label": "특별사법경찰단 소개",
+   "visible": false
+  },
+  {
+   "label": "신고제보",
+   "visible": false
+  },
+  {
+   "label": "안전특별점검단",
+   "visible": false
+  },
+  {
+   "label": "영조물배상공제",
+   "visible": false
+  },
+  {
+   "label": "경기도남부자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도북부자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "산업재해 예방 강화",
+   "visible": false
+  },
+  {
+   "label": "재난별 행동요령",
+   "visible": false
+  },
+  {
+   "label": "무더위·한파쉼터",
+   "visible": false
+  },
+  {
+   "label": "풍수해·지진재해보험",
+   "visible": false
+  },
+  {
+   "label": "보험 개요",
+   "visible": false
+  },
+  {
+   "label": "가입안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "지반침하(지하안전정보시스템)",
+   "visible": false
+  },
+  {
+   "label": "조세ㆍ법무",
+   "visible": false
+  },
+  {
+   "label": "조세",
+   "visible": false
+  },
+  {
+   "label": "지방세안내",
+   "visible": false
+  },
+  {
+   "label": "신고납부안내",
+   "visible": false
+  },
+  {
+   "label": "지방세 구제제도",
+   "visible": false
+  },
+  {
+   "label": "지방세상담",
+   "visible": false
+  },
+  {
+   "label": "세무정보자료실",
+   "visible": false
+  },
+  {
+   "label": "경기도 성실납세자",
+   "visible": false
+  },
+  {
+   "label": "지방세/세외수입 고액·상습체납자 명단공개",
+   "visible": false
+  },
+  {
+   "label": "민간인 징수포상금 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "법무",
+   "visible": false
+  },
+  {
+   "label": "소청사무",
+   "visible": false
+  },
+  {
+   "label": "행정심판",
+   "visible": false
+  },
+  {
+   "label": "최신재결례(경기도)",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": false
+  },
+  {
+   "label": "무료법률상담실",
+   "visible": false
+  },
+  {
+   "label": "무료법률 상담",
+   "visible": false
+  },
+  {
+   "label": "상담일정",
+   "visible": false
+  },
+  {
+   "label": "비영리법인·민간단체",
+   "visible": false
+  },
+  {
+   "label": "인공지능 AI",
+   "visible": false
+  },
+  {
+   "label": "AI 교육",
+   "visible": false
+  },
+  {
+   "label": "AI·디지털 배움터",
+   "visible": false
+  },
+  {
+   "label": "AI 전문인력 양성교육",
+   "visible": false
+  },
+  {
+   "label": "AI 도민서비스",
+   "visible": false
+  },
+  {
+   "label": "365 안부확인 AI케어",
+   "visible": false
+  },
+  {
+   "label": "경기똑D",
+   "visible": false
+  },
+  {
+   "label": "AI 공공의료원",
+   "visible": false
+  },
+  {
+   "label": "AI챌린지 프로그램",
+   "visible": false
+  },
+  {
+   "label": "AI 산업육성",
+   "visible": false
+  },
+  {
+   "label": "경기 AI 혁신 클러스터 조성",
+   "visible": false
+  },
+  {
+   "label": "경기 피지컬 AI Lab 구축 및 운영",
+   "visible": false
+  },
+  {
+   "label": "AI글로벌 역량강화",
+   "visible": false
+  },
+  {
+   "label": "제조 AI 솔루션 개발지원센터",
+   "visible": false
+  },
+  {
+   "label": "디지털 오픈랩 운영",
+   "visible": false
+  },
+  {
+   "label": "AI 데이터활용",
+   "visible": false
+  },
+  {
+   "label": "창업경진대회",
+   "visible": false
+  },
+  {
+   "label": "데이터 개방·분석",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스란(AI등록제)",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스 현황",
+   "visible": false
+  },
+  {
+   "label": "AI활용 서비스 통계",
+   "visible": false
+  },
+  {
+   "label": "신뢰할 수 있는 AI발전을 위한 선언문",
+   "visible": false
+  },
+  {
+   "label": "경기도 소개",
+   "visible": false
+  },
+  {
+   "label": "경기도청 안내",
+   "visible": false
+  },
+  {
+   "label": "청사안내",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "조직운영 6대 지표",
+   "visible": false
+  },
+  {
+   "label": "경기도의회",
+   "visible": false
+  },
+  {
+   "label": "시군 안내",
+   "visible": false
+  },
+  {
+   "label": "유관기관 안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "경기도 도정슬로건",
+   "visible": false
+  },
+  {
+   "label": "경기도 도정슬로건",
+   "visible": false
+  },
+  {
+   "label": "경기도 상징물",
+   "visible": false
+  },
+  {
+   "label": "대표상징물",
+   "visible": false
+  },
+  {
+   "label": "캐릭터",
+   "visible": false
+  },
+  {
+   "label": "경기도 서체",
+   "visible": false
+  },
+  {
+   "label": "나무ㆍ새 ㆍ꽃",
+   "visible": false
+  },
+  {
+   "label": "경기도 노래",
+   "visible": false
+  },
+  {
+   "label": "경기도 역사",
+   "visible": false
+  },
+  {
+   "label": "역대 도지사",
+   "visible": false
+  },
+  {
+   "label": "도 및 시군 유래",
+   "visible": false
+  },
+  {
+   "label": "도 연혁",
+   "visible": false
+  },
+  {
+   "label": "시대별 경기도 역사",
+   "visible": false
+  },
+  {
+   "label": "행정구역 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 독립유공자 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 행정역사관",
+   "visible": false
+  },
+  {
+   "label": "경기도 산하",
+   "visible": false
+  },
+  {
+   "label": "지리와 기후",
+   "visible": false
+  },
+  {
+   "label": "산천",
+   "visible": false
+  },
+  {
+   "label": "자연환경",
+   "visible": false
+  },
+  {
+   "label": "경기도의 역할",
+   "visible": false
+  },
+  {
+   "label": "경기도가 하는 일",
+   "visible": false
+  },
+  {
+   "label": "지방자치단체란",
+   "visible": false
+  },
+  {
+   "label": "지방자치단체 선거는 이렇게",
+   "visible": false
+  },
+  {
+   "label": "경기도 통계",
+   "visible": false
+  },
+  {
+   "label": "인사통계",
+   "visible": false
+  },
+  {
+   "label": "경기통계",
+   "visible": false
+  },
+  {
+   "label": "위원회 안내",
+   "visible": false
+  },
+  {
+   "label": "경기도 위원회 안내",
+   "visible": false
+  },
+  {
+   "label": "위원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "경기도 위원회 현황",
+   "visible": false
+  },
+  {
+   "label": "경기도 건축위원회",
+   "visible": false
+  },
+  {
+   "label": "도시계획위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도유산위원회",
+   "visible": false
+  },
+  {
+   "label": "경관위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 건설기술심의위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 공직자윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "교통영향평가심의위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 수자원관리위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 도시재생위원회",
+   "visible": false
+  },
+  {
+   "label": "민관협치위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 재해영향평가 심의위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 먹거리위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도민헌장",
+   "visible": false
+  },
+  {
+   "label": "경기도민헌장",
+   "visible": false
+  },
+  {
+   "label": "경기도 홍보대사",
+   "visible": false
+  },
+  {
+   "label": "경기도 홍보대사 소개",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴닫기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "#THE경기패스",
+   "visible": true
+  },
+  {
+   "label": "#아동양육비",
+   "visible": true
+  },
+  {
+   "label": "#취업기회",
+   "visible": true
+  },
+  {
+   "label": "#청년기본소득",
+   "visible": true
+  },
+  {
+   "label": "이전 메인 배너",
+   "visible": true
+  },
+  {
+   "label": "메인 배너 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 메인 배너",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "현재 팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "이전 서브 배너",
+   "visible": true
+  },
+  {
+   "label": "도지사 홍보 배너 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 서브 배너",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "현재 팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "경기도지사 추미애입니다. 열린도지사실",
+   "visible": true
+  },
+  {
+   "label": "편하G버스",
+   "visible": true
+  },
+  {
+   "label": "도정소식",
+   "visible": true
+  },
+  {
+   "label": "현장기록",
+   "visible": true
+  },
+  {
+   "label": "연설문",
+   "visible": true
+  },
+  {
+   "label": "자주찾는메뉴",
+   "visible": true
+  },
+  {
+   "label": "혜택",
+   "visible": true
+  },
+  {
+   "label": "접수",
+   "visible": true
+  },
+  {
+   "label": "민원",
+   "visible": true
+  },
+  {
+   "label": "행정",
+   "visible": true
+  },
+  {
+   "label": "맞춤혜택 찾기 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기민원24 새 창",
+   "visible": true
+  },
+  {
+   "label": "The경기패스",
+   "visible": true
+  },
+  {
+   "label": "공무원시험",
+   "visible": true
+  },
+  {
+   "label": "청년포털 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도일자리포털 새 창",
+   "visible": true
+  },
+  {
+   "label": "부동산포털 새 창",
+   "visible": true
+  },
+  {
+   "label": "The경기패스",
+   "visible": false
+  },
+  {
+   "label": "청년포털 새 창",
+   "visible": false
+  },
+  {
+   "label": "복지포털",
+   "visible": false
+  },
+  {
+   "label": "언제나돌봄",
+   "visible": false
+  },
+  {
+   "label": "주거복지 새 창",
+   "visible": false
+  },
+  {
+   "label": "서민금융 새 창",
+   "visible": false
+  },
+  {
+   "label": "기후보험",
+   "visible": false
+  },
+  {
+   "label": "경기민원24 새 창",
+   "visible": false
+  },
+  {
+   "label": "경기도통합공모",
+   "visible": false
+  },
+  {
+   "label": "언제나돌봄",
+   "visible": false
+  },
+  {
+   "label": "공무원시험",
+   "visible": false
+  },
+  {
+   "label": "기업SOS 새 창",
+   "visible": false
+  },
+  {
+   "label": "접수센터 새 창",
+   "visible": false
+  },
+  {
+   "label": "경기도청원 새 창",
+   "visible": false
+  },
+  {
+   "label": "제보·고충민원",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "긴급복지핫라인",
+   "visible": false
+  },
+  {
+   "label": "교통불편신고",
+   "visible": false
+  },
+  {
+   "label": "부동산포털 새 창",
+   "visible": false
+  },
+  {
+   "label": "주민참여예산",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": false
+  },
+  {
+   "label": "주거지원 새 창",
+   "visible": false
+  },
+  {
+   "label": "정보공개 새 창",
+   "visible": false
+  },
+  {
+   "label": "데이터드림 새 창",
+   "visible": false
+  },
+  {
+   "label": "경기 기후플랫폼 새 창",
+   "visible": false
+  },
+  {
+   "label": "뉴스광장 새 창",
+   "visible": true
+  },
+  {
+   "label": "“아직 늦지 않았어요”…경기 극저신용대출 2.0’ 신청 접수 중 새 창",
+   "visible": true
+  },
+  {
+   "label": "“수험표 버리지 마세요”…경기도에서 누리는 수험생 특별 할인 혜택 새 창",
+   "visible": true
+  },
+  {
+   "label": "아이들과 함께 가평 쁘띠프랑스·이탈리아마을을 무료로 즐겨보세요! 새 창",
+   "visible": true
+  },
+  {
+   "label": "[카드뉴스] 일상에 힘이 되는 ‘일상 돌봄 서비스’ 새 창",
+   "visible": true
+  },
+  {
+   "label": "극심한 일교차 속 독감, 예방접종으로 건강 지키세요! 새 창",
+   "visible": true
+  },
+  {
+   "label": "[카드뉴스] 경기도의 언성히어로, 도민의 안전을 지키는 사람들 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도, ‘2026 중소기업 융합대전’ 수원서 개최 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도, 반도체 초격차 실현 본격화… 전략위원회 출범 새 창",
+   "visible": true
+  },
+  {
+   "label": "“아직 늦지 않았어요”…경기 극저신용대출 2.0’ 신청 접수 중 새 창",
+   "visible": true
+  },
+  {
+   "label": "“수험표 버리지 마세요”…경기도에서 누리는 수험생 특별 할인 혜택 새 창",
+   "visible": true
+  },
+  {
+   "label": "아이들과 함께 가평 쁘띠프랑스·이탈리아마을을 무료로 즐겨보세요! 새 창",
+   "visible": true
+  },
+  {
+   "label": "[카드뉴스] 일상에 힘이 되는 ‘일상 돌봄 서비스’ 새 창",
+   "visible": true
+  },
+  {
+   "label": "극심한 일교차 속 독감, 예방접종으로 건강 지키세요! 새 창",
+   "visible": true
+  },
+  {
+   "label": "[카드뉴스] 경기도의 언성히어로, 도민의 안전을 지키는 사람들 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도, ‘2026 중소기업 융합대전’ 수원서 개최 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도, 반도체 초격차 실현 본격화… 전략위원회 출범 새 창",
+   "visible": true
+  },
+  {
+   "label": "“아직 늦지 않았어요”…경기 극저신용대출 2.0’ 신청 접수 중 새 창",
+   "visible": true
+  },
+  {
+   "label": "이전 경기 뉴스",
+   "visible": true
+  },
+  {
+   "label": "뉴스광장 배너 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 경기 뉴스",
+   "visible": true
+  },
+  {
+   "label": "경기도정소식지 나의경기도 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도 뉴스레터 나의경기도 핫! 새 창",
+   "visible": true
+  },
+  {
+   "label": "경기도뉴스포털 만족도조사 및 이벤트 안내 2026.11.18.",
+   "visible": true
+  },
+  {
+   "label": "소나무재선충병 자세히 알아보기 2026.11.13.",
+   "visible": true
+  },
+  {
+   "label": "경기도 재정의 모든 것! 2026.11.06.",
+   "visible": true
+  },
+  {
+   "label": "경기도민이라면 꼭 누려야 할 11월의 경기 2026.10.30.",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "2026년 경기똑D 이용자 만족도 조사 안내 2026.11.23.",
+   "visible": false
+  },
+  {
+   "label": "가상융합 산업융합 지원 및 실증 사무 성과평가 결과 2026.11.20.",
+   "visible": false
+  },
+  {
+   "label": "2026년 경기도 일일채용정보(11.18) 2026.11.19.",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "신관 주차타워 줄눈 보수재 조달구매 2026.11.20.",
+   "visible": false
+  },
+  {
+   "label": "119구조대 장비창고 선반 구매 및 설치 계약 2026.11.20.",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "「제6기 경기도 공익사업선정위원회」위원 추천 재공고 2026.11.10.",
+   "visible": false
+  },
+  {
+   "label": "경기도송파학사 입사생(하반기 2차) 추가 모집 공고 2026.10.13.",
+   "visible": false
+  },
+  {
+   "label": "2026년 경기도 도민배심원단 모집 안내 2026.10.06.",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "[경기 편하G버스 도민제안 게시판 이벤트] 결과발표 2026.11.20.",
+   "visible": false
+  },
+  {
+   "label": "[경기 배려 소비 캠페인 이벤트] 결과발표 2026.11.18.",
+   "visible": false
+  },
+  {
+   "label": "[신선한 그냥드림 이벤트] 결과발표 2026.11.11.",
+   "visible": false
+  },
+  {
+   "label": "[경기도 민선 9기 슬로건 공개 이벤트] 결과발표 2026.11.06.",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "이전 서브 배너",
+   "visible": true
+  },
+  {
+   "label": "팝업존 배너 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 서브 배너",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "현재 팝업 닫기",
+   "visible": false
+  },
+  {
+   "label": "이전 주요 정책",
+   "visible": true
+  },
+  {
+   "label": "주요 정책 배너 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 주요 정책",
+   "visible": true
+  },
+  {
+   "label": "문화행사",
+   "visible": true
+  },
+  {
+   "label": "POP-UP: 펼쳐진 세계 2026.11.07.",
+   "visible": true
+  },
+  {
+   "label": "치킨과 함께하는 수원 K-헤리티지 미식여행 2026.10.31.",
+   "visible": true
+  },
+  {
+   "label": "경기도미술관 20주년《사랑노동아시아하기》 2026.10.29.",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "공모전",
+   "visible": true
+  },
+  {
+   "label": "온라인 여성경력개발센터 ‘꿈날개’ 숏폼 공모전2026.08.18.",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "여론조사",
+   "visible": true
+  },
+  {
+   "label": "부동산 정책에 대한 도민인식 조사 결과2026.08.06.",
+   "visible": false
+  },
+  {
+   "label": "경기도 응급의료 정책 도민인식 조사2026.01.26.",
+   "visible": false
+  },
+  {
+   "label": "2025년 경기도 작은도서관 인식 및 이용실태조사2025.10.23.",
+   "visible": false
+  },
+  {
+   "label": "기후에너지 정책에 대한 도민인식 조사 결과2025.08.05.",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "인스타",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "당근마켓",
+   "visible": true
+  },
+  {
+   "label": "카카오채널",
+   "visible": true
+  },
+  {
+   "label": "임금체불? 산업재해? 경기도 노동감독관이 직접 찾아갑니다",
+   "visible": true
+  },
+  {
+   "label": "📢 경기도뉴스포털 만족도조사 EVENT! 경기도뉴스포털을",
+   "visible": true
+  },
+  {
+   "label": "[🔴LIVE] MBC 방송 관련 I 경기도 기자회견",
+   "visible": true
+  },
+  {
+   "label": "🚒 도전! 소방 골든벨 🔔 보고 또 보고, 우리집 소방안",
+   "visible": true
+  },
+  {
+   "label": "📢 2027학년도 대학수학능력시험 당일 위급재난문자 발송",
+   "visible": true
+  },
+  {
+   "label": "🚨 보고 또 보고, 우리집 소방안전! 주차장 화재예방 안",
+   "visible": true
+  },
+  {
+   "label": "[🔴LIVE] 2027년 본예산안 편성 관련 I 경기도",
+   "visible": true
+  },
+  {
+   "label": "🌲 소나무류는 함부로 옮기지 않고, 의심되는 나무는 바로",
+   "visible": true
+  },
+  {
+   "label": "경기도보",
+   "visible": true
+  },
+  {
+   "label": "노동권익센터",
+   "visible": true
+  },
+  {
+   "label": "교통정보센터",
+   "visible": true
+  },
+  {
+   "label": "건축포털",
+   "visible": true
+  },
+  {
+   "label": "경기도민센터",
+   "visible": true
+  },
+  {
+   "label": "자치법규",
+   "visible": true
+  },
+  {
+   "label": "여론조사",
+   "visible": true
+  },
+  {
+   "label": "경기도서관",
+   "visible": true
+  },
+  {
+   "label": "합의제행정기관/직속기관/사업소 등",
+   "visible": true
+  },
+  {
+   "label": "경기도 남부자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 북부자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 감사위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 도민권익위원회",
+   "visible": false
+  },
+  {
+   "label": "경기도 건설본부",
+   "visible": false
+  },
+  {
+   "label": "경기도 농업기술원",
+   "visible": false
+  },
+  {
+   "label": "경기도 동물위생시험소",
+   "visible": false
+  },
+  {
+   "label": "경기도 보건환경연구원",
+   "visible": false
+  },
+  {
+   "label": "경기도 산림환경연구소",
+   "visible": false
+  },
+  {
+   "label": "경기도 소방학교",
+   "visible": false
+  },
+  {
+   "label": "경기도 해양수산자원연구소",
+   "visible": false
+  },
+  {
+   "label": "경기도 수자원본부",
+   "visible": false
+  },
+  {
+   "label": "경기도 여성비전센터",
+   "visible": false
+  },
+  {
+   "label": "경기경제자유구역청",
+   "visible": false
+  },
+  {
+   "label": "경기도축산진흥센터",
+   "visible": false
+  },
+  {
+   "label": "경기도인재개발원",
+   "visible": false
+  },
+  {
+   "label": "남한산성세계문화유산센터",
+   "visible": false
+  },
+  {
+   "label": "산하공공기관",
+   "visible": true
+  },
+  {
+   "label": "경기주택도시공사",
+   "visible": false
+  },
+  {
+   "label": "경기평택항만공사",
+   "visible": false
+  },
+  {
+   "label": "경기관광공사",
+   "visible": false
+  },
+  {
+   "label": "경기교통공사",
+   "visible": false
+  },
+  {
+   "label": "경기연구원",
+   "visible": false
+  },
+  {
+   "label": "경기신용보증재단",
+   "visible": false
+  },
+  {
+   "label": "경기문화재단",
+   "visible": false
+  },
+  {
+   "label": "경기도경제과학진흥원",
+   "visible": false
+  },
+  {
+   "label": "경기테크노파크",
+   "visible": false
+  },
+  {
+   "label": "한국도자재단",
+   "visible": false
+  },
+  {
+   "label": "경기도수원월드컵경기장관리재단",
+   "visible": false
+  },
+  {
+   "label": "경기도미래세대재단",
+   "visible": false
+  },
+  {
+   "label": "경기콘텐츠진흥원",
+   "visible": false
+  },
+  {
+   "label": "경기아트센터",
+   "visible": false
+  },
+  {
+   "label": "경기도여성가족재단",
+   "visible": false
+  },
+  {
+   "label": "경기대진테크노파크",
+   "visible": false
+  },
+  {
+   "label": "경기도 농수산진흥원",
+   "visible": false
+  },
+  {
+   "label": "경기도의료원",
+   "visible": false
+  },
+  {
+   "label": "경기복지재단",
+   "visible": false
+  },
+  {
+   "label": "경기도평생교육진흥원",
+   "visible": false
+  },
+  {
+   "label": "경기도일자리재단",
+   "visible": false
+  },
+  {
+   "label": "차세대융합기술연구원",
+   "visible": false
+  },
+  {
+   "label": "경기도시장상권진흥원",
+   "visible": false
+  },
+  {
+   "label": "경기도사회서비스원",
+   "visible": false
+  },
+  {
+   "label": "경기환경에너지진흥원",
+   "visible": false
+  },
+  {
+   "label": "KINTEX",
+   "visible": false
+  },
+  {
+   "label": "코리아경기도주식회사",
+   "visible": false
+  },
+  {
+   "label": "경기도사회적경제원",
+   "visible": false
+  },
+  {
+   "label": "시/군",
+   "visible": true
+  },
+  {
+   "label": "가평군",
+   "visible": false
+  },
+  {
+   "label": "고양특례시",
+   "visible": false
+  },
+  {
+   "label": "과천시",
+   "visible": false
+  },
+  {
+   "label": "광명시",
+   "visible": false
+  },
+  {
+   "label": "광주시",
+   "visible": false
+  },
+  {
+   "label": "구리시",
+   "visible": false
+  },
+  {
+   "label": "군포시",
+   "visible": false
+  },
+  {
+   "label": "김포시",
+   "visible": false
+  },
+  {
+   "label": "남양주시",
+   "visible": false
+  },
+  {
+   "label": "동두천시",
+   "visible": false
+  },
+  {
+   "label": "부천시",
+   "visible": false
+  },
+  {
+   "label": "성남시",
+   "visible": false
+  },
+  {
+   "label": "수원특례시",
+   "visible": false
+  },
+  {
+   "label": "시흥시",
+   "visible": false
+  },
+  {
+   "label": "안산시",
+   "visible": false
+  },
+  {
+   "label": "안성시",
+   "visible": false
+  },
+  {
+   "label": "안양시",
+   "visible": false
+  },
+  {
+   "label": "양주시",
+   "visible": false
+  },
+  {
+   "label": "양평군",
+   "visible": false
+  },
+  {
+   "label": "여주시",
+   "visible": false
+  },
+  {
+   "label": "연천군",
+   "visible": false
+  },
+  {
+   "label": "오산시",
+   "visible": false
+  },
+  {
+   "label": "용인특례시",
+   "visible": false
+  },
+  {
+   "label": "의왕시",
+   "visible": false
+  },
+  {
+   "label": "의정부시",
+   "visible": false
+  },
+  {
+   "label": "이천시",
+   "visible": false
+  },
+  {
+   "label": "파주시",
+   "visible": false
+  },
+  {
+   "label": "평택시",
+   "visible": false
+  },
+  {
+   "label": "포천시",
+   "visible": false
+  },
+  {
+   "label": "하남시",
+   "visible": false
+  },
+  {
+   "label": "화성특례시",
+   "visible": false
+  },
+  {
+   "label": "광역시도",
+   "visible": true
+  },
+  {
+   "label": "서울특별시",
+   "visible": false
+  },
+  {
+   "label": "부산광역시",
+   "visible": false
+  },
+  {
+   "label": "대구광역시",
+   "visible": false
+  },
+  {
+   "label": "인천광역시",
+   "visible": false
+  },
+  {
+   "label": "전남광주통합특별시",
+   "visible": false
+  },
+  {
+   "label": "대전광역시",
+   "visible": false
+  },
+  {
+   "label": "울산광역시",
+   "visible": false
+  },
+  {
+   "label": "세종특별자치시",
+   "visible": false
+  },
+  {
+   "label": "강원특별자치도",
+   "visible": false
+  },
+  {
+   "label": "충청북도",
+   "visible": false
+  },
+  {
+   "label": "충청남도",
+   "visible": false
+  },
+  {
+   "label": "전북특별자치도",
+   "visible": false
+  },
+  {
+   "label": "경상북도",
+   "visible": false
+  },
+  {
+   "label": "경상남도",
+   "visible": false
+  },
+  {
+   "label": "제주특별자치도",
+   "visible": false
+  },
+  {
+   "label": "국가/유관기관",
+   "visible": true
+  },
+  {
+   "label": "감사원",
+   "visible": false
+  },
+  {
+   "label": "경찰청",
+   "visible": false
+  },
+  {
+   "label": "과거사관련업무지원단",
+   "visible": false
+  },
+  {
+   "label": "관세청",
+   "visible": false
+  },
+  {
+   "label": "과학기술정보통신부",
+   "visible": false
+  },
+  {
+   "label": "고용노동부",
+   "visible": false
+  },
+  {
+   "label": "교육부",
+   "visible": false
+  },
+  {
+   "label": "국가유산청",
+   "visible": false
+  },
+  {
+   "label": "국가데이터처",
+   "visible": false
+  },
+  {
+   "label": "국민권익위원회",
+   "visible": false
+  },
+  {
+   "label": "국무조정실",
+   "visible": false
+  },
+  {
+   "label": "국방부",
+   "visible": false
+  },
+  {
+   "label": "국세청",
+   "visible": false
+  },
+  {
+   "label": "금융감독원",
+   "visible": false
+  },
+  {
+   "label": "국가보훈부",
+   "visible": false
+  },
+  {
+   "label": "국토교통부",
+   "visible": false
+  },
+  {
+   "label": "국회사무처",
+   "visible": false
+  },
+  {
+   "label": "기상청",
+   "visible": false
+  },
+  {
+   "label": "기획예산처",
+   "visible": false
+  },
+  {
+   "label": "기후에너지환경부",
+   "visible": false
+  },
+  {
+   "label": "농림축산식품부",
+   "visible": false
+  },
+  {
+   "label": "농촌진흥청",
+   "visible": false
+  },
+  {
+   "label": "대검찰청",
+   "visible": false
+  },
+  {
+   "label": "대법원",
+   "visible": false
+  },
+  {
+   "label": "대통령실",
+   "visible": false
+  },
+  {
+   "label": "문화체육관광부",
+   "visible": false
+  },
+  {
+   "label": "법무부",
+   "visible": false
+  },
+  {
+   "label": "법제처",
+   "visible": false
+  },
+  {
+   "label": "병무청",
+   "visible": false
+  },
+  {
+   "label": "보건복지부",
+   "visible": false
+  },
+  {
+   "label": "산림청",
+   "visible": false
+  },
+  {
+   "label": "산업통상부",
+   "visible": false
+  },
+  {
+   "label": "식품의약품안전처",
+   "visible": false
+  },
+  {
+   "label": "성평등가족부",
+   "visible": false
+  },
+  {
+   "label": "외교부",
+   "visible": false
+  },
+  {
+   "label": "재정기획부",
+   "visible": false
+  },
+  {
+   "label": "정부24",
+   "visible": false
+  },
+  {
+   "label": "조달청",
+   "visible": false
+  },
+  {
+   "label": "중소벤처기업부",
+   "visible": false
+  },
+  {
+   "label": "중앙선거관리위원회",
+   "visible": false
+  },
+  {
+   "label": "질병관리청",
+   "visible": false
+  },
+  {
+   "label": "지식재산처",
+   "visible": false
+  },
+  {
+   "label": "통일부",
+   "visible": false
+  },
+  {
+   "label": "해양수산부",
+   "visible": false
+  },
+  {
+   "label": "행정안전부",
+   "visible": false
+  },
+  {
+   "label": "헌법재판소",
+   "visible": false
+  },
+  {
+   "label": "대한민국시도지사협의회",
+   "visible": false
+  },
+  {
+   "label": "공무원메일",
+   "visible": false
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": false
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": true
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": true
+  },
+  {
+   "label": "경기도민헌장",
+   "visible": true
+  },
+  {
+   "label": "뷰어 다운로드",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "저작권 정책",
+   "visible": true
+  },
+  {
+   "label": "경기도 콜센터 031-120 (365일 24시간)",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": false
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "中國語",
+   "visible": false
+  },
+  {
+   "label": "Tiếng việt",
+   "visible": false
+  },
+  {
+   "label": "日本語",
+   "visible": false
+  },
+  {
+   "label": "공무원 메일",
+   "visible": true
+  },
+  {
+   "label": "국가상징 알아보기",
+   "visible": true
+  },
+  {
+   "label": "경기도청 웹접근성 인증됨 -과학기술정보통신부",
+   "visible": true
+  },
+  {
+   "label": "TTS 재생",
+   "visible": false
+  },
+  {
+   "label": "언어 선택 (Language)",
+   "visible": false
+  },
+  {
+   "label": "번역기 설정",
+   "visible": false
+  },
+  {
+   "label": "언어선택 기본언어",
+   "visible": false
+  },
+  {
+   "label": "메뉴읽기 메뉴 건너뛰기 메뉴 읽어주기",
+   "visible": false
+  },
+  {
+   "label": "메뉴 건너뛰기",
+   "visible": false
+  },
+  {
+   "label": "메뉴 읽어주기",
+   "visible": false
+  }
+ ]
+}

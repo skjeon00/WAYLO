@@ -1,0 +1,1850 @@
+{
+ "url": "https://www.yonsei.ac.kr/sc/index.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "하단 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "ENG website (for foreigners).",
+   "visible": true
+  },
+  {
+   "label": "OK",
+   "visible": true
+  },
+  {
+   "label": "미래캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "총동문회",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "팝업존 열기",
+   "visible": true
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "MENU",
+   "visible": true
+  },
+  {
+   "label": "미래캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "브로슈어",
+   "visible": true
+  },
+  {
+   "label": "연세소식",
+   "visible": true
+  },
+  {
+   "label": "연세춘추",
+   "visible": true
+  },
+  {
+   "label": "140주년 기념백서",
+   "visible": true
+  },
+  {
+   "label": "FAQ",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "메뉴 닫기",
+   "visible": true
+  },
+  {
+   "label": "메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "미래캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "연세소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말/프로필",
+   "visible": false
+  },
+  {
+   "label": "연설문",
+   "visible": false
+  },
+  {
+   "label": "동정",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "연세비전",
+   "visible": false
+  },
+  {
+   "label": "건학정신,연세이념",
+   "visible": false
+  },
+  {
+   "label": "비전선언문",
+   "visible": false
+  },
+  {
+   "label": "비전체계도",
+   "visible": false
+  },
+  {
+   "label": "연세연혁",
+   "visible": false
+  },
+  {
+   "label": "연세의 발자취",
+   "visible": false
+  },
+  {
+   "label": "연표",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "현황",
+   "visible": false
+  },
+  {
+   "label": "평가",
+   "visible": false
+  },
+  {
+   "label": "나눔활동",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "공존과소통위원회",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "규정집",
+   "visible": false
+  },
+  {
+   "label": "안전·보건 목표 및 경영방침",
+   "visible": false
+  },
+  {
+   "label": "리스크 매니지먼트",
+   "visible": false
+  },
+  {
+   "label": "성평등계획",
+   "visible": false
+  },
+  {
+   "label": "연세상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "UI 연대기",
+   "visible": false
+  },
+  {
+   "label": "기념엠블렘",
+   "visible": false
+  },
+  {
+   "label": "노래",
+   "visible": false
+  },
+  {
+   "label": "구호",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 견학/신청",
+   "visible": false
+  },
+  {
+   "label": "견학공지",
+   "visible": false
+  },
+  {
+   "label": "단체 견학 안내 및 신청",
+   "visible": false
+  },
+  {
+   "label": "정기 견학 안내 및 신청",
+   "visible": false
+  },
+  {
+   "label": "특별 견학 안내 및 신청",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 소개",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 가이드",
+   "visible": false
+  },
+  {
+   "label": "건물과 길",
+   "visible": false
+  },
+  {
+   "label": "학생홍보대사",
+   "visible": false
+  },
+  {
+   "label": "교내전화번호",
+   "visible": false
+  },
+  {
+   "label": "교내홈페이지",
+   "visible": false
+  },
+  {
+   "label": "학교오시는길",
+   "visible": false
+  },
+  {
+   "label": "연구·산학",
+   "visible": true
+  },
+  {
+   "label": "연구활동",
+   "visible": false
+  },
+  {
+   "label": "연구성과 통계",
+   "visible": false
+  },
+  {
+   "label": "연구과제 공고",
+   "visible": false
+  },
+  {
+   "label": "연세리서치매거진",
+   "visible": false
+  },
+  {
+   "label": "연구자 연구정보",
+   "visible": false
+  },
+  {
+   "label": "대학원생 연구정보",
+   "visible": false
+  },
+  {
+   "label": "관련사이트",
+   "visible": false
+  },
+  {
+   "label": "개별연구자 성과",
+   "visible": false
+  },
+  {
+   "label": "명예의 전당",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "입학·교육",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "학부 입학",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "비학위과정",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": false
+  },
+  {
+   "label": "행정부서/기관",
+   "visible": false
+  },
+  {
+   "label": "행정부서",
+   "visible": false
+  },
+  {
+   "label": "부속기관",
+   "visible": false
+  },
+  {
+   "label": "대학·대학원소속부속기관",
+   "visible": false
+  },
+  {
+   "label": "부속교육기관",
+   "visible": false
+  },
+  {
+   "label": "기타기관",
+   "visible": false
+  },
+  {
+   "label": "서비스 이용안내",
+   "visible": false
+  },
+  {
+   "label": "복지/체육시설",
+   "visible": false
+  },
+  {
+   "label": "교통",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "대관 및 예약안내",
+   "visible": false
+  },
+  {
+   "label": "응급시설",
+   "visible": false
+  },
+  {
+   "label": "자치활동",
+   "visible": false
+  },
+  {
+   "label": "교내 분실물 게시판",
+   "visible": false
+  },
+  {
+   "label": "학사지원",
+   "visible": true
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "대학요람",
+   "visible": false
+  },
+  {
+   "label": "학부교육과정",
+   "visible": false
+  },
+  {
+   "label": "교과이수",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "성적 평가",
+   "visible": false
+  },
+  {
+   "label": "성적에 따른 상벌",
+   "visible": false
+  },
+  {
+   "label": "재수강",
+   "visible": false
+  },
+  {
+   "label": "전공신청/승인",
+   "visible": false
+  },
+  {
+   "label": "영어인증제",
+   "visible": false
+  },
+  {
+   "label": "유학 및 연수생",
+   "visible": false
+  },
+  {
+   "label": "교직과정",
+   "visible": false
+  },
+  {
+   "label": "평생교육사과정",
+   "visible": false
+  },
+  {
+   "label": "계절제 수업",
+   "visible": false
+  },
+  {
+   "label": "대학원과목 수강",
+   "visible": false
+  },
+  {
+   "label": "국내대학 교환프로그램",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "등록일정",
+   "visible": false
+  },
+  {
+   "label": "등록금 명세표",
+   "visible": false
+  },
+  {
+   "label": "등록금납부/반환",
+   "visible": false
+  },
+  {
+   "label": "대상별 등록금 납부",
+   "visible": false
+  },
+  {
+   "label": "학부장학금",
+   "visible": false
+  },
+  {
+   "label": "장학금 안내",
+   "visible": false
+  },
+  {
+   "label": "신문고장학금/신문고장학금(재난)",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "학부·대학원 증명 발급",
+   "visible": false
+  },
+  {
+   "label": "교직원 증명 발급",
+   "visible": false
+  },
+  {
+   "label": "온라인도우미/건의함",
+   "visible": false
+  },
+  {
+   "label": "각종 신청서양식 모음",
+   "visible": false
+  },
+  {
+   "label": "홍보 아카이브",
+   "visible": true
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "브로슈어",
+   "visible": false
+  },
+  {
+   "label": "연세소식",
+   "visible": false
+  },
+  {
+   "label": "행사일정",
+   "visible": false
+  },
+  {
+   "label": "사진",
+   "visible": false
+  },
+  {
+   "label": "뉴스룸",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론속연세",
+   "visible": false
+  },
+  {
+   "label": "사실은 이렇습니다",
+   "visible": false
+  },
+  {
+   "label": "소셜미디어",
+   "visible": false
+  },
+  {
+   "label": "학생언론",
+   "visible": false
+  },
+  {
+   "label": "촬영 안내 및 신청",
+   "visible": false
+  },
+  {
+   "label": "기타안내",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "학사FAQ",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "채용안내",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도안내",
+   "visible": false
+  },
+  {
+   "label": "공개청구 및 비공개대상정보",
+   "visible": false
+  },
+  {
+   "label": "정보공개 청구 접수",
+   "visible": false
+  },
+  {
+   "label": "사전정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개 청구 시스템",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보 목적 외 이용 및 제3자 제공대장",
+   "visible": false
+  },
+  {
+   "label": "영상정보처리기기 운영·관리 방침",
+   "visible": false
+  },
+  {
+   "label": "법적고지",
+   "visible": false
+  },
+  {
+   "label": "연세대학교 발전기금 안내",
+   "visible": true
+  },
+  {
+   "label": "개인정보 유출 사실 안내 및 사과문",
+   "visible": true
+  },
+  {
+   "label": "연세대학교 정규직원 (8급/시설기술) 채용 공고",
+   "visible": true
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "검색창 닫기",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "영상 음성 정지",
+   "visible": false
+  },
+  {
+   "label": "영상 음성 재생",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "연세대학교 브로슈어",
+   "visible": true
+  },
+  {
+   "label": "연세대학교 양자사업단",
+   "visible": true
+  },
+  {
+   "label": "연세의 발자취",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "연세의 시선",
+   "visible": true
+  },
+  {
+   "label": "“저는 전기찬데요” 남형두 교수 / 법학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "AI와 대학교육의 과제 AI혁신연구원 임일 부원장",
+   "visible": true
+  },
+  {
+   "label": "“저는 전기찬데요” 남형두 교수 / 법학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "AI와 대학교육의 과제 AI혁신연구원 임일 부원장",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": true
+  },
+  {
+   "label": "연세는 지금",
+   "visible": true
+  },
+  {
+   "label": "연구프론티어",
+   "visible": true
+  },
+  {
+   "label": "스콜라",
+   "visible": true
+  },
+  {
+   "label": "국가고시 합격자 초청 축하 오찬 개최",
+   "visible": true
+  },
+  {
+   "label": "국가고시 합격자 초청 축하 오찬 개최",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "모집",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "일반",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "개인정보 유출 사실 안내 및 사과문 2026-10-22 일반 NEW",
+   "visible": true
+  },
+  {
+   "label": "2026년 겨울 계절제 폐강 과목 안내(1차)2026-11-19학사NEW",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 1학기 학생설계전공 신청 안내2026-11-19학사NEW",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 강남장학회 장학생 모집 안내2026-11-13장학NEW",
+   "visible": false
+  },
+  {
+   "label": "미래 건설교통신기술인 장학사업 안내2026-11-13장학NEW",
+   "visible": false
+  },
+  {
+   "label": "2026 연세노벨위크 문학 심포지엄2026-11-10모집NEW",
+   "visible": false
+  },
+  {
+   "label": "2026 연세노벨위크2026-11-05모집NEW",
+   "visible": false
+  },
+  {
+   "label": "제4회 연세-박은관 문학상 시상식 개최 안내2026-11-12일반NEW",
+   "visible": false
+  },
+  {
+   "label": "Node2Shell 취약점 조치 안내2026-10-27일반NEW",
+   "visible": false
+  },
+  {
+   "label": "PHP 취약점 조치 안내2026-10-23일반NEW",
+   "visible": false
+  },
+  {
+   "label": "View More",
+   "visible": true
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "이전 달",
+   "visible": true
+  },
+  {
+   "label": "다음 달",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "등록일정",
+   "visible": true
+  },
+  {
+   "label": "행사일정",
+   "visible": true
+  },
+  {
+   "label": "행사일정",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "한국어학당",
+   "visible": true
+  },
+  {
+   "label": "외국어학당",
+   "visible": true
+  },
+  {
+   "label": "미래교육원",
+   "visible": true
+  },
+  {
+   "label": "신촌생활관",
+   "visible": true
+  },
+  {
+   "label": "송도학사",
+   "visible": true
+  },
+  {
+   "label": "연세사회공헌원",
+   "visible": true
+  },
+  {
+   "label": "윤리인권위원회",
+   "visible": true
+  },
+  {
+   "label": "교원정보시스템",
+   "visible": true
+  },
+  {
+   "label": "연세포털",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "LearnUs",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "커리어 연세",
+   "visible": true
+  },
+  {
+   "label": "교내전화번호",
+   "visible": true
+  },
+  {
+   "label": "교내홈페이지",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "한국어학당",
+   "visible": true
+  },
+  {
+   "label": "외국어학당",
+   "visible": true
+  },
+  {
+   "label": "미래교육원",
+   "visible": true
+  },
+  {
+   "label": "신촌생활관",
+   "visible": true
+  },
+  {
+   "label": "송도학사",
+   "visible": true
+  },
+  {
+   "label": "연세사회공헌원",
+   "visible": true
+  },
+  {
+   "label": "윤리인권위원회",
+   "visible": true
+  },
+  {
+   "label": "교원정보시스템",
+   "visible": true
+  },
+  {
+   "label": "연세포털",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "LearnUs",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "커리어 연세",
+   "visible": true
+  },
+  {
+   "label": "교내전화번호",
+   "visible": true
+  },
+  {
+   "label": "교내홈페이지",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "의견 게시판 바로가기",
+   "visible": false
+  },
+  {
+   "label": "채용공고",
+   "visible": true
+  },
+  {
+   "label": "입찰공고",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "법적고지",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "연세대학교 관련사이트",
+   "visible": true
+  },
+  {
+   "label": "학교법인",
+   "visible": true
+  },
+  {
+   "label": "연세의료원",
+   "visible": true
+  },
+  {
+   "label": "세브란스병원",
+   "visible": true
+  },
+  {
+   "label": "강남세브란스병원",
+   "visible": true
+  },
+  {
+   "label": "용인세브란스병원",
+   "visible": true
+  },
+  {
+   "label": "원주세브란스기독병원",
+   "visible": true
+  },
+  {
+   "label": "연세유업",
+   "visible": true
+  },
+  {
+   "label": "동문회관",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "장학금 안내",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "학사행정",
+   "visible": true
+  },
+  {
+   "label": "온라인도우미",
+   "visible": true
+  },
+  {
+   "label": "브로슈어",
+   "visible": true
+  },
+  {
+   "label": "대학 입학안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 가이드",
+   "visible": true
+  },
+  {
+   "label": "대학원 입학안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 견학신청",
+   "visible": true
+  },
+  {
+   "label": "채용공고",
+   "visible": true
+  },
+  {
+   "label": "교내 전화번호",
+   "visible": true
+  },
+  {
+   "label": "대관 및 예약안내",
+   "visible": true
+  },
+  {
+   "label": "오시는 길",
+   "visible": true
+  },
+  {
+   "label": "팝업창 닫기",
+   "visible": false
+  }
+ ]
+}

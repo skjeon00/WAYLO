@@ -1,0 +1,42 @@
+{
+ "url": "https://www.nps.or.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "中文",
+   "visible": false
+  },
+  {
+   "label": "Thailand",
+   "visible": false
+  },
+  {
+   "label": "Indonesia",
+   "visible": false
+  },
+  {
+   "label": "Vietnam",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  }
+ ]
+}

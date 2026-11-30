@@ -1,0 +1,82 @@
+{
+ "url": "https://www.korail.com/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "한국어",
+   "visible": true
+  },
+  {
+   "label": "English(영어)",
+   "visible": true
+  },
+  {
+   "label": "日本語(일본어)",
+   "visible": true
+  },
+  {
+   "label": "中文(简体)(중문-간체)",
+   "visible": true
+  },
+  {
+   "label": "中文(繁體)(중문-번체)",
+   "visible": true
+  },
+  {
+   "label": "Tiếng Việt(베트남어)",
+   "visible": true
+  },
+  {
+   "label": "ภาษาไทย(태국어)",
+   "visible": true
+  },
+  {
+   "label": "Indonesia(인니어)",
+   "visible": true
+  },
+  {
+   "label": "Français(프랑스어)",
+   "visible": true
+  },
+  {
+   "label": "Deutsch(독일어)",
+   "visible": true
+  },
+  {
+   "label": "Монгол(몽골어)",
+   "visible": true
+  },
+  {
+   "label": "새로 여는 미래교통함께하는 한국철도",
+   "visible": true
+  },
+  {
+   "label": "여행의 시작은코레일에서",
+   "visible": true
+  },
+  {
+   "label": "마음의 쉼표를 찾아서행복을 만나는 여행",
+   "visible": true
+  },
+  {
+   "label": "출발역 도착역 바꾸기",
+   "visible": true
+  },
+  {
+   "label": "열차조회",
+   "visible": true
+  }
+ ]
+}

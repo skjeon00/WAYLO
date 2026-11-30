@@ -1,0 +1,4162 @@
+{
+ "url": "https://www.ewha.ac.kr/ewha/index.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "기부하기",
+   "visible": true
+  },
+  {
+   "label": "이화포탈",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "이화여자대학교 EWHA WOMANS UNIVERSITY",
+   "visible": true
+  },
+  {
+   "label": "이화소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "총장활동",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "학교법인 이화학당",
+   "visible": false
+  },
+  {
+   "label": "법인이사회",
+   "visible": false
+  },
+  {
+   "label": "산하 교육기관",
+   "visible": false
+  },
+  {
+   "label": "안전보건 목표 및 경영방침",
+   "visible": false
+  },
+  {
+   "label": "이화정신 / 비전",
+   "visible": false
+  },
+  {
+   "label": "교육목적",
+   "visible": false
+  },
+  {
+   "label": "교육목표",
+   "visible": false
+  },
+  {
+   "label": "인재상 및 핵심역량",
+   "visible": false
+  },
+  {
+   "label": "이화비전",
+   "visible": false
+  },
+  {
+   "label": "5대 전략목표",
+   "visible": false
+  },
+  {
+   "label": "비전선언문",
+   "visible": false
+  },
+  {
+   "label": "윤리헌장",
+   "visible": false
+  },
+  {
+   "label": "이화역사 / 상징",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스역사",
+   "visible": false
+  },
+  {
+   "label": "교명",
+   "visible": false
+  },
+  {
+   "label": "교훈",
+   "visible": false
+  },
+  {
+   "label": "교가 / 노래",
+   "visible": false
+  },
+  {
+   "label": "교표",
+   "visible": false
+  },
+  {
+   "label": "UI / SI",
+   "visible": false
+  },
+  {
+   "label": "학교현황",
+   "visible": false
+  },
+  {
+   "label": "일반현황",
+   "visible": false
+  },
+  {
+   "label": "예결산공고",
+   "visible": false
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": false
+  },
+  {
+   "label": "기관장업무추진비",
+   "visible": false
+  },
+  {
+   "label": "기부금 공시",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "ESG/Sustainability",
+   "visible": false
+  },
+  {
+   "label": "성평등계획(GEP)",
+   "visible": false
+  },
+  {
+   "label": "규칙집",
+   "visible": false
+  },
+  {
+   "label": "기관안내",
+   "visible": false
+  },
+  {
+   "label": "기구표",
+   "visible": false
+  },
+  {
+   "label": "부총장",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": false
+  },
+  {
+   "label": "직·부속기관",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "VR 투어",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "교원검색",
+   "visible": false
+  },
+  {
+   "label": "전화번호부",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "대학 입학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "전문·특수대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "공개강좌(비학위과정)",
+   "visible": false
+  },
+  {
+   "label": "대학·대학원",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "음악대학",
+   "visible": false
+  },
+  {
+   "label": "조형예술대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "신산업융합대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "스크랜튼대학",
+   "visible": false
+  },
+  {
+   "label": "인공지능대학",
+   "visible": false
+  },
+  {
+   "label": "호크마교양대학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "자연과학계열",
+   "visible": false
+  },
+  {
+   "label": "공학계열",
+   "visible": false
+  },
+  {
+   "label": "예체능계열",
+   "visible": false
+  },
+  {
+   "label": "의학계열",
+   "visible": false
+  },
+  {
+   "label": "학과간협동과정",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "통역번역대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "디자인대학원",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "신학대학원",
+   "visible": false
+  },
+  {
+   "label": "정책과학대학원",
+   "visible": false
+  },
+  {
+   "label": "공연예술대학원",
+   "visible": false
+  },
+  {
+   "label": "임상바이오헬스대학원",
+   "visible": false
+  },
+  {
+   "label": "임상치의학대학원",
+   "visible": false
+  },
+  {
+   "label": "외국어교육특수대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "간호대학원",
+   "visible": false
+  },
+  {
+   "label": "연구·산학",
+   "visible": true
+  },
+  {
+   "label": "연구처/산학협력단 안내",
+   "visible": false
+  },
+  {
+   "label": "연구자 정보(PURE)",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "2026",
+   "visible": false
+  },
+  {
+   "label": "2025",
+   "visible": false
+  },
+  {
+   "label": "2024",
+   "visible": false
+  },
+  {
+   "label": "2023",
+   "visible": false
+  },
+  {
+   "label": "2022",
+   "visible": false
+  },
+  {
+   "label": "2021",
+   "visible": false
+  },
+  {
+   "label": "2020",
+   "visible": false
+  },
+  {
+   "label": "2019",
+   "visible": false
+  },
+  {
+   "label": "2018",
+   "visible": false
+  },
+  {
+   "label": "2017",
+   "visible": false
+  },
+  {
+   "label": "2016",
+   "visible": false
+  },
+  {
+   "label": "2015",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "전공선택",
+   "visible": false
+  },
+  {
+   "label": "수강",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "교원자격증",
+   "visible": false
+  },
+  {
+   "label": "평생교육사자격증",
+   "visible": false
+  },
+  {
+   "label": "학위과정연계",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "장학일정",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "장학금 안내",
+   "visible": false
+  },
+  {
+   "label": "장학FAQ",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "교과과정 및 교과목 소개",
+   "visible": false
+  },
+  {
+   "label": "전공별 교과과정 보기",
+   "visible": false
+  },
+  {
+   "label": "외국인학생 예외사항",
+   "visible": false
+  },
+  {
+   "label": "강의시간표/계획안",
+   "visible": false
+  },
+  {
+   "label": "학부",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "국제교류 프로그램",
+   "visible": false
+  },
+  {
+   "label": "교환학생",
+   "visible": false
+  },
+  {
+   "label": "해외학습",
+   "visible": false
+  },
+  {
+   "label": "단기특별교류",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "증명발급안내",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "i@EWHA(신입생 대학생활안내)",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "학생단체 활동 가이드",
+   "visible": false
+  },
+  {
+   "label": "학생회",
+   "visible": false
+  },
+  {
+   "label": "중앙동아리",
+   "visible": false
+  },
+  {
+   "label": "서포터즈",
+   "visible": false
+  },
+  {
+   "label": "언론활동",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "멘토링",
+   "visible": false
+  },
+  {
+   "label": "이화 ROTC",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "취업/현장실습지원",
+   "visible": false
+  },
+  {
+   "label": "학술지원",
+   "visible": false
+  },
+  {
+   "label": "행사지원",
+   "visible": false
+  },
+  {
+   "label": "상담지원",
+   "visible": false
+  },
+  {
+   "label": "고시지원",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원",
+   "visible": false
+  },
+  {
+   "label": "북한이탈주민학생지원",
+   "visible": false
+  },
+  {
+   "label": "학생증 발급",
+   "visible": false
+  },
+  {
+   "label": "기타서비스",
+   "visible": false
+  },
+  {
+   "label": "생활지원",
+   "visible": false
+  },
+  {
+   "label": "식당",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "휘트니스/체육시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "대학건강센터",
+   "visible": false
+  },
+  {
+   "label": "기도실",
+   "visible": false
+  },
+  {
+   "label": "수련관",
+   "visible": false
+  },
+  {
+   "label": "공간사용안내",
+   "visible": false
+  },
+  {
+   "label": "IT/기술지원",
+   "visible": false
+  },
+  {
+   "label": "메일",
+   "visible": false
+  },
+  {
+   "label": "네트워크/DNS",
+   "visible": false
+  },
+  {
+   "label": "홈페이지",
+   "visible": false
+  },
+  {
+   "label": "이화 모바일 학생지원",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "노트북",
+   "visible": false
+  },
+  {
+   "label": "개방실습실",
+   "visible": false
+  },
+  {
+   "label": "IT One-Stop 서비스",
+   "visible": false
+  },
+  {
+   "label": "강의실 기술지원",
+   "visible": false
+  },
+  {
+   "label": "IT FAQ",
+   "visible": false
+  },
+  {
+   "label": "뉴스센터",
+   "visible": true
+  },
+  {
+   "label": "이화소식",
+   "visible": false
+  },
+  {
+   "label": "이화뉴스",
+   "visible": false
+  },
+  {
+   "label": "기관/학과 소식",
+   "visible": false
+  },
+  {
+   "label": "언론에 비친 이화",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사안내",
+   "visible": false
+  },
+  {
+   "label": "행사/소식",
+   "visible": false
+  },
+  {
+   "label": "이화 스토리",
+   "visible": false
+  },
+  {
+   "label": "이화 피플",
+   "visible": false
+  },
+  {
+   "label": "이화 역사",
+   "visible": false
+  },
+  {
+   "label": "이화 포토",
+   "visible": false
+  },
+  {
+   "label": "기부스토리",
+   "visible": false
+  },
+  {
+   "label": "홍보 라이브러리",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "홍보책자",
+   "visible": false
+  },
+  {
+   "label": "소식지",
+   "visible": false
+  },
+  {
+   "label": "EWHA MAGAZINE",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 열기",
+   "visible": true
+  },
+  {
+   "label": "이화포탈",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "이화여자대학교 EWHA WOMANS UNIVERSITY",
+   "visible": true
+  },
+  {
+   "label": "이화소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "총장활동",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "학교법인 이화학당",
+   "visible": false
+  },
+  {
+   "label": "법인이사회",
+   "visible": false
+  },
+  {
+   "label": "산하 교육기관",
+   "visible": false
+  },
+  {
+   "label": "안전보건 목표 및 경영방침",
+   "visible": false
+  },
+  {
+   "label": "이화정신 / 비전",
+   "visible": false
+  },
+  {
+   "label": "교육목적",
+   "visible": false
+  },
+  {
+   "label": "교육목표",
+   "visible": false
+  },
+  {
+   "label": "인재상 및 핵심역량",
+   "visible": false
+  },
+  {
+   "label": "이화비전",
+   "visible": false
+  },
+  {
+   "label": "5대 전략목표",
+   "visible": false
+  },
+  {
+   "label": "비전선언문",
+   "visible": false
+  },
+  {
+   "label": "윤리헌장",
+   "visible": false
+  },
+  {
+   "label": "이화역사 / 상징",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스역사",
+   "visible": false
+  },
+  {
+   "label": "교명",
+   "visible": false
+  },
+  {
+   "label": "교훈",
+   "visible": false
+  },
+  {
+   "label": "교가 / 노래",
+   "visible": false
+  },
+  {
+   "label": "교표",
+   "visible": false
+  },
+  {
+   "label": "UI / SI",
+   "visible": false
+  },
+  {
+   "label": "학교현황",
+   "visible": false
+  },
+  {
+   "label": "일반현황",
+   "visible": false
+  },
+  {
+   "label": "예결산공고",
+   "visible": false
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": false
+  },
+  {
+   "label": "기관장업무추진비",
+   "visible": false
+  },
+  {
+   "label": "기부금 공시",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "ESG/Sustainability",
+   "visible": false
+  },
+  {
+   "label": "성평등계획(GEP)",
+   "visible": false
+  },
+  {
+   "label": "규칙집",
+   "visible": false
+  },
+  {
+   "label": "기관안내",
+   "visible": false
+  },
+  {
+   "label": "기구표",
+   "visible": false
+  },
+  {
+   "label": "부총장",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": false
+  },
+  {
+   "label": "직·부속기관",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "VR 투어",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "교원검색",
+   "visible": false
+  },
+  {
+   "label": "전화번호부",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "대학 입학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "전문·특수대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "공개강좌(비학위과정)",
+   "visible": false
+  },
+  {
+   "label": "대학·대학원",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "음악대학",
+   "visible": false
+  },
+  {
+   "label": "조형예술대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "신산업융합대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "스크랜튼대학",
+   "visible": false
+  },
+  {
+   "label": "인공지능대학",
+   "visible": false
+  },
+  {
+   "label": "호크마교양대학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "자연과학계열",
+   "visible": false
+  },
+  {
+   "label": "공학계열",
+   "visible": false
+  },
+  {
+   "label": "예체능계열",
+   "visible": false
+  },
+  {
+   "label": "의학계열",
+   "visible": false
+  },
+  {
+   "label": "학과간협동과정",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "통역번역대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "디자인대학원",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "신학대학원",
+   "visible": false
+  },
+  {
+   "label": "정책과학대학원",
+   "visible": false
+  },
+  {
+   "label": "공연예술대학원",
+   "visible": false
+  },
+  {
+   "label": "임상바이오헬스대학원",
+   "visible": false
+  },
+  {
+   "label": "임상치의학대학원",
+   "visible": false
+  },
+  {
+   "label": "외국어교육특수대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "간호대학원",
+   "visible": false
+  },
+  {
+   "label": "연구·산학",
+   "visible": true
+  },
+  {
+   "label": "연구처/산학협력단 안내",
+   "visible": false
+  },
+  {
+   "label": "연구자 정보(PURE)",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "2026",
+   "visible": false
+  },
+  {
+   "label": "2025",
+   "visible": false
+  },
+  {
+   "label": "2024",
+   "visible": false
+  },
+  {
+   "label": "2023",
+   "visible": false
+  },
+  {
+   "label": "2022",
+   "visible": false
+  },
+  {
+   "label": "2021",
+   "visible": false
+  },
+  {
+   "label": "2020",
+   "visible": false
+  },
+  {
+   "label": "2019",
+   "visible": false
+  },
+  {
+   "label": "2018",
+   "visible": false
+  },
+  {
+   "label": "2017",
+   "visible": false
+  },
+  {
+   "label": "2016",
+   "visible": false
+  },
+  {
+   "label": "2015",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "전공선택",
+   "visible": false
+  },
+  {
+   "label": "수강",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "교원자격증",
+   "visible": false
+  },
+  {
+   "label": "평생교육사자격증",
+   "visible": false
+  },
+  {
+   "label": "학위과정연계",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "장학일정",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "장학금 안내",
+   "visible": false
+  },
+  {
+   "label": "장학FAQ",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "교과과정 및 교과목 소개",
+   "visible": false
+  },
+  {
+   "label": "전공별 교과과정 보기",
+   "visible": false
+  },
+  {
+   "label": "외국인학생 예외사항",
+   "visible": false
+  },
+  {
+   "label": "강의시간표/계획안",
+   "visible": false
+  },
+  {
+   "label": "학부",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "국제교류 프로그램",
+   "visible": false
+  },
+  {
+   "label": "교환학생",
+   "visible": false
+  },
+  {
+   "label": "해외학습",
+   "visible": false
+  },
+  {
+   "label": "단기특별교류",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "증명발급안내",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "i@EWHA(신입생 대학생활안내)",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "학생단체 활동 가이드",
+   "visible": false
+  },
+  {
+   "label": "학생회",
+   "visible": false
+  },
+  {
+   "label": "중앙동아리",
+   "visible": false
+  },
+  {
+   "label": "서포터즈",
+   "visible": false
+  },
+  {
+   "label": "언론활동",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "멘토링",
+   "visible": false
+  },
+  {
+   "label": "이화 ROTC",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "취업/현장실습지원",
+   "visible": false
+  },
+  {
+   "label": "학술지원",
+   "visible": false
+  },
+  {
+   "label": "행사지원",
+   "visible": false
+  },
+  {
+   "label": "상담지원",
+   "visible": false
+  },
+  {
+   "label": "고시지원",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원",
+   "visible": false
+  },
+  {
+   "label": "북한이탈주민학생지원",
+   "visible": false
+  },
+  {
+   "label": "학생증 발급",
+   "visible": false
+  },
+  {
+   "label": "기타서비스",
+   "visible": false
+  },
+  {
+   "label": "생활지원",
+   "visible": false
+  },
+  {
+   "label": "식당",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "휘트니스/체육시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "대학건강센터",
+   "visible": false
+  },
+  {
+   "label": "기도실",
+   "visible": false
+  },
+  {
+   "label": "수련관",
+   "visible": false
+  },
+  {
+   "label": "공간사용안내",
+   "visible": false
+  },
+  {
+   "label": "IT/기술지원",
+   "visible": false
+  },
+  {
+   "label": "메일",
+   "visible": false
+  },
+  {
+   "label": "네트워크/DNS",
+   "visible": false
+  },
+  {
+   "label": "홈페이지",
+   "visible": false
+  },
+  {
+   "label": "이화 모바일 학생지원",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "노트북",
+   "visible": false
+  },
+  {
+   "label": "개방실습실",
+   "visible": false
+  },
+  {
+   "label": "IT One-Stop 서비스",
+   "visible": false
+  },
+  {
+   "label": "강의실 기술지원",
+   "visible": false
+  },
+  {
+   "label": "IT FAQ",
+   "visible": false
+  },
+  {
+   "label": "뉴스센터",
+   "visible": true
+  },
+  {
+   "label": "이화소식",
+   "visible": false
+  },
+  {
+   "label": "이화뉴스",
+   "visible": false
+  },
+  {
+   "label": "기관/학과 소식",
+   "visible": false
+  },
+  {
+   "label": "언론에 비친 이화",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사안내",
+   "visible": false
+  },
+  {
+   "label": "행사/소식",
+   "visible": false
+  },
+  {
+   "label": "이화 스토리",
+   "visible": false
+  },
+  {
+   "label": "이화 피플",
+   "visible": false
+  },
+  {
+   "label": "이화 역사",
+   "visible": false
+  },
+  {
+   "label": "이화 포토",
+   "visible": false
+  },
+  {
+   "label": "기부스토리",
+   "visible": false
+  },
+  {
+   "label": "홍보 라이브러리",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "홍보책자",
+   "visible": false
+  },
+  {
+   "label": "소식지",
+   "visible": false
+  },
+  {
+   "label": "EWHA MAGAZINE",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 열기",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "#입학",
+   "visible": true
+  },
+  {
+   "label": "#학사일정",
+   "visible": true
+  },
+  {
+   "label": "#장학금",
+   "visible": true
+  },
+  {
+   "label": "#기부금",
+   "visible": true
+  },
+  {
+   "label": "#140주년",
+   "visible": true
+  },
+  {
+   "label": "이화소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "프로필",
+   "visible": true
+  },
+  {
+   "label": "총장활동",
+   "visible": true
+  },
+  {
+   "label": "역대총장",
+   "visible": true
+  },
+  {
+   "label": "학교법인",
+   "visible": true
+  },
+  {
+   "label": "학교법인 이화학당",
+   "visible": true
+  },
+  {
+   "label": "법인이사회",
+   "visible": true
+  },
+  {
+   "label": "산하 교육기관",
+   "visible": true
+  },
+  {
+   "label": "안전보건 목표 및 경영방침",
+   "visible": true
+  },
+  {
+   "label": "이화정신 / 비전",
+   "visible": true
+  },
+  {
+   "label": "교육목적",
+   "visible": true
+  },
+  {
+   "label": "교육목표",
+   "visible": true
+  },
+  {
+   "label": "인재상 및 핵심역량",
+   "visible": true
+  },
+  {
+   "label": "이화비전",
+   "visible": true
+  },
+  {
+   "label": "5대 전략목표",
+   "visible": true
+  },
+  {
+   "label": "비전선언문",
+   "visible": true
+  },
+  {
+   "label": "윤리헌장",
+   "visible": true
+  },
+  {
+   "label": "이화역사 / 상징",
+   "visible": true
+  },
+  {
+   "label": "연혁",
+   "visible": true
+  },
+  {
+   "label": "역사",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스역사",
+   "visible": true
+  },
+  {
+   "label": "교명",
+   "visible": true
+  },
+  {
+   "label": "교훈",
+   "visible": true
+  },
+  {
+   "label": "교가 / 노래",
+   "visible": true
+  },
+  {
+   "label": "교표",
+   "visible": true
+  },
+  {
+   "label": "UI / SI",
+   "visible": true
+  },
+  {
+   "label": "학교현황",
+   "visible": true
+  },
+  {
+   "label": "일반현황",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": true
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": true
+  },
+  {
+   "label": "기관장업무추진비",
+   "visible": true
+  },
+  {
+   "label": "기부금 공시",
+   "visible": true
+  },
+  {
+   "label": "대학평의원회",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가",
+   "visible": true
+  },
+  {
+   "label": "ESG/Sustainability",
+   "visible": true
+  },
+  {
+   "label": "성평등계획(GEP)",
+   "visible": true
+  },
+  {
+   "label": "규칙집",
+   "visible": true
+  },
+  {
+   "label": "기관안내",
+   "visible": true
+  },
+  {
+   "label": "기구표",
+   "visible": true
+  },
+  {
+   "label": "부총장",
+   "visible": true
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": true
+  },
+  {
+   "label": "직·부속기관",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "VR 투어",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": true
+  },
+  {
+   "label": "주차안내",
+   "visible": true
+  },
+  {
+   "label": "교원검색",
+   "visible": true
+  },
+  {
+   "label": "전화번호부",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "대학 입학",
+   "visible": true
+  },
+  {
+   "label": "일반대학원 입학",
+   "visible": true
+  },
+  {
+   "label": "전문·특수대학원 입학",
+   "visible": true
+  },
+  {
+   "label": "공개강좌(비학위과정)",
+   "visible": true
+  },
+  {
+   "label": "대학·대학원",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "인문과학대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "자연과학대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "음악대학",
+   "visible": true
+  },
+  {
+   "label": "조형예술대학",
+   "visible": true
+  },
+  {
+   "label": "사범대학",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "신산업융합대학",
+   "visible": true
+  },
+  {
+   "label": "의과대학",
+   "visible": true
+  },
+  {
+   "label": "간호대학",
+   "visible": true
+  },
+  {
+   "label": "약학대학",
+   "visible": true
+  },
+  {
+   "label": "스크랜튼대학",
+   "visible": true
+  },
+  {
+   "label": "인공지능대학",
+   "visible": true
+  },
+  {
+   "label": "호크마교양대학",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "인문사회계열",
+   "visible": true
+  },
+  {
+   "label": "자연과학계열",
+   "visible": true
+  },
+  {
+   "label": "공학계열",
+   "visible": true
+  },
+  {
+   "label": "예체능계열",
+   "visible": true
+  },
+  {
+   "label": "의학계열",
+   "visible": true
+  },
+  {
+   "label": "학과간협동과정",
+   "visible": true
+  },
+  {
+   "label": "전문대학원",
+   "visible": true
+  },
+  {
+   "label": "국제대학원",
+   "visible": true
+  },
+  {
+   "label": "통역번역대학원",
+   "visible": true
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": true
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "특수대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "디자인대학원",
+   "visible": true
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": true
+  },
+  {
+   "label": "신학대학원",
+   "visible": true
+  },
+  {
+   "label": "정책과학대학원",
+   "visible": true
+  },
+  {
+   "label": "공연예술대학원",
+   "visible": true
+  },
+  {
+   "label": "임상바이오헬스대학원",
+   "visible": true
+  },
+  {
+   "label": "임상치의학대학원",
+   "visible": true
+  },
+  {
+   "label": "외국어교육특수대학원",
+   "visible": true
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": true
+  },
+  {
+   "label": "간호대학원",
+   "visible": true
+  },
+  {
+   "label": "연구·산학",
+   "visible": true
+  },
+  {
+   "label": "연구처/산학협력단 안내",
+   "visible": true
+  },
+  {
+   "label": "연구자 정보(PURE)",
+   "visible": true
+  },
+  {
+   "label": "연구성과",
+   "visible": true
+  },
+  {
+   "label": "연구소식",
+   "visible": true
+  },
+  {
+   "label": "연구기관",
+   "visible": true
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "2026",
+   "visible": true
+  },
+  {
+   "label": "2025",
+   "visible": true
+  },
+  {
+   "label": "2024",
+   "visible": true
+  },
+  {
+   "label": "2023",
+   "visible": true
+  },
+  {
+   "label": "2022",
+   "visible": true
+  },
+  {
+   "label": "2021",
+   "visible": true
+  },
+  {
+   "label": "2020",
+   "visible": true
+  },
+  {
+   "label": "2019",
+   "visible": true
+  },
+  {
+   "label": "2018",
+   "visible": true
+  },
+  {
+   "label": "2017",
+   "visible": true
+  },
+  {
+   "label": "2016",
+   "visible": true
+  },
+  {
+   "label": "2015",
+   "visible": true
+  },
+  {
+   "label": "학사정보",
+   "visible": true
+  },
+  {
+   "label": "등록",
+   "visible": true
+  },
+  {
+   "label": "학적변동",
+   "visible": true
+  },
+  {
+   "label": "전공선택",
+   "visible": true
+  },
+  {
+   "label": "수강",
+   "visible": true
+  },
+  {
+   "label": "성적",
+   "visible": true
+  },
+  {
+   "label": "학점인정",
+   "visible": true
+  },
+  {
+   "label": "졸업",
+   "visible": true
+  },
+  {
+   "label": "교원자격증",
+   "visible": true
+  },
+  {
+   "label": "평생교육사자격증",
+   "visible": true
+  },
+  {
+   "label": "학위과정연계",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "장학일정",
+   "visible": true
+  },
+  {
+   "label": "장학공지",
+   "visible": true
+  },
+  {
+   "label": "장학금 안내",
+   "visible": true
+  },
+  {
+   "label": "장학FAQ",
+   "visible": true
+  },
+  {
+   "label": "교과과정",
+   "visible": true
+  },
+  {
+   "label": "교과과정 및 교과목 소개",
+   "visible": true
+  },
+  {
+   "label": "전공별 교과과정 보기",
+   "visible": true
+  },
+  {
+   "label": "외국인학생 예외사항",
+   "visible": true
+  },
+  {
+   "label": "강의시간표/계획안",
+   "visible": true
+  },
+  {
+   "label": "학부",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "국제교류 프로그램",
+   "visible": true
+  },
+  {
+   "label": "교환학생",
+   "visible": true
+  },
+  {
+   "label": "해외학습",
+   "visible": true
+  },
+  {
+   "label": "단기특별교류",
+   "visible": true
+  },
+  {
+   "label": "증명발급",
+   "visible": true
+  },
+  {
+   "label": "증명발급안내",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "i@EWHA(신입생 대학생활안내)",
+   "visible": true
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "학생단체 활동 가이드",
+   "visible": true
+  },
+  {
+   "label": "학생회",
+   "visible": true
+  },
+  {
+   "label": "중앙동아리",
+   "visible": true
+  },
+  {
+   "label": "서포터즈",
+   "visible": true
+  },
+  {
+   "label": "언론활동",
+   "visible": true
+  },
+  {
+   "label": "사회봉사",
+   "visible": true
+  },
+  {
+   "label": "멘토링",
+   "visible": true
+  },
+  {
+   "label": "이화 ROTC",
+   "visible": true
+  },
+  {
+   "label": "학생지원",
+   "visible": true
+  },
+  {
+   "label": "취업/현장실습지원",
+   "visible": true
+  },
+  {
+   "label": "학술지원",
+   "visible": true
+  },
+  {
+   "label": "행사지원",
+   "visible": true
+  },
+  {
+   "label": "상담지원",
+   "visible": true
+  },
+  {
+   "label": "고시지원",
+   "visible": true
+  },
+  {
+   "label": "장애학생지원",
+   "visible": true
+  },
+  {
+   "label": "북한이탈주민학생지원",
+   "visible": true
+  },
+  {
+   "label": "학생증 발급",
+   "visible": true
+  },
+  {
+   "label": "기타서비스",
+   "visible": true
+  },
+  {
+   "label": "생활지원",
+   "visible": true
+  },
+  {
+   "label": "식당",
+   "visible": true
+  },
+  {
+   "label": "기숙사",
+   "visible": true
+  },
+  {
+   "label": "휘트니스/체육시설",
+   "visible": true
+  },
+  {
+   "label": "편의시설",
+   "visible": true
+  },
+  {
+   "label": "대학건강센터",
+   "visible": true
+  },
+  {
+   "label": "기도실",
+   "visible": true
+  },
+  {
+   "label": "수련관",
+   "visible": true
+  },
+  {
+   "label": "공간사용안내",
+   "visible": true
+  },
+  {
+   "label": "IT/기술지원",
+   "visible": true
+  },
+  {
+   "label": "메일",
+   "visible": true
+  },
+  {
+   "label": "네트워크/DNS",
+   "visible": true
+  },
+  {
+   "label": "홈페이지",
+   "visible": true
+  },
+  {
+   "label": "이화 모바일 학생지원",
+   "visible": true
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": true
+  },
+  {
+   "label": "노트북",
+   "visible": true
+  },
+  {
+   "label": "개방실습실",
+   "visible": true
+  },
+  {
+   "label": "IT One-Stop 서비스",
+   "visible": true
+  },
+  {
+   "label": "강의실 기술지원",
+   "visible": true
+  },
+  {
+   "label": "IT FAQ",
+   "visible": true
+  },
+  {
+   "label": "뉴스센터",
+   "visible": true
+  },
+  {
+   "label": "이화소식",
+   "visible": true
+  },
+  {
+   "label": "이화뉴스",
+   "visible": true
+  },
+  {
+   "label": "기관/학과 소식",
+   "visible": true
+  },
+  {
+   "label": "언론에 비친 이화",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "행사안내",
+   "visible": true
+  },
+  {
+   "label": "행사/소식",
+   "visible": true
+  },
+  {
+   "label": "이화 스토리",
+   "visible": true
+  },
+  {
+   "label": "이화 피플",
+   "visible": true
+  },
+  {
+   "label": "이화 역사",
+   "visible": true
+  },
+  {
+   "label": "이화 포토",
+   "visible": true
+  },
+  {
+   "label": "기부스토리",
+   "visible": true
+  },
+  {
+   "label": "홍보 라이브러리",
+   "visible": true
+  },
+  {
+   "label": "홍보영상",
+   "visible": true
+  },
+  {
+   "label": "홍보책자",
+   "visible": true
+  },
+  {
+   "label": "소식지",
+   "visible": true
+  },
+  {
+   "label": "EWHA MAGAZINE",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": false
+  },
+  {
+   "label": "KOR",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 닫기",
+   "visible": false
+  },
+  {
+   "label": "이화소개",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "대학·대학원",
+   "visible": false
+  },
+  {
+   "label": "연구·산학",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "뉴스센터",
+   "visible": false
+  },
+  {
+   "label": "이화포탈",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "총장활동",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "학교법인 이화학당",
+   "visible": false
+  },
+  {
+   "label": "법인이사회",
+   "visible": false
+  },
+  {
+   "label": "산하 교육기관",
+   "visible": false
+  },
+  {
+   "label": "안전보건 목표 및 경영방침",
+   "visible": false
+  },
+  {
+   "label": "이화정신 / 비전",
+   "visible": false
+  },
+  {
+   "label": "교육목적",
+   "visible": false
+  },
+  {
+   "label": "교육목표",
+   "visible": false
+  },
+  {
+   "label": "인재상 및 핵심역량",
+   "visible": false
+  },
+  {
+   "label": "이화비전",
+   "visible": false
+  },
+  {
+   "label": "5대 전략목표",
+   "visible": false
+  },
+  {
+   "label": "비전선언문",
+   "visible": false
+  },
+  {
+   "label": "윤리헌장",
+   "visible": false
+  },
+  {
+   "label": "이화역사 / 상징",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스역사",
+   "visible": false
+  },
+  {
+   "label": "교명",
+   "visible": false
+  },
+  {
+   "label": "교훈",
+   "visible": false
+  },
+  {
+   "label": "교가 / 노래",
+   "visible": false
+  },
+  {
+   "label": "교표",
+   "visible": false
+  },
+  {
+   "label": "UI / SI",
+   "visible": false
+  },
+  {
+   "label": "학교현황",
+   "visible": false
+  },
+  {
+   "label": "일반현황",
+   "visible": false
+  },
+  {
+   "label": "예결산공고",
+   "visible": false
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": false
+  },
+  {
+   "label": "기관장업무추진비",
+   "visible": false
+  },
+  {
+   "label": "기부금 공시",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "ESG/Sustainability",
+   "visible": false
+  },
+  {
+   "label": "성평등계획(GEP)",
+   "visible": false
+  },
+  {
+   "label": "규칙집",
+   "visible": false
+  },
+  {
+   "label": "기관안내",
+   "visible": false
+  },
+  {
+   "label": "기구표",
+   "visible": false
+  },
+  {
+   "label": "부총장",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": false
+  },
+  {
+   "label": "직·부속기관",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "VR 투어",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "교원검색",
+   "visible": false
+  },
+  {
+   "label": "전화번호부",
+   "visible": false
+  },
+  {
+   "label": "대학 입학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "전문·특수대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "공개강좌(비학위과정)",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "음악대학",
+   "visible": false
+  },
+  {
+   "label": "조형예술대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "신산업융합대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "스크랜튼대학",
+   "visible": false
+  },
+  {
+   "label": "인공지능대학",
+   "visible": false
+  },
+  {
+   "label": "호크마교양대학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "자연과학계열",
+   "visible": false
+  },
+  {
+   "label": "공학계열",
+   "visible": false
+  },
+  {
+   "label": "예체능계열",
+   "visible": false
+  },
+  {
+   "label": "의학계열",
+   "visible": false
+  },
+  {
+   "label": "학과간협동과정",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "통역번역대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "디자인대학원",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "신학대학원",
+   "visible": false
+  },
+  {
+   "label": "정책과학대학원",
+   "visible": false
+  },
+  {
+   "label": "공연예술대학원",
+   "visible": false
+  },
+  {
+   "label": "임상바이오헬스대학원",
+   "visible": false
+  },
+  {
+   "label": "임상치의학대학원",
+   "visible": false
+  },
+  {
+   "label": "외국어교육특수대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "간호대학원",
+   "visible": false
+  },
+  {
+   "label": "연구처/산학협력단 안내",
+   "visible": false
+  },
+  {
+   "label": "연구자 정보(PURE)",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "2026",
+   "visible": false
+  },
+  {
+   "label": "2025",
+   "visible": false
+  },
+  {
+   "label": "2024",
+   "visible": false
+  },
+  {
+   "label": "2023",
+   "visible": false
+  },
+  {
+   "label": "2022",
+   "visible": false
+  },
+  {
+   "label": "2021",
+   "visible": false
+  },
+  {
+   "label": "2020",
+   "visible": false
+  },
+  {
+   "label": "2019",
+   "visible": false
+  },
+  {
+   "label": "2018",
+   "visible": false
+  },
+  {
+   "label": "2017",
+   "visible": false
+  },
+  {
+   "label": "2016",
+   "visible": false
+  },
+  {
+   "label": "2015",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "전공선택",
+   "visible": false
+  },
+  {
+   "label": "수강",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "교원자격증",
+   "visible": false
+  },
+  {
+   "label": "평생교육사자격증",
+   "visible": false
+  },
+  {
+   "label": "학위과정연계",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "장학일정",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "장학금 안내",
+   "visible": false
+  },
+  {
+   "label": "장학FAQ",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "교과과정 및 교과목 소개",
+   "visible": false
+  },
+  {
+   "label": "전공별 교과과정 보기",
+   "visible": false
+  },
+  {
+   "label": "외국인학생 예외사항",
+   "visible": false
+  },
+  {
+   "label": "강의시간표/계획안",
+   "visible": false
+  },
+  {
+   "label": "학부",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "국제교류 프로그램",
+   "visible": false
+  },
+  {
+   "label": "교환학생",
+   "visible": false
+  },
+  {
+   "label": "해외학습",
+   "visible": false
+  },
+  {
+   "label": "단기특별교류",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "증명발급안내",
+   "visible": false
+  },
+  {
+   "label": "i@EWHA(신입생 대학생활안내)",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "학생단체 활동 가이드",
+   "visible": false
+  },
+  {
+   "label": "학생회",
+   "visible": false
+  },
+  {
+   "label": "중앙동아리",
+   "visible": false
+  },
+  {
+   "label": "서포터즈",
+   "visible": false
+  },
+  {
+   "label": "언론활동",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "멘토링",
+   "visible": false
+  },
+  {
+   "label": "이화 ROTC",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "취업/현장실습지원",
+   "visible": false
+  },
+  {
+   "label": "학술지원",
+   "visible": false
+  },
+  {
+   "label": "행사지원",
+   "visible": false
+  },
+  {
+   "label": "상담지원",
+   "visible": false
+  },
+  {
+   "label": "고시지원",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원",
+   "visible": false
+  },
+  {
+   "label": "북한이탈주민학생지원",
+   "visible": false
+  },
+  {
+   "label": "학생증 발급",
+   "visible": false
+  },
+  {
+   "label": "기타서비스",
+   "visible": false
+  },
+  {
+   "label": "생활지원",
+   "visible": false
+  },
+  {
+   "label": "식당",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "휘트니스/체육시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "대학건강센터",
+   "visible": false
+  },
+  {
+   "label": "기도실",
+   "visible": false
+  },
+  {
+   "label": "수련관",
+   "visible": false
+  },
+  {
+   "label": "공간사용안내",
+   "visible": false
+  },
+  {
+   "label": "IT/기술지원",
+   "visible": false
+  },
+  {
+   "label": "메일",
+   "visible": false
+  },
+  {
+   "label": "네트워크/DNS",
+   "visible": false
+  },
+  {
+   "label": "홈페이지",
+   "visible": false
+  },
+  {
+   "label": "이화 모바일 학생지원",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "노트북",
+   "visible": false
+  },
+  {
+   "label": "개방실습실",
+   "visible": false
+  },
+  {
+   "label": "IT One-Stop 서비스",
+   "visible": false
+  },
+  {
+   "label": "강의실 기술지원",
+   "visible": false
+  },
+  {
+   "label": "IT FAQ",
+   "visible": false
+  },
+  {
+   "label": "이화소식",
+   "visible": false
+  },
+  {
+   "label": "이화뉴스",
+   "visible": false
+  },
+  {
+   "label": "기관/학과 소식",
+   "visible": false
+  },
+  {
+   "label": "언론에 비친 이화",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사안내",
+   "visible": false
+  },
+  {
+   "label": "행사/소식",
+   "visible": false
+  },
+  {
+   "label": "이화 스토리",
+   "visible": false
+  },
+  {
+   "label": "이화 피플",
+   "visible": false
+  },
+  {
+   "label": "이화 역사",
+   "visible": false
+  },
+  {
+   "label": "이화 포토",
+   "visible": false
+  },
+  {
+   "label": "기부스토리",
+   "visible": false
+  },
+  {
+   "label": "홍보 라이브러리",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "홍보책자",
+   "visible": false
+  },
+  {
+   "label": "소식지",
+   "visible": false
+  },
+  {
+   "label": "EWHA MAGAZINE",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 닫기",
+   "visible": true
+  },
+  {
+   "label": "CAMPUS",
+   "visible": true
+  },
+  {
+   "label": "식당",
+   "visible": true
+  },
+  {
+   "label": "편의시설",
+   "visible": true
+  },
+  {
+   "label": "셔틀버스",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "교직원검색",
+   "visible": true
+  },
+  {
+   "label": "전화번호부",
+   "visible": true
+  },
+  {
+   "label": "이화안전생활가이드",
+   "visible": true
+  },
+  {
+   "label": "안전신문고",
+   "visible": true
+  },
+  {
+   "label": "EWHA WIFI",
+   "visible": true
+  },
+  {
+   "label": "CLASS",
+   "visible": true
+  },
+  {
+   "label": "등록금납부안내",
+   "visible": true
+  },
+  {
+   "label": "수강안내",
+   "visible": true
+  },
+  {
+   "label": "휴복학안내",
+   "visible": true
+  },
+  {
+   "label": "성적입력/이의신청",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "강의시간표/계획안",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "SERVICE",
+   "visible": true
+  },
+  {
+   "label": "포탈정보시스템",
+   "visible": true
+  },
+  {
+   "label": "E-벗",
+   "visible": true
+  },
+  {
+   "label": "사이버캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "THE BEST 교육지원",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": true
+  },
+  {
+   "label": "인재개발원",
+   "visible": true
+  },
+  {
+   "label": "기숙사",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "언어교육원",
+   "visible": true
+  },
+  {
+   "label": "이화글로벌사회공헌원",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "이화동창",
+   "visible": true
+  },
+  {
+   "label": "인터넷 증명발급",
+   "visible": true
+  },
+  {
+   "label": "학부모포탈",
+   "visible": true
+  },
+  {
+   "label": "교원채용",
+   "visible": true
+  },
+  {
+   "label": "직원채용",
+   "visible": true
+  },
+  {
+   "label": "이화에바란다",
+   "visible": true
+  },
+  {
+   "label": "입시부정핫라인",
+   "visible": true
+  },
+  {
+   "label": "QUICK MENU",
+   "visible": true
+  },
+  {
+   "label": "기부하기 버튼",
+   "visible": true
+  },
+  {
+   "label": "챗봇 열기 버튼",
+   "visible": true
+  },
+  {
+   "label": "2026년 대학혁신 지원사업 성과평가 3년 연속 최우수 'S등급' 획득",
+   "visible": true
+  },
+  {
+   "label": "‘서울 앵커 10 챌린지’ 과제 선정 초고령사회 통합돌봄관리 모델 구축",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "동영상 닫기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "2026년도 대학혁신지원사업 성과평가 3년 연속 최우수 'S등급' 획득",
+   "visible": true
+  },
+  {
+   "label": "이화여대 창립 140주년 기념 홈페이지 바로 가기",
+   "visible": true
+  },
+  {
+   "label": "[조선일보] 우리 집은 이화입니다…4대 동문·18명 동문 가족 한자리에",
+   "visible": true
+  },
+  {
+   "label": "본교 ‘해외우수과학자유치사업(Brain Pool+)’ 기관유치형 선정",
+   "visible": true
+  },
+  {
+   "label": "EWHA 매거진 138호 바로가기",
+   "visible": true
+  },
+  {
+   "label": "2026년도 대학혁신지원사업 성과평가 3년 연속 최우수 'S등급' 획득",
+   "visible": true
+  },
+  {
+   "label": "이화여대 창립 140주년 기념 홈페이지 바로 가기",
+   "visible": true
+  },
+  {
+   "label": "[조선일보] 우리 집은 이화입니다…4대 동문·18명 동문 가족 한자리에",
+   "visible": true
+  },
+  {
+   "label": "본교 ‘해외우수과학자유치사업(Brain Pool+)’ 기관유치형 선정",
+   "visible": true
+  },
+  {
+   "label": "EWHA 매거진 138호 바로가기",
+   "visible": true
+  },
+  {
+   "label": "2026년도 대학혁신지원사업 성과평가 3년 연속 최우수 'S등급' 획득",
+   "visible": true
+  },
+  {
+   "label": "이화여대 창립 140주년 기념 홈페이지 바로 가기",
+   "visible": true
+  },
+  {
+   "label": "[조선일보] 우리 집은 이화입니다…4대 동문·18명 동문 가족 한자리에",
+   "visible": true
+  },
+  {
+   "label": "본교 ‘해외우수과학자유치사업(Brain Pool+)’ 기관유치형 선정",
+   "visible": true
+  },
+  {
+   "label": "EWHA 매거진 138호 바로가기",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "이화뉴스",
+   "visible": true
+  },
+  {
+   "label": "기관학과소식",
+   "visible": true
+  },
+  {
+   "label": "본교, G-램프 사업단 개소식 및 기념 심포지엄 개최 2026.11.02",
+   "visible": true
+  },
+  {
+   "label": "창립 140주년 기념 음악회 성황리 개최 2026.10.28",
+   "visible": true
+  },
+  {
+   "label": "View More >",
+   "visible": false
+  },
+  {
+   "label": "View More >",
+   "visible": false
+  },
+  {
+   "label": "View More ›",
+   "visible": true
+  },
+  {
+   "label": "View More ›",
+   "visible": true
+  },
+  {
+   "label": "차선신 교수 공동연구팀, 녹농균의 ‘산성 생존 스위치’ 작동 원리 규명",
+   "visible": true
+  },
+  {
+   "label": "임재웅 교수 공동연구팀, MOF 구조 안정화·발광 제어 기술 개발",
+   "visible": true
+  },
+  {
+   "label": "차선신 교수 공동연구팀, 녹농균의 ‘산성 생존 스위치’ 작동 원리 규명",
+   "visible": true
+  },
+  {
+   "label": "임재웅 교수 공동연구팀, MOF 구조 안정화·발광 제어 기술 개발",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "일반",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "경력",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "등록금",
+   "visible": true
+  },
+  {
+   "label": "입찰",
+   "visible": true
+  },
+  {
+   "label": "공지 N 등록금 [회계팀] 2026학년도 겨울 계절학기 등록금 납부 안내",
+   "visible": true
+  },
+  {
+   "label": "공지 N 학사 [학부] 2026학년도 겨울 계절학기 폐강교과목 안내",
+   "visible": true
+  },
+  {
+   "label": "공지 일반 [교목실] 2026 이화가족 성탄예배 안내",
+   "visible": true
+  },
+  {
+   "label": "공지 학사 [학부] 2026학년도 겨울 계절학기 수강안내",
+   "visible": true
+  },
+  {
+   "label": "공지 일반 [교목실] 2026 이화가족 성탄예배 안내",
+   "visible": false
+  },
+  {
+   "label": "N 일반 [이화과자] 성탄 시즌 한정 상품 출시 안내",
+   "visible": false
+  },
+  {
+   "label": "N 일반 [건축팀] 국제교육관 주변 크레인 작업 안내 (11.26.목)",
+   "visible": false
+  },
+  {
+   "label": "공지 N 학사 [학부] 2026학년도 겨울 계절학기 폐강교과목 안내",
+   "visible": false
+  },
+  {
+   "label": "공지 학사 [학부] 2026학년도 겨울 계절학기 수강안내",
+   "visible": false
+  },
+  {
+   "label": "학사 「교육현장의이해」 교과목 필수 이수 안내",
+   "visible": false
+  },
+  {
+   "label": "학사 2027학년도 전공(학과)결정 시행안내",
+   "visible": false
+  },
+  {
+   "label": "학사 2027학년도 전공변경 시행 안내",
+   "visible": false
+  },
+  {
+   "label": "학사 2027학년도 전과 시행 안내",
+   "visible": false
+  },
+  {
+   "label": "N 장학 [학부] 2026학년도 2학기 아이소이아묻따생활장학금 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "N 장학 [학부] 2027학년도 1학기 이화복지 장학금 1차 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "N 장학 [학부] 2026학년도 제2학기 이자지원 장학금 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "N 장학 [대학원] 2027-2028 이스라엘 정부초청 장학생 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "N 장학 [학부] 2026학년도 2학기 김준희 통일인재 장학생 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "N 장학 [대학원] 2026학년도 고등인력양성지원재단 장학생 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "N 경력 [채용] 이화여자대학교 대학원혁신연구실 직원 모집 공고",
+   "visible": false
+  },
+  {
+   "label": "경력 [채용] 조형예술대학 도자예술전공 사무실 계약직원 모집",
+   "visible": false
+  },
+  {
+   "label": "경력 [이수매니지먼트] 관리자 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "입학 2027학년도 전기 일반대학원 입학전형 원서접수 안내",
+   "visible": false
+  },
+  {
+   "label": "입학 2027학년도 전기 전문/특수대학원 모집 안내",
+   "visible": false
+  },
+  {
+   "label": "공지 N 등록금 [회계팀] 2026학년도 겨울 계절학기 등록금 납부 안내",
+   "visible": false
+  },
+  {
+   "label": "등록금 [회계팀] 2026학년도 2학기 대학원 재학생 등록금 납부 안내",
+   "visible": false
+  },
+  {
+   "label": "등록금 [회계팀] 2026학년도 2학기 학부 재학생 등록금 납부 안내",
+   "visible": false
+  },
+  {
+   "label": "등록금 [회계팀] 외국인 유학생의 등록금 납부 시 보이스피싱 도용 주의",
+   "visible": false
+  },
+  {
+   "label": "등록금 [회계팀] 학부 및 대학원 등록금 FAQ",
+   "visible": false
+  },
+  {
+   "label": "N 입찰 [기계/일반경쟁]정보인프라팀/EDR 서버(H/W) 1식 구입",
+   "visible": false
+  },
+  {
+   "label": "N 입찰 [공사/일반경쟁][대혁]아산공학관 냉난방기 교체 공사(설비)",
+   "visible": false
+  },
+  {
+   "label": "N 입찰 [기계/일반경쟁]김동은 교수/압력측정장치 1식 구입",
+   "visible": false
+  },
+  {
+   "label": "입찰 [공사/일반경쟁][대혁]국제교육관 흡수식 냉온수기 교체 공사",
+   "visible": false
+  },
+  {
+   "label": "View More",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 1학기 국가장학금 1차 신청 안내",
+   "visible": true
+  },
+  {
+   "label": "글로벌소통교육실 고급영어글쓰기 프로그램",
+   "visible": true
+  },
+  {
+   "label": "2027 이화달력·이화플래너",
+   "visible": true
+  },
+  {
+   "label": "11월 심리교육 워크샵",
+   "visible": true
+  },
+  {
+   "label": "2024~2026 Ewha Global Fellow",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 전기 전문/특수대학원 모집 안내",
+   "visible": true
+  },
+  {
+   "label": "2026-2학기 학부·대학원 등록금 납부 안내",
+   "visible": true
+  },
+  {
+   "label": "이화 창립 140주년 모금 캠페인",
+   "visible": true
+  },
+  {
+   "label": "창립 140주년 기념 제품 컬렉션 판매",
+   "visible": true
+  },
+  {
+   "label": "글로벌 학생 창업 경진대회 GSSC2026 우승팀 ‘AIM’",
+   "visible": true
+  },
+  {
+   "label": "KBS 앵커 이윤희 동문(신문방송·00졸)",
+   "visible": true
+  },
+  {
+   "label": "최성희 Kelita & Co. 대표 (생활미술과·1994졸)",
+   "visible": true
+  },
+  {
+   "label": "김희경유럽정신문화장학재단 김정옥 이사장(독어독문학·69년졸)",
+   "visible": true
+  },
+  {
+   "label": "서울 영커리언스 챌린지 대상 수상, ‘이화 Young:up’ 팀 인터뷰",
+   "visible": true
+  },
+  {
+   "label": "교육부 사무관 이혜빈 동문(특수교육·22년졸)",
+   "visible": true
+  },
+  {
+   "label": "[Moments in Ewha] 이화를 만든 순간들, 그 네번째 이야기",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": true
+  },
+  {
+   "label": "정미라 동창, '이화의대연구기금' 1억 원 기부",
+   "visible": true
+  },
+  {
+   "label": "Facebook 버튼",
+   "visible": true
+  },
+  {
+   "label": "Instagram 버튼",
+   "visible": true
+  },
+  {
+   "label": "LinkedIn 버튼",
+   "visible": true
+  },
+  {
+   "label": "YouTube 버튼",
+   "visible": true
+  },
+  {
+   "label": "Naver Blog 버튼",
+   "visible": true
+  },
+  {
+   "label": "YouTube 이화여자대학교 학생홍보동영상",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "의료원",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "02-3277-2114",
+   "visible": true
+  },
+  {
+   "label": "대학 바로가기",
+   "visible": true
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "음악대학",
+   "visible": false
+  },
+  {
+   "label": "조형예술대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "신산업융합대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "스크랜튼대학",
+   "visible": false
+  },
+  {
+   "label": "인공지능대학",
+   "visible": false
+  },
+  {
+   "label": "호크마교양대학",
+   "visible": false
+  },
+  {
+   "label": "GO",
+   "visible": false
+  },
+  {
+   "label": "대학원 바로가기",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "통역번역대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "디자인대학원",
+   "visible": false
+  },
+  {
+   "label": "사회복지대학원",
+   "visible": false
+  },
+  {
+   "label": "신학대학원",
+   "visible": false
+  },
+  {
+   "label": "정책과학대학원",
+   "visible": false
+  },
+  {
+   "label": "공연예술대학원",
+   "visible": false
+  },
+  {
+   "label": "임상바이오헬스대학원",
+   "visible": false
+  },
+  {
+   "label": "임상치의학대학원",
+   "visible": false
+  },
+  {
+   "label": "외국어교육특수대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "GO",
+   "visible": false
+  }
+ ]
+}

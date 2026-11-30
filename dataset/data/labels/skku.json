@@ -1,0 +1,1602 @@
+{
+ "url": "https://www.skku.edu/skku/index.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "KingoGPT",
+   "visible": true
+  },
+  {
+   "label": "킹고ID LOGIN",
+   "visible": true
+  },
+  {
+   "label": "S-PRESS 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Linkedin 바로가기",
+   "visible": true
+  },
+  {
+   "label": "instagram 바로가기",
+   "visible": true
+  },
+  {
+   "label": "youtube 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Student Success Gateway 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Student Success Gateway",
+   "visible": false
+  },
+  {
+   "label": "SNS",
+   "visible": false
+  },
+  {
+   "label": "S-PRESS 바로가기",
+   "visible": false
+  },
+  {
+   "label": "facebook 바로가기",
+   "visible": false
+  },
+  {
+   "label": "instagram 바로가기",
+   "visible": false
+  },
+  {
+   "label": "youtube 바로가기",
+   "visible": false
+  },
+  {
+   "label": "Student Success Gateway 바로가기",
+   "visible": false
+  },
+  {
+   "label": "· 수강신청",
+   "visible": false
+  },
+  {
+   "label": "· 식당메뉴",
+   "visible": false
+  },
+  {
+   "label": "· 증명서 발급(학생)",
+   "visible": false
+  },
+  {
+   "label": "· 셔틀버스",
+   "visible": false
+  },
+  {
+   "label": "· 학사제도",
+   "visible": false
+  },
+  {
+   "label": "· 장학금",
+   "visible": false
+  },
+  {
+   "label": "· 취업지원",
+   "visible": false
+  },
+  {
+   "label": "· i-Campus",
+   "visible": false
+  },
+  {
+   "label": "· SKKU Online",
+   "visible": false
+  },
+  {
+   "label": "· 교수 동정",
+   "visible": false
+  },
+  {
+   "label": "· 학술정보관",
+   "visible": false
+  },
+  {
+   "label": "· 연구자검색(교수연락처)",
+   "visible": false
+  },
+  {
+   "label": "· Research Stories",
+   "visible": false
+  },
+  {
+   "label": "· 증명서발급(교직원)",
+   "visible": false
+  },
+  {
+   "label": "· 캘린더",
+   "visible": false
+  },
+  {
+   "label": "· 교내 전화번호",
+   "visible": false
+  },
+  {
+   "label": "· People",
+   "visible": false
+  },
+  {
+   "label": "· 전공 소개",
+   "visible": false
+  },
+  {
+   "label": "· 캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "· 입학 정보",
+   "visible": false
+  },
+  {
+   "label": "· 캠퍼스 투어",
+   "visible": false
+  },
+  {
+   "label": "· 찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "· 대관안내",
+   "visible": false
+  },
+  {
+   "label": "· 공개강좌(평생교육)",
+   "visible": false
+  },
+  {
+   "label": "· 교내 전화번호",
+   "visible": false
+  },
+  {
+   "label": "1 학사일정",
+   "visible": false
+  },
+  {
+   "label": "2 수강신청",
+   "visible": false
+  },
+  {
+   "label": "3 교수 연락처",
+   "visible": false
+  },
+  {
+   "label": "4 증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "5 GLS",
+   "visible": false
+  },
+  {
+   "label": "6 학과",
+   "visible": false
+  },
+  {
+   "label": "7 등록금",
+   "visible": false
+  },
+  {
+   "label": "8 교환학생",
+   "visible": false
+  },
+  {
+   "label": "9 SKKU Online",
+   "visible": false
+  },
+  {
+   "label": "10 장학금",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "킹고ID LOGIN",
+   "visible": false
+  },
+  {
+   "label": "대학정보",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "VISION 2030+",
+   "visible": false
+  },
+  {
+   "label": "추진체계",
+   "visible": false
+  },
+  {
+   "label": "1 학생성공 교육",
+   "visible": false
+  },
+  {
+   "label": "2 가치창출 연구",
+   "visible": false
+  },
+  {
+   "label": "3 상생공유 파트너십",
+   "visible": false
+  },
+  {
+   "label": "성대역사 / 상징",
+   "visible": false
+  },
+  {
+   "label": "성대역사",
+   "visible": false
+  },
+  {
+   "label": "성대 UI",
+   "visible": false
+  },
+  {
+   "label": "교시 /건학이념",
+   "visible": false
+  },
+  {
+   "label": "교목",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "교호",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "현황",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "ESG위원회",
+   "visible": false
+  },
+  {
+   "label": "예결산공고",
+   "visible": false
+  },
+  {
+   "label": "업무추진비 사용 내역",
+   "visible": false
+  },
+  {
+   "label": "기부금 내역",
+   "visible": false
+  },
+  {
+   "label": "적립금 내역",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "대학기관 / 규정",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속기관",
+   "visible": false
+  },
+  {
+   "label": "학칙/규정",
+   "visible": false
+  },
+  {
+   "label": "SKKU 미디어",
+   "visible": false
+  },
+  {
+   "label": "성대뉴스",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "홍보 브로슈어",
+   "visible": false
+  },
+  {
+   "label": "홍보 영상",
+   "visible": false
+  },
+  {
+   "label": "성균소식",
+   "visible": false
+  },
+  {
+   "label": "성균웹진",
+   "visible": false
+  },
+  {
+   "label": "S-Gallery",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "학교탐방",
+   "visible": false
+  },
+  {
+   "label": "VR 캠퍼스 투어",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "전화번호안내",
+   "visible": false
+  },
+  {
+   "label": "대관안내",
+   "visible": false
+  },
+  {
+   "label": "메타버스 캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "부설교육",
+   "visible": false
+  },
+  {
+   "label": "성균어학원(한국어학당)",
+   "visible": false
+  },
+  {
+   "label": "한국사서교육원",
+   "visible": false
+  },
+  {
+   "label": "e-러닝",
+   "visible": false
+  },
+  {
+   "label": "인재교육원(공개강좌)",
+   "visible": false
+  },
+  {
+   "label": "성균융합원(융합연구학점제)",
+   "visible": false
+  },
+  {
+   "label": "도전학기",
+   "visible": false
+  },
+  {
+   "label": "정규교과(혁신융합수업)",
+   "visible": false
+  },
+  {
+   "label": "비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "인턴십/국제교류프로그램",
+   "visible": false
+  },
+  {
+   "label": "학생성공역량",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학사제도",
+   "visible": false
+  },
+  {
+   "label": "학위논문",
+   "visible": false
+  },
+  {
+   "label": "학과/교과목 검색",
+   "visible": false
+  },
+  {
+   "label": "대학요람",
+   "visible": false
+  },
+  {
+   "label": "교육과정",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "연구정보",
+   "visible": false
+  },
+  {
+   "label": "Research Stories",
+   "visible": false
+  },
+  {
+   "label": "연구자 검색",
+   "visible": false
+  },
+  {
+   "label": "연구성과 포털(Pure)",
+   "visible": false
+  },
+  {
+   "label": "연구자 연구정보(ScholarX)",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "교내연구기관",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21 교육연구단",
+   "visible": false
+  },
+  {
+   "label": "정부지원센터",
+   "visible": false
+  },
+  {
+   "label": "연구지원",
+   "visible": false
+  },
+  {
+   "label": "교내연구제도",
+   "visible": false
+  },
+  {
+   "label": "학술활동 지원사업",
+   "visible": false
+  },
+  {
+   "label": "연구윤리",
+   "visible": false
+  },
+  {
+   "label": "기관생명윤리위원회(IRB)",
+   "visible": false
+  },
+  {
+   "label": "연구윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "삼성의료원(서울,강북, 창원) 협력사업",
+   "visible": false
+  },
+  {
+   "label": "사업개요",
+   "visible": false
+  },
+  {
+   "label": "성균관대-삼성서울병원(SMC) 미래융합연구",
+   "visible": false
+  },
+  {
+   "label": "성균관대-강북삼성병원(KBSMC) 미래임상융복합학술연구",
+   "visible": false
+  },
+  {
+   "label": "성균관대-삼성창원병원(CWSMC) 미래바이오융복합연구",
+   "visible": false
+  },
+  {
+   "label": "산학/창업",
+   "visible": true
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "산학협력단 현황",
+   "visible": false
+  },
+  {
+   "label": "산학협력단 조직",
+   "visible": false
+  },
+  {
+   "label": "산학사업",
+   "visible": false
+  },
+  {
+   "label": "지식재산권",
+   "visible": false
+  },
+  {
+   "label": "기술이전 / 사업화",
+   "visible": false
+  },
+  {
+   "label": "산업자문",
+   "visible": false
+  },
+  {
+   "label": "브릿지사업(지식재산실용화센터)",
+   "visible": false
+  },
+  {
+   "label": "앵커 사업단",
+   "visible": false
+  },
+  {
+   "label": "앵커 사업단 조직",
+   "visible": false
+  },
+  {
+   "label": "서울 앵커 사업단",
+   "visible": false
+  },
+  {
+   "label": "경기 앵커 사업단",
+   "visible": false
+  },
+  {
+   "label": "창업지원단",
+   "visible": false
+  },
+  {
+   "label": "창업지원단 조직",
+   "visible": false
+  },
+  {
+   "label": "교원창업",
+   "visible": false
+  },
+  {
+   "label": "예비/초기창업패키지사업",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스타운사업",
+   "visible": false
+  },
+  {
+   "label": "기업가정신과 혁신센터",
+   "visible": false
+  },
+  {
+   "label": "창업보육센터",
+   "visible": false
+  },
+  {
+   "label": "한국형 I-Corps사업",
+   "visible": false
+  },
+  {
+   "label": "국제화",
+   "visible": true
+  },
+  {
+   "label": "글로벌 SKKU",
+   "visible": false
+  },
+  {
+   "label": "국제화 위상",
+   "visible": false
+  },
+  {
+   "label": "글로벌 네트워크",
+   "visible": false
+  },
+  {
+   "label": "글로벌 프로그램",
+   "visible": false
+  },
+  {
+   "label": "Inbound",
+   "visible": false
+  },
+  {
+   "label": "Outbound",
+   "visible": false
+  },
+  {
+   "label": "국제하계학기",
+   "visible": false
+  },
+  {
+   "label": "국제동계학기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 아시아",
+   "visible": false
+  },
+  {
+   "label": "한국학 / 한국어",
+   "visible": false
+  },
+  {
+   "label": "성균한글백일장",
+   "visible": false
+  },
+  {
+   "label": "국제처 안내",
+   "visible": false
+  },
+  {
+   "label": "국제교류팀",
+   "visible": false
+  },
+  {
+   "label": "외국인유학생지원팀",
+   "visible": false
+  },
+  {
+   "label": "위치 및 운영시간",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "취업",
+   "visible": false
+  },
+  {
+   "label": "Co-op (현장실습프로그램)",
+   "visible": false
+  },
+  {
+   "label": "고시",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "다기능학생증",
+   "visible": false
+  },
+  {
+   "label": "국제학생증",
+   "visible": false
+  },
+  {
+   "label": "학군단(ROTC)",
+   "visible": false
+  },
+  {
+   "label": "학생상담(카운슬링센터)",
+   "visible": false
+  },
+  {
+   "label": "학생성공센터",
+   "visible": false
+  },
+  {
+   "label": "편의 / 복지",
+   "visible": false
+  },
+  {
+   "label": "식당 / 메뉴",
+   "visible": false
+  },
+  {
+   "label": "셔틀버스",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "시설대여 / 신청",
+   "visible": false
+  },
+  {
+   "label": "건강센터",
+   "visible": false
+  },
+  {
+   "label": "학생보험",
+   "visible": false
+  },
+  {
+   "label": "유실물찾기",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "Student Success Story",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "대학원총학생회",
+   "visible": false
+  },
+  {
+   "label": "학생기구 / 단체",
+   "visible": false
+  },
+  {
+   "label": "축제/이벤트",
+   "visible": false
+  },
+  {
+   "label": "President's List",
+   "visible": false
+  },
+  {
+   "label": "IT 서비스",
+   "visible": false
+  },
+  {
+   "label": "IT Call center",
+   "visible": false
+  },
+  {
+   "label": "모바일 앱 이용안내",
+   "visible": false
+  },
+  {
+   "label": "노트북/SW 대여",
+   "visible": false
+  },
+  {
+   "label": "무선랜 이용신청",
+   "visible": false
+  },
+  {
+   "label": "eduroam",
+   "visible": false
+  },
+  {
+   "label": "전산망 이용 신청 / 서버계정신청",
+   "visible": false
+  },
+  {
+   "label": "VPN",
+   "visible": false
+  },
+  {
+   "label": "킹고포털",
+   "visible": false
+  },
+  {
+   "label": "홈빌더",
+   "visible": false
+  },
+  {
+   "label": "영상회의시스템 / 전화",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "대표홈페이지 수정 요청",
+   "visible": false
+  },
+  {
+   "label": "AI 서비스 제안 접수",
+   "visible": false
+  },
+  {
+   "label": "성균광장",
+   "visible": false
+  },
+  {
+   "label": "People",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "SKKU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "성균신문고",
+   "visible": false
+  },
+  {
+   "label": "묻고답하기",
+   "visible": false
+  },
+  {
+   "label": "칭찬마당",
+   "visible": false
+  },
+  {
+   "label": "학교 역사자료 기증",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "대학원 홈페이지",
+   "visible": true
+  },
+  {
+   "label": "대학원생 교육&연구 플랫폼",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "prev",
+   "visible": true
+  },
+  {
+   "label": "next",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 5",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 6",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 7",
+   "visible": true
+  },
+  {
+   "label": "자동재생 시작",
+   "visible": false
+  },
+  {
+   "label": "자동재생 멈춤",
+   "visible": true
+  },
+  {
+   "label": "NEWS & NOTICE",
+   "visible": false
+  },
+  {
+   "label": "PEOPLE",
+   "visible": false
+  },
+  {
+   "label": "RESEARCH STORIES",
+   "visible": false
+  },
+  {
+   "label": "SKKU SNS",
+   "visible": false
+  },
+  {
+   "label": "QUICK SERVICE",
+   "visible": false
+  },
+  {
+   "label": "THE 학제간 과학 순위 세계 24위 기록",
+   "visible": true
+  },
+  {
+   "label": "SISF 2026 성공적 개최",
+   "visible": true
+  },
+  {
+   "label": "이우용 의무부총장, 루마니아 ‘명예영사’ 위촉",
+   "visible": true
+  },
+  {
+   "label": "박물관, 제45회 기획특별전 《붓끝에서》 개막식 성료",
+   "visible": true
+  },
+  {
+   "label": "약학대학, 2026년도 약학교육 평가인증 최고 수준 5년 인증 획득",
+   "visible": true
+  },
+  {
+   "label": "영국 국립물리연구소(NPL)와 손잡고 글로벌 양자기술 미래 연다",
+   "visible": true
+  },
+  {
+   "label": "View All",
+   "visible": true
+  },
+  {
+   "label": "· 2026 성균관대 경영대학 기부자 감사 만찬 열려",
+   "visible": true
+  },
+  {
+   "label": "· 2026학년도 벽송회 장학금 수여식 개최",
+   "visible": true
+  },
+  {
+   "label": "View All",
+   "visible": true
+  },
+  {
+   "label": "[입학] AI응용공학과 2027학년도 전기 수시 1차 대학원 신입생 모집",
+   "visible": true
+  },
+  {
+   "label": "[장학] 2027년도 세아해암학술장학재단 제35기 장학생 선발 안내",
+   "visible": true
+  },
+  {
+   "label": "[채용/모집] AI x Seoul 혁신 콘텐츠 공모전 작품 공모",
+   "visible": true
+  },
+  {
+   "label": "자세히 보기",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": false
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "View All",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": false
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "자세히 보기",
+   "visible": true
+  },
+  {
+   "label": "후원하기",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "prev",
+   "visible": true
+  },
+  {
+   "label": "next",
+   "visible": true
+  },
+  {
+   "label": "more",
+   "visible": true
+  },
+  {
+   "label": "🏆성균관대, 국내 사립대학 1위, 세계 68위!",
+   "visible": true
+  },
+  {
+   "label": "성균관대 박물관 새 단장, 특별전 《붓끝에서》 개최",
+   "visible": true
+  },
+  {
+   "label": "우리는 다시 사랑할 거야 A CAMPUS MUSIC VIDEO",
+   "visible": true
+  },
+  {
+   "label": "성균관대학교의 다양한 SNS 를 확인해보세요",
+   "visible": true
+  },
+  {
+   "label": "산학협력단 YouTube",
+   "visible": false
+  },
+  {
+   "label": "취업 페이스북",
+   "visible": false
+  },
+  {
+   "label": "국제교류 페이스북",
+   "visible": false
+  },
+  {
+   "label": "외국인유학생 페이스북",
+   "visible": false
+  },
+  {
+   "label": "외국인유학생 Weibo",
+   "visible": false
+  },
+  {
+   "label": "국제하계학기 페이스북",
+   "visible": false
+  },
+  {
+   "label": "SKK GSB 페이스북",
+   "visible": false
+  },
+  {
+   "label": "교육개발센터(CTL) 페이스북",
+   "visible": false
+  },
+  {
+   "label": "학술정보관 페이스북",
+   "visible": false
+  },
+  {
+   "label": "인재교육원 페이스북",
+   "visible": false
+  },
+  {
+   "label": "SKKU 앵커 사업단 YouTube",
+   "visible": false
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": false
+  },
+  {
+   "label": "SKKU Online",
+   "visible": true
+  },
+  {
+   "label": "학술정보관",
+   "visible": true
+  },
+  {
+   "label": "학생성공센터",
+   "visible": true
+  },
+  {
+   "label": "취업지원",
+   "visible": true
+  },
+  {
+   "label": "증명발급",
+   "visible": true
+  },
+  {
+   "label": "총동창회",
+   "visible": true
+  },
+  {
+   "label": "· 교내전화번호",
+   "visible": true
+  },
+  {
+   "label": "· 캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "· i-Campus",
+   "visible": true
+  },
+  {
+   "label": "· 슈퍼컴퓨팅센터",
+   "visible": true
+  },
+  {
+   "label": "· 오거서",
+   "visible": true
+  },
+  {
+   "label": "· 인권센터",
+   "visible": true
+  },
+  {
+   "label": "·성균인성교육센터",
+   "visible": true
+  },
+  {
+   "label": "· 삼성의료원 협력사업",
+   "visible": true
+  },
+  {
+   "label": "· 출판부",
+   "visible": true
+  },
+  {
+   "label": "· 기숙사",
+   "visible": true
+  },
+  {
+   "label": "· 카운슬링센터",
+   "visible": true
+  },
+  {
+   "label": "· 성균소식",
+   "visible": true
+  },
+  {
+   "label": "· 성균웹진",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "자체평가",
+   "visible": true
+  },
+  {
+   "label": "네티즌윤리규약",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "청탁금지법",
+   "visible": true
+  },
+  {
+   "label": "정보보안",
+   "visible": true
+  },
+  {
+   "label": "Contact us",
+   "visible": true
+  }
+ ]
+}

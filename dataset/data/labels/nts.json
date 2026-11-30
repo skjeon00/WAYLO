@@ -1,0 +1,3654 @@
+{
+ "url": "https://www.nts.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "본문으로 바로가기",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "화면크기 축소",
+   "visible": true
+  },
+  {
+   "label": "화면크기 원래대로",
+   "visible": true
+  },
+  {
+   "label": "화면크기 확대",
+   "visible": true
+  },
+  {
+   "label": "국세청",
+   "visible": true
+  },
+  {
+   "label": "가상키보드 레이어 열림",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "검색창 닫기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": false
+  },
+  {
+   "label": "알림·소식",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "국민체감 성과",
+   "visible": false
+  },
+  {
+   "label": "신문기사 모음",
+   "visible": false
+  },
+  {
+   "label": "보도설명 자료",
+   "visible": false
+  },
+  {
+   "label": "정정자료",
+   "visible": false
+  },
+  {
+   "label": "반론자료",
+   "visible": false
+  },
+  {
+   "label": "설명자료",
+   "visible": false
+  },
+  {
+   "label": "고시∙공고∙행정예고",
+   "visible": false
+  },
+  {
+   "label": "고시",
+   "visible": false
+  },
+  {
+   "label": "공고",
+   "visible": false
+  },
+  {
+   "label": "훈령∙고시 행정예고",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "국세청 소식",
+   "visible": false
+  },
+  {
+   "label": "소식지(뉴스레터)",
+   "visible": false
+  },
+  {
+   "label": "국세",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "모범납세자",
+   "visible": false
+  },
+  {
+   "label": "국선대리인",
+   "visible": false
+  },
+  {
+   "label": "국민소통",
+   "visible": true
+  },
+  {
+   "label": "국세청100배 활용하기 가이드맵",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신 신문고",
+   "visible": false
+  },
+  {
+   "label": "규제혁신 과제현황",
+   "visible": false
+  },
+  {
+   "label": "심사중인 규제법안",
+   "visible": false
+  },
+  {
+   "label": "부처별 보도자료",
+   "visible": false
+  },
+  {
+   "label": "규제법령 정보",
+   "visible": false
+  },
+  {
+   "label": "규제입증 요청",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정 국민추천",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실",
+   "visible": false
+  },
+  {
+   "label": "납세자권익 24",
+   "visible": false
+  },
+  {
+   "label": "국세신고안내",
+   "visible": true
+  },
+  {
+   "label": "개인신고안내",
+   "visible": false
+  },
+  {
+   "label": "종합소득세",
+   "visible": false
+  },
+  {
+   "label": "주택임대소득",
+   "visible": false
+  },
+  {
+   "label": "종교인소득",
+   "visible": false
+  },
+  {
+   "label": "부가가치세",
+   "visible": false
+  },
+  {
+   "label": "사업장현황신고",
+   "visible": false
+  },
+  {
+   "label": "원천세",
+   "visible": false
+  },
+  {
+   "label": "연말정산",
+   "visible": false
+  },
+  {
+   "label": "양도소득세",
+   "visible": false
+  },
+  {
+   "label": "밑줄 쫙, 부동산세금 체크포인트",
+   "visible": false
+  },
+  {
+   "label": "국세청이 알려주는 양도(종부)세 실수사례",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 월간 질의 TOP10",
+   "visible": false
+  },
+  {
+   "label": "상속 · 증여 안심 가이드",
+   "visible": false
+  },
+  {
+   "label": "상속세",
+   "visible": false
+  },
+  {
+   "label": "증여세",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세",
+   "visible": false
+  },
+  {
+   "label": "세금납부 안내",
+   "visible": false
+  },
+  {
+   "label": "법인신고안내",
+   "visible": false
+  },
+  {
+   "label": "법인세",
+   "visible": false
+  },
+  {
+   "label": "공익법인",
+   "visible": false
+  },
+  {
+   "label": "부가가치세",
+   "visible": false
+  },
+  {
+   "label": "원천세",
+   "visible": false
+  },
+  {
+   "label": "연말정산",
+   "visible": false
+  },
+  {
+   "label": "종교인소득",
+   "visible": false
+  },
+  {
+   "label": "세금납부 안내",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세",
+   "visible": false
+  },
+  {
+   "label": "국세정책/제도",
+   "visible": true
+  },
+  {
+   "label": "세무조사 제도",
+   "visible": false
+  },
+  {
+   "label": "세무조사 개요",
+   "visible": false
+  },
+  {
+   "label": "법인사업자 정기조사 선정기준",
+   "visible": false
+  },
+  {
+   "label": "개인사업자 정기조사 선정기준",
+   "visible": false
+  },
+  {
+   "label": "세무조사 중점검증항목",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 안내",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 안내",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "제출서류 및 교부",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 정정",
+   "visible": false
+  },
+  {
+   "label": "휴∙폐업",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "온라인취약업종 세무 안내",
+   "visible": false
+  },
+  {
+   "label": "1인미디어 창작자",
+   "visible": false
+  },
+  {
+   "label": "SNS마켓 사업자",
+   "visible": false
+  },
+  {
+   "label": "공유숙박 사업자",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "근로∙자녀장려금",
+   "visible": false
+  },
+  {
+   "label": "근로장려금 소개",
+   "visible": false
+  },
+  {
+   "label": "자녀장려금 소개",
+   "visible": false
+  },
+  {
+   "label": "신청자격",
+   "visible": false
+  },
+  {
+   "label": "신청기간 및 방법",
+   "visible": false
+  },
+  {
+   "label": "심사 및 지급",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "청년지원정책",
+   "visible": false
+  },
+  {
+   "label": "스타트업 세금든든케어",
+   "visible": false
+  },
+  {
+   "label": "세무조사 유예 및 시기선택",
+   "visible": false
+  },
+  {
+   "label": "세액감면 및 절세혜택",
+   "visible": false
+  },
+  {
+   "label": "창업멘토링 및 공감소통",
+   "visible": false
+  },
+  {
+   "label": "조세지원제도",
+   "visible": false
+  },
+  {
+   "label": "징수유예 등",
+   "visible": false
+  },
+  {
+   "label": "주류시장 진입 완화",
+   "visible": false
+  },
+  {
+   "label": "학자금 상환유예",
+   "visible": false
+  },
+  {
+   "label": "체납액 특례제도",
+   "visible": false
+  },
+  {
+   "label": "납세자 세금신고",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서/현금영수증/신용카드",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서",
+   "visible": false
+  },
+  {
+   "label": "현금영수증∙신용카드",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 시스템 운영",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "전자송달 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "가업승계 세무컨설팅",
+   "visible": false
+  },
+  {
+   "label": "제도안내",
+   "visible": false
+  },
+  {
+   "label": "신청 방법 및 대상자 선정",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "소득세 공제감면 컨설팅 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청방법 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "법인세 공제감면 컨설팅 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청방법 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "과세정보 사전수요/ 비밀유지 확인 컨설팅",
+   "visible": false
+  },
+  {
+   "label": "과세정보 사전 수요 컨설팅",
+   "visible": false
+  },
+  {
+   "label": "비밀유지 확인 컨설팅",
+   "visible": false
+  },
+  {
+   "label": "착한임대인 세액공제 제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "핵심 가이드",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "세액공제 계산",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스/리플릿",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "가상자산소득 과세제도",
+   "visible": false
+  },
+  {
+   "label": "가상자산소득 과세 개요",
+   "visible": false
+  },
+  {
+   "label": "가상자산사업자 거래자료 제출",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "소득자료 제출 안내",
+   "visible": false
+  },
+  {
+   "label": "실시간 소득파악 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "소득자료별 제출안내",
+   "visible": false
+  },
+  {
+   "label": "소득자료별 제출방법 및 유의사항",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "명의도용 안심차단 서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "제도안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "국제조세정보",
+   "visible": false
+  },
+  {
+   "label": "해외동향 및 세무정보",
+   "visible": false
+  },
+  {
+   "label": "국제조세 주요 신고제도",
+   "visible": false
+  },
+  {
+   "label": "조세조약 및 법령정보",
+   "visible": false
+  },
+  {
+   "label": "자금출처확인서 발급안내",
+   "visible": false
+  },
+  {
+   "label": "발간책자",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "명의신탁주식 실소유자 확인안내",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "조세소송",
+   "visible": false
+  },
+  {
+   "label": "세법해석 질의 안내",
+   "visible": false
+  },
+  {
+   "label": "세법해석 질의 안내",
+   "visible": false
+  },
+  {
+   "label": "서면질의제도",
+   "visible": false
+  },
+  {
+   "label": "세법해석 사전답변제도",
+   "visible": false
+  },
+  {
+   "label": "신청∙답변대상이 아닌 사례",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문",
+   "visible": false
+  },
+  {
+   "label": "세무서식",
+   "visible": false
+  },
+  {
+   "label": "통합자료실",
+   "visible": false
+  },
+  {
+   "label": "국세청 발간책자",
+   "visible": false
+  },
+  {
+   "label": "국세청 프로그램",
+   "visible": false
+  },
+  {
+   "label": "세무용어사전",
+   "visible": false
+  },
+  {
+   "label": "세무일정",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도 안내",
+   "visible": false
+  },
+  {
+   "label": "정보목록",
+   "visible": false
+  },
+  {
+   "label": "정보공개 청구",
+   "visible": false
+  },
+  {
+   "label": "일반행정정보",
+   "visible": false
+  },
+  {
+   "label": "예산현황",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "고액 상습체납자 등 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "고액 상습체납자 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "조세포탈범 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "세금계산서 발급의무 등 위반자 명단공개",
+   "visible": false
+  },
+  {
+   "label": "해외금융계좌 고액 신고 의무 위반자 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "불성실기부금수령단체 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 제공",
+   "visible": false
+  },
+  {
+   "label": "정책 실명제",
+   "visible": false
+  },
+  {
+   "label": "정책연구보고서",
+   "visible": false
+  },
+  {
+   "label": "국세통계포털",
+   "visible": false
+  },
+  {
+   "label": "국세청 소개",
+   "visible": true
+  },
+  {
+   "label": "국세청안내",
+   "visible": false
+  },
+  {
+   "label": "대표상담전화",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "국세청 상징",
+   "visible": false
+  },
+  {
+   "label": "조직과 기능",
+   "visible": false
+  },
+  {
+   "label": "국세청에서 하는 일",
+   "visible": false
+  },
+  {
+   "label": "열린국세청",
+   "visible": false
+  },
+  {
+   "label": "차장 소개",
+   "visible": false
+  },
+  {
+   "label": "역대 청장 소개",
+   "visible": false
+  },
+  {
+   "label": "국세공무원 소개",
+   "visible": false
+  },
+  {
+   "label": "국세공무원이란",
+   "visible": false
+  },
+  {
+   "label": "국세청공무원행동강령",
+   "visible": false
+  },
+  {
+   "label": "전국 세무관서",
+   "visible": false
+  },
+  {
+   "label": "지역으로 찾기",
+   "visible": false
+  },
+  {
+   "label": "이름으로 찾기",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "인천공항 납세지원센터",
+   "visible": false
+  },
+  {
+   "label": "민원증명 신청",
+   "visible": false
+  },
+  {
+   "label": "각종 신고서 접수",
+   "visible": false
+  },
+  {
+   "label": "각종 신청 접수",
+   "visible": false
+  },
+  {
+   "label": "기타 이용가능 업무",
+   "visible": false
+  },
+  {
+   "label": "인천국제공항 비즈니스센터 운영",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "세무서 민원실 대기인원조회",
+   "visible": false
+  },
+  {
+   "label": "검색창 열기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫힘",
+   "visible": false
+  },
+  {
+   "label": "홈택스",
+   "visible": false
+  },
+  {
+   "label": "국세법령정보",
+   "visible": false
+  },
+  {
+   "label": "지방청·세무서",
+   "visible": false
+  },
+  {
+   "label": "국세상담센터",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "국세청 유투브 새창열림",
+   "visible": false
+  },
+  {
+   "label": "국세청 인스타그램 새창열림",
+   "visible": false
+  },
+  {
+   "label": "국세청 페이스북 새창열림",
+   "visible": false
+  },
+  {
+   "label": "국세청 네이버 블로그 새창열림",
+   "visible": false
+  },
+  {
+   "label": "국세청 X 새창열림",
+   "visible": false
+  },
+  {
+   "label": "국세청 카카오스토리 새창열림",
+   "visible": false
+  },
+  {
+   "label": "알림·소식",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "국민체감 성과",
+   "visible": false
+  },
+  {
+   "label": "신문기사 모음",
+   "visible": false
+  },
+  {
+   "label": "보도설명 자료",
+   "visible": false
+  },
+  {
+   "label": "정정자료",
+   "visible": false
+  },
+  {
+   "label": "반론자료",
+   "visible": false
+  },
+  {
+   "label": "설명자료",
+   "visible": false
+  },
+  {
+   "label": "고시∙공고∙행정예고",
+   "visible": false
+  },
+  {
+   "label": "고시",
+   "visible": false
+  },
+  {
+   "label": "공고",
+   "visible": false
+  },
+  {
+   "label": "훈령∙고시 행정예고",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "국세청 소식",
+   "visible": false
+  },
+  {
+   "label": "소식지(뉴스레터)",
+   "visible": false
+  },
+  {
+   "label": "국세",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "사회공헌 현황",
+   "visible": false
+  },
+  {
+   "label": "사회공헌 소식",
+   "visible": false
+  },
+  {
+   "label": "모범납세자",
+   "visible": false
+  },
+  {
+   "label": "국선대리인",
+   "visible": false
+  },
+  {
+   "label": "국민소통",
+   "visible": false
+  },
+  {
+   "label": "국세청100배 활용하기 가이드맵",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신 신문고",
+   "visible": false
+  },
+  {
+   "label": "규제혁신 과제현황",
+   "visible": false
+  },
+  {
+   "label": "심사중인 규제법안",
+   "visible": false
+  },
+  {
+   "label": "부처별 보도자료",
+   "visible": false
+  },
+  {
+   "label": "규제법령 정보",
+   "visible": false
+  },
+  {
+   "label": "규제입증 요청",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정 국민추천",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실",
+   "visible": false
+  },
+  {
+   "label": "납세자권익 24",
+   "visible": false
+  },
+  {
+   "label": "국세신고안내",
+   "visible": false
+  },
+  {
+   "label": "개인신고안내",
+   "visible": false
+  },
+  {
+   "label": "종합소득세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "종합소득세 개요",
+   "visible": false
+  },
+  {
+   "label": "모두채움 신고 안내(납부)",
+   "visible": false
+  },
+  {
+   "label": "모두채움 신고 안내(환급)",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "신고·납부방법",
+   "visible": false
+  },
+  {
+   "label": "장부기장의무 안내",
+   "visible": false
+  },
+  {
+   "label": "기장의무 판단",
+   "visible": false
+  },
+  {
+   "label": "간편장부 안내",
+   "visible": false
+  },
+  {
+   "label": "경비율적용 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "성실신고확인제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중간예납 안내",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "주택임대소득",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "과세 개요",
+   "visible": false
+  },
+  {
+   "label": "분리과세",
+   "visible": false
+  },
+  {
+   "label": "소형주택 임대사업자에 대한 세액 감면",
+   "visible": false
+  },
+  {
+   "label": "주택 보증금에 대한 간주임대료",
+   "visible": false
+  },
+  {
+   "label": "주택임대소득 신고안내",
+   "visible": false
+  },
+  {
+   "label": "과세대상 및 비과세, 과세미달",
+   "visible": false
+  },
+  {
+   "label": "주택임대 소득세 계산",
+   "visible": false
+  },
+  {
+   "label": "소형주택 임대사업자에 대한 세액감면 계산 사례",
+   "visible": false
+  },
+  {
+   "label": "주택임대소득 신고 절세 Tip",
+   "visible": false
+  },
+  {
+   "label": "주택임대업의 사업자등록",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "종교인소득",
+   "visible": false
+  },
+  {
+   "label": "종교인소득 과세 개요",
+   "visible": false
+  },
+  {
+   "label": "종교인소득 신고",
+   "visible": false
+  },
+  {
+   "label": "종교단체 원천징수 및 연말정산",
+   "visible": false
+  },
+  {
+   "label": "종교인소득 지급명세서 제출",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "부가가치세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "전자적 용역을 제공하는 국외사업자의 신고",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "주요해석사례",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "사업장현황신고",
+   "visible": false
+  },
+  {
+   "label": "사업장현황신고 개요",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "원천세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "원천징수 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "지급명세서 제출",
+   "visible": false
+  },
+  {
+   "label": "근로소득간이세액표",
+   "visible": false
+  },
+  {
+   "label": "근로소득",
+   "visible": false
+  },
+  {
+   "label": "퇴직소득",
+   "visible": false
+  },
+  {
+   "label": "연금소득",
+   "visible": false
+  },
+  {
+   "label": "기타소득",
+   "visible": false
+  },
+  {
+   "label": "사업소득",
+   "visible": false
+  },
+  {
+   "label": "금융(이자·배당)소득",
+   "visible": false
+  },
+  {
+   "label": "비거주자 원천징수",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "연말정산",
+   "visible": false
+  },
+  {
+   "label": "연말정산 종합 안내",
+   "visible": false
+  },
+  {
+   "label": "편리한 연말정산 이용방법",
+   "visible": false
+  },
+  {
+   "label": "맞춤형 안내",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "양도소득세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "장기보유특별공제율",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "신고납부안내",
+   "visible": false
+  },
+  {
+   "label": "세액계산요령",
+   "visible": false
+  },
+  {
+   "label": "양도신고서별제출증빙서류",
+   "visible": false
+  },
+  {
+   "label": "양도소득세법령적용가이드맵",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "밑줄 쫙, 부동산세금 체크포인트",
+   "visible": false
+  },
+  {
+   "label": "국세청이 알려주는 양도(종부)세 실수사례",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 월간 질의 TOP10",
+   "visible": false
+  },
+  {
+   "label": "상속 · 증여 안심 가이드",
+   "visible": false
+  },
+  {
+   "label": "상속세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "상속세 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산흐름도",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "신고시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "항목별 설명",
+   "visible": false
+  },
+  {
+   "label": "상속재산의 평가",
+   "visible": false
+  },
+  {
+   "label": "상속세 납부",
+   "visible": false
+  },
+  {
+   "label": "상속재산의 확인",
+   "visible": false
+  },
+  {
+   "label": "가업승계 지원제도",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "증여세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "증여세 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "신고시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "항목별 설명",
+   "visible": false
+  },
+  {
+   "label": "일감 몰아·떼어주기 증여의제",
+   "visible": false
+  },
+  {
+   "label": "일감몰아주기 과세개요",
+   "visible": false
+  },
+  {
+   "label": "일감떼어주기 과세개요",
+   "visible": false
+  },
+  {
+   "label": "세액계산흐름도",
+   "visible": false
+  },
+  {
+   "label": "증여재산의 평가",
+   "visible": false
+  },
+  {
+   "label": "증여세 납부",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 개요",
+   "visible": false
+  },
+  {
+   "label": "납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "납부 종합 안내",
+   "visible": false
+  },
+  {
+   "label": "궁금해요 종합부동산 세법",
+   "visible": false
+  },
+  {
+   "label": "합산배제 및 과세특례 신고",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "세금납부 안내",
+   "visible": false
+  },
+  {
+   "label": "국세전자납부 안내",
+   "visible": false
+  },
+  {
+   "label": "신용카드납부 안내",
+   "visible": false
+  },
+  {
+   "label": "법인신고안내",
+   "visible": false
+  },
+  {
+   "label": "법인세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "법인세 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "신고시유의사항",
+   "visible": false
+  },
+  {
+   "label": "법인세 신고절차",
+   "visible": false
+  },
+  {
+   "label": "영리법인 신고 안내",
+   "visible": false
+  },
+  {
+   "label": "AI 기업을 위한 세제혜택 안내",
+   "visible": false
+  },
+  {
+   "label": "비영리법인 신고 안내",
+   "visible": false
+  },
+  {
+   "label": "법인세 공제감면",
+   "visible": false
+  },
+  {
+   "label": "법인세 중간예납",
+   "visible": false
+  },
+  {
+   "label": "동업기업 과세특례",
+   "visible": false
+  },
+  {
+   "label": "연결납세제도",
+   "visible": false
+  },
+  {
+   "label": "성실신고확인제",
+   "visible": false
+  },
+  {
+   "label": "연구인력개발비 세액공제 사전 심사제도",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "공익법인",
+   "visible": false
+  },
+  {
+   "label": "공익법인 개요",
+   "visible": false
+  },
+  {
+   "label": "세제 혜택",
+   "visible": false
+  },
+  {
+   "label": "상증법상 각종 의무",
+   "visible": false
+  },
+  {
+   "label": "보고서 등 제출",
+   "visible": false
+  },
+  {
+   "label": "결산서류 등 공시",
+   "visible": false
+  },
+  {
+   "label": "공익법인등 주식보유 관련 의무이행 신고",
+   "visible": false
+  },
+  {
+   "label": "최근 주요 개정세법",
+   "visible": false
+  },
+  {
+   "label": "공익법인등(구·지정기부금단체) 지정추천 신청",
+   "visible": false
+  },
+  {
+   "label": "공익법인등(구·지정기부금단체)의 의무사항",
+   "visible": false
+  },
+  {
+   "label": "공익단체",
+   "visible": false
+  },
+  {
+   "label": "기부장려금 제도",
+   "visible": false
+  },
+  {
+   "label": "공익법인 주기적 감사인 지정제도",
+   "visible": false
+  },
+  {
+   "label": "공익법인 특수관계인 해당여부 사전상담제",
+   "visible": false
+  },
+  {
+   "label": "주요세법 해석사례",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "부가가치세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "원천세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "원천징수 개요",
+   "visible": false
+  },
+  {
+   "label": "신고납부기한",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "지급명세서 제출",
+   "visible": false
+  },
+  {
+   "label": "근로소득간이세액표",
+   "visible": false
+  },
+  {
+   "label": "근로소득",
+   "visible": false
+  },
+  {
+   "label": "퇴직소득",
+   "visible": false
+  },
+  {
+   "label": "연금소득",
+   "visible": false
+  },
+  {
+   "label": "기타소득",
+   "visible": false
+  },
+  {
+   "label": "사업소득",
+   "visible": false
+  },
+  {
+   "label": "금융(이자·배당)소득",
+   "visible": false
+  },
+  {
+   "label": "비거주자 원천징수",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "연말정산",
+   "visible": false
+  },
+  {
+   "label": "연말정산 종합 안내",
+   "visible": false
+  },
+  {
+   "label": "편리한 연말정산 이용방법",
+   "visible": false
+  },
+  {
+   "label": "맞춤형 안내",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "종교인소득",
+   "visible": false
+  },
+  {
+   "label": "종교인소득 과세 개요",
+   "visible": false
+  },
+  {
+   "label": "종교인소득 신고",
+   "visible": false
+  },
+  {
+   "label": "종교단체 원천징수 및 연말정산",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "세금납부 안내",
+   "visible": false
+  },
+  {
+   "label": "국세전자납부 안내",
+   "visible": false
+  },
+  {
+   "label": "신용카드납부 안내",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세",
+   "visible": false
+  },
+  {
+   "label": "기본정보",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 개요",
+   "visible": false
+  },
+  {
+   "label": "납부기한",
+   "visible": false
+  },
+  {
+   "label": "세액계산 흐름도",
+   "visible": false
+  },
+  {
+   "label": "세율",
+   "visible": false
+  },
+  {
+   "label": "가산세",
+   "visible": false
+  },
+  {
+   "label": "납부 종합 안내",
+   "visible": false
+  },
+  {
+   "label": "궁금해요 종합부동산 세법",
+   "visible": false
+  },
+  {
+   "label": "합산배제 및 과세특례 신고",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "국세정책/제도",
+   "visible": false
+  },
+  {
+   "label": "세무조사 제도",
+   "visible": false
+  },
+  {
+   "label": "세무조사 개요",
+   "visible": false
+  },
+  {
+   "label": "법인사업자 정기조사 선정기준",
+   "visible": false
+  },
+  {
+   "label": "개인사업자 정기조사 선정기준",
+   "visible": false
+  },
+  {
+   "label": "세무조사 중점검증항목",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 안내",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 안내",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "제출서류 및 교부",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 정정",
+   "visible": false
+  },
+  {
+   "label": "휴∙폐업",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "온라인취약업종 세무 안내",
+   "visible": false
+  },
+  {
+   "label": "1인미디어 창작자",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "세무 안내",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "SNS마켓 사업자",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "세무 안내",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "공유숙박 사업자",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "세무 안내",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "근로∙자녀장려금",
+   "visible": false
+  },
+  {
+   "label": "근로장려금 소개",
+   "visible": false
+  },
+  {
+   "label": "자녀장려금 소개",
+   "visible": false
+  },
+  {
+   "label": "신청자격",
+   "visible": false
+  },
+  {
+   "label": "신청기간 및 방법",
+   "visible": false
+  },
+  {
+   "label": "심사 및 지급",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "청년지원정책",
+   "visible": false
+  },
+  {
+   "label": "스타트업 세금든든케어",
+   "visible": false
+  },
+  {
+   "label": "세무조사 유예 및 시기선택",
+   "visible": false
+  },
+  {
+   "label": "세액감면 및 절세혜택",
+   "visible": false
+  },
+  {
+   "label": "창업멘토링 및 공감소통",
+   "visible": false
+  },
+  {
+   "label": "조세지원제도",
+   "visible": false
+  },
+  {
+   "label": "징수유예 등",
+   "visible": false
+  },
+  {
+   "label": "주류시장 진입 완화",
+   "visible": false
+  },
+  {
+   "label": "학자금 상환유예",
+   "visible": false
+  },
+  {
+   "label": "체납액 특례제도",
+   "visible": false
+  },
+  {
+   "label": "납세자 세금신고",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서/현금영수증/신용카드",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서",
+   "visible": false
+  },
+  {
+   "label": "개요 및 추진배경",
+   "visible": false
+  },
+  {
+   "label": "발급의무대상자",
+   "visible": false
+  },
+  {
+   "label": "발급방법 및 발급절차",
+   "visible": false
+  },
+  {
+   "label": "발급시기 및 발급∙전송기한",
+   "visible": false
+  },
+  {
+   "label": "혜택과 가산세",
+   "visible": false
+  },
+  {
+   "label": "수정세금계산서 발급방법",
+   "visible": false
+  },
+  {
+   "label": "주요 세법 개정 내용",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "현금영수증∙신용카드",
+   "visible": false
+  },
+  {
+   "label": "개요 및 결제 흐름도",
+   "visible": false
+  },
+  {
+   "label": "발급∙수취시 혜택",
+   "visible": false
+  },
+  {
+   "label": "가맹점가입",
+   "visible": false
+  },
+  {
+   "label": "현금영수증발급의무",
+   "visible": false
+  },
+  {
+   "label": "발급거부(미발급)신고",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 모바일카드",
+   "visible": false
+  },
+  {
+   "label": "현금거래확인신청 및 주택임차료 신고",
+   "visible": false
+  },
+  {
+   "label": "사업용 신용카드 개요",
+   "visible": false
+  },
+  {
+   "label": "신용카드결제거부 및 위장가맹점 신고",
+   "visible": false
+  },
+  {
+   "label": "결제대행업체 거래시 주의사항",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 시스템 운영",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "전자송달 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "가업승계 세무컨설팅",
+   "visible": false
+  },
+  {
+   "label": "제도안내",
+   "visible": false
+  },
+  {
+   "label": "신청 방법 및 대상자 선정",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "소득세 공제감면 컨설팅 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청방법 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "법인세 공제감면 컨설팅 제도",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청방법 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "과세정보 사전수요/ 비밀유지 확인 컨설팅",
+   "visible": false
+  },
+  {
+   "label": "과세정보 사전 수요 컨설팅",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청방법",
+   "visible": false
+  },
+  {
+   "label": "사전 수요 컨설팅 제공",
+   "visible": false
+  },
+  {
+   "label": "비밀유지 확인 컨설팅",
+   "visible": false
+  },
+  {
+   "label": "제도안내",
+   "visible": false
+  },
+  {
+   "label": "신청방법",
+   "visible": false
+  },
+  {
+   "label": "비밀유지 사전 확인 컨설팅 제공",
+   "visible": false
+  },
+  {
+   "label": "착한임대인 세액공제 제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "핵심 가이드",
+   "visible": false
+  },
+  {
+   "label": "주요서식 작성요령/사례",
+   "visible": false
+  },
+  {
+   "label": "세액공제 계산",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스/리플릿",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "가상자산소득 과세제도",
+   "visible": false
+  },
+  {
+   "label": "가상자산소득 과세 개요",
+   "visible": false
+  },
+  {
+   "label": "거주자의 가상자산소득 과세 개요",
+   "visible": false
+  },
+  {
+   "label": "비거주자의 가상자산소득 과세 개요",
+   "visible": false
+  },
+  {
+   "label": "가상자산사업자 거래자료 제출",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "소득자료 제출 안내",
+   "visible": false
+  },
+  {
+   "label": "실시간 소득파악 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "소득자료별 제출안내",
+   "visible": false
+  },
+  {
+   "label": "일용근로소득지급명세서",
+   "visible": false
+  },
+  {
+   "label": "간이지급명세서(거주자의 사업소득)",
+   "visible": false
+  },
+  {
+   "label": "간이지급명세서(거주자의 기타소득)",
+   "visible": false
+  },
+  {
+   "label": "간이지급명세서(근로소득)",
+   "visible": false
+  },
+  {
+   "label": "사업장제공자 등의 과세자료",
+   "visible": false
+  },
+  {
+   "label": "소득자료별 제출방법 및 유의사항",
+   "visible": false
+  },
+  {
+   "label": "소득자료 제출방법 등",
+   "visible": false
+  },
+  {
+   "label": "성실제출 혜택 및 불성실 제출시 불이익",
+   "visible": false
+  },
+  {
+   "label": "소득자료 제출 시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "소득자료 제출 Q&A",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "동영상자료실",
+   "visible": false
+  },
+  {
+   "label": "명의도용 안심차단 서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "제도안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "국제조세정보",
+   "visible": false
+  },
+  {
+   "label": "해외동향 및 세무정보",
+   "visible": false
+  },
+  {
+   "label": "외국 세무정보",
+   "visible": false
+  },
+  {
+   "label": "OECD∙UN 발간자료",
+   "visible": false
+  },
+  {
+   "label": "해외정보 조회안내",
+   "visible": false
+  },
+  {
+   "label": "국제조세 주요 신고제도",
+   "visible": false
+  },
+  {
+   "label": "해외금융계좌 신고",
+   "visible": false
+  },
+  {
+   "label": "국제거래정보 통합보고서",
+   "visible": false
+  },
+  {
+   "label": "국외전출자 주식등 양도소득세",
+   "visible": false
+  },
+  {
+   "label": "해외신탁신고",
+   "visible": false
+  },
+  {
+   "label": "조세조약 및 법령정보",
+   "visible": false
+  },
+  {
+   "label": "자금출처확인서 발급안내",
+   "visible": false
+  },
+  {
+   "label": "발간책자",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "명의신탁주식 실소유자 확인안내",
+   "visible": false
+  },
+  {
+   "label": "제도 안내",
+   "visible": false
+  },
+  {
+   "label": "주요서식",
+   "visible": false
+  },
+  {
+   "label": "참고자료실",
+   "visible": false
+  },
+  {
+   "label": "조세소송",
+   "visible": false
+  },
+  {
+   "label": "세법해석 질의 안내",
+   "visible": false
+  },
+  {
+   "label": "세법해석 질의 안내",
+   "visible": false
+  },
+  {
+   "label": "세법해석 질의 안내",
+   "visible": false
+  },
+  {
+   "label": "신청시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "세법단순상담 및 세무관련고충 민원처리안내",
+   "visible": false
+  },
+  {
+   "label": "서면질의제도",
+   "visible": false
+  },
+  {
+   "label": "서면질의제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청서식 및 작성예시",
+   "visible": false
+  },
+  {
+   "label": "처리부서 안내",
+   "visible": false
+  },
+  {
+   "label": "세법해석 사전답변제도",
+   "visible": false
+  },
+  {
+   "label": "세법해석 사전답변제도 안내",
+   "visible": false
+  },
+  {
+   "label": "신청서식 및 작성예시",
+   "visible": false
+  },
+  {
+   "label": "처리부서 안내",
+   "visible": false
+  },
+  {
+   "label": "신청∙답변대상이 아닌 사례",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문",
+   "visible": false
+  },
+  {
+   "label": "세무서식",
+   "visible": false
+  },
+  {
+   "label": "통합자료실",
+   "visible": false
+  },
+  {
+   "label": "국세청 발간책자",
+   "visible": false
+  },
+  {
+   "label": "개정세법해설",
+   "visible": false
+  },
+  {
+   "label": "분야별해설 책자",
+   "visible": false
+  },
+  {
+   "label": "세금안내 책자",
+   "visible": false
+  },
+  {
+   "label": "국세청 프로그램",
+   "visible": false
+  },
+  {
+   "label": "세무용어사전",
+   "visible": false
+  },
+  {
+   "label": "세무일정",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도 안내",
+   "visible": false
+  },
+  {
+   "label": "정보목록",
+   "visible": false
+  },
+  {
+   "label": "정보공개 청구",
+   "visible": false
+  },
+  {
+   "label": "일반행정정보",
+   "visible": false
+  },
+  {
+   "label": "예산현황",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "고액 상습체납자 등 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "고액 상습체납자 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "조세포탈범 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "세금계산서 발급의무 등 위반자 명단공개",
+   "visible": false
+  },
+  {
+   "label": "해외금융계좌 고액 신고 의무 위반자 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "불성실기부금수령단체 명단 공개",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 제공",
+   "visible": false
+  },
+  {
+   "label": "정책 실명제",
+   "visible": false
+  },
+  {
+   "label": "정책연구보고서",
+   "visible": false
+  },
+  {
+   "label": "국세통계포털",
+   "visible": false
+  },
+  {
+   "label": "국세청 소개",
+   "visible": false
+  },
+  {
+   "label": "국세청안내",
+   "visible": false
+  },
+  {
+   "label": "대표상담전화",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "국세청 상징",
+   "visible": false
+  },
+  {
+   "label": "조직과 기능",
+   "visible": false
+  },
+  {
+   "label": "국세청에서 하는 일",
+   "visible": false
+  },
+  {
+   "label": "열린국세청",
+   "visible": false
+  },
+  {
+   "label": "차장 소개",
+   "visible": false
+  },
+  {
+   "label": "역대 청장 소개",
+   "visible": false
+  },
+  {
+   "label": "국세공무원 소개",
+   "visible": false
+  },
+  {
+   "label": "국세공무원이란",
+   "visible": false
+  },
+  {
+   "label": "국세청공무원행동강령",
+   "visible": false
+  },
+  {
+   "label": "전국 세무관서",
+   "visible": false
+  },
+  {
+   "label": "지역으로 찾기",
+   "visible": false
+  },
+  {
+   "label": "이름으로 찾기",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "인천공항 납세지원센터",
+   "visible": false
+  },
+  {
+   "label": "민원증명 신청",
+   "visible": false
+  },
+  {
+   "label": "각종 신고서 접수",
+   "visible": false
+  },
+  {
+   "label": "각종 신청 접수",
+   "visible": false
+  },
+  {
+   "label": "기타 이용가능 업무",
+   "visible": false
+  },
+  {
+   "label": "인천국제공항 비즈니스센터 운영",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문 답변",
+   "visible": false
+  },
+  {
+   "label": "세무서 민원실 대기인원조회",
+   "visible": false
+  },
+  {
+   "label": "누리집 안내",
+   "visible": false
+  },
+  {
+   "label": "누리집 이용안내",
+   "visible": false
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": false
+  },
+  {
+   "label": "납세자별 정보",
+   "visible": false
+  },
+  {
+   "label": "개인사업자",
+   "visible": false
+  },
+  {
+   "label": "법인사업자",
+   "visible": false
+  },
+  {
+   "label": "신규사업자",
+   "visible": false
+  },
+  {
+   "label": "영세사업자",
+   "visible": false
+  },
+  {
+   "label": "근로소득자",
+   "visible": false
+  },
+  {
+   "label": "부동산소득자",
+   "visible": false
+  },
+  {
+   "label": "해외투자자",
+   "visible": false
+  },
+  {
+   "label": "납부안내",
+   "visible": false
+  },
+  {
+   "label": "사업자상태조회",
+   "visible": false
+  },
+  {
+   "label": "민원증명발급",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "저작권정책",
+   "visible": false
+  },
+  {
+   "label": "읽기 전용 프로그램",
+   "visible": false
+  },
+  {
+   "label": "배너모음",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "배너모음",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": true
+  },
+  {
+   "label": "이전달",
+   "visible": true
+  },
+  {
+   "label": "다음달",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "10",
+   "visible": true
+  },
+  {
+   "label": "25일",
+   "visible": true
+  },
+  {
+   "label": "30",
+   "visible": true
+  },
+  {
+   "label": "더보기(목록)",
+   "visible": true
+  },
+  {
+   "label": "더보기(달력)",
+   "visible": true
+  },
+  {
+   "label": "자주찾는 서비스",
+   "visible": true
+  },
+  {
+   "label": "근로·자녀장려금 제도",
+   "visible": true
+  },
+  {
+   "label": "근로·자녀장려금 신청하기",
+   "visible": true
+  },
+  {
+   "label": "전자세금계산서 발급",
+   "visible": true
+  },
+  {
+   "label": "사업자등록 안내",
+   "visible": true
+  },
+  {
+   "label": "양도소득세 월간질의",
+   "visible": true
+  },
+  {
+   "label": "양도소득세 제도",
+   "visible": true
+  },
+  {
+   "label": "양도소득세 신고하기",
+   "visible": true
+  },
+  {
+   "label": "부가가치세 제도",
+   "visible": true
+  },
+  {
+   "label": "연말정산 안내",
+   "visible": true
+  },
+  {
+   "label": "종합소득세 제도",
+   "visible": true
+  },
+  {
+   "label": "종합소득세 신고하기",
+   "visible": true
+  },
+  {
+   "label": "법인세 제도",
+   "visible": true
+  },
+  {
+   "label": "법인세 신고하기",
+   "visible": true
+  },
+  {
+   "label": "증여세제도",
+   "visible": true
+  },
+  {
+   "label": "상속세제도",
+   "visible": true
+  },
+  {
+   "label": "종합부동산세 신고하기",
+   "visible": true
+  },
+  {
+   "label": "현금영수증 조회",
+   "visible": true
+  },
+  {
+   "label": "종합부동산세 제도",
+   "visible": true
+  },
+  {
+   "label": "국세환급금 찾기",
+   "visible": true
+  },
+  {
+   "label": "세무서식",
+   "visible": true
+  },
+  {
+   "label": "연말정산 간소화",
+   "visible": true
+  },
+  {
+   "label": "부가가치세 신고하기",
+   "visible": true
+  },
+  {
+   "label": "사업자등록 신청하기",
+   "visible": true
+  },
+  {
+   "label": "탈세제보",
+   "visible": true
+  },
+  {
+   "label": "자주찾는 서비스 펼치기",
+   "visible": true
+  },
+  {
+   "label": "납세자별 및 복지세정",
+   "visible": true
+  },
+  {
+   "label": "개인사업자",
+   "visible": false
+  },
+  {
+   "label": "법인사업자",
+   "visible": false
+  },
+  {
+   "label": "신규사업자",
+   "visible": false
+  },
+  {
+   "label": "영세사업자",
+   "visible": false
+  },
+  {
+   "label": "근로소득자",
+   "visible": false
+  },
+  {
+   "label": "부동산소득자",
+   "visible": false
+  },
+  {
+   "label": "해외투자자",
+   "visible": false
+  },
+  {
+   "label": "납부안내",
+   "visible": false
+  },
+  {
+   "label": "사업자상태조회",
+   "visible": false
+  },
+  {
+   "label": "민원증명발급",
+   "visible": false
+  },
+  {
+   "label": "(일용 · 간이 · 용역) 소득자료 제출",
+   "visible": false
+  },
+  {
+   "label": "근로 · 자녀장려금",
+   "visible": false
+  },
+  {
+   "label": "취업 후 학자금 상환",
+   "visible": false
+  },
+  {
+   "label": "납세자별 및 복지세정 펼치기",
+   "visible": false
+  },
+  {
+   "label": "세목별 정보",
+   "visible": true
+  },
+  {
+   "label": "종합소득세",
+   "visible": false
+  },
+  {
+   "label": "부가가치세",
+   "visible": false
+  },
+  {
+   "label": "원천세",
+   "visible": false
+  },
+  {
+   "label": "연말정산",
+   "visible": false
+  },
+  {
+   "label": "양도소득세",
+   "visible": false
+  },
+  {
+   "label": "상속세",
+   "visible": false
+  },
+  {
+   "label": "증여세",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세",
+   "visible": false
+  },
+  {
+   "label": "법인세",
+   "visible": false
+  },
+  {
+   "label": "공익법인",
+   "visible": false
+  },
+  {
+   "label": "세목별 정보 펼치기",
+   "visible": false
+  },
+  {
+   "label": "청년세금",
+   "visible": true
+  },
+  {
+   "label": "스타트업 세금든든케어(국세데이터담당관실)",
+   "visible": false
+  },
+  {
+   "label": "세무조사 유예 및 시기선택(조사기획과)",
+   "visible": false
+  },
+  {
+   "label": "세액감면 및 절세혜택(법인세과, 소득세과)",
+   "visible": false
+  },
+  {
+   "label": "창업멘토링 및 공감소통(납세자보호과)",
+   "visible": false
+  },
+  {
+   "label": "조세지원제도(부가·소득·장려세제과)",
+   "visible": false
+  },
+  {
+   "label": "징수유예 등(징세과)",
+   "visible": false
+  },
+  {
+   "label": "주류시장 진입 완화(소비세과)",
+   "visible": false
+  },
+  {
+   "label": "학자금 상환유예(학자금상환과)",
+   "visible": false
+  },
+  {
+   "label": "체납액 특례제도(징세과, 체납분석과)",
+   "visible": false
+  },
+  {
+   "label": "납세자 세금신고(부가가치세과)",
+   "visible": false
+  },
+  {
+   "label": "청년세금 펼치기",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "공지 인천공항 납세지원센터 운영종료 안내 새글 26.11.13.",
+   "visible": true
+  },
+  {
+   "label": "보도·설명 자료",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "고시",
+   "visible": true
+  },
+  {
+   "label": "공고",
+   "visible": true
+  },
+  {
+   "label": "열린 국세청",
+   "visible": true
+  },
+  {
+   "label": "모범납세자 귀하의 성실한 납세가 행복한대한민국을 만듭니다.",
+   "visible": true
+  },
+  {
+   "label": "적극행정 적극행정과 소극행정의 정의",
+   "visible": true
+  },
+  {
+   "label": "국세청 유튜브 다양한 국세청 소식을 영상으로 확인하세요.",
+   "visible": true
+  },
+  {
+   "label": "어린이 국세청 세금을 쉽고 재미있게! 호기심과 궁금증을 해결해 보세요.",
+   "visible": true
+  },
+  {
+   "label": "국립조세박물관 우리나라의 세금의 역사와 국세청의 발전과정을 확인하세요.",
+   "visible": true
+  },
+  {
+   "label": "납세자권익24 납세자의 소중한 권리를 지켜드립니다.",
+   "visible": true
+  },
+  {
+   "label": "국립국어원 표준국어대사전",
+   "visible": true
+  },
+  {
+   "label": "국가상징",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "홈택스",
+   "visible": false
+  },
+  {
+   "label": "국세청 유튜브",
+   "visible": false
+  },
+  {
+   "label": "국세상담센터",
+   "visible": false
+  },
+  {
+   "label": "국세법령정보시스템",
+   "visible": false
+  },
+  {
+   "label": "국립조세박물관",
+   "visible": false
+  },
+  {
+   "label": "국세통계포털",
+   "visible": false
+  },
+  {
+   "label": "국세환급금 찾기",
+   "visible": false
+  },
+  {
+   "label": "납세자권익24",
+   "visible": false
+  },
+  {
+   "label": "세무서식",
+   "visible": false
+  },
+  {
+   "label": "어린이 국세청",
+   "visible": false
+  },
+  {
+   "label": "취업후 학자금상환",
+   "visible": false
+  },
+  {
+   "label": "탈세제보",
+   "visible": false
+  },
+  {
+   "label": "부동산 탈세 신고센터",
+   "visible": false
+  },
+  {
+   "label": "국세공무원교육원",
+   "visible": false
+  },
+  {
+   "label": "주류면허지원센터",
+   "visible": false
+  },
+  {
+   "label": "K-SUUL 포털",
+   "visible": false
+  },
+  {
+   "label": "글로벌최저한세 포털",
+   "visible": false
+  },
+  {
+   "label": "지방청·세무서",
+   "visible": false
+  },
+  {
+   "label": "납세자세법교실",
+   "visible": false
+  },
+  {
+   "label": "맨위로",
+   "visible": false
+  },
+  {
+   "label": "국세청 대표 상담전화는 전국 어디서나 국번 없이 126번(유료)",
+   "visible": true
+  },
+  {
+   "label": "국세청 유튜브",
+   "visible": true
+  },
+  {
+   "label": "국세청 인스타그램",
+   "visible": true
+  },
+  {
+   "label": "국세청 페이스북",
+   "visible": true
+  },
+  {
+   "label": "국세청 네이버 블로그",
+   "visible": true
+  },
+  {
+   "label": "국세청 X",
+   "visible": true
+  },
+  {
+   "label": "카카오스토리",
+   "visible": true
+  },
+  {
+   "label": "누리집 이용안내",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "만족도조사",
+   "visible": true
+  },
+  {
+   "label": "오류오타신고",
+   "visible": true
+  },
+  {
+   "label": "읽기 전용 프로그램 안내",
+   "visible": true
+  },
+  {
+   "label": "맨위로",
+   "visible": true
+  },
+  {
+   "label": "대한민국 정책브리핑",
+   "visible": true
+  },
+  {
+   "label": "정책브리핑 뉴스 더보기",
+   "visible": true
+  }
+ ]
+}

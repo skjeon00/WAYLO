@@ -1,0 +1,18 @@
+{
+ "url": "https://www.k-startup.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  }
+ ]
+}

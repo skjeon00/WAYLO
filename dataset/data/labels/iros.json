@@ -1,0 +1,1998 @@
+{
+ "url": "https://www.iros.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "결함등록",
+   "visible": false
+  },
+  {
+   "label": "보이스피싱, 파밍, 스미싱 등 금융사기 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "등기사항증명서 등 열람·발급 수수료 변경 안내",
+   "visible": true
+  },
+  {
+   "label": "서울회생법원 청사 이전에 관한 안내",
+   "visible": true
+  },
+  {
+   "label": "전세사기 피해 예방을 위한 체크리스트",
+   "visible": true
+  },
+  {
+   "label": "서비스 정기점검 시간 안내",
+   "visible": true
+  },
+  {
+   "label": "보이스피싱, 파밍, 스미싱 등 금융사기 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "등기사항증명서 등 열람·발급 수수료 변경 안내",
+   "visible": true
+  },
+  {
+   "label": "서울회생법원 청사 이전에 관한 안내",
+   "visible": true
+  },
+  {
+   "label": "전세사기 피해 예방을 위한 체크리스트",
+   "visible": true
+  },
+  {
+   "label": "서비스 정기점검 시간 안내",
+   "visible": true
+  },
+  {
+   "label": "보이스피싱, 파밍, 스미싱 등 금융사기 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "멈춤",
+   "visible": true
+  },
+  {
+   "label": "오늘 다시 보지 않기",
+   "visible": true
+  },
+  {
+   "label": "결함등록",
+   "visible": false
+  },
+  {
+   "label": "대한민국 법원 인터넷 등기소",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "간편 열람·발급",
+   "visible": true
+  },
+  {
+   "label": "일괄등록 열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 등 발급예약(사전음영화)",
+   "visible": true
+  },
+  {
+   "label": "소유현황 열람",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람·미발급/재열람 등)",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 등 발급예약",
+   "visible": true
+  },
+  {
+   "label": "소유현황 열람",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 발급예약(사전음영화)",
+   "visible": true
+  },
+  {
+   "label": "다량발급예약",
+   "visible": true
+  },
+  {
+   "label": "인감증명서 발급예약",
+   "visible": true
+  },
+  {
+   "label": "전자법인인감증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람·미발급/재열람 등)",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 발급예약",
+   "visible": true
+  },
+  {
+   "label": "발급예약",
+   "visible": true
+  },
+  {
+   "label": "전자법인인감증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "법인인감증명서 발급지원",
+   "visible": true
+  },
+  {
+   "label": "매도용 매수자 등록",
+   "visible": true
+  },
+  {
+   "label": "매도용 매수자 등록내역",
+   "visible": true
+  },
+  {
+   "label": "인감증명서 발급 내역",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "집행관 발급",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람·미발급/재열람 등)",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "집행관 발급",
+   "visible": true
+  },
+  {
+   "label": "정보제공(부여현황 열람)",
+   "visible": true
+  },
+  {
+   "label": "계약증서 발급",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람/재열람/미발급 등)",
+   "visible": true
+  },
+  {
+   "label": "정보제공(부여현황 열람)",
+   "visible": true
+  },
+  {
+   "label": "계약증서 발급",
+   "visible": true
+  },
+  {
+   "label": "부동산 열람",
+   "visible": true
+  },
+  {
+   "label": "법인 열람",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람/재열람)",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청 열람",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청 열람",
+   "visible": true
+  },
+  {
+   "label": "열람·발급 내역확인",
+   "visible": true
+  },
+  {
+   "label": "부동산",
+   "visible": true
+  },
+  {
+   "label": "법인",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보",
+   "visible": true
+  },
+  {
+   "label": "전자확정일자",
+   "visible": true
+  },
+  {
+   "label": "신청정보및첨부정보",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급확인",
+   "visible": true
+  },
+  {
+   "label": "신청",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "지원관리",
+   "visible": true
+  },
+  {
+   "label": "등기필정보 관리",
+   "visible": true
+  },
+  {
+   "label": "보정/각하결정문 진위 확인",
+   "visible": true
+  },
+  {
+   "label": "신청현황",
+   "visible": true
+  },
+  {
+   "label": "영구보존문서 등록",
+   "visible": true
+  },
+  {
+   "label": "이의신청",
+   "visible": true
+  },
+  {
+   "label": "이의신청사건번호 조회",
+   "visible": true
+  },
+  {
+   "label": "인지세 미사용여부 확인",
+   "visible": true
+  },
+  {
+   "label": "토지이용계획 조회",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "간편 회사설립등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "온라인 인감신고",
+   "visible": true
+  },
+  {
+   "label": "인감개폐인 신고서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "인감개폐인 신고 처리내역",
+   "visible": true
+  },
+  {
+   "label": "지원관리",
+   "visible": true
+  },
+  {
+   "label": "인감카드 관리",
+   "visible": true
+  },
+  {
+   "label": "법인 잔고증명서 발급/조회",
+   "visible": true
+  },
+  {
+   "label": "보정/각하결정문 진위 확인",
+   "visible": true
+  },
+  {
+   "label": "온라인법인설립시스템 수수료 결제",
+   "visible": true
+  },
+  {
+   "label": "이의신청",
+   "visible": true
+  },
+  {
+   "label": "전자증명서 발급 및 관리",
+   "visible": true
+  },
+  {
+   "label": "전자증명서용 보안매체 발급신청 및 관리",
+   "visible": true
+  },
+  {
+   "label": "휴면법인 영업신고",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "지원관리",
+   "visible": true
+  },
+  {
+   "label": "첨부서면 제출등기소 조회",
+   "visible": true
+  },
+  {
+   "label": "담보목적물 목록 작성",
+   "visible": true
+  },
+  {
+   "label": "등기필정보 관리",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "등기지원 서비스",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "인감카드 발급수수료",
+   "visible": true
+  },
+  {
+   "label": "기기형 OTP 발급수수료",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "기타등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "온라인환급 신청",
+   "visible": true
+  },
+  {
+   "label": "부동산 첨부서면 승인",
+   "visible": true
+  },
+  {
+   "label": "법인 첨부서면 승인",
+   "visible": true
+  },
+  {
+   "label": "온라인 인감신고",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보 첨부서면 승인",
+   "visible": true
+  },
+  {
+   "label": "신청정보및첨부정보 열람 위임장 승인",
+   "visible": true
+  },
+  {
+   "label": "비등록문서 승인",
+   "visible": true
+  },
+  {
+   "label": "휴면법인 영업신고서 승인",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "기타등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "상호검색",
+   "visible": true
+  },
+  {
+   "label": "등록면허세 정액분 신고",
+   "visible": true
+  },
+  {
+   "label": "신용카드 매출 전표 발행",
+   "visible": true
+  },
+  {
+   "label": "나의 등기정보",
+   "visible": true
+  },
+  {
+   "label": "My Q&A",
+   "visible": true
+  },
+  {
+   "label": "열람·발급 결제내역",
+   "visible": true
+  },
+  {
+   "label": "전자신청 결제내역",
+   "visible": true
+  },
+  {
+   "label": "전자납부 결제내역",
+   "visible": true
+  },
+  {
+   "label": "부동산 알리미 서비스",
+   "visible": true
+  },
+  {
+   "label": "법인인감 문자전송 서비스",
+   "visible": true
+  },
+  {
+   "label": "등기유형 등록",
+   "visible": true
+  },
+  {
+   "label": "등기소 등록",
+   "visible": true
+  },
+  {
+   "label": "법인 등록",
+   "visible": true
+  },
+  {
+   "label": "첨부서면 등록",
+   "visible": true
+  },
+  {
+   "label": "등기명의인 등록",
+   "visible": true
+  },
+  {
+   "label": "나의 사건 조회",
+   "visible": true
+  },
+  {
+   "label": "소속사용자 사건 조회",
+   "visible": true
+  },
+  {
+   "label": "전자신청 등기필정보 수령",
+   "visible": true
+  },
+  {
+   "label": "관심등기 관리",
+   "visible": true
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "서비스 개요",
+   "visible": true
+  },
+  {
+   "label": "부동산등기",
+   "visible": true
+  },
+  {
+   "label": "법인등기",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기",
+   "visible": true
+  },
+  {
+   "label": "기타등기",
+   "visible": true
+  },
+  {
+   "label": "유한책임신탁등기",
+   "visible": true
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 열람/발급",
+   "visible": true
+  },
+  {
+   "label": "법인등기 열람/발급",
+   "visible": true
+  },
+  {
+   "label": "전자신청",
+   "visible": true
+  },
+  {
+   "label": "전자표준양식",
+   "visible": true
+  },
+  {
+   "label": "Q&A",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "등기비용 안내",
+   "visible": true
+  },
+  {
+   "label": "등기비용 안내",
+   "visible": true
+  },
+  {
+   "label": "등기비용 간편계산 서비스",
+   "visible": true
+  },
+  {
+   "label": "등기신청양식",
+   "visible": true
+  },
+  {
+   "label": "첨부서면예시",
+   "visible": true
+  },
+  {
+   "label": "등기용어해설",
+   "visible": true
+  },
+  {
+   "label": "등기 관련 법규(예규·선례 등)",
+   "visible": true
+  },
+  {
+   "label": "소액임차인의 범위 등 안내",
+   "visible": true
+  },
+  {
+   "label": "부동산거래 체크리스트",
+   "visible": true
+  },
+  {
+   "label": "서비스 이용시간 안내",
+   "visible": true
+  },
+  {
+   "label": "등기소 찾기",
+   "visible": true
+  },
+  {
+   "label": "무인발급기 찾기",
+   "visible": true
+  },
+  {
+   "label": "프로그램 설치",
+   "visible": true
+  },
+  {
+   "label": "오류시조치방안",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "ID/PW 찾기",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "인증센터",
+   "visible": true
+  },
+  {
+   "label": "촉탁권한관리",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "확대",
+   "visible": true
+  },
+  {
+   "label": "원본보기",
+   "visible": true
+  },
+  {
+   "label": "크게보기",
+   "visible": true
+  },
+  {
+   "label": "더크게보기",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "메뉴",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "#등록번호입력",
+   "visible": false
+  },
+  {
+   "label": "#촉탁",
+   "visible": false
+  },
+  {
+   "label": "#부동산등기",
+   "visible": false
+  },
+  {
+   "label": "#등록번호입력",
+   "visible": false
+  },
+  {
+   "label": "#등록번호입력",
+   "visible": false
+  },
+  {
+   "label": "검색어입력닫기",
+   "visible": false
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "신청",
+   "visible": true
+  },
+  {
+   "label": "등기지원 서비스",
+   "visible": true
+  },
+  {
+   "label": "나의 등기정보",
+   "visible": true
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "기타",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "회원정보수정",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "부동산",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "간편 열람·발급",
+   "visible": true
+  },
+  {
+   "label": "일괄등록 열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 등 발급예약(사전음영화)",
+   "visible": true
+  },
+  {
+   "label": "소유현황 열람",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람·미발급/재열람 등)",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 등 발급예약",
+   "visible": true
+  },
+  {
+   "label": "소유현황 열람",
+   "visible": true
+  },
+  {
+   "label": "법인",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 발급예약(사전음영화)",
+   "visible": true
+  },
+  {
+   "label": "다량발급예약",
+   "visible": true
+  },
+  {
+   "label": "인감증명서 발급예약",
+   "visible": true
+  },
+  {
+   "label": "전자법인인감증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람·미발급/재열람 등)",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 열람",
+   "visible": true
+  },
+  {
+   "label": "이미지폐쇄등기부 발급예약",
+   "visible": true
+  },
+  {
+   "label": "발급예약",
+   "visible": true
+  },
+  {
+   "label": "전자법인인감증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "법인인감증명서 발급지원",
+   "visible": true
+  },
+  {
+   "label": "매도용 매수자 등록",
+   "visible": true
+  },
+  {
+   "label": "매도용 매수자 등록내역",
+   "visible": true
+  },
+  {
+   "label": "인감증명서 발급 내역",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "집행관 발급",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람·미발급/재열람 등)",
+   "visible": true
+  },
+  {
+   "label": "열람·발급",
+   "visible": true
+  },
+  {
+   "label": "집행관 발급",
+   "visible": true
+  },
+  {
+   "label": "전자확정일자",
+   "visible": true
+  },
+  {
+   "label": "정보제공(부여현황 열람)",
+   "visible": true
+  },
+  {
+   "label": "계약증서 발급",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람/재열람/미발급 등)",
+   "visible": true
+  },
+  {
+   "label": "정보제공(부여현황 열람)",
+   "visible": true
+  },
+  {
+   "label": "계약증서 발급",
+   "visible": true
+  },
+  {
+   "label": "신청정보및첨부정보",
+   "visible": true
+  },
+  {
+   "label": "부동산 열람",
+   "visible": true
+  },
+  {
+   "label": "법인 열람",
+   "visible": true
+  },
+  {
+   "label": "신청결과 확인 (미열람/재열람)",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청 열람",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청 열람",
+   "visible": true
+  },
+  {
+   "label": "열람·발급 확인",
+   "visible": true
+  },
+  {
+   "label": "열람·발급 내역확인",
+   "visible": true
+  },
+  {
+   "label": "부동산",
+   "visible": true
+  },
+  {
+   "label": "법인",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보",
+   "visible": true
+  },
+  {
+   "label": "전자확정일자",
+   "visible": true
+  },
+  {
+   "label": "신청정보및첨부정보",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급확인",
+   "visible": true
+  },
+  {
+   "label": "부동산",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "지원관리",
+   "visible": true
+  },
+  {
+   "label": "등기필정보 관리",
+   "visible": true
+  },
+  {
+   "label": "보정/각하결정문 진위 확인",
+   "visible": true
+  },
+  {
+   "label": "신청현황",
+   "visible": true
+  },
+  {
+   "label": "영구보존문서 등록",
+   "visible": true
+  },
+  {
+   "label": "이의신청",
+   "visible": true
+  },
+  {
+   "label": "이의신청사건번호 조회",
+   "visible": true
+  },
+  {
+   "label": "인지세 미사용여부 확인",
+   "visible": true
+  },
+  {
+   "label": "토지이용계획 조회",
+   "visible": true
+  },
+  {
+   "label": "법인",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "간편 회사설립등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "온라인 인감신고",
+   "visible": true
+  },
+  {
+   "label": "인감개폐인 신고서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "인감개폐인 신고 처리내역",
+   "visible": true
+  },
+  {
+   "label": "지원관리",
+   "visible": true
+  },
+  {
+   "label": "인감카드 관리",
+   "visible": true
+  },
+  {
+   "label": "법인 잔고증명서 발급/조회",
+   "visible": true
+  },
+  {
+   "label": "보정/각하결정문 진위 확인",
+   "visible": true
+  },
+  {
+   "label": "온라인법인설립시스템 수수료 결제",
+   "visible": true
+  },
+  {
+   "label": "이의신청",
+   "visible": true
+  },
+  {
+   "label": "전자증명서 발급 및 관리",
+   "visible": true
+  },
+  {
+   "label": "전자증명서용 보안매체 발급신청 및 관리",
+   "visible": true
+  },
+  {
+   "label": "휴면법인 영업신고",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기 신청",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청/취하 승인",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "지원관리",
+   "visible": true
+  },
+  {
+   "label": "첨부서면 제출등기소 조회",
+   "visible": true
+  },
+  {
+   "label": "담보목적물 목록 작성",
+   "visible": true
+  },
+  {
+   "label": "등기필정보 관리",
+   "visible": true
+  },
+  {
+   "label": "전자확정일자",
+   "visible": true
+  },
+  {
+   "label": "신청서 작성/제출",
+   "visible": true
+  },
+  {
+   "label": "신청사건 관리",
+   "visible": true
+  },
+  {
+   "label": "전자납부",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "인감카드 발급수수료",
+   "visible": true
+  },
+  {
+   "label": "기기형 OTP 발급수수료",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "기타등기 신청수수료",
+   "visible": true
+  },
+  {
+   "label": "온라인환급 신청",
+   "visible": true
+  },
+  {
+   "label": "전자서명자 승인",
+   "visible": true
+  },
+  {
+   "label": "부동산 첨부서면 승인",
+   "visible": true
+  },
+  {
+   "label": "법인 첨부서면 승인",
+   "visible": true
+  },
+  {
+   "label": "온라인 인감신고",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보 첨부서면 승인",
+   "visible": true
+  },
+  {
+   "label": "신청정보및첨부정보 열람 위임장 승인",
+   "visible": true
+  },
+  {
+   "label": "비등록문서 승인",
+   "visible": true
+  },
+  {
+   "label": "휴면법인 영업신고서 승인",
+   "visible": true
+  },
+  {
+   "label": "등기신청사건 조회",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "기타등기 신청사건",
+   "visible": true
+  },
+  {
+   "label": "상호검색",
+   "visible": true
+  },
+  {
+   "label": "등록면허세 정액분 신고",
+   "visible": true
+  },
+  {
+   "label": "신용카드 매출 전표 발행",
+   "visible": true
+  },
+  {
+   "label": "My Q&A",
+   "visible": true
+  },
+  {
+   "label": "결제내역 조회",
+   "visible": true
+  },
+  {
+   "label": "열람·발급 결제내역",
+   "visible": true
+  },
+  {
+   "label": "전자신청 결제내역",
+   "visible": true
+  },
+  {
+   "label": "전자납부 결제내역",
+   "visible": true
+  },
+  {
+   "label": "알림 서비스",
+   "visible": true
+  },
+  {
+   "label": "부동산 알리미 서비스",
+   "visible": true
+  },
+  {
+   "label": "법인인감 문자전송 서비스",
+   "visible": true
+  },
+  {
+   "label": "자주사용하는 정보",
+   "visible": true
+  },
+  {
+   "label": "등기유형 등록",
+   "visible": true
+  },
+  {
+   "label": "등기소 등록",
+   "visible": true
+  },
+  {
+   "label": "법인 등록",
+   "visible": true
+  },
+  {
+   "label": "첨부서면 등록",
+   "visible": true
+  },
+  {
+   "label": "등기명의인 등록",
+   "visible": true
+  },
+  {
+   "label": "신청사건 조회",
+   "visible": true
+  },
+  {
+   "label": "나의 사건 조회",
+   "visible": true
+  },
+  {
+   "label": "소속사용자 사건 조회",
+   "visible": true
+  },
+  {
+   "label": "전자신청 등기필정보 수령",
+   "visible": true
+  },
+  {
+   "label": "관심등기 관리",
+   "visible": true
+  },
+  {
+   "label": "등기서비스 안내",
+   "visible": true
+  },
+  {
+   "label": "서비스 개요",
+   "visible": true
+  },
+  {
+   "label": "부동산등기",
+   "visible": true
+  },
+  {
+   "label": "법인등기",
+   "visible": true
+  },
+  {
+   "label": "동산·채권담보등기",
+   "visible": true
+  },
+  {
+   "label": "기타등기",
+   "visible": true
+  },
+  {
+   "label": "유한책임신탁등기",
+   "visible": true
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 열람/발급",
+   "visible": true
+  },
+  {
+   "label": "법인등기 열람/발급",
+   "visible": true
+  },
+  {
+   "label": "전자신청",
+   "visible": true
+  },
+  {
+   "label": "전자표준양식",
+   "visible": true
+  },
+  {
+   "label": "Q&A",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "지원안내",
+   "visible": true
+  },
+  {
+   "label": "등기비용 안내",
+   "visible": true
+  },
+  {
+   "label": "등기비용 안내",
+   "visible": true
+  },
+  {
+   "label": "등기비용 간편계산 서비스",
+   "visible": true
+  },
+  {
+   "label": "등기신청양식",
+   "visible": true
+  },
+  {
+   "label": "첨부서면예시",
+   "visible": true
+  },
+  {
+   "label": "등기용어해설",
+   "visible": true
+  },
+  {
+   "label": "등기 관련 법규(예규·선례 등)",
+   "visible": true
+  },
+  {
+   "label": "소액임차인의 범위 등 안내",
+   "visible": true
+  },
+  {
+   "label": "부동산거래 체크리스트",
+   "visible": true
+  },
+  {
+   "label": "서비스 이용시간 안내",
+   "visible": true
+  },
+  {
+   "label": "전국 등기소 안내",
+   "visible": true
+  },
+  {
+   "label": "등기소 찾기",
+   "visible": true
+  },
+  {
+   "label": "무인발급기 찾기",
+   "visible": true
+  },
+  {
+   "label": "프로그램 설치",
+   "visible": true
+  },
+  {
+   "label": "오류시조치방안",
+   "visible": true
+  },
+  {
+   "label": "회원서비스",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "아이디/비밀번호찾기",
+   "visible": true
+  },
+  {
+   "label": "인증센터",
+   "visible": true
+  },
+  {
+   "label": "사용자등록",
+   "visible": true
+  },
+  {
+   "label": "전자신청 사용자등록",
+   "visible": true
+  },
+  {
+   "label": "전자등기촉탁 사용자등록",
+   "visible": true
+  },
+  {
+   "label": "법인등기 온라인 사용자등록",
+   "visible": true
+  },
+  {
+   "label": "전자신청 사용자관리",
+   "visible": true
+  },
+  {
+   "label": "전자증명 발급 및 관리",
+   "visible": true
+  },
+  {
+   "label": "인증서관리",
+   "visible": true
+  },
+  {
+   "label": "PC>스마트폰 인증서복사",
+   "visible": true
+  },
+  {
+   "label": "스마트폰>PC 인증서복사",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소 소개",
+   "visible": true
+  },
+  {
+   "label": "등기소 소개",
+   "visible": true
+  },
+  {
+   "label": "전산화백서",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "공공기관",
+   "visible": true
+  },
+  {
+   "label": "사이트맵닫기",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": false
+  },
+  {
+   "label": "2",
+   "visible": false
+  },
+  {
+   "label": "나의 메뉴 설정",
+   "visible": false
+  },
+  {
+   "label": "부동산 열람·발급",
+   "visible": true
+  },
+  {
+   "label": "법인 열람·발급",
+   "visible": true
+  },
+  {
+   "label": "부동산등기 신청",
+   "visible": true
+  },
+  {
+   "label": "법인등기 신청",
+   "visible": true
+  },
+  {
+   "label": "전자신청 서명",
+   "visible": true
+  },
+  {
+   "label": "전자납부",
+   "visible": true
+  },
+  {
+   "label": "서비스 더보기",
+   "visible": true
+  },
+  {
+   "label": "등기사항증명서 등 열람·발급 수수료 변경 안내 2026.11.17",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소를 통한 휴면법인 영업신고 안내 2026.09.28",
+   "visible": true
+  },
+  {
+   "label": "서울회생법원 청사 이전에 관한 안내 2026.09.28",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소 캡차 인증 적용 안내 2026.09.01",
+   "visible": true
+  },
+  {
+   "label": "멈춤",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "멈춤",
+   "visible": true
+  },
+  {
+   "label": "등기신청양식",
+   "visible": true
+  },
+  {
+   "label": "첨부서면예시",
+   "visible": true
+  },
+  {
+   "label": "소액임차인안내",
+   "visible": true
+  },
+  {
+   "label": "결함등록",
+   "visible": false
+  },
+  {
+   "label": "이용시간",
+   "visible": false
+  },
+  {
+   "label": "등기소찾기",
+   "visible": false
+  },
+  {
+   "label": "등기비용",
+   "visible": false
+  },
+  {
+   "label": "등기양식",
+   "visible": false
+  },
+  {
+   "label": "간편길잡이",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "메뉴URL",
+   "visible": false
+  },
+  {
+   "label": "테스트URL",
+   "visible": false
+  },
+  {
+   "label": "포털함수설명",
+   "visible": false
+  },
+  {
+   "label": "빠른메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "빠른메뉴로 이동",
+   "visible": true
+  },
+  {
+   "label": "사용자지원센터",
+   "visible": true
+  },
+  {
+   "label": "원격지원서비스",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "챗봇",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "멈춤",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소 소개",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "링크시 전제조건",
+   "visible": true
+  },
+  {
+   "label": "저작권보호정책",
+   "visible": true
+  },
+  {
+   "label": "공공기관",
+   "visible": true
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "적용",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "부동산 열람·발급",
+   "visible": false
+  },
+  {
+   "label": "법인 열람·발급",
+   "visible": false
+  },
+  {
+   "label": "부동산소유현황열람",
+   "visible": false
+  },
+  {
+   "label": "전자법인인감증명서발급",
+   "visible": false
+  },
+  {
+   "label": "법인인감증명서발급예약",
+   "visible": false
+  },
+  {
+   "label": "동산·채권담보열람·발급",
+   "visible": false
+  },
+  {
+   "label": "전자확정일자부여 현황",
+   "visible": false
+  },
+  {
+   "label": "신청정보 및첨부정보 열람",
+   "visible": false
+  },
+  {
+   "label": "부동산등기 신청",
+   "visible": false
+  },
+  {
+   "label": "법인등기 신청",
+   "visible": false
+  },
+  {
+   "label": "간편 회사설립등기신청",
+   "visible": false
+  },
+  {
+   "label": "동산·채권담보등기신청",
+   "visible": false
+  },
+  {
+   "label": "전자확정일자 신청",
+   "visible": false
+  },
+  {
+   "label": "등기신청사건 조회",
+   "visible": false
+  },
+  {
+   "label": "전자신청 서명",
+   "visible": false
+  },
+  {
+   "label": "영구보존문서 등록",
+   "visible": false
+  },
+  {
+   "label": "전자납부",
+   "visible": false
+  },
+  {
+   "label": "등록면허세정액분 신고",
+   "visible": false
+  },
+  {
+   "label": "사용자등록",
+   "visible": false
+  },
+  {
+   "label": "온라인환급 신청",
+   "visible": false
+  },
+  {
+   "label": "상호검색",
+   "visible": false
+  },
+  {
+   "label": "전자증명서발급 및 관리",
+   "visible": false
+  },
+  {
+   "label": "보안매체(OTP)발급 신청 및 관리",
+   "visible": false
+  },
+  {
+   "label": "직권말소통지 등 공고",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "창닫기",
+   "visible": false
+  },
+  {
+   "label": "취소",
+   "visible": false
+  }
+ ]
+}

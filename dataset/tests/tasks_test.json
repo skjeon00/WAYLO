@@ -1,0 +1,46 @@
+[
+  { "name": "hanyang", "url": "https://www.hanyang.ac.kr/", "tasks": [
+    { "target": "장학금 안내", "expect": "장학 안내" },
+    { "target": "증명서 발급", "expect": "증명발급" },
+    { "target": "생활관 신청 안내", "expect": "기숙사" },
+    { "target": "학사 일정 확인", "expect": "학사일정" },
+    { "target": "휴학 신청", "expect": "학적변동" },
+    { "target": "교환학생 프로그램", "expect": "국제교류" },
+    { "target": "서식 다운로드", "expect": "양식자료실" }
+  ] },
+  { "name": "khu", "url": "https://www.khu.ac.kr/", "tasks": [
+    { "target": "증명서 발급", "expect": "제증명" },
+    { "target": "교내 장학금 신청", "expect": "교내장학 신청" },
+    { "target": "국가장학금 신청", "expect": "국가장학금 신청" },
+    { "target": "공지 확인", "expect": "공지사항" },
+    { "target": "도서관", "expect": "도서관" },
+    { "target": "민원 접수", "expect": "통합민원" }
+  ] },
+  { "name": "pusan", "url": "https://www.pusan.ac.kr/kor/Main.do", "tasks": [
+    { "target": "증명서 발급", "expect": "인터넷증명" },
+    { "target": "장학금 신청", "expect": "장학.학자금" },
+    { "target": "기숙사 신청", "expect": "대학생활원" },
+    { "target": "학사일정 확인", "expect": "학사일정" },
+    { "target": "로그인", "expect": "^로그인$" },
+    { "target": "취업 상담 신청", "expect": "취업상담" },
+    { "target": "캠퍼스 투어 예약", "expect": "투어신청" }
+  ] },
+  { "name": "mma", "url": "https://www.mma.go.kr/", "tasks": [
+    { "target": "병역판정검사 연기 신청", "expect": "병역판정검사 일자연기" },
+    { "target": "입영 연기 신청", "expect": "입영연기" },
+    { "target": "병적증명서 발급", "expect": "병적증명서" },
+    { "target": "국외여행 허가 신청", "expect": "국외여행|허가 절차" },
+    { "target": "모집병 지원서 작성", "expect": "지원서 작성|모집병 지원" },
+    { "target": "예비군 훈련 안내", "expect": "예비군|동원훈련" }
+  ] },
+  { "name": "wetax", "url": "https://www.wetax.go.kr/", "tasks": [
+    { "target": "취득세 신고", "expect": "^취득세 신고$" },
+    { "target": "자동차세 연납 신청", "expect": "^연납 신청$|연세액납부 신청$" },
+    { "target": "환급금 조회", "expect": "환급금 빠른조회" },
+    { "target": "지방세 납부 확인", "expect": "지방세 납부내역" },
+    { "target": "자동이체 신청", "expect": "자동납부 신청$" },
+    { "target": "전자고지 신청", "expect": "전자송달 신청$" },
+    { "target": "납부 영수증 출력", "expect": "납부영수증" },
+    { "target": "회원 등록", "expect": "회원가입" }
+  ] }
+]

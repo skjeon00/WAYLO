@@ -1,0 +1,974 @@
+{
+ "url": "https://www.law.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "풋터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "법제처 국가법령정보센터",
+   "visible": true
+  },
+  {
+   "label": "법령",
+   "visible": false
+  },
+  {
+   "label": "현행법령",
+   "visible": false
+  },
+  {
+   "label": "연혁법령",
+   "visible": false
+  },
+  {
+   "label": "근대법령",
+   "visible": false
+  },
+  {
+   "label": "외국어번역",
+   "visible": false
+  },
+  {
+   "label": "최신법령",
+   "visible": false
+  },
+  {
+   "label": "조약",
+   "visible": false
+  },
+  {
+   "label": "행정규칙",
+   "visible": false
+  },
+  {
+   "label": "현행행정규칙",
+   "visible": false
+  },
+  {
+   "label": "연혁행정규칙",
+   "visible": false
+  },
+  {
+   "label": "최신행정규칙",
+   "visible": false
+  },
+  {
+   "label": "별표ㆍ서식",
+   "visible": false
+  },
+  {
+   "label": "법령별표",
+   "visible": false
+  },
+  {
+   "label": "행정규칙별표",
+   "visible": false
+  },
+  {
+   "label": "자치법규별표",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": false
+  },
+  {
+   "label": "현행자치법규",
+   "visible": false
+  },
+  {
+   "label": "연혁자치법규",
+   "visible": false
+  },
+  {
+   "label": "의견제시사례",
+   "visible": false
+  },
+  {
+   "label": "최신자치법규",
+   "visible": false
+  },
+  {
+   "label": "필수 자치법규 마련현황",
+   "visible": false
+  },
+  {
+   "label": "정관ㆍ규정 등",
+   "visible": false
+  },
+  {
+   "label": "공공기관 정관ㆍ규정",
+   "visible": false
+  },
+  {
+   "label": "대학 규칙ㆍ규정",
+   "visible": false
+  },
+  {
+   "label": "지방공사ㆍ공단 등 규정",
+   "visible": false
+  },
+  {
+   "label": "판례ㆍ해석례 등",
+   "visible": false
+  },
+  {
+   "label": "판례",
+   "visible": false
+  },
+  {
+   "label": "헌재결정례",
+   "visible": false
+  },
+  {
+   "label": "법제처해석례",
+   "visible": false
+  },
+  {
+   "label": "행정심판재결례",
+   "visible": false
+  },
+  {
+   "label": "중앙부처 1차 해석",
+   "visible": false
+  },
+  {
+   "label": "위원회결정문",
+   "visible": false
+  },
+  {
+   "label": "감사원 사전컨설팅 의견서",
+   "visible": false
+  },
+  {
+   "label": "그밖의 법령정보",
+   "visible": false
+  },
+  {
+   "label": "법령정보 브리핑",
+   "visible": false
+  },
+  {
+   "label": "법령용어",
+   "visible": false
+  },
+  {
+   "label": "전자법령집",
+   "visible": false
+  },
+  {
+   "label": "법령캘린더",
+   "visible": false
+  },
+  {
+   "label": "법률명약칭",
+   "visible": false
+  },
+  {
+   "label": "서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "메인으로 이동",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": true
+  },
+  {
+   "label": "글자 축소",
+   "visible": false
+  },
+  {
+   "label": "글자 확대",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "법령",
+   "visible": false
+  },
+  {
+   "label": "현행법령",
+   "visible": false
+  },
+  {
+   "label": "연혁법령",
+   "visible": false
+  },
+  {
+   "label": "근대법령",
+   "visible": false
+  },
+  {
+   "label": "외국어번역",
+   "visible": false
+  },
+  {
+   "label": "최신법령",
+   "visible": false
+  },
+  {
+   "label": "조약",
+   "visible": false
+  },
+  {
+   "label": "행정규칙",
+   "visible": false
+  },
+  {
+   "label": "현행행정규칙",
+   "visible": false
+  },
+  {
+   "label": "연혁행정규칙",
+   "visible": false
+  },
+  {
+   "label": "최신행정규칙",
+   "visible": false
+  },
+  {
+   "label": "별표ㆍ서식",
+   "visible": false
+  },
+  {
+   "label": "법령별표",
+   "visible": false
+  },
+  {
+   "label": "행정규칙별표",
+   "visible": false
+  },
+  {
+   "label": "자치법규별표",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": false
+  },
+  {
+   "label": "현행자치법규",
+   "visible": false
+  },
+  {
+   "label": "연혁자치법규",
+   "visible": false
+  },
+  {
+   "label": "의견제시사례",
+   "visible": false
+  },
+  {
+   "label": "최신자치법규",
+   "visible": false
+  },
+  {
+   "label": "필수 자치법규 마련현황",
+   "visible": false
+  },
+  {
+   "label": "정관ㆍ규정 등",
+   "visible": false
+  },
+  {
+   "label": "공공기관 정관ㆍ규정",
+   "visible": false
+  },
+  {
+   "label": "대학 규칙ㆍ규정",
+   "visible": false
+  },
+  {
+   "label": "지방공사ㆍ공단 등 규정",
+   "visible": false
+  },
+  {
+   "label": "판례ㆍ해석례 등",
+   "visible": false
+  },
+  {
+   "label": "판례",
+   "visible": false
+  },
+  {
+   "label": "헌재결정례",
+   "visible": false
+  },
+  {
+   "label": "법제처해석례",
+   "visible": false
+  },
+  {
+   "label": "행정심판재결례",
+   "visible": false
+  },
+  {
+   "label": "중앙부처 1차 해석",
+   "visible": false
+  },
+  {
+   "label": "위원회결정문",
+   "visible": false
+  },
+  {
+   "label": "감사원 사전컨설팅 의견서",
+   "visible": false
+  },
+  {
+   "label": "그밖의 법령정보",
+   "visible": false
+  },
+  {
+   "label": "법령정보 브리핑",
+   "visible": false
+  },
+  {
+   "label": "법령용어",
+   "visible": false
+  },
+  {
+   "label": "전자법령집",
+   "visible": false
+  },
+  {
+   "label": "법령캘린더",
+   "visible": false
+  },
+  {
+   "label": "법률명약칭",
+   "visible": false
+  },
+  {
+   "label": "서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "국회도서관",
+   "visible": false
+  },
+  {
+   "label": "現行大韓法規類纂 [현행대한법규유찬]",
+   "visible": false
+  },
+  {
+   "label": "法規類編(及)續. 冊1-2 [법규유편(급)속, 책 1-2]",
+   "visible": false
+  },
+  {
+   "label": "法規類編(及)續. 冊3-4 [법규유편(급)속, 책 3-4]",
+   "visible": false
+  },
+  {
+   "label": "法規類編(及)續. 冊5-7 [법규유편(급)속, 책 5-7]",
+   "visible": false
+  },
+  {
+   "label": "法規類編(及)續. 冊8-9 [법규유편(급)속, 책 8-9]",
+   "visible": false
+  },
+  {
+   "label": "(現行)韓國法典 [(현행)한국법전]",
+   "visible": false
+  },
+  {
+   "label": "하루동안 보지 않기",
+   "visible": false
+  },
+  {
+   "label": "일주일간 보지 않기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "on",
+   "visible": false
+  },
+  {
+   "label": "on",
+   "visible": false
+  },
+  {
+   "label": "법령정보",
+   "visible": true
+  },
+  {
+   "label": "법령정보",
+   "visible": false
+  },
+  {
+   "label": "현행법령",
+   "visible": false
+  },
+  {
+   "label": "행정규칙",
+   "visible": false
+  },
+  {
+   "label": "별표서식(법령)",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": false
+  },
+  {
+   "label": "조약",
+   "visible": false
+  },
+  {
+   "label": "법령관련정보",
+   "visible": false
+  },
+  {
+   "label": "판례",
+   "visible": false
+  },
+  {
+   "label": "헌재결정례",
+   "visible": false
+  },
+  {
+   "label": "법제처해석례",
+   "visible": false
+  },
+  {
+   "label": "행정심판재결례",
+   "visible": false
+  },
+  {
+   "label": "그밖의 법령",
+   "visible": false
+  },
+  {
+   "label": "공공기관 정관/규정",
+   "visible": false
+  },
+  {
+   "label": "한눈보기",
+   "visible": false
+  },
+  {
+   "label": "생활법령",
+   "visible": false
+  },
+  {
+   "label": "입력 내용 삭제",
+   "visible": false
+  },
+  {
+   "label": "자동차 등 특정동산 저당법",
+   "visible": false
+  },
+  {
+   "label": "자동차 등 특정동산 저당법 시행령",
+   "visible": false
+  },
+  {
+   "label": "자동차 및 자동차부품의 성능과 기준에 관한 규칙",
+   "visible": false
+  },
+  {
+   "label": "자동차관리법",
+   "visible": false
+  },
+  {
+   "label": "자동차 관리법 시행규칙",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "상세검색",
+   "visible": false
+  },
+  {
+   "label": "상세검색",
+   "visible": true
+  },
+  {
+   "label": "지능형 법령검색",
+   "visible": true
+  },
+  {
+   "label": "현행법령",
+   "visible": true
+  },
+  {
+   "label": "바로가기 삭제",
+   "visible": false
+  },
+  {
+   "label": "행정규칙",
+   "visible": true
+  },
+  {
+   "label": "바로가기 삭제",
+   "visible": false
+  },
+  {
+   "label": "별표서식",
+   "visible": true
+  },
+  {
+   "label": "바로가기 삭제",
+   "visible": false
+  },
+  {
+   "label": "자치법규",
+   "visible": true
+  },
+  {
+   "label": "바로가기 삭제",
+   "visible": false
+  },
+  {
+   "label": "판례",
+   "visible": true
+  },
+  {
+   "label": "바로가기 삭제",
+   "visible": false
+  },
+  {
+   "label": "바로가기 추가",
+   "visible": true
+  },
+  {
+   "label": "추가",
+   "visible": false
+  },
+  {
+   "label": "저장",
+   "visible": false
+  },
+  {
+   "label": "공지 국가법령정보센터 이용 중 불편하거나 개선이 필요한 점을 알려주세요",
+   "visible": true
+  },
+  {
+   "label": "이전 공지",
+   "visible": true
+  },
+  {
+   "label": "다음 공지",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "보건복지부 온라인 플랫폼의 미신고 불법 숙박업 중개 금지 및 과태료 부과",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 건강보험료 등 체납자의 본인부담상한액 초과 금액 공제",
+   "visible": true
+  },
+  {
+   "label": "성평등가족부 노래연습장 청소년 출입 허용 및 영업장 종사자 규제 완화",
+   "visible": true
+  },
+  {
+   "label": "금융위원회 가상자산 악용 보이스피싱 피해 구제 및 지급정지 확대",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "1산업안전보건법",
+   "visible": true
+  },
+  {
+   "label": "2근로기준법",
+   "visible": true
+  },
+  {
+   "label": "3민법",
+   "visible": true
+  },
+  {
+   "label": "4개인정보 보호법",
+   "visible": true
+  },
+  {
+   "label": "5건축법 시행령",
+   "visible": true
+  },
+  {
+   "label": "법령",
+   "visible": true
+  },
+  {
+   "label": "행정규칙",
+   "visible": true
+  },
+  {
+   "label": "자치법규",
+   "visible": true
+  },
+  {
+   "label": "국토교통부령 도시개발법 시행규칙 공포번호 제1641호 소관부처 국토교통부",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": false
+  },
+  {
+   "label": "판례",
+   "visible": false
+  },
+  {
+   "label": "헌재결정례",
+   "visible": false
+  },
+  {
+   "label": "법제처 해석례",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "법령 별표·서식 바로가기",
+   "visible": true
+  },
+  {
+   "label": "행정규칙 별표·서식 바로가기",
+   "visible": true
+  },
+  {
+   "label": "자치법규 별표·서식 바로가기",
+   "visible": true
+  },
+  {
+   "label": "개선의견",
+   "visible": true
+  },
+  {
+   "label": "사용자 가이드",
+   "visible": true
+  },
+  {
+   "label": "분류검색",
+   "visible": true
+  },
+  {
+   "label": "메일링 서비스",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "법령검색",
+   "visible": false
+  },
+  {
+   "label": "법령브리핑",
+   "visible": false
+  },
+  {
+   "label": "최신법령",
+   "visible": false
+  },
+  {
+   "label": "판례·해석례",
+   "visible": false
+  },
+  {
+   "label": "개선의견",
+   "visible": false
+  },
+  {
+   "label": "불편신고",
+   "visible": true
+  },
+  {
+   "label": "챗봇",
+   "visible": true
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "저장",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "법적효력/저작권",
+   "visible": true
+  },
+  {
+   "label": "공동활용 새창으로 열기",
+   "visible": true
+  },
+  {
+   "label": "학칙ㆍ규정, 자치법규 등록관리 새창으로 열기",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "국가법령정보센터 소개",
+   "visible": true
+  },
+  {
+   "label": "국가법령 관련 사이트",
+   "visible": true
+  },
+  {
+   "label": "국회",
+   "visible": false
+  },
+  {
+   "label": "대법원",
+   "visible": false
+  },
+  {
+   "label": "헌법재판소",
+   "visible": false
+  },
+  {
+   "label": "전자관보",
+   "visible": false
+  },
+  {
+   "label": "자치법규정보시스템",
+   "visible": false
+  },
+  {
+   "label": "중앙부처 법령 유권해석",
+   "visible": false
+  },
+  {
+   "label": "세계법제정보센터",
+   "visible": false
+  },
+  {
+   "label": "규제정보포털",
+   "visible": false
+  },
+  {
+   "label": "국회 법률정보시스템",
+   "visible": false
+  },
+  {
+   "label": "대법원 종합법률정보시스템",
+   "visible": false
+  },
+  {
+   "label": "국민권익위원회",
+   "visible": false
+  },
+  {
+   "label": "정부입법 지원센터",
+   "visible": false
+  },
+  {
+   "label": "생활법령정보",
+   "visible": false
+  },
+  {
+   "label": "법제처",
+   "visible": false
+  },
+  {
+   "label": "국세법령정보시스템",
+   "visible": false
+  },
+  {
+   "label": "지방세법령정보시스템",
+   "visible": false
+  },
+  {
+   "label": "통일법제데이터베이스",
+   "visible": false
+  },
+  {
+   "label": "법제교육시스템",
+   "visible": false
+  },
+  {
+   "label": "lawmanager@korea.kr",
+   "visible": true
+  },
+  {
+   "label": "1551-3060",
+   "visible": true
+  },
+  {
+   "label": "검색 문의",
+   "visible": false
+  },
+  {
+   "label": "기능 문의",
+   "visible": false
+  },
+  {
+   "label": "로그인 문의",
+   "visible": false
+  },
+  {
+   "label": "기타 문의",
+   "visible": false
+  },
+  {
+   "label": "챗봇 닫기",
+   "visible": false
+  },
+  {
+   "label": "법령용어",
+   "visible": false
+  }
+ ]
+}

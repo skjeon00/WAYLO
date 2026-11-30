@@ -1,0 +1,318 @@
+{
+ "url": "https://www.neis.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "서비스 소개",
+   "visible": true
+  },
+  {
+   "label": "서비스 홍보",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "자주묻는질문",
+   "visible": true
+  },
+  {
+   "label": "링크 통합검색",
+   "visible": true
+  },
+  {
+   "label": "사이트맵 열기",
+   "visible": true
+  },
+  {
+   "label": "서비스 소개",
+   "visible": false
+  },
+  {
+   "label": "서비스 홍보",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문",
+   "visible": false
+  },
+  {
+   "label": "링크 통합검색",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 열기",
+   "visible": false
+  },
+  {
+   "label": "처음으로",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "선택됨 공지 1번째 Step",
+   "visible": false
+  },
+  {
+   "label": "공지 2번째 Step",
+   "visible": false
+  },
+  {
+   "label": "공지 3번째 Step",
+   "visible": false
+  },
+  {
+   "label": "공지 4번째 Step",
+   "visible": false
+  },
+  {
+   "label": "공지 5번째 Step",
+   "visible": false
+  },
+  {
+   "label": "공지 6번째 Step",
+   "visible": false
+  },
+  {
+   "label": "나이스플러스",
+   "visible": false
+  },
+  {
+   "label": "학부모서비스",
+   "visible": false
+  },
+  {
+   "label": "검정고시",
+   "visible": false
+  },
+  {
+   "label": "학원서비스",
+   "visible": false
+  },
+  {
+   "label": "비영리법인",
+   "visible": false
+  },
+  {
+   "label": "대입지원용 학교생활기록부 신청",
+   "visible": false
+  },
+  {
+   "label": "나이스플러스",
+   "visible": true
+  },
+  {
+   "label": "학부모서비스",
+   "visible": true
+  },
+  {
+   "label": "검정고시",
+   "visible": true
+  },
+  {
+   "label": "학원서비스",
+   "visible": true
+  },
+  {
+   "label": "비영리법인",
+   "visible": true
+  },
+  {
+   "label": "대입지원용 학교생활기록부 신청",
+   "visible": true
+  },
+  {
+   "label": "교육제증명",
+   "visible": true
+  },
+  {
+   "label": "교육비 원클릭 신청시스템",
+   "visible": true
+  },
+  {
+   "label": "업무지원 (업무담당자용)",
+   "visible": true
+  },
+  {
+   "label": "학생·학부모 참여 교육설문",
+   "visible": true
+  },
+  {
+   "label": "교육정보개방 서비스",
+   "visible": true
+  },
+  {
+   "label": "교육제증명",
+   "visible": true
+  },
+  {
+   "label": "교육비 원클릭 신청시스템",
+   "visible": true
+  },
+  {
+   "label": "일반설문",
+   "visible": true
+  },
+  {
+   "label": "업무지원(업무담당자용)",
+   "visible": true
+  },
+  {
+   "label": "학생·학부모 참여 교육설문",
+   "visible": true
+  },
+  {
+   "label": "교육정보개방 서비스",
+   "visible": true
+  },
+  {
+   "label": "나의 서비스 설정",
+   "visible": true
+  },
+  {
+   "label": "[대국민서비스] 나이스 대국민서비스 상담센터 번호 안내입니다.",
+   "visible": true
+  },
+  {
+   "label": "인천시교육청 교육정보시스템 서비스 일시 중단 안내",
+   "visible": true
+  },
+  {
+   "label": "충청남도교육청 교육정보시스템 서비스 일시 중단 안내",
+   "visible": true
+  },
+  {
+   "label": "제주특별자치도교육청 교육정보시스템 서비스 일시 중단 안내",
+   "visible": true
+  },
+  {
+   "label": "더보기M",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "선택됨 1번째 Step",
+   "visible": true
+  },
+  {
+   "label": "2번째 Step",
+   "visible": true
+  },
+  {
+   "label": "잠시멈춤",
+   "visible": true
+  },
+  {
+   "label": "첫번째평가별",
+   "visible": false
+  },
+  {
+   "label": "두번째평가별",
+   "visible": false
+  },
+  {
+   "label": "세번째평가별",
+   "visible": false
+  },
+  {
+   "label": "네번째평가별",
+   "visible": false
+  },
+  {
+   "label": "다섯번째평가별",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "새창열림 링크 교육부",
+   "visible": true
+  },
+  {
+   "label": "새창열림 링크 KERIS 한국교육학술정보원",
+   "visible": true
+  },
+  {
+   "label": "원격지원서비스",
+   "visible": true
+  },
+  {
+   "label": "태블릿화면 설정방법",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "저작권보호정책",
+   "visible": true
+  },
+  {
+   "label": "웹접근성정책",
+   "visible": true
+  },
+  {
+   "label": "선택됨 공지 1번째 Step",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  }
+ ]
+}

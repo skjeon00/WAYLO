@@ -1,0 +1,2858 @@
+{
+ "url": "https://www.hanyang.ac.kr/",
+ "split": "test",
+ "labels": [
+  {
+   "label": "내용으로 건너뛰기",
+   "visible": true
+  },
+  {
+   "label": "LANGUAGE",
+   "visible": true
+  },
+  {
+   "label": "한국어",
+   "visible": false
+  },
+  {
+   "label": "中文",
+   "visible": false
+  },
+  {
+   "label": "English website",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "search",
+   "visible": false
+  },
+  {
+   "label": "탐색",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "HY-in",
+   "visible": true
+  },
+  {
+   "label": "기부",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "MENU",
+   "visible": true
+  },
+  {
+   "label": "HY-in",
+   "visible": false
+  },
+  {
+   "label": "공지",
+   "visible": false
+  },
+  {
+   "label": "학부모",
+   "visible": false
+  },
+  {
+   "label": "기부",
+   "visible": false
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "한양소개",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "ERICA캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "입학/교육",
+   "visible": false
+  },
+  {
+   "label": "연구/산학/창업",
+   "visible": false
+  },
+  {
+   "label": "한양 광장",
+   "visible": false
+  },
+  {
+   "label": "한양대는",
+   "visible": false
+  },
+  {
+   "label": "총장/경영",
+   "visible": false
+  },
+  {
+   "label": "상징과 UI",
+   "visible": false
+  },
+  {
+   "label": "설립/역사",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "동문/발전기금",
+   "visible": false
+  },
+  {
+   "label": "한양대학교는",
+   "visible": false
+  },
+  {
+   "label": "건학 정신",
+   "visible": false
+  },
+  {
+   "label": "대학 규정 (학칙)",
+   "visible": false
+  },
+  {
+   "label": "Vision 2030",
+   "visible": false
+  },
+  {
+   "label": "윤리헌장",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "한양학원",
+   "visible": false
+  },
+  {
+   "label": "브랜드 아카이브",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력과 경력",
+   "visible": false
+  },
+  {
+   "label": "2026 중기발전계획",
+   "visible": false
+  },
+  {
+   "label": "총장 활동",
+   "visible": false
+  },
+  {
+   "label": "역대 총장",
+   "visible": false
+  },
+  {
+   "label": "총장에게 바란다",
+   "visible": false
+  },
+  {
+   "label": "부총장/처장단",
+   "visible": false
+  },
+  {
+   "label": "한양의 상징",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "UI 활용",
+   "visible": false
+  },
+  {
+   "label": "색상 및 서체",
+   "visible": false
+  },
+  {
+   "label": "한양 캐릭터",
+   "visible": false
+  },
+  {
+   "label": "슬로건",
+   "visible": false
+  },
+  {
+   "label": "설립자 메시지+연보",
+   "visible": false
+  },
+  {
+   "label": "한양의 역사",
+   "visible": false
+  },
+  {
+   "label": "최초/유일",
+   "visible": false
+  },
+  {
+   "label": "대학 역사관",
+   "visible": false
+  },
+  {
+   "label": "백서",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 한양",
+   "visible": false
+  },
+  {
+   "label": "대학 요람",
+   "visible": false
+  },
+  {
+   "label": "해외 자매결연 대학",
+   "visible": false
+  },
+  {
+   "label": "자체평가",
+   "visible": false
+  },
+  {
+   "label": "한양 지속가능경영",
+   "visible": false
+  },
+  {
+   "label": "한양 SDGs",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "성평등계획",
+   "visible": false
+  },
+  {
+   "label": "대외협력처 바로가기",
+   "visible": false
+  },
+  {
+   "label": "한양 동문",
+   "visible": false
+  },
+  {
+   "label": "발전기금 리포트",
+   "visible": false
+  },
+  {
+   "label": "발전기금 뉴스레터",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 소개",
+   "visible": false
+  },
+  {
+   "label": "학사 안내",
+   "visible": false
+  },
+  {
+   "label": "행정 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "기관/단체",
+   "visible": false
+  },
+  {
+   "label": "대학 생활",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스는",
+   "visible": false
+  },
+  {
+   "label": "대학/학과 소개",
+   "visible": false
+  },
+  {
+   "label": "학과(부) 소개 영상",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 지도+찾아오는길",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "한양둘레길(8경)",
+   "visible": false
+  },
+  {
+   "label": "전화번호 안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수업 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인 강좌",
+   "visible": false
+  },
+  {
+   "label": "전공제도",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "학점 교류",
+   "visible": false
+  },
+  {
+   "label": "업무별 담당 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "등록 안내",
+   "visible": false
+  },
+  {
+   "label": "장학 안내",
+   "visible": false
+  },
+  {
+   "label": "증명발급 안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사 안내",
+   "visible": false
+  },
+  {
+   "label": "교직이수",
+   "visible": false
+  },
+  {
+   "label": "교원자격증발급",
+   "visible": false
+  },
+  {
+   "label": "학생대관",
+   "visible": false
+  },
+  {
+   "label": "외부대관",
+   "visible": false
+  },
+  {
+   "label": "통합 양식자료실",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속/부설기관",
+   "visible": false
+  },
+  {
+   "label": "학생 기구",
+   "visible": false
+  },
+  {
+   "label": "동아리 안내",
+   "visible": false
+  },
+  {
+   "label": "학생 언론사",
+   "visible": false
+  },
+  {
+   "label": "2025 캠퍼스 가이드북",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴",
+   "visible": false
+  },
+  {
+   "label": "IT 서비스",
+   "visible": false
+  },
+  {
+   "label": "복지 매장 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "보건 및 의료",
+   "visible": false
+  },
+  {
+   "label": "학생 상담",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생증/국제학생증",
+   "visible": false
+  },
+  {
+   "label": "병무 안내",
+   "visible": false
+  },
+  {
+   "label": "고시반 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 소개",
+   "visible": false
+  },
+  {
+   "label": "학사 안내",
+   "visible": false
+  },
+  {
+   "label": "행정 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "기관/단체",
+   "visible": false
+  },
+  {
+   "label": "대학 생활",
+   "visible": false
+  },
+  {
+   "label": "ERICA캠퍼스는",
+   "visible": false
+  },
+  {
+   "label": "대학/학과 소개",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 지도+찾아오는길",
+   "visible": false
+  },
+  {
+   "label": "통학·셔틀버스",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "ERICA 정부재정지원사업",
+   "visible": false
+  },
+  {
+   "label": "전화번호 안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수업 안내",
+   "visible": false
+  },
+  {
+   "label": "전공제도",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "학점교류",
+   "visible": false
+  },
+  {
+   "label": "업무별 담당 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "등록 안내",
+   "visible": false
+  },
+  {
+   "label": "장학 안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사 안내",
+   "visible": false
+  },
+  {
+   "label": "증명발급 안내",
+   "visible": false
+  },
+  {
+   "label": "교직 이수",
+   "visible": false
+  },
+  {
+   "label": "대관 안내",
+   "visible": false
+  },
+  {
+   "label": "통합 양식자료실",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속/부설기관",
+   "visible": false
+  },
+  {
+   "label": "학생 기구",
+   "visible": false
+  },
+  {
+   "label": "동아리 안내",
+   "visible": false
+  },
+  {
+   "label": "2025 캠퍼스 가이드북",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴",
+   "visible": false
+  },
+  {
+   "label": "IT 서비스",
+   "visible": false
+  },
+  {
+   "label": "복지 매장 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "보건 안내",
+   "visible": false
+  },
+  {
+   "label": "의료혜택",
+   "visible": false
+  },
+  {
+   "label": "ERICA 상담센터",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생증/국제학생증",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "고시반 안내",
+   "visible": false
+  },
+  {
+   "label": "ERICA 역량 새로배우기",
+   "visible": false
+  },
+  {
+   "label": "입학총괄",
+   "visible": false
+  },
+  {
+   "label": "학술정보",
+   "visible": false
+  },
+  {
+   "label": "글로벌 교육",
+   "visible": false
+  },
+  {
+   "label": "평생교육",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "대학/대학원 전체 입학안내",
+   "visible": false
+  },
+  {
+   "label": "서울 입학처",
+   "visible": false
+  },
+  {
+   "label": "ERICA 입학처",
+   "visible": false
+  },
+  {
+   "label": "백남학술정보관",
+   "visible": false
+  },
+  {
+   "label": "ERICA학술정보관",
+   "visible": false
+  },
+  {
+   "label": "국내 E-Book",
+   "visible": false
+  },
+  {
+   "label": "학위논문 온라인제출",
+   "visible": false
+  },
+  {
+   "label": "기관 리포지터리",
+   "visible": false
+  },
+  {
+   "label": "출판부",
+   "visible": false
+  },
+  {
+   "label": "국제교류(서울)",
+   "visible": false
+  },
+  {
+   "label": "국제교류(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "한양국제여름학교(서울)",
+   "visible": false
+  },
+  {
+   "label": "한양국제여름학교(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "외국인입학 (서울)",
+   "visible": false
+  },
+  {
+   "label": "외국인입학 (ERICA)",
+   "visible": false
+  },
+  {
+   "label": "미래인재교육원",
+   "visible": false
+  },
+  {
+   "label": "사회교육원(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "국제교육원(서울)",
+   "visible": false
+  },
+  {
+   "label": "국제교육원(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "비학위과정",
+   "visible": false
+  },
+  {
+   "label": "한국어문화원",
+   "visible": false
+  },
+  {
+   "label": "원격평생교육원",
+   "visible": false
+  },
+  {
+   "label": "사랑의 실천",
+   "visible": false
+  },
+  {
+   "label": "SSIR 한국어판",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "산학협력",
+   "visible": false
+  },
+  {
+   "label": "연구소/센터/사업단",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "창업 지원",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "현장실습센터(서울)",
+   "visible": false
+  },
+  {
+   "label": "현장실습센터(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "산학협력단 소개",
+   "visible": false
+  },
+  {
+   "label": "서울 산학협력단",
+   "visible": false
+  },
+  {
+   "label": "ERICA 산학협력단",
+   "visible": false
+  },
+  {
+   "label": "서울 공동기기원",
+   "visible": false
+  },
+  {
+   "label": "ERICA 공동기기원",
+   "visible": false
+  },
+  {
+   "label": "특성화/집단융합연구원",
+   "visible": false
+  },
+  {
+   "label": "부설연구소",
+   "visible": false
+  },
+  {
+   "label": "교책연구센터",
+   "visible": false
+  },
+  {
+   "label": "RISE지산학협력단(서울)",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21(서울)",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "Scholarworks (서울)",
+   "visible": false
+  },
+  {
+   "label": "Scholarworks (ERICA)",
+   "visible": false
+  },
+  {
+   "label": "통합 공지",
+   "visible": false
+  },
+  {
+   "label": "미디어보드",
+   "visible": false
+  },
+  {
+   "label": "한양캘린더",
+   "visible": false
+  },
+  {
+   "label": "참여게시판",
+   "visible": false
+  },
+  {
+   "label": "브랜드 아카이브",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "오늘의 일정",
+   "visible": false
+  },
+  {
+   "label": "학사캘린더",
+   "visible": false
+  },
+  {
+   "label": "행사캘린더",
+   "visible": false
+  },
+  {
+   "label": "캘린더 전체보기",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스 게시판",
+   "visible": false
+  },
+  {
+   "label": "ERICA캠퍼스 게시판",
+   "visible": false
+  },
+  {
+   "label": "공식 홍보영상",
+   "visible": false
+  },
+  {
+   "label": "브로슈어&매거진",
+   "visible": false
+  },
+  {
+   "label": "SNS&플랫폼",
+   "visible": false
+  },
+  {
+   "label": "보도자료&뉴스",
+   "visible": false
+  },
+  {
+   "label": "사진&영상",
+   "visible": false
+  },
+  {
+   "label": "홍보 지원",
+   "visible": false
+  },
+  {
+   "label": "한양소개",
+   "visible": false
+  },
+  {
+   "label": "한양대는",
+   "visible": false
+  },
+  {
+   "label": "한양대학교는",
+   "visible": false
+  },
+  {
+   "label": "건학 정신",
+   "visible": false
+  },
+  {
+   "label": "대학 규정 (학칙)",
+   "visible": false
+  },
+  {
+   "label": "Vision 2030",
+   "visible": false
+  },
+  {
+   "label": "윤리헌장",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "한양학원",
+   "visible": false
+  },
+  {
+   "label": "브랜드 아카이브",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "총장/경영",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력과 경력",
+   "visible": false
+  },
+  {
+   "label": "2026 중기발전계획",
+   "visible": false
+  },
+  {
+   "label": "총장 활동",
+   "visible": false
+  },
+  {
+   "label": "역대 총장",
+   "visible": false
+  },
+  {
+   "label": "총장에게 바란다",
+   "visible": false
+  },
+  {
+   "label": "부총장/처장단",
+   "visible": false
+  },
+  {
+   "label": "상징과 UI",
+   "visible": false
+  },
+  {
+   "label": "한양의 상징",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "UI 활용",
+   "visible": false
+  },
+  {
+   "label": "색상 및 서체",
+   "visible": false
+  },
+  {
+   "label": "한양 캐릭터",
+   "visible": false
+  },
+  {
+   "label": "슬로건",
+   "visible": false
+  },
+  {
+   "label": "설립/역사",
+   "visible": false
+  },
+  {
+   "label": "설립자 메시지+연보",
+   "visible": false
+  },
+  {
+   "label": "한양의 역사",
+   "visible": false
+  },
+  {
+   "label": "최초/유일",
+   "visible": false
+  },
+  {
+   "label": "대학 역사관",
+   "visible": false
+  },
+  {
+   "label": "백서",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 한양",
+   "visible": false
+  },
+  {
+   "label": "대학 요람",
+   "visible": false
+  },
+  {
+   "label": "해외 자매결연 대학",
+   "visible": false
+  },
+  {
+   "label": "자체평가",
+   "visible": false
+  },
+  {
+   "label": "한양 지속가능경영",
+   "visible": false
+  },
+  {
+   "label": "한양 SDGs",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "성평등계획",
+   "visible": false
+  },
+  {
+   "label": "동문/발전기금",
+   "visible": false
+  },
+  {
+   "label": "대외협력처 바로가기",
+   "visible": false
+  },
+  {
+   "label": "한양 동문",
+   "visible": false
+  },
+  {
+   "label": "발전기금 리포트",
+   "visible": false
+  },
+  {
+   "label": "발전기금 뉴스레터",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 소개",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스는",
+   "visible": false
+  },
+  {
+   "label": "대학/학과 소개",
+   "visible": false
+  },
+  {
+   "label": "학과(부) 소개 영상",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 지도+찾아오는길",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "한양둘레길(8경)",
+   "visible": false
+  },
+  {
+   "label": "전화번호 안내",
+   "visible": false
+  },
+  {
+   "label": "학사 안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수업 안내",
+   "visible": false
+  },
+  {
+   "label": "온라인 강좌",
+   "visible": false
+  },
+  {
+   "label": "전공제도",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "학점 교류",
+   "visible": false
+  },
+  {
+   "label": "행정 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "업무별 담당 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "등록 안내",
+   "visible": false
+  },
+  {
+   "label": "장학 안내",
+   "visible": false
+  },
+  {
+   "label": "증명발급 안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사 안내",
+   "visible": false
+  },
+  {
+   "label": "교직이수",
+   "visible": false
+  },
+  {
+   "label": "교원자격증발급",
+   "visible": false
+  },
+  {
+   "label": "학생대관",
+   "visible": false
+  },
+  {
+   "label": "외부대관",
+   "visible": false
+  },
+  {
+   "label": "통합 양식자료실",
+   "visible": false
+  },
+  {
+   "label": "기관/단체",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속/부설기관",
+   "visible": false
+  },
+  {
+   "label": "학생 기구",
+   "visible": false
+  },
+  {
+   "label": "동아리 안내",
+   "visible": false
+  },
+  {
+   "label": "학생 언론사",
+   "visible": false
+  },
+  {
+   "label": "대학 생활",
+   "visible": false
+  },
+  {
+   "label": "2025 캠퍼스 가이드북",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴",
+   "visible": false
+  },
+  {
+   "label": "IT 서비스",
+   "visible": false
+  },
+  {
+   "label": "복지 매장 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "보건 및 의료",
+   "visible": false
+  },
+  {
+   "label": "학생 상담",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생증/국제학생증",
+   "visible": false
+  },
+  {
+   "label": "병무 안내",
+   "visible": false
+  },
+  {
+   "label": "고시반 안내",
+   "visible": false
+  },
+  {
+   "label": "ERICA캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 소개",
+   "visible": false
+  },
+  {
+   "label": "ERICA캠퍼스는",
+   "visible": false
+  },
+  {
+   "label": "대학/학과 소개",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 지도+찾아오는길",
+   "visible": false
+  },
+  {
+   "label": "통학·셔틀버스",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "ERICA 정부재정지원사업",
+   "visible": false
+  },
+  {
+   "label": "전화번호 안내",
+   "visible": false
+  },
+  {
+   "label": "학사 안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수업 안내",
+   "visible": false
+  },
+  {
+   "label": "전공제도",
+   "visible": false
+  },
+  {
+   "label": "학적변동",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "학점인정",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "학점교류",
+   "visible": false
+  },
+  {
+   "label": "행정 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "업무별 담당 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "등록 안내",
+   "visible": false
+  },
+  {
+   "label": "장학 안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사 안내",
+   "visible": false
+  },
+  {
+   "label": "증명발급 안내",
+   "visible": false
+  },
+  {
+   "label": "교직 이수",
+   "visible": false
+  },
+  {
+   "label": "대관 안내",
+   "visible": false
+  },
+  {
+   "label": "통합 양식자료실",
+   "visible": false
+  },
+  {
+   "label": "기관/단체",
+   "visible": false
+  },
+  {
+   "label": "행정기관",
+   "visible": false
+  },
+  {
+   "label": "부속/부설기관",
+   "visible": false
+  },
+  {
+   "label": "학생 기구",
+   "visible": false
+  },
+  {
+   "label": "동아리 안내",
+   "visible": false
+  },
+  {
+   "label": "대학 생활",
+   "visible": false
+  },
+  {
+   "label": "2025 캠퍼스 가이드북",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴",
+   "visible": false
+  },
+  {
+   "label": "IT 서비스",
+   "visible": false
+  },
+  {
+   "label": "복지 매장 및 혜택",
+   "visible": false
+  },
+  {
+   "label": "보건 안내",
+   "visible": false
+  },
+  {
+   "label": "의료혜택",
+   "visible": false
+  },
+  {
+   "label": "ERICA 상담센터",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생증/국제학생증",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "고시반 안내",
+   "visible": false
+  },
+  {
+   "label": "ERICA 역량 새로배우기",
+   "visible": false
+  },
+  {
+   "label": "입학/교육",
+   "visible": false
+  },
+  {
+   "label": "입학총괄",
+   "visible": false
+  },
+  {
+   "label": "대학/대학원 전체 입학안내",
+   "visible": false
+  },
+  {
+   "label": "서울 입학처",
+   "visible": false
+  },
+  {
+   "label": "ERICA 입학처",
+   "visible": false
+  },
+  {
+   "label": "학술정보",
+   "visible": false
+  },
+  {
+   "label": "백남학술정보관",
+   "visible": false
+  },
+  {
+   "label": "ERICA학술정보관",
+   "visible": false
+  },
+  {
+   "label": "국내 E-Book",
+   "visible": false
+  },
+  {
+   "label": "학위논문 온라인제출",
+   "visible": false
+  },
+  {
+   "label": "기관 리포지터리",
+   "visible": false
+  },
+  {
+   "label": "출판부",
+   "visible": false
+  },
+  {
+   "label": "글로벌 교육",
+   "visible": false
+  },
+  {
+   "label": "국제교류(서울)",
+   "visible": false
+  },
+  {
+   "label": "국제교류(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "한양국제여름학교(서울)",
+   "visible": false
+  },
+  {
+   "label": "한양국제여름학교(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "외국인입학 (서울)",
+   "visible": false
+  },
+  {
+   "label": "외국인입학 (ERICA)",
+   "visible": false
+  },
+  {
+   "label": "평생교육",
+   "visible": false
+  },
+  {
+   "label": "미래인재교육원",
+   "visible": false
+  },
+  {
+   "label": "사회교육원(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "국제교육원(서울)",
+   "visible": false
+  },
+  {
+   "label": "국제교육원(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "비학위과정",
+   "visible": false
+  },
+  {
+   "label": "한국어문화원",
+   "visible": false
+  },
+  {
+   "label": "원격평생교육원",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "사랑의 실천",
+   "visible": false
+  },
+  {
+   "label": "SSIR 한국어판",
+   "visible": false
+  },
+  {
+   "label": "연구/산학/창업",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "현장실습센터(서울)",
+   "visible": false
+  },
+  {
+   "label": "현장실습센터(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "산학협력",
+   "visible": false
+  },
+  {
+   "label": "산학협력단 소개",
+   "visible": false
+  },
+  {
+   "label": "서울 산학협력단",
+   "visible": false
+  },
+  {
+   "label": "ERICA 산학협력단",
+   "visible": false
+  },
+  {
+   "label": "서울 공동기기원",
+   "visible": false
+  },
+  {
+   "label": "ERICA 공동기기원",
+   "visible": false
+  },
+  {
+   "label": "연구소/센터/사업단",
+   "visible": false
+  },
+  {
+   "label": "특성화/집단융합연구원",
+   "visible": false
+  },
+  {
+   "label": "부설연구소",
+   "visible": false
+  },
+  {
+   "label": "교책연구센터",
+   "visible": false
+  },
+  {
+   "label": "RISE지산학협력단(서울)",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21(서울)",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "Scholarworks (서울)",
+   "visible": false
+  },
+  {
+   "label": "Scholarworks (ERICA)",
+   "visible": false
+  },
+  {
+   "label": "창업 지원",
+   "visible": false
+  },
+  {
+   "label": "한양 광장",
+   "visible": false
+  },
+  {
+   "label": "통합 공지",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "미디어보드",
+   "visible": false
+  },
+  {
+   "label": "한양캘린더",
+   "visible": false
+  },
+  {
+   "label": "오늘의 일정",
+   "visible": false
+  },
+  {
+   "label": "학사캘린더",
+   "visible": false
+  },
+  {
+   "label": "행사캘린더",
+   "visible": false
+  },
+  {
+   "label": "캘린더 전체보기",
+   "visible": false
+  },
+  {
+   "label": "참여게시판",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스 게시판",
+   "visible": false
+  },
+  {
+   "label": "ERICA캠퍼스 게시판",
+   "visible": false
+  },
+  {
+   "label": "브랜드 아카이브",
+   "visible": false
+  },
+  {
+   "label": "공식 홍보영상",
+   "visible": false
+  },
+  {
+   "label": "브로슈어&매거진",
+   "visible": false
+  },
+  {
+   "label": "SNS&플랫폼",
+   "visible": false
+  },
+  {
+   "label": "보도자료&뉴스",
+   "visible": false
+  },
+  {
+   "label": "사진&영상",
+   "visible": false
+  },
+  {
+   "label": "홍보 지원",
+   "visible": false
+  },
+  {
+   "label": "youtube",
+   "visible": false
+  },
+  {
+   "label": "instar",
+   "visible": false
+  },
+  {
+   "label": "facebook",
+   "visible": false
+  },
+  {
+   "label": "naverblog",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "search",
+   "visible": false
+  },
+  {
+   "label": "가을빛으로 물든 한양 캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "가을은 바람을 타고 M/V",
+   "visible": false
+  },
+  {
+   "label": "일시 정지",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "교직원 사칭 및 허위 계약 유도 사기 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "서울캠퍼스 63개 학과(부) 소개 영상 보기",
+   "visible": true
+  },
+  {
+   "label": "언론 기사로 만나는 한양",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "chevron_left",
+   "visible": true
+  },
+  {
+   "label": "chevron_right",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "add",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "add",
+   "visible": true
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "add",
+   "visible": true
+  },
+  {
+   "label": "주요공지",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "장학/등록",
+   "visible": true
+  },
+  {
+   "label": "취업/창업",
+   "visible": true
+  },
+  {
+   "label": "모집/채용",
+   "visible": true
+  },
+  {
+   "label": "사회봉사",
+   "visible": true
+  },
+  {
+   "label": "산학/연구",
+   "visible": true
+  },
+  {
+   "label": "일반",
+   "visible": true
+  },
+  {
+   "label": "[ERICA 학부] 2026학년도 ERICA 겨울계절학기 종합안내",
+   "visible": true
+  },
+  {
+   "label": "[서울 학부] 2026학년도 겨울계절학기 종합안내(수강신청 안내)",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 한양대학교 수시 신입학 논술고사 안내",
+   "visible": true
+  },
+  {
+   "label": "[서울] 내장학찾기 신규 서비스 오픈 안내",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 2학기 사회혁신융합전공(다중전공, 부전공) 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "[ERICA 학부] 2026학년도 ERICA 겨울계절학기 종합안내",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 한양대학교 수시 신입학 논술고사 안내",
+   "visible": false
+  },
+  {
+   "label": "[기술경영전문대학원] 2027학년도 일반전형 신입생 모집안내",
+   "visible": false
+  },
+  {
+   "label": "[기술경영전문대학원] 2027학년도 특별전형(전일제) 신입생 모집안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2 학부생을 위한 대학원 Fair",
+   "visible": false
+  },
+  {
+   "label": "[ERICA 입학팀] 홍보대사 사랑한대 21기 최종합격자 발표",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 2학기 한양리더(HY-Leader) 장학금 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "[서울] 2026-2학기 국가장학금(2차) 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "[서울] 내장학찾기 신규 서비스 오픈 안내",
+   "visible": false
+  },
+  {
+   "label": "[커리어개발팀] 생성형 AI 활용 취업 준비 특강 시리즈 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "ERICA국제교육원 유학생 담당 계약직원 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "[E국제교육원] ERICA국제교육원 한국어 객원강사 초빙 공고(추가)",
+   "visible": false
+  },
+  {
+   "label": "[E국제교육원] ERICA국제교육원 한국어 객원강사 초빙 공고",
+   "visible": false
+  },
+  {
+   "label": "[성수종합사회복지관] 송정동 마을축제 봉사자 모집 (~11/6)",
+   "visible": false
+  },
+  {
+   "label": "한양대학교 ERICA 캠퍼스혁신파크 산학연혁신허브 입점자 모집공고",
+   "visible": false
+  },
+  {
+   "label": "[한양 맞춤의약연구원] 2026년도 G-LAMP 사업 전임교원 선발 공고",
+   "visible": false
+  },
+  {
+   "label": "[IC-PBL교수학습센터] 2026 애스크톤 예선 결과 발표",
+   "visible": false
+  },
+  {
+   "label": "Previous",
+   "visible": false
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "01",
+   "visible": false
+  },
+  {
+   "label": "02",
+   "visible": false
+  },
+  {
+   "label": "03",
+   "visible": false
+  },
+  {
+   "label": "04",
+   "visible": false
+  },
+  {
+   "label": "05",
+   "visible": false
+  },
+  {
+   "label": "06",
+   "visible": false
+  },
+  {
+   "label": "07",
+   "visible": false
+  },
+  {
+   "label": "08",
+   "visible": false
+  },
+  {
+   "label": "09",
+   "visible": false
+  },
+  {
+   "label": "10",
+   "visible": false
+  },
+  {
+   "label": "11",
+   "visible": false
+  },
+  {
+   "label": "12",
+   "visible": false
+  },
+  {
+   "label": "13",
+   "visible": false
+  },
+  {
+   "label": "14",
+   "visible": false
+  },
+  {
+   "label": "15",
+   "visible": false
+  },
+  {
+   "label": "16",
+   "visible": false
+  },
+  {
+   "label": "17",
+   "visible": false
+  },
+  {
+   "label": "18",
+   "visible": false
+  },
+  {
+   "label": "19",
+   "visible": false
+  },
+  {
+   "label": "20",
+   "visible": false
+  },
+  {
+   "label": "21",
+   "visible": false
+  },
+  {
+   "label": "22",
+   "visible": false
+  },
+  {
+   "label": "23",
+   "visible": false
+  },
+  {
+   "label": "24",
+   "visible": false
+  },
+  {
+   "label": "25",
+   "visible": false
+  },
+  {
+   "label": "26",
+   "visible": false
+  },
+  {
+   "label": "27",
+   "visible": false
+  },
+  {
+   "label": "28",
+   "visible": false
+  },
+  {
+   "label": "29",
+   "visible": false
+  },
+  {
+   "label": "30",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 1학기 재입학 접수기간",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 겨울 계절학기 신청기간",
+   "visible": false
+  },
+  {
+   "label": "다중 · 복수 · 부전공 신청 및 포기기간",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 2학기 S/U등급 신청기간",
+   "visible": false
+  },
+  {
+   "label": "[성수종합사회복지관] 송정동 마을축제 봉사자 모집 (~11/6)",
+   "visible": false
+  },
+  {
+   "label": "more",
+   "visible": false
+  },
+  {
+   "label": "Read More chevron_right",
+   "visible": true
+  },
+  {
+   "label": "chevron_left",
+   "visible": true
+  },
+  {
+   "label": "chevron_right",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "chevron_left",
+   "visible": true
+  },
+  {
+   "label": "chevron_right",
+   "visible": true
+  },
+  {
+   "label": "한양대생의 리얼 입시 토크",
+   "visible": true
+  },
+  {
+   "label": "제15회 자랑스러운 한양공대인상",
+   "visible": true
+  },
+  {
+   "label": "가을 사진",
+   "visible": true
+  },
+  {
+   "label": "HYQ 최제민 교수",
+   "visible": true
+  },
+  {
+   "label": "수능응원",
+   "visible": true
+  },
+  {
+   "label": "구자겸기계공학관",
+   "visible": true
+  },
+  {
+   "label": "QUICK",
+   "visible": true
+  },
+  {
+   "label": "Psychiatry 예비한양인",
+   "visible": false
+  },
+  {
+   "label": "Book_2 재학생",
+   "visible": false
+  },
+  {
+   "label": "Business_Center 교직원",
+   "visible": false
+  },
+  {
+   "label": "school 동문",
+   "visible": false
+  },
+  {
+   "label": "Family_Group 학부모",
+   "visible": false
+  },
+  {
+   "label": "TOP",
+   "visible": false
+  },
+  {
+   "label": "close",
+   "visible": false
+  },
+  {
+   "label": "대학/대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "입학정보(서울)",
+   "visible": false
+  },
+  {
+   "label": "입학정보(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학",
+   "visible": false
+  },
+  {
+   "label": "대학/학과소개(서울)",
+   "visible": false
+  },
+  {
+   "label": "대학/학과소개(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "전문/특수대학원",
+   "visible": false
+  },
+  {
+   "label": "전공제도 학사안내(서울)",
+   "visible": false
+  },
+  {
+   "label": "전공제도 학사안내(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "평생교육",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내(서울)",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "대학정보채널(SNS)",
+   "visible": false
+  },
+  {
+   "label": "대학탐방(서울)",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "HY-in 한양인포털",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴(서울)",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "장학금안내(서울)",
+   "visible": false
+  },
+  {
+   "label": "장학금안내(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "학사안내(서울)",
+   "visible": false
+  },
+  {
+   "label": "학사안내(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "온라인민원",
+   "visible": false
+  },
+  {
+   "label": "비교과 포털(서울)",
+   "visible": false
+  },
+  {
+   "label": "비교과 포털(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "HY-CDP",
+   "visible": false
+  },
+  {
+   "label": "증명발급(서울)",
+   "visible": false
+  },
+  {
+   "label": "증명발급(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "HY-in 한양인포털",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "한양뉴스포털",
+   "visible": false
+  },
+  {
+   "label": "대학규정(학칙)",
+   "visible": false
+  },
+  {
+   "label": "교내정보",
+   "visible": false
+  },
+  {
+   "label": "온라인민원",
+   "visible": false
+  },
+  {
+   "label": "통합양식자료실",
+   "visible": false
+  },
+  {
+   "label": "그룹웨어",
+   "visible": false
+  },
+  {
+   "label": "주차 등록/할인권(서울)",
+   "visible": false
+  },
+  {
+   "label": "공익신고",
+   "visible": false
+  },
+  {
+   "label": "홍보 지원",
+   "visible": false
+  },
+  {
+   "label": "종합상황실(서울)",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "구글 메일",
+   "visible": false
+  },
+  {
+   "label": "대외협력처",
+   "visible": false
+  },
+  {
+   "label": "HY-in 한양인포털",
+   "visible": false
+  },
+  {
+   "label": "브랜드 아카이브",
+   "visible": false
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내(서울)",
+   "visible": false
+  },
+  {
+   "label": "언론에 비친 한양",
+   "visible": false
+  },
+  {
+   "label": "기부자 인터뷰",
+   "visible": false
+  },
+  {
+   "label": "증명발급(서울)",
+   "visible": false
+  },
+  {
+   "label": "대학 역사관",
+   "visible": false
+  },
+  {
+   "label": "기부내역조회",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "동문정보 업데이트",
+   "visible": false
+  },
+  {
+   "label": "증명발급(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "한양대학교의료원",
+   "visible": false
+  },
+  {
+   "label": "등록금 고지서/확인증",
+   "visible": false
+  },
+  {
+   "label": "학부모/가족 가이드(서울)",
+   "visible": false
+  },
+  {
+   "label": "학부모/가족 가이드(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "교육비납입증명서",
+   "visible": false
+  },
+  {
+   "label": "신입생 행사(서울)",
+   "visible": false
+  },
+  {
+   "label": "신입생 행사(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "가족포털가입",
+   "visible": false
+  },
+  {
+   "label": "학사안내(서울)",
+   "visible": false
+  },
+  {
+   "label": "학사안내(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "기숙사 신청(서울)",
+   "visible": false
+  },
+  {
+   "label": "기숙사 신청(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "브랜드 아카이브",
+   "visible": false
+  },
+  {
+   "label": "단과대학별 공지(서울)",
+   "visible": false
+  },
+  {
+   "label": "단과대학별 공지(ERICA)",
+   "visible": false
+  },
+  {
+   "label": "대학 홈페이지",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "의과대학",
+   "visible": true
+  },
+  {
+   "label": "간호대학",
+   "visible": true
+  },
+  {
+   "label": "인문과학대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "자연과학대학",
+   "visible": true
+  },
+  {
+   "label": "정책과학대학",
+   "visible": true
+  },
+  {
+   "label": "경제금융대학",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "사범대학",
+   "visible": true
+  },
+  {
+   "label": "생활과학대학",
+   "visible": true
+  },
+  {
+   "label": "음악대학",
+   "visible": true
+  },
+  {
+   "label": "예술·체육대학",
+   "visible": true
+  },
+  {
+   "label": "국제대학",
+   "visible": true
+  },
+  {
+   "label": "기술혁신대학",
+   "visible": true
+  },
+  {
+   "label": "한양YK인터칼리지",
+   "visible": true
+  },
+  {
+   "label": "공학대학",
+   "visible": true
+  },
+  {
+   "label": "소프트웨어융합대학",
+   "visible": true
+  },
+  {
+   "label": "약학대학",
+   "visible": true
+  },
+  {
+   "label": "첨단융합대학",
+   "visible": true
+  },
+  {
+   "label": "글로벌문화통상대학",
+   "visible": true
+  },
+  {
+   "label": "커뮤니케이션&컬처대학",
+   "visible": true
+  },
+  {
+   "label": "경상대학",
+   "visible": true
+  },
+  {
+   "label": "디자인대학",
+   "visible": true
+  },
+  {
+   "label": "예체능대학",
+   "visible": true
+  },
+  {
+   "label": "LIONS칼리지",
+   "visible": true
+  },
+  {
+   "label": "대학원 홈페이지",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "도시대학원",
+   "visible": true
+  },
+  {
+   "label": "국제대학원",
+   "visible": true
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": true
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "의생명공학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "기술경영전문대학원",
+   "visible": true
+  },
+  {
+   "label": "공학대학원",
+   "visible": true
+  },
+  {
+   "label": "공공정책대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "언론정보대학원",
+   "visible": true
+  },
+  {
+   "label": "국제관광대학원",
+   "visible": true
+  },
+  {
+   "label": "임상간호대학원",
+   "visible": true
+  },
+  {
+   "label": "부동산융합대학원",
+   "visible": true
+  },
+  {
+   "label": "보건대학원",
+   "visible": true
+  },
+  {
+   "label": "상담심리대학원",
+   "visible": true
+  },
+  {
+   "label": "인공지능융합대학원",
+   "visible": true
+  },
+  {
+   "label": "창업대학원",
+   "visible": true
+  },
+  {
+   "label": "융합산업대학원",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "외부촬영·콘텐츠이용방침",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "예산공고",
+   "visible": true
+  },
+  {
+   "label": "결산공고",
+   "visible": true
+  },
+  {
+   "label": "전자구매",
+   "visible": true
+  },
+  {
+   "label": "전화번호안내",
+   "visible": true
+  },
+  {
+   "label": "홈페이지 오류신고",
+   "visible": true
+  },
+  {
+   "label": "사학기관 행동강령 위반 신고",
+   "visible": true
+  },
+  {
+   "label": "공익신고 및 공익신고자 보호",
+   "visible": true
+  },
+  {
+   "label": "증명발급 서울",
+   "visible": true
+  },
+  {
+   "label": "증명발급 ERICA",
+   "visible": true
+  },
+  {
+   "label": "facebook",
+   "visible": true
+  },
+  {
+   "label": "youtube",
+   "visible": true
+  },
+  {
+   "label": "naver",
+   "visible": true
+  },
+  {
+   "label": "instagram",
+   "visible": true
+  },
+  {
+   "label": "linkedin",
+   "visible": true
+  },
+  {
+   "label": "GO",
+   "visible": true
+  },
+  {
+   "label": "facebook",
+   "visible": true
+  },
+  {
+   "label": "youtube",
+   "visible": true
+  },
+  {
+   "label": "naver",
+   "visible": true
+  },
+  {
+   "label": "instagram",
+   "visible": true
+  },
+  {
+   "label": "GO",
+   "visible": true
+  },
+  {
+   "label": "숨김",
+   "visible": false
+  },
+  {
+   "label": "번역",
+   "visible": false
+  },
+  {
+   "label": "번역 품질 좋음",
+   "visible": false
+  },
+  {
+   "label": "번역 품질 좋지 않음",
+   "visible": false
+  }
+ ]
+}

@@ -1,0 +1,3678 @@
+{
+ "url": "https://www.hometax.go.kr/",
+ "frames": 4,
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "표준정의서",
+   "visible": false
+  },
+  {
+   "label": "가이드샘플",
+   "visible": false
+  },
+  {
+   "label": "사업자전환",
+   "visible": false
+  },
+  {
+   "label": "회원정보조회",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "모의계산",
+   "visible": false
+  },
+  {
+   "label": "인증센터",
+   "visible": true
+  },
+  {
+   "label": "부서사용자신청",
+   "visible": true
+  },
+  {
+   "label": "국세청 홈택스 HomeTax",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "결과내 재검색",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "추천 서비스",
+   "visible": false
+  },
+  {
+   "label": "월간",
+   "visible": false
+  },
+  {
+   "label": "연간",
+   "visible": false
+  },
+  {
+   "label": "인기 검색어",
+   "visible": false
+  },
+  {
+   "label": "주간",
+   "visible": false
+  },
+  {
+   "label": "월간",
+   "visible": false
+  },
+  {
+   "label": "서비스 바로가기",
+   "visible": false
+  },
+  {
+   "label": "자동완성 검색어",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "검색 닫기",
+   "visible": false
+  },
+  {
+   "label": "검색 닫기",
+   "visible": false
+  },
+  {
+   "label": "나의 홈택스",
+   "visible": false
+  },
+  {
+   "label": "나의 메뉴",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "세무대리",
+   "visible": false
+  },
+  {
+   "label": "계산서·영수증·카드",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 건별발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 수정발급",
+   "visible": false
+  },
+  {
+   "label": "반복/복사 발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 반복발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 복사발급",
+   "visible": false
+  },
+  {
+   "label": "일괄/공동매입분 발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 건별발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 수정발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 일괄발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 일괄발급(100건 초과 시)",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 반복발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 복사발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 일괄수정발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 전기료 등 공동매입분 발급",
+   "visible": false
+  },
+  {
+   "label": "거래처 및 품목 관리",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 거래처 관리",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 거래처 품목",
+   "visible": false
+  },
+  {
+   "label": "메일 관리",
+   "visible": false
+  },
+  {
+   "label": "(발송‧수신)내역조회 및 재발송",
+   "visible": false
+  },
+  {
+   "label": "수신전용 메일 신청",
+   "visible": false
+  },
+  {
+   "label": "발급 보류/예정 목록 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 발급 보류목록 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 발급 예정목록 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 조회",
+   "visible": false
+  },
+  {
+   "label": "조회",
+   "visible": false
+  },
+  {
+   "label": "발급 목록조회",
+   "visible": false
+  },
+  {
+   "label": "건별 상세조회",
+   "visible": false
+  },
+  {
+   "label": "월/분기별 목록조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 수정신고 대상 조회",
+   "visible": false
+  },
+  {
+   "label": "수정발급이력조회",
+   "visible": false
+  },
+  {
+   "label": "합계표·통계 조회",
+   "visible": false
+  },
+  {
+   "label": "합계표 조회",
+   "visible": false
+  },
+  {
+   "label": "간이과세자 매입 합계표 조회",
+   "visible": false
+  },
+  {
+   "label": "기간별 매출/매입 통계 조회",
+   "visible": false
+  },
+  {
+   "label": "발급유형별 매출/매입 통계",
+   "visible": false
+  },
+  {
+   "label": "주민등록번호 수취분 전환 및 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 주민등록번호 수취분 전환",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 주민등록번호 수취분 전환 내역 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 주민등록번호 수취분 조회",
+   "visible": false
+  },
+  {
+   "label": "제3자 발급사실 조회 및 수정 발급사실 알림",
+   "visible": false
+  },
+  {
+   "label": "발급사실 조회 및 수정 발급사실 알림 신청",
+   "visible": false
+  },
+  {
+   "label": "수정 발급사실 알림 신청내역 관리",
+   "visible": false
+  },
+  {
+   "label": "수정 발급사실 제공 동의(비동의) 처리",
+   "visible": false
+  },
+  {
+   "label": "발급사실 일괄조회",
+   "visible": false
+  },
+  {
+   "label": "자료 신청",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 자료 신청",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 대량자료 신청결과 조회",
+   "visible": false
+  },
+  {
+   "label": "본지점·총괄납부 조회권한 관리",
+   "visible": false
+  },
+  {
+   "label": "본지점 조회권한 동의 및 취소",
+   "visible": false
+  },
+  {
+   "label": "총괄납부 조회권한 동의 및 취소",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 겸용서식/시스템/MAS 사업자",
+   "visible": false
+  },
+  {
+   "label": "겸용서식 사업자 파일제출",
+   "visible": false
+  },
+  {
+   "label": "시스템 사업자 수신함 관리",
+   "visible": false
+  },
+  {
+   "label": "시스템 사업자 접수 진행상태 조회",
+   "visible": false
+  },
+  {
+   "label": "시스템 사업자 자기점검표",
+   "visible": false
+  },
+  {
+   "label": "MAS 사업자 정보관리",
+   "visible": false
+  },
+  {
+   "label": "MAS 사업자 정보등록",
+   "visible": false
+  },
+  {
+   "label": "MAS 사업자 발급내역 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 표준검증",
+   "visible": false
+  },
+  {
+   "label": "검증대상 시스템선택",
+   "visible": false
+  },
+  {
+   "label": "검증대상 시스템조회",
+   "visible": false
+  },
+  {
+   "label": "단위기능 검증결과조회",
+   "visible": false
+  },
+  {
+   "label": "상호운영성 검증결과조회",
+   "visible": false
+  },
+  {
+   "label": "전자세금계산서 제출 웹서비스 검증",
+   "visible": false
+  },
+  {
+   "label": "처리결과수신 웹서비스 검증",
+   "visible": false
+  },
+  {
+   "label": "처리결과요청제출 웹서비스 검증",
+   "visible": false
+  },
+  {
+   "label": "인증신청",
+   "visible": false
+  },
+  {
+   "label": "인증결과조회",
+   "visible": false
+  },
+  {
+   "label": "전자계산서 구조검증",
+   "visible": false
+  },
+  {
+   "label": "전자세금계산서 구조검증",
+   "visible": false
+  },
+  {
+   "label": "전자세금계산서 구조검증 (겸용서식전용)",
+   "visible": false
+  },
+  {
+   "label": "전자세금계산서 보안검증",
+   "visible": false
+  },
+  {
+   "label": "전자세금계산서(제출/처리결과수신) 검증",
+   "visible": false
+  },
+  {
+   "label": "전자세금계산서(처리결과요청제출) 검증",
+   "visible": false
+  },
+  {
+   "label": "현금영수증(근로자·소비자)",
+   "visible": false
+  },
+  {
+   "label": "근로자·소비자 조회/변경",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 사용내역(소득공제) 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 사용내역(소득공제) 누계조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 지출증빙거래지정",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 소비자용으로 용도변경",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 사업자용으로 용도변경",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 자진발급분 소비자 등록",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 주민등록번호 중복자 본인확인",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 중고차거래를 일반거래로 변경",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 제3자 발급사실 조회",
+   "visible": false
+  },
+  {
+   "label": "소비자 발급수단·전용카드",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 발급용 휴대전화번호/카드관리",
+   "visible": false
+  },
+  {
+   "label": "소비자용 현금영수증 전용카드 신청",
+   "visible": false
+  },
+  {
+   "label": "현금영수증(매입·지출증빙)",
+   "visible": false
+  },
+  {
+   "label": "사업자 매입·지출증빙 조회/변경",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매입내역(지출증빙) 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매입내역(지출증빙) 누계조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매입세액 공제금액조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 자진발급분 사업자등록",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 세액공제 확인/변경",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 파일 업로드 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "사업자 발급수단·전용카드",
+   "visible": false
+  },
+  {
+   "label": "사업자용 현금영수증 발급수단 관리",
+   "visible": false
+  },
+  {
+   "label": "사업자용 현금영수증 전용카드 신청",
+   "visible": false
+  },
+  {
+   "label": "현금영수증(가맹점)",
+   "visible": false
+  },
+  {
+   "label": "가맹점 매출 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매출내역 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매출내역 누계조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 소액결제 세액공제조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 제3자 발급사실 조회",
+   "visible": false
+  },
+  {
+   "label": "발급",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 건별 발급",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 일괄 발급",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 취소 발급",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 당일 발급분 조회/취소/정정",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 발급 결과 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 월별 발급 현황 조회",
+   "visible": false
+  },
+  {
+   "label": "가맹점 가입의무 조회 및 가입방법",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 의무발행업종·소비자상대업종 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 가산세 및 가맹점 가입의무 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 가맹점 가입방법",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 발급 사업자 신청 및 수정",
+   "visible": false
+  },
+  {
+   "label": "신용카드 매출",
+   "visible": false
+  },
+  {
+   "label": "신용카드·판매(결제)대행 매출자료 조회",
+   "visible": false
+  },
+  {
+   "label": "신용카드 매입",
+   "visible": false
+  },
+  {
+   "label": "사업용 신용카드 등록 및 조회",
+   "visible": false
+  },
+  {
+   "label": "사업용 신용카드 사용내역",
+   "visible": false
+  },
+  {
+   "label": "매입세액 공제 확인/변경",
+   "visible": false
+  },
+  {
+   "label": "매입세액 공제금액 조회",
+   "visible": false
+  },
+  {
+   "label": "매입내역 누계 조회",
+   "visible": false
+  },
+  {
+   "label": "파일 업로드 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 공제대상 여부 조회",
+   "visible": false
+  },
+  {
+   "label": "화물운전자 복지카드 사용내역",
+   "visible": false
+  },
+  {
+   "label": "매입세액 공제 확인/변경",
+   "visible": false
+  },
+  {
+   "label": "매입세액 공제금액 조회",
+   "visible": false
+  },
+  {
+   "label": "매입내역 누계 조회",
+   "visible": false
+  },
+  {
+   "label": "증명･등록･신청･사업장현황",
+   "visible": false
+  },
+  {
+   "label": "민원증명",
+   "visible": false
+  },
+  {
+   "label": "즉시발급 증명",
+   "visible": false
+  },
+  {
+   "label": "사실확인 후 발급 증명",
+   "visible": false
+  },
+  {
+   "label": "기타 민원 증명",
+   "visible": false
+  },
+  {
+   "label": "임대차 정보제공 요청서",
+   "visible": false
+  },
+  {
+   "label": "(공직선거후보자용) 소득세 및 종합부동산세 납부·체납증명서",
+   "visible": false
+  },
+  {
+   "label": "국세 민원 서류 찾기",
+   "visible": false
+  },
+  {
+   "label": "민원신청 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "민원증명 원본 확인(수요처 조회)",
+   "visible": false
+  },
+  {
+   "label": "명의도용 안심차단 서비스 및 위변조 방지",
+   "visible": false
+  },
+  {
+   "label": "명의도용 안심차단 서비스 (해지)신청",
+   "visible": false
+  },
+  {
+   "label": "문서위변조방지 및 처벌안내",
+   "visible": false
+  },
+  {
+   "label": "세무서 방문 민원",
+   "visible": false
+  },
+  {
+   "label": "민원실 대기인원 조회",
+   "visible": false
+  },
+  {
+   "label": "민원실 대기인원 지도 서비스",
+   "visible": false
+  },
+  {
+   "label": "민원실 방문 예약 서비스",
+   "visible": false
+  },
+  {
+   "label": "서면(방문,우편등) 접수현황 조회",
+   "visible": false
+  },
+  {
+   "label": "세무서 방문 민원 관련",
+   "visible": false
+  },
+  {
+   "label": "민원실 대기인원 조회",
+   "visible": false
+  },
+  {
+   "label": "민원실 대기인원 지도 서비스",
+   "visible": false
+  },
+  {
+   "label": "민원실 방문 예약 서비스",
+   "visible": false
+  },
+  {
+   "label": "서면(방문,우편등) 접수현황 조회",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 신청·정정·휴폐업",
+   "visible": false
+  },
+  {
+   "label": "개인 사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "개인 사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "주택임대업 간편 사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "통신판매업 간편 사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "포괄적 양도·양수에 의한 사업자등록",
+   "visible": false
+  },
+  {
+   "label": "면세포기에 의한 과세사업자 등록",
+   "visible": false
+  },
+  {
+   "label": "면세사업자의 과세 겸업 사업자등록",
+   "visible": false
+  },
+  {
+   "label": "세법개정에 의해 면세에서 과세로 전환",
+   "visible": false
+  },
+  {
+   "label": "개인 사업자등록 정정 신고",
+   "visible": false
+  },
+  {
+   "label": "법인 사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "법인 사업자등록 신청",
+   "visible": false
+  },
+  {
+   "label": "법인으로 보는 단체 승인신청",
+   "visible": false
+  },
+  {
+   "label": "법인 사업자등록 정정 신고",
+   "visible": false
+  },
+  {
+   "label": "개인 공동사업자·법인 공동대표 승인",
+   "visible": false
+  },
+  {
+   "label": "공동사업자·공동대표 승인하기",
+   "visible": false
+  },
+  {
+   "label": "공동사업자·공동대표 저장내역 보기",
+   "visible": false
+  },
+  {
+   "label": "휴·폐업·재개업 신고",
+   "visible": false
+  },
+  {
+   "label": "휴업·폐업 신고",
+   "visible": false
+  },
+  {
+   "label": "휴업자 재개업 신고",
+   "visible": false
+  },
+  {
+   "label": "상가 임대차 확정일자 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "민원신청 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "사업자상태 조회(사업자등록번호)",
+   "visible": false
+  },
+  {
+   "label": "사업자단위과세 종된사업장 정정신고",
+   "visible": false
+  },
+  {
+   "label": "상가 임대차 확정일자 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 제출서류 안내",
+   "visible": false
+  },
+  {
+   "label": "사업자등록 민원처리상태 조회",
+   "visible": false
+  },
+  {
+   "label": "세금관련 신청·신고 공통분야",
+   "visible": false
+  },
+  {
+   "label": "일반신청/결과조회",
+   "visible": false
+  },
+  {
+   "label": "국세 민원 서류 찾기",
+   "visible": false
+  },
+  {
+   "label": "민원신청 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "신고·납부 기한연장 신청/내역조회",
+   "visible": false
+  },
+  {
+   "label": "신고기한 연장신청",
+   "visible": false
+  },
+  {
+   "label": "신고분 납부기한 연장신청",
+   "visible": false
+  },
+  {
+   "label": "고지분 납부기한등 연장신청(구.징수유예)",
+   "visible": false
+  },
+  {
+   "label": "압류매각의 유예신청(체납처분유예)",
+   "visible": false
+  },
+  {
+   "label": "송달장소 신고/변경 신고",
+   "visible": false
+  },
+  {
+   "label": "사업용·공익법인전용 계좌 개설/조회",
+   "visible": false
+  },
+  {
+   "label": "사업용·공익법인전용 계좌 개설/해지",
+   "visible": false
+  },
+  {
+   "label": "사업용·공익법인전용 신고현황 조회",
+   "visible": false
+  },
+  {
+   "label": "체납 관련 신청",
+   "visible": false
+  },
+  {
+   "label": "체납액 징수특례 신청",
+   "visible": false
+  },
+  {
+   "label": "생계형체납자의 체납액 납부의무소멸 신청",
+   "visible": false
+  },
+  {
+   "label": "미납국세등 열람신청 (주택임차,상가임차)",
+   "visible": false
+  },
+  {
+   "label": "예술품 등 매각대행 의뢰",
+   "visible": false
+  },
+  {
+   "label": "재산제세 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 합산배제",
+   "visible": false
+  },
+  {
+   "label": "합산배제신고(제외신고)",
+   "visible": false
+  },
+  {
+   "label": "임대주택 합산배제 진단",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 각종 특례 신청",
+   "visible": false
+  },
+  {
+   "label": "1세대1주택자 적용시 주택수 산정제외 신청",
+   "visible": false
+  },
+  {
+   "label": "세율적용시 주택수 산정제외 신청",
+   "visible": false
+  },
+  {
+   "label": "부부 공동명의 1주택자 특례 신청",
+   "visible": false
+  },
+  {
+   "label": "향교 및 종교단체 과세특례 신고",
+   "visible": false
+  },
+  {
+   "label": "법인 주택분 일반세율 적용 신청",
+   "visible": false
+  },
+  {
+   "label": "1세대 1주택자 보유기간 계산 특례 신청",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 분납·납부유예 신청",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 정기고지분 분납신청",
+   "visible": false
+  },
+  {
+   "label": "주택분 종합부동산세액 납부유예 신청",
+   "visible": false
+  },
+  {
+   "label": "상속·증여세 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "가업상속 납부유예 신청",
+   "visible": false
+  },
+  {
+   "label": "가업승계 증여세 납부유예 신청",
+   "visible": false
+  },
+  {
+   "label": "상속(증여)세 연부연납 신청",
+   "visible": false
+  },
+  {
+   "label": "시가인정 심의 신청",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고/내역조회",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "농어업용 기자재, 운송사업용자동차 부가가치세 환급 신청",
+   "visible": false
+  },
+  {
+   "label": "사업자단위과세 포기신고",
+   "visible": false
+  },
+  {
+   "label": "스크랩등(금관련제품) 수입업자 부가가치세 환급신청",
+   "visible": false
+  },
+  {
+   "label": "스크랩등(금관련제품) 수입업자 부가가치세 납부사실 확인신청",
+   "visible": false
+  },
+  {
+   "label": "재화의 수입에 대한 부가가치세 납부유예 적용 신청",
+   "visible": false
+  },
+  {
+   "label": "주사업장 총괄납부 변경 신청",
+   "visible": false
+  },
+  {
+   "label": "주사업장 총괄납부 승인 신청",
+   "visible": false
+  },
+  {
+   "label": "소득·법인세 관련 신청·신고(사업장현황)",
+   "visible": false
+  },
+  {
+   "label": "과세이연한 퇴직소득세액 환급신청",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고/내역조회",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "소득내역 확인·부인신청/결과조회",
+   "visible": false
+  },
+  {
+   "label": "근로·사업·기타·종교인소득 부인신청 및 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "일용근로·인적용역 소득부인(제출내역 변경) 신청 및 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "연구·인력개발비 세액공제 사전심사 신청",
+   "visible": false
+  },
+  {
+   "label": "법인세 공제·감면 컨설팅 신청",
+   "visible": false
+  },
+  {
+   "label": "외국법인 연락사무소 현황명세서 신고",
+   "visible": false
+  },
+  {
+   "label": "해외금융계좌 신고",
+   "visible": false
+  },
+  {
+   "label": "비거주자·외국법인의 국채 등 비과세 신청",
+   "visible": false
+  },
+  {
+   "label": "원천세 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "원천징수세액 반기별 납부 승인 신청",
+   "visible": false
+  },
+  {
+   "label": "원천징수세액 반기별 납부 포기 신청",
+   "visible": false
+  },
+  {
+   "label": "소비제세 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "개별소비·교통에너지환경세",
+   "visible": false
+  },
+  {
+   "label": "개별소비세 부과, 납부 사실 증명 신청",
+   "visible": false
+  },
+  {
+   "label": "과세물품 환입 신고 및 확인신청",
+   "visible": false
+  },
+  {
+   "label": "석유판매업자의 면세유 감면세액 환급신청",
+   "visible": false
+  },
+  {
+   "label": "승용차 개별소비세 조건부면세 반출신고",
+   "visible": false
+  },
+  {
+   "label": "장애인 전용 승용자동차 처분 사실 신고",
+   "visible": false
+  },
+  {
+   "label": "연안화물선용 교통에너지환경세 환급 신청",
+   "visible": false
+  },
+  {
+   "label": "인지세",
+   "visible": false
+  },
+  {
+   "label": "인지세 현금납부표시 승인 신청",
+   "visible": false
+  },
+  {
+   "label": "인지세 환급(공제) 신청",
+   "visible": false
+  },
+  {
+   "label": "주세",
+   "visible": false
+  },
+  {
+   "label": "납세병마개 반출/폐기 신청신고",
+   "visible": false
+  },
+  {
+   "label": "납세증지 면제승인 신청",
+   "visible": false
+  },
+  {
+   "label": "봉함해제 승인신청",
+   "visible": false
+  },
+  {
+   "label": "시음주 사전 승인(신청)",
+   "visible": false
+  },
+  {
+   "label": "예외반품신청",
+   "visible": false
+  },
+  {
+   "label": "용기신고",
+   "visible": false
+  },
+  {
+   "label": "자동계수기 가동상황기록부 신청",
+   "visible": false
+  },
+  {
+   "label": "주류 가격 신고",
+   "visible": false
+  },
+  {
+   "label": "주류 상표사용 및 변경 신고",
+   "visible": false
+  },
+  {
+   "label": "주류 실수요자 증명 신청",
+   "visible": false
+  },
+  {
+   "label": "주류 제조방법 승인 신청/신고",
+   "visible": false
+  },
+  {
+   "label": "주세 납세(면세)증지 교부신청",
+   "visible": false
+  },
+  {
+   "label": "주세 납세증표 구입신고(승인신청)",
+   "visible": false
+  },
+  {
+   "label": "주조원료 반입신고",
+   "visible": false
+  },
+  {
+   "label": "환입·반입주류 승인신청",
+   "visible": false
+  },
+  {
+   "label": "면세미납세",
+   "visible": false
+  },
+  {
+   "label": "(개별·교통세)면세미납세멸실폐기(증명)신청",
+   "visible": false
+  },
+  {
+   "label": "(개별·교통세)면세미납세반입신고",
+   "visible": false
+  },
+  {
+   "label": "(개별·교통세)면세미납세반출신청",
+   "visible": false
+  },
+  {
+   "label": "(주세)면세미납세구입신청",
+   "visible": false
+  },
+  {
+   "label": "(주세)면세미납세멸실폐기(증명)신청",
+   "visible": false
+  },
+  {
+   "label": "(주세)면세미납세반입신고",
+   "visible": false
+  },
+  {
+   "label": "(주세)면세미납세반출신청",
+   "visible": false
+  },
+  {
+   "label": "주류면허 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "주류면허 상태 조회",
+   "visible": false
+  },
+  {
+   "label": "주류면허 민원처리상태 조회",
+   "visible": false
+  },
+  {
+   "label": "주류 제조면허 신청",
+   "visible": false
+  },
+  {
+   "label": "주류제조면허 취소신청(판매업 폐지신고)",
+   "visible": false
+  },
+  {
+   "label": "주류 제조장·판매장 이전 신고",
+   "visible": false
+  },
+  {
+   "label": "주류 직매장 설치허가 신청",
+   "visible": false
+  },
+  {
+   "label": "주류 판매업면허 신청",
+   "visible": false
+  },
+  {
+   "label": "주류 하치장 설치 승인신청",
+   "visible": false
+  },
+  {
+   "label": "주류(제조·판매업) 휴업신고",
+   "visible": false
+  },
+  {
+   "label": "주류운반용 차량 검인스티커 발급신청",
+   "visible": false
+  },
+  {
+   "label": "주류면허 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "주류면허 상태 조회",
+   "visible": false
+  },
+  {
+   "label": "주류면허 민원처리상태 조회",
+   "visible": false
+  },
+  {
+   "label": "주류 제조면허 신청",
+   "visible": false
+  },
+  {
+   "label": "주류제조면허 취소신청(판매업 폐지신고)",
+   "visible": false
+  },
+  {
+   "label": "주류 제조장·판매장 이전 신고",
+   "visible": false
+  },
+  {
+   "label": "주류 직매장 설치허가 신청",
+   "visible": false
+  },
+  {
+   "label": "주류 판매업면허 신청",
+   "visible": false
+  },
+  {
+   "label": "주류 하치장 설치 승인신청",
+   "visible": false
+  },
+  {
+   "label": "주류(제조·판매업) 휴업신고",
+   "visible": false
+  },
+  {
+   "label": "주류운반용 차량 검인스티커 발급신청",
+   "visible": false
+  },
+  {
+   "label": "글로벌최저한세 관련 신청·신고",
+   "visible": false
+  },
+  {
+   "label": "글로벌최저한세정보신고서(GIR) 신고",
+   "visible": false
+  },
+  {
+   "label": "국외소재구성기업정보신고서 신고",
+   "visible": false
+  },
+  {
+   "label": "세금신고",
+   "visible": false
+  },
+  {
+   "label": "신고서 조회/삭제/부속서류",
+   "visible": false
+  },
+  {
+   "label": "전자신고 결과 조회",
+   "visible": false
+  },
+  {
+   "label": "신고부속서류 제출",
+   "visible": false
+  },
+  {
+   "label": "전자신고 접수증·납부서 출력",
+   "visible": false
+  },
+  {
+   "label": "전자신고 삭제 요청",
+   "visible": false
+  },
+  {
+   "label": "신고내용확인 진행상황 조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 신고",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 과세신고(일반·간이·대리납부)",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 과세신고(일반·간이·대리납부)",
+   "visible": false
+  },
+  {
+   "label": "대리납부 신고",
+   "visible": false
+  },
+  {
+   "label": "카드사 대리납부 신고",
+   "visible": false
+  },
+  {
+   "label": "신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "신고도움 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "신고자료 통합조회",
+   "visible": false
+  },
+  {
+   "label": "예정고지(부과) 대상자 조회",
+   "visible": false
+  },
+  {
+   "label": "예정고지(부과) 세액 조회",
+   "visible": false
+  },
+  {
+   "label": "매입자납부 특례 조회",
+   "visible": false
+  },
+  {
+   "label": "카드사 대리납부 조회",
+   "visible": false
+  },
+  {
+   "label": "내국신용장·구매확인서 전자발급명세서조회",
+   "visible": false
+  },
+  {
+   "label": "수출실적명세서 조회",
+   "visible": false
+  },
+  {
+   "label": "(모의계산)부가가치세 세액비교",
+   "visible": false
+  },
+  {
+   "label": "종합소득세 신고",
+   "visible": false
+  },
+  {
+   "label": "모두채움/단순경비율 신고",
+   "visible": false
+  },
+  {
+   "label": "일반신고(모든신고안내유형)",
+   "visible": false
+  },
+  {
+   "label": "근로소득 신고",
+   "visible": false
+  },
+  {
+   "label": "분리과세 신고(주택임대/기타/연금)",
+   "visible": false
+  },
+  {
+   "label": "종교인 기타소득 신고",
+   "visible": false
+  },
+  {
+   "label": "중간예납 추계액 신고",
+   "visible": false
+  },
+  {
+   "label": "토지 등 매매차익 예정신고",
+   "visible": false
+  },
+  {
+   "label": "종합소득세 기한후 환급신고",
+   "visible": false
+  },
+  {
+   "label": "신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "신고도움 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "금융소득명세 조회",
+   "visible": false
+  },
+  {
+   "label": "연금·건강·고용·산재 보험료조회",
+   "visible": false
+  },
+  {
+   "label": "중소기업취업자 소득세 감면명세서 조회",
+   "visible": false
+  },
+  {
+   "label": "기준·단순경비율(업종코드) 조회",
+   "visible": false
+  },
+  {
+   "label": "해외부동산 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "해외현지기업 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "중간예납 고지 세액 조회",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 근로·종교인소득 세액비교",
+   "visible": false
+  },
+  {
+   "label": "2021년",
+   "visible": false
+  },
+  {
+   "label": "2022년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 주택 간주임대료 계산",
+   "visible": false
+  },
+  {
+   "label": "2020년",
+   "visible": false
+  },
+  {
+   "label": "2021년",
+   "visible": false
+  },
+  {
+   "label": "2022년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 주택임대 종합·분리과세비교",
+   "visible": false
+  },
+  {
+   "label": "2020년",
+   "visible": false
+  },
+  {
+   "label": "2021년",
+   "visible": false
+  },
+  {
+   "label": "2022년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 신고",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 신고하기",
+   "visible": false
+  },
+  {
+   "label": "신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "신고도움 자료",
+   "visible": false
+  },
+  {
+   "label": "비상장주식 보유내역",
+   "visible": false
+  },
+  {
+   "label": "파생상품 거래내역",
+   "visible": false
+  },
+  {
+   "label": "주식양도 신고도우미",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 확정신고 도움자료 모음",
+   "visible": false
+  },
+  {
+   "label": "신고안내 양도자산 내역 조회",
+   "visible": false
+  },
+  {
+   "label": "모의계산",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 자동계산",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 비과세 · 중과세 자가진단",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 1세대 1주택 비과세 기본 대상자 확인",
+   "visible": false
+  },
+  {
+   "label": "법인세 신고",
+   "visible": false
+  },
+  {
+   "label": "법인세신고(정기, 중간예납, 경정청구)",
+   "visible": false
+  },
+  {
+   "label": "신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "중간예납 세액 조회",
+   "visible": false
+  },
+  {
+   "label": "신고참고 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "기준·단순경비율(업종코드) 조회",
+   "visible": false
+  },
+  {
+   "label": "해외부동산 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "해외현지기업 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "지급보증 정상가격 조회",
+   "visible": false
+  },
+  {
+   "label": "상속·증여재산 평가하기",
+   "visible": false
+  },
+  {
+   "label": "비상장주식 보유내역 조회",
+   "visible": false
+  },
+  {
+   "label": "원천세 신고",
+   "visible": false
+  },
+  {
+   "label": "일반신고",
+   "visible": false
+  },
+  {
+   "label": "중소기업취업자 소득세감면명세서 조회(원천징수의무자용)",
+   "visible": false
+  },
+  {
+   "label": "근로소득 간이세액표",
+   "visible": false
+  },
+  {
+   "label": "종교인소득 간이세액표",
+   "visible": false
+  },
+  {
+   "label": "증여세 신고",
+   "visible": false
+  },
+  {
+   "label": "증여세 신고(일반증여,창업자금/가업승계)",
+   "visible": false
+  },
+  {
+   "label": "신고도움 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "증여세 결정정보 조회",
+   "visible": false
+  },
+  {
+   "label": "시가인정 심의 진행상황 조회",
+   "visible": false
+  },
+  {
+   "label": "비상장주식 보유내역 조회",
+   "visible": false
+  },
+  {
+   "label": "가상자산 일평균 가격조회",
+   "visible": false
+  },
+  {
+   "label": "오피스텔 및 상업용 건물",
+   "visible": false
+  },
+  {
+   "label": "건물 기준시가(양도)",
+   "visible": false
+  },
+  {
+   "label": "건물 기준시가(상속, 증여)",
+   "visible": false
+  },
+  {
+   "label": "재산평가하기·모의계산",
+   "visible": false
+  },
+  {
+   "label": "상속·증여재산 평가하기",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 증여세 자동계산",
+   "visible": false
+  },
+  {
+   "label": "상속세 신고",
+   "visible": false
+  },
+  {
+   "label": "일반신고",
+   "visible": false
+  },
+  {
+   "label": "신고도움 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "상속재산 및 사전증여재산 조회",
+   "visible": false
+  },
+  {
+   "label": "사망자 국세정보 조회",
+   "visible": false
+  },
+  {
+   "label": "시가인정 심의 진행상황 조회",
+   "visible": false
+  },
+  {
+   "label": "비상장주식 보유내역 조회",
+   "visible": false
+  },
+  {
+   "label": "가상자산 일평균 가격조회",
+   "visible": false
+  },
+  {
+   "label": "오피스텔 및 상업용 건물",
+   "visible": false
+  },
+  {
+   "label": "건물 기준시가(양도)",
+   "visible": false
+  },
+  {
+   "label": "건물 기준시가(상속, 증여)",
+   "visible": false
+  },
+  {
+   "label": "재산평가하기·모의계산",
+   "visible": false
+  },
+  {
+   "label": "상속·증여재산 평가하기",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 상속세 자동계산",
+   "visible": false
+  },
+  {
+   "label": "개별소비세 신고",
+   "visible": false
+  },
+  {
+   "label": "과세물품 신고",
+   "visible": false
+  },
+  {
+   "label": "과세장소 신고",
+   "visible": false
+  },
+  {
+   "label": "과세유흥장소 신고",
+   "visible": false
+  },
+  {
+   "label": "과세영업장소 신고",
+   "visible": false
+  },
+  {
+   "label": "신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "장애인용 승용차 개별소비세 세액계산",
+   "visible": false
+  },
+  {
+   "label": "인지세 신고",
+   "visible": false
+  },
+  {
+   "label": "현금납부 신고",
+   "visible": false
+  },
+  {
+   "label": "납부특례 신고",
+   "visible": false
+  },
+  {
+   "label": "주세 신고",
+   "visible": false
+  },
+  {
+   "label": "일반주세 신고",
+   "visible": false
+  },
+  {
+   "label": "소규모 주류 신고",
+   "visible": false
+  },
+  {
+   "label": "신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 주세 과세표준 간이계산",
+   "visible": false
+  },
+  {
+   "label": "증권거래세 신고",
+   "visible": false
+  },
+  {
+   "label": "한국예탁결제원(법 제3조 제1호 납세의무자)",
+   "visible": false
+  },
+  {
+   "label": "금융투자업자(법 제3조 제2호 납세의무자)",
+   "visible": false
+  },
+  {
+   "label": "그 외 납세자(법 제3조 제3호 납세의무자)",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 신고",
+   "visible": false
+  },
+  {
+   "label": "정기신고",
+   "visible": false
+  },
+  {
+   "label": "과세물건 및 세액 상세내역 조회",
+   "visible": false
+  },
+  {
+   "label": "종합부동산세 간이세액계산",
+   "visible": false
+  },
+  {
+   "label": "교육세 신고",
+   "visible": false
+  },
+  {
+   "label": "법인 및 개인사업자 신고",
+   "visible": false
+  },
+  {
+   "label": "연결납세 적용 법인 신고",
+   "visible": false
+  },
+  {
+   "label": "교통에너지환경세 신고",
+   "visible": false
+  },
+  {
+   "label": "과세물품 신고",
+   "visible": false
+  },
+  {
+   "label": "글로벌최저한세 신고",
+   "visible": false
+  },
+  {
+   "label": "추가세액신고서(소득산입규칙) 신고",
+   "visible": false
+  },
+  {
+   "label": "추가세액신고서(소득산입보완규칙) 신고",
+   "visible": false
+  },
+  {
+   "label": "신고도움 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "국가별보고서 요약조회",
+   "visible": false
+  },
+  {
+   "label": "소득산입규칙(Income Inclusion Rule) 이행 국가",
+   "visible": false
+  },
+  {
+   "label": "납부·고지·환급",
+   "visible": false
+  },
+  {
+   "label": "납부",
+   "visible": false
+  },
+  {
+   "label": "납부할 세액 조회/납부",
+   "visible": false
+  },
+  {
+   "label": "자진납부",
+   "visible": false
+  },
+  {
+   "label": "타인세금 납부",
+   "visible": false
+  },
+  {
+   "label": "납부서 발급내역 조회",
+   "visible": false
+  },
+  {
+   "label": "납부내역 조회",
+   "visible": false
+  },
+  {
+   "label": "타인세금 납부결과 조회",
+   "visible": false
+  },
+  {
+   "label": "일자별 납부할 세액 계산",
+   "visible": false
+  },
+  {
+   "label": "상속·증여세 연부연납 허가내역 조회",
+   "visible": false
+  },
+  {
+   "label": "환급",
+   "visible": false
+  },
+  {
+   "label": "환급금 상세조회",
+   "visible": false
+  },
+  {
+   "label": "환급계좌개설 신고/변경 신고",
+   "visible": false
+  },
+  {
+   "label": "고지",
+   "visible": false
+  },
+  {
+   "label": "고지내역",
+   "visible": false
+  },
+  {
+   "label": "체납내역",
+   "visible": false
+  },
+  {
+   "label": "반송된 우편고지서 내역 조회",
+   "visible": false
+  },
+  {
+   "label": "전자고지(송달) 신청 및 해지",
+   "visible": false
+  },
+  {
+   "label": "전자고지 열람",
+   "visible": false
+  },
+  {
+   "label": "지급명세·자료·공익법인",
+   "visible": false
+  },
+  {
+   "label": "일용·간이지급명세/사업장제공자 과세자료 제출명세(매월·반기)/소득부인",
+   "visible": false
+  },
+  {
+   "label": "직접작성 제출",
+   "visible": false
+  },
+  {
+   "label": "변환파일 제출",
+   "visible": false
+  },
+  {
+   "label": "제출내역 조회",
+   "visible": false
+  },
+  {
+   "label": "최종수록 자료",
+   "visible": false
+  },
+  {
+   "label": "추가 확인자료 제출안내 명세 조회",
+   "visible": false
+  },
+  {
+   "label": "본인 소득내역 조회",
+   "visible": false
+  },
+  {
+   "label": "소득부인 신청·취하 및 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "(근로·사업 등) 지급명세서 제출",
+   "visible": false
+  },
+  {
+   "label": "지급명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 퇴직소득 지급명세서",
+   "visible": false
+  },
+  {
+   "label": "2018년",
+   "visible": false
+  },
+  {
+   "label": "2019년",
+   "visible": false
+  },
+  {
+   "label": "2020년",
+   "visible": false
+  },
+  {
+   "label": "2021년",
+   "visible": false
+  },
+  {
+   "label": "2022년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "2026년",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 종교인소득 연말정산자동계산",
+   "visible": false
+  },
+  {
+   "label": "2018년",
+   "visible": false
+  },
+  {
+   "label": "2019년",
+   "visible": false
+  },
+  {
+   "label": "2020년",
+   "visible": false
+  },
+  {
+   "label": "2021년",
+   "visible": false
+  },
+  {
+   "label": "2022년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "2026년",
+   "visible": false
+  },
+  {
+   "label": "과세자료 제출",
+   "visible": false
+  },
+  {
+   "label": "과세자료 전산매체 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "세금계산서합계표 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "소득·법인세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "가상자산 및 가상자산사업자 코드 조회",
+   "visible": false
+  },
+  {
+   "label": "가상자산 자료 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "법인거래 가상자산 자료 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "개별·통합기업보고서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "계산서합계표 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "국가별보고서 제출의무자 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "기부금영수증 발급합계표 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "일자리창출계획서 제출",
+   "visible": false
+  },
+  {
+   "label": "일자리창출계획서 제출 내역보기(2021년 이전 제출)",
+   "visible": false
+  },
+  {
+   "label": "투자확대계획서 제출",
+   "visible": false
+  },
+  {
+   "label": "해외투자명세 및 국제거래명세 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "해외현지기업 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "APA 연례보고서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "동업기업 소득계산및배분명세 신고/내역조회",
+   "visible": false
+  },
+  {
+   "label": "국외 주식매수선택권등 명세 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "상속·증여세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "(상속·증여세) 보험금 자료제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "타인신탁재산 수탁명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "전환사채등 발행 및 인수인 명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "양도소득세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "파생상품 거래명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "소유자명세(실질주주명부) 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "소비제세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "임업용 면세유 거래내역 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "외교관 면세유류카드회원내역 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "주류 통신판매기록부·주문서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "주류 판매기록부 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "해상 면세유류 공급명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "해운조합 자료제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "수산업협동조합 자료제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "산림조합·관세청·국방부·주한미군 자료제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "원천세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "연금수령 개시 및 해지명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "예탁증권 관련 예탁자별 이자·배당소득 지급 실적 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "우리사주 배당비과세 및 원천징수세액 환급명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "우리사주 인출 및 과세명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "중소기업취업자에 대한 소득세 감면명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "출자지분등변경통지서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "증권거래세 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "주권등의 거래명세서 제출/내역조회",
+   "visible": false
+  },
+  {
+   "label": "과세자료 조회/삭제",
+   "visible": false
+  },
+  {
+   "label": "과세자료 제출 현황조회",
+   "visible": false
+  },
+  {
+   "label": "과세자료 삭제요청",
+   "visible": false
+  },
+  {
+   "label": "공익법인 보고서 제출/공시",
+   "visible": false
+  },
+  {
+   "label": "공익법인 결산서류 등 공시",
+   "visible": false
+  },
+  {
+   "label": "공익법인 결산서류 등 공시 열람",
+   "visible": false
+  },
+  {
+   "label": "기부금 모금액 및 활용실적 공개",
+   "visible": false
+  },
+  {
+   "label": "연간 기부금 모금액 및 활용실적 공개",
+   "visible": false
+  },
+  {
+   "label": "공익법인 기부금 모금액 및 활용실적 열람",
+   "visible": false
+  },
+  {
+   "label": "출연재산 및 의무이행 보고",
+   "visible": false
+  },
+  {
+   "label": "공익법인 출연재산 등에 대한 보고서 제출",
+   "visible": false
+  },
+  {
+   "label": "공익법인 등의 주식보유 관련 의무이행",
+   "visible": false
+  },
+  {
+   "label": "공익법인 의무이행 보고(기부금단체 제출)",
+   "visible": false
+  },
+  {
+   "label": "공익법인 의무이행 보고(주무관청 제출)",
+   "visible": false
+  },
+  {
+   "label": "감사인 관련",
+   "visible": false
+  },
+  {
+   "label": "(공익법인용) 감사인 지정 기초자료 제출",
+   "visible": false
+  },
+  {
+   "label": "(감사인용) 지정감사인 신청서 제출",
+   "visible": false
+  },
+  {
+   "label": "기부금단체 추천/보고",
+   "visible": false
+  },
+  {
+   "label": "지정기부금단체 추천신청",
+   "visible": false
+  },
+  {
+   "label": "장려금·연말정산·기부금",
+   "visible": false
+  },
+  {
+   "label": "근로·자녀장려금",
+   "visible": false
+  },
+  {
+   "label": "근로·자녀장려금 관련 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "금융기관 서비스",
+   "visible": false
+  },
+  {
+   "label": "금융기관 자료받기",
+   "visible": false
+  },
+  {
+   "label": "금융자료 제출",
+   "visible": false
+  },
+  {
+   "label": "이동통신사 서비스",
+   "visible": false
+  },
+  {
+   "label": "이동통신사 자료받기",
+   "visible": false
+  },
+  {
+   "label": "이동통신사 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "연말정산간소화",
+   "visible": false
+  },
+  {
+   "label": "소득·세액공제 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "부양가족 자료제공동의 신청/조회/취소",
+   "visible": false
+  },
+  {
+   "label": "소득·세액공제 자료 삭제 신청",
+   "visible": false
+  },
+  {
+   "label": "영수증 발급처 자료 제출",
+   "visible": false
+  },
+  {
+   "label": "기부금 수령단체 자료 제출 신청",
+   "visible": false
+  },
+  {
+   "label": "자료 제출하기",
+   "visible": false
+  },
+  {
+   "label": "제출자료 현황 조회",
+   "visible": false
+  },
+  {
+   "label": "조회되지 않는 의료비 신고센터",
+   "visible": false
+  },
+  {
+   "label": "연말정산 일괄제공",
+   "visible": false
+  },
+  {
+   "label": "(근로자용) 일괄제공 동의/조회/취소",
+   "visible": false
+  },
+  {
+   "label": "(회사용) 일괄제공 신청/관리",
+   "visible": false
+  },
+  {
+   "label": "편리한 연말정산",
+   "visible": false
+  },
+  {
+   "label": "(근로자용) 연말정산 미리보기",
+   "visible": false
+  },
+  {
+   "label": "(모의계산) 연말정산 자동계산",
+   "visible": false
+  },
+  {
+   "label": "2015년",
+   "visible": false
+  },
+  {
+   "label": "2016년",
+   "visible": false
+  },
+  {
+   "label": "2017년",
+   "visible": false
+  },
+  {
+   "label": "2018년",
+   "visible": false
+  },
+  {
+   "label": "2019년",
+   "visible": false
+  },
+  {
+   "label": "2020년",
+   "visible": false
+  },
+  {
+   "label": "2021년",
+   "visible": false
+  },
+  {
+   "label": "2022년",
+   "visible": false
+  },
+  {
+   "label": "2023년",
+   "visible": false
+  },
+  {
+   "label": "2024년",
+   "visible": false
+  },
+  {
+   "label": "2025년",
+   "visible": false
+  },
+  {
+   "label": "2026년",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증",
+   "visible": false
+  },
+  {
+   "label": "(기부금 단체) 전자기부금영수증 발급 및 관리",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 개별발급",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 일괄발급",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 일괄발급제출내역 조회",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 신청 관리",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 목록 관리",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 권한 신청",
+   "visible": false
+  },
+  {
+   "label": "(기부자용) 전자기부금영수증 요청 및 조회",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 신청",
+   "visible": false
+  },
+  {
+   "label": "전자기부금영수증 발급 목록 관리",
+   "visible": false
+  },
+  {
+   "label": "휴대전화번호 등록",
+   "visible": false
+  },
+  {
+   "label": "(무인증) 전자기부금영수증 단체명 찾기",
+   "visible": false
+  },
+  {
+   "label": "기부금단체명 찾기",
+   "visible": false
+  },
+  {
+   "label": "상담·불복·제보",
+   "visible": false
+  },
+  {
+   "label": "상담하기",
+   "visible": false
+  },
+  {
+   "label": "나의 상담내역 조회",
+   "visible": false
+  },
+  {
+   "label": "상담사례 스크랩내역 조회",
+   "visible": false
+  },
+  {
+   "label": "인터넷 상담하기",
+   "visible": false
+  },
+  {
+   "label": "전화상담 예약하기",
+   "visible": false
+  },
+  {
+   "label": "세무서 방문예약",
+   "visible": false
+  },
+  {
+   "label": "상담사례",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "인터넷 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "세목별 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "핫이슈 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "상담하기",
+   "visible": false
+  },
+  {
+   "label": "인터넷 상담하기",
+   "visible": false
+  },
+  {
+   "label": "전화상담 예약하기",
+   "visible": false
+  },
+  {
+   "label": "세무서 방문예약",
+   "visible": false
+  },
+  {
+   "label": "상담사례",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "인터넷 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "세목별 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "핫이슈 상담사례 조회",
+   "visible": false
+  },
+  {
+   "label": "불복청구",
+   "visible": false
+  },
+  {
+   "label": "과세전 적부 심사청구(국세청)",
+   "visible": false
+  },
+  {
+   "label": "과세전 적부 심사청구(지방청·세무서용)",
+   "visible": false
+  },
+  {
+   "label": "이의신청",
+   "visible": false
+  },
+  {
+   "label": "심사청구",
+   "visible": false
+  },
+  {
+   "label": "불복청구 관련 민원(취하 등)",
+   "visible": false
+  },
+  {
+   "label": "의견진술 신청",
+   "visible": false
+  },
+  {
+   "label": "기타 민원신청",
+   "visible": false
+  },
+  {
+   "label": "불복청구 취하 신청",
+   "visible": false
+  },
+  {
+   "label": "민원 접수 목록 및 처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "국선대리인 신청",
+   "visible": false
+  },
+  {
+   "label": "국선대리인 신청(불복청구서 제출전)",
+   "visible": false
+  },
+  {
+   "label": "국선대리인 신청(불복청구서 제출후)",
+   "visible": false
+  },
+  {
+   "label": "불복청구 진행상황 조회",
+   "visible": false
+  },
+  {
+   "label": "불복청구 열람",
+   "visible": false
+  },
+  {
+   "label": "불복청구 사전열람",
+   "visible": false
+  },
+  {
+   "label": "불복청구 결정서 열람",
+   "visible": false
+  },
+  {
+   "label": "고충민원 및 권리보호 요청",
+   "visible": false
+  },
+  {
+   "label": "고충민원 신청",
+   "visible": false
+  },
+  {
+   "label": "권리보호요청",
+   "visible": false
+  },
+  {
+   "label": "납세자보호",
+   "visible": false
+  },
+  {
+   "label": "조사 모니터링 체크리스트",
+   "visible": false
+  },
+  {
+   "label": "영세납세자지원단 서비스 신청",
+   "visible": false
+  },
+  {
+   "label": "나눔세무사·회계사 상담관리",
+   "visible": false
+  },
+  {
+   "label": "창업자·폐업자 멘토링 관리",
+   "visible": false
+  },
+  {
+   "label": "무료세무자문 서비스 관리",
+   "visible": false
+  },
+  {
+   "label": "찾아가는 서비스 관리",
+   "visible": false
+  },
+  {
+   "label": "영세납세자지원단 온라인 상담 관리",
+   "visible": false
+  },
+  {
+   "label": "세금포인트",
+   "visible": false
+  },
+  {
+   "label": "세금포인트 조회",
+   "visible": false
+  },
+  {
+   "label": "세금포인트 혜택",
+   "visible": false
+  },
+  {
+   "label": "세금포인트 할인 쇼핑몰 안내",
+   "visible": false
+  },
+  {
+   "label": "출입국 우대카드 발급 신청",
+   "visible": false
+  },
+  {
+   "label": "모범납세자",
+   "visible": false
+  },
+  {
+   "label": "모범납세자 추천",
+   "visible": false
+  },
+  {
+   "label": "모범납세자 우대혜택 신청",
+   "visible": false
+  },
+  {
+   "label": "세법해석 신청",
+   "visible": false
+  },
+  {
+   "label": "서면질의 신청",
+   "visible": false
+  },
+  {
+   "label": "고시 서면질의 신청",
+   "visible": false
+  },
+  {
+   "label": "세법해석 사전답변 신청",
+   "visible": false
+  },
+  {
+   "label": "세법해석 관련 민원 신청",
+   "visible": false
+  },
+  {
+   "label": "세법해석 신청 진행상황 조회",
+   "visible": false
+  },
+  {
+   "label": "세법해석 결과 회신문 조회",
+   "visible": false
+  },
+  {
+   "label": "위원회",
+   "visible": false
+  },
+  {
+   "label": "외부위원 지원서 제출",
+   "visible": false
+  },
+  {
+   "label": "위원회 회의 자료 조회",
+   "visible": false
+  },
+  {
+   "label": "탈세 및 각종 위반행위 제보(신고)",
+   "visible": false
+  },
+  {
+   "label": "탈세 및 각종 위반행위 안내",
+   "visible": false
+  },
+  {
+   "label": "탈세제보(조세탈루 부당환급 제보)",
+   "visible": false
+  },
+  {
+   "label": "부동산 탈세 신고센터",
+   "visible": false
+  },
+  {
+   "label": "신용카드 위장가맹점 신고",
+   "visible": false
+  },
+  {
+   "label": "사업자 차명계좌 신고",
+   "visible": false
+  },
+  {
+   "label": "체납자 은닉재산 신고",
+   "visible": false
+  },
+  {
+   "label": "타인 명의 사업장 신고",
+   "visible": false
+  },
+  {
+   "label": "해외금융계좌 신고의무 위반행위 제보",
+   "visible": false
+  },
+  {
+   "label": "근로·자녀장려금 부정수급 신고",
+   "visible": false
+  },
+  {
+   "label": "현금영수증·신용카드 미발급/발급거부",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 미발급 신고",
+   "visible": false
+  },
+  {
+   "label": "현금영수증·신용카드 발급거부 신고",
+   "visible": false
+  },
+  {
+   "label": "주택임차료(월세) 현금영수증 발급 신청",
+   "visible": false
+  },
+  {
+   "label": "현금영수증·신용카드 제보 처리현황 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 의무발행업종·소비자상대업종 조회",
+   "visible": false
+  },
+  {
+   "label": "영세납세자지원단 서비스 신청 및 관리",
+   "visible": false
+  },
+  {
+   "label": "영세납세자지원단 서비스 신청",
+   "visible": false
+  },
+  {
+   "label": "나눔세무사·회계사 상담관리",
+   "visible": false
+  },
+  {
+   "label": "창업자·폐업자 멘토링 관리",
+   "visible": false
+  },
+  {
+   "label": "무료세무자문 서비스 관리",
+   "visible": false
+  },
+  {
+   "label": "찾아가는 서비스 관리",
+   "visible": false
+  },
+  {
+   "label": "영세납세자지원단 온라인 상담 관리",
+   "visible": false
+  },
+  {
+   "label": "기타",
+   "visible": false
+  },
+  {
+   "label": "세법령개정의견 제출",
+   "visible": false
+  },
+  {
+   "label": "고액체납자 명단공개새창열림",
+   "visible": false
+  },
+  {
+   "label": "미래성장 세정지원 국세상담서비스",
+   "visible": false
+  },
+  {
+   "label": "상호합의, APA 진행내역 조회",
+   "visible": false
+  },
+  {
+   "label": "증여세 결정정보 조회",
+   "visible": false
+  },
+  {
+   "label": "전통시장",
+   "visible": false
+  },
+  {
+   "label": "전통시장 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "전통시장 관리",
+   "visible": false
+  },
+  {
+   "label": "사업자상태",
+   "visible": false
+  },
+  {
+   "label": "사업자상태 조회(사업자등록번호)",
+   "visible": false
+  },
+  {
+   "label": "사업자상태 조회(주민등록번호)",
+   "visible": false
+  },
+  {
+   "label": "과세유형전환 이력 조회",
+   "visible": false
+  },
+  {
+   "label": "기준시가 조회",
+   "visible": false
+  },
+  {
+   "label": "기준시가 안내",
+   "visible": false
+  },
+  {
+   "label": "아파트/연립주택",
+   "visible": false
+  },
+  {
+   "label": "오피스텔 및 상업용 건물",
+   "visible": false
+  },
+  {
+   "label": "골프회원권",
+   "visible": false
+  },
+  {
+   "label": "건물 기준시가(양도)",
+   "visible": false
+  },
+  {
+   "label": "건물 기준시가(상속,증여)",
+   "visible": false
+  },
+  {
+   "label": "모바일안내문 수신거부/해제 신청",
+   "visible": false
+  },
+  {
+   "label": "갑질피해신고",
+   "visible": false
+  },
+  {
+   "label": "국세 납부대행수수료율 조회",
+   "visible": false
+  },
+  {
+   "label": "세무대리·납세관리",
+   "visible": false
+  },
+  {
+   "label": "세무대리 공통 조회",
+   "visible": false
+  },
+  {
+   "label": "수임사업자 기본사항 조회",
+   "visible": false
+  },
+  {
+   "label": "안내문 조회",
+   "visible": false
+  },
+  {
+   "label": "납부서 출력",
+   "visible": false
+  },
+  {
+   "label": "근로·자녀장려금 정기 신청하기",
+   "visible": false
+  },
+  {
+   "label": "근로장려금 반기 신청하기",
+   "visible": false
+  },
+  {
+   "label": "내국신용장·구매확인서 전자발급명세서조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 매입자납부 특례 조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 성실신고 안내문 조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 예정고지(부과) 조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 신고자료 통합조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 예정고지(부과) 세액조회",
+   "visible": false
+  },
+  {
+   "label": "부가가치세 카드사 대리납부 조회",
+   "visible": false
+  },
+  {
+   "label": "사업용·공익법인전용 계좌 신고현황 조회",
+   "visible": false
+  },
+  {
+   "label": "사업용신용카드 누계조회",
+   "visible": false
+  },
+  {
+   "label": "수출실적명세서 조회",
+   "visible": false
+  },
+  {
+   "label": "신용카드/판매(결제)대행 매출자료 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서 합계표 조회",
+   "visible": false
+  },
+  {
+   "label": "해외현지기업 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매입총액 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 매출총액 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 가산세 및 가맹점 가입의무 조회",
+   "visible": false
+  },
+  {
+   "label": "화물운전복지카드 누계조회",
+   "visible": false
+  },
+  {
+   "label": "신고대리",
+   "visible": false
+  },
+  {
+   "label": "종합소득세 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "연금·건강·고용·산재 보험료조회",
+   "visible": false
+  },
+  {
+   "label": "증여세 결정내역 조회",
+   "visible": false
+  },
+  {
+   "label": "기장대리",
+   "visible": false
+  },
+  {
+   "label": "고지내역 조회",
+   "visible": false
+  },
+  {
+   "label": "환급금 조회",
+   "visible": false
+  },
+  {
+   "label": "체납내역 조회",
+   "visible": false
+  },
+  {
+   "label": "종합소득세 중간예납 고지세액조회",
+   "visible": false
+  },
+  {
+   "label": "종합소득세 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "연금·건강·고용·산재 보험료조회",
+   "visible": false
+  },
+  {
+   "label": "해외부동산 고유번호 조회",
+   "visible": false
+  },
+  {
+   "label": "법인세 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "법인세 중간예납 세액 조회",
+   "visible": false
+  },
+  {
+   "label": "사업장현황 신고도움 서비스",
+   "visible": false
+  },
+  {
+   "label": "연말정산 간소화자료 일괄제공 내려받기",
+   "visible": false
+  },
+  {
+   "label": "신고내용확인 진행상황 조회",
+   "visible": false
+  },
+  {
+   "label": "수임 납세자 관리",
+   "visible": false
+  },
+  {
+   "label": "기장대리 수임납세자 등록",
+   "visible": false
+  },
+  {
+   "label": "기장대리 수임납세자 해지",
+   "visible": false
+  },
+  {
+   "label": "기장대리 수임납세자 정정",
+   "visible": false
+  },
+  {
+   "label": "기장대리 수임납세자 조회",
+   "visible": false
+  },
+  {
+   "label": "신고대리/법인외부조정 납세자 등록",
+   "visible": false
+  },
+  {
+   "label": "신고대리/법인외부조정 납세자 해지",
+   "visible": false
+  },
+  {
+   "label": "신고대리/법인외부조정 납세자 조회",
+   "visible": false
+  },
+  {
+   "label": "세무대리정보 이용 신청서(기장수임용)",
+   "visible": false
+  },
+  {
+   "label": "세무대리정보 이용 신청서(신고대리용)",
+   "visible": false
+  },
+  {
+   "label": "세무대리정보 이용 신청서(기장 기존해지와 신규수임)",
+   "visible": false
+  },
+  {
+   "label": "납세관리인",
+   "visible": false
+  },
+  {
+   "label": "위임자 조회",
+   "visible": false
+  },
+  {
+   "label": "안내문 조회",
+   "visible": false
+  },
+  {
+   "label": "사업용신용카드 누계조회",
+   "visible": false
+  },
+  {
+   "label": "화물운전자복지카드 누계조회",
+   "visible": false
+  },
+  {
+   "label": "나의 세무대리 관리",
+   "visible": false
+  },
+  {
+   "label": "나의 세무대리인 조회",
+   "visible": false
+  },
+  {
+   "label": "나의 세무대리 수임동의",
+   "visible": false
+  },
+  {
+   "label": "나의 세무대리인 해임",
+   "visible": false
+  },
+  {
+   "label": "나의 신고대리 수임동의",
+   "visible": false
+  },
+  {
+   "label": "신고대리 정보이력 조회",
+   "visible": false
+  },
+  {
+   "label": "세무대리인이 발급한 나의 증명조회",
+   "visible": false
+  },
+  {
+   "label": "나의 납세관리인",
+   "visible": false
+  },
+  {
+   "label": "납세관리인 설정/변경/해임",
+   "visible": false
+  },
+  {
+   "label": "비회원",
+   "visible": false
+  },
+  {
+   "label": "즐겨찾기",
+   "visible": false
+  },
+  {
+   "label": "메인",
+   "visible": false
+  },
+  {
+   "label": "열기",
+   "visible": false
+  },
+  {
+   "label": "추천메뉴 좌측",
+   "visible": true
+  },
+  {
+   "label": "근로장려금(반기) 심사 진행상황 조회",
+   "visible": true
+  },
+  {
+   "label": "종합소득세 기한후 환급신고",
+   "visible": true
+  },
+  {
+   "label": "부가가치세 기한후 신고",
+   "visible": true
+  },
+  {
+   "label": "부가가치세 신고도움 서비스",
+   "visible": true
+  },
+  {
+   "label": "소득금액증명",
+   "visible": true
+  },
+  {
+   "label": "환급금 상세조회",
+   "visible": false
+  },
+  {
+   "label": "전자신고결과 조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서발급 목록조회",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서건별발급",
+   "visible": false
+  },
+  {
+   "label": "전자(세금)계산서합계표 조회",
+   "visible": false
+  },
+  {
+   "label": "근로자 소득·세액공제자료 조회",
+   "visible": false
+  },
+  {
+   "label": "국세납부(납부할세액 조회납부)",
+   "visible": false
+  },
+  {
+   "label": "민원신청처리결과 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증매출내역 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증매출내역 누계 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증매입내역 누계 조회",
+   "visible": false
+  },
+  {
+   "label": "현금영수증 발급용휴대전화 및 카드관리",
+   "visible": false
+  },
+  {
+   "label": "사업자등록증명",
+   "visible": false
+  },
+  {
+   "label": "부가가치세과세표준증명",
+   "visible": false
+  },
+  {
+   "label": "납부내역증명(납세사실증명)",
+   "visible": false
+  },
+  {
+   "label": "추천메뉴 우측",
+   "visible": true
+  },
+  {
+   "label": "메인배너 이전",
+   "visible": true
+  },
+  {
+   "label": "메인배너 다음",
+   "visible": true
+  },
+  {
+   "label": "1번째 배너",
+   "visible": true
+  },
+  {
+   "label": "2번째 배너",
+   "visible": true
+  },
+  {
+   "label": "3번째 배너",
+   "visible": true
+  },
+  {
+   "label": "4번째 배너",
+   "visible": true
+  },
+  {
+   "label": "5번째 배너",
+   "visible": true
+  },
+  {
+   "label": "6번째 배너",
+   "visible": true
+  },
+  {
+   "label": "7번째 배너",
+   "visible": true
+  },
+  {
+   "label": "메인베너 일시정지",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "공동·금융인증",
+   "visible": true
+  },
+  {
+   "label": "아이디 로그인",
+   "visible": true
+  },
+  {
+   "label": "다른 로그인 안내",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "사용",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "아이디 찾기",
+   "visible": false
+  },
+  {
+   "label": "비밀번호 찾기",
+   "visible": false
+  },
+  {
+   "label": "홈택스 간편이용 이전",
+   "visible": false
+  },
+  {
+   "label": "홈택스 간편이용 다음",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "자료실",
+   "visible": true
+  },
+  {
+   "label": "홈택스안내",
+   "visible": true
+  },
+  {
+   "label": "시니어(고령자) 이용 안내",
+   "visible": true
+  },
+  {
+   "label": "시청각안내",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  },
+  {
+   "label": "퀵메뉴",
+   "visible": false
+  },
+  {
+   "label": "즐겨찾기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "최근접속메뉴",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "모의계산",
+   "visible": false
+  },
+  {
+   "label": "인터넷상담하기",
+   "visible": false
+  },
+  {
+   "label": "민원실 대기인 조회",
+   "visible": false
+  },
+  {
+   "label": "홈택스이용시간",
+   "visible": false
+  },
+  {
+   "label": "법령정보",
+   "visible": false
+  },
+  {
+   "label": "세무서식",
+   "visible": false
+  },
+  {
+   "label": "국세청홈페이지",
+   "visible": false
+  },
+  {
+   "label": "챗봇",
+   "visible": false
+  },
+  {
+   "label": "페이지 맨처음으로 가기",
+   "visible": true
+  },
+  {
+   "label": "국세청 운영",
+   "visible": false
+  },
+  {
+   "label": "국세청",
+   "visible": true
+  },
+  {
+   "label": "국세 법령정보 시스템",
+   "visible": true
+  },
+  {
+   "label": "취업 후 학자금상환 서비스",
+   "visible": true
+  },
+  {
+   "label": "관련 시스템",
+   "visible": false
+  },
+  {
+   "label": "위택스",
+   "visible": true
+  },
+  {
+   "label": "국민건강보험",
+   "visible": true
+  },
+  {
+   "label": "공익신고안내",
+   "visible": true
+  },
+  {
+   "label": "납세자권익 24",
+   "visible": true
+  },
+  {
+   "label": "손말이음센터(청각장애인용) 107",
+   "visible": true
+  },
+  {
+   "label": "국세상담센터 126 상담시간 평일 09시 - 18시",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "통합설치 프로그램",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  }
+ ]
+}

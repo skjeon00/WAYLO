@@ -1,0 +1,1086 @@
+{
+ "url": "https://www.uos.ac.kr/main.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문내용 바로가기",
+   "visible": true
+  },
+  {
+   "label": "상단메뉴 가기",
+   "visible": true
+  },
+  {
+   "label": "서울시립대학교",
+   "visible": true
+  },
+  {
+   "label": "메뉴 시작",
+   "visible": false
+  },
+  {
+   "label": "LOGIN(새 창 열림)",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "UOS소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "총장에게 바란다",
+   "visible": false
+  },
+  {
+   "label": "말과글",
+   "visible": false
+  },
+  {
+   "label": "비전 및 이념",
+   "visible": false
+  },
+  {
+   "label": "비전 및 목표",
+   "visible": false
+  },
+  {
+   "label": "핵심역량",
+   "visible": false
+  },
+  {
+   "label": "이념",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "약사",
+   "visible": false
+  },
+  {
+   "label": "연표",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "교표",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "90주년 기념 엠블럼",
+   "visible": false
+  },
+  {
+   "label": "100주년 기념 엠블럼",
+   "visible": false
+  },
+  {
+   "label": "대학기구",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "대학본부",
+   "visible": false
+  },
+  {
+   "label": "직속·부속기관",
+   "visible": false
+  },
+  {
+   "label": "일반기구",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "숫자로보는 UOS",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "규정",
+   "visible": false
+  },
+  {
+   "label": "대학요람/대학원편람",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "청렴이야기",
+   "visible": false
+  },
+  {
+   "label": "클린신고센터",
+   "visible": false
+  },
+  {
+   "label": "청렴소통방",
+   "visible": false
+  },
+  {
+   "label": "예산 및 결산",
+   "visible": false
+  },
+  {
+   "label": "위원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "교육, 연구 및 학생지도 비용",
+   "visible": false
+  },
+  {
+   "label": "감사결과",
+   "visible": false
+  },
+  {
+   "label": "공무국외출장 귀국보고서",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "UOS 갤러리",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "About UOS",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "브로슈어",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "UOS 인터뷰",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "대학방송국 영상",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "대학 입학안내",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학안내",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "세무전문대학원",
+   "visible": false
+  },
+  {
+   "label": "디자인전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "도시과학대학원",
+   "visible": false
+  },
+  {
+   "label": "경영대학원",
+   "visible": false
+  },
+  {
+   "label": "과학기술대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "국제도시과학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "도시보건대학원",
+   "visible": false
+  },
+  {
+   "label": "대학 및 대학원",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "정경대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "도시과학대학",
+   "visible": false
+  },
+  {
+   "label": "예술체육대학",
+   "visible": false
+  },
+  {
+   "label": "자유융합대학",
+   "visible": false
+  },
+  {
+   "label": "인공지능융합대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "세무전문대학원",
+   "visible": false
+  },
+  {
+   "label": "디자인전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "도시과학대학원",
+   "visible": false
+  },
+  {
+   "label": "경영대학원",
+   "visible": false
+  },
+  {
+   "label": "과학기술대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "국제도시과학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "도시보건대학원",
+   "visible": false
+  },
+  {
+   "label": "학사",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "개설교과목",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "교과/교직/복수전공/부전공/전과/모듈형교육과정",
+   "visible": false
+  },
+  {
+   "label": "수강/성적/학점교류",
+   "visible": false
+  },
+  {
+   "label": "학적변동/졸업",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "교수학습개발센터",
+   "visible": false
+  },
+  {
+   "label": "UOStory(비교과/진로/취업/상담)",
+   "visible": false
+  },
+  {
+   "label": "교양교육",
+   "visible": false
+  },
+  {
+   "label": "공학교육혁신",
+   "visible": false
+  },
+  {
+   "label": "온라인강의실",
+   "visible": false
+  },
+  {
+   "label": "UOS MOOC",
+   "visible": false
+  },
+  {
+   "label": "현장실습 온라인시스템",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": false
+  },
+  {
+   "label": "ACE+사업",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21 사업",
+   "visible": false
+  },
+  {
+   "label": "첨단분야 혁신융합대학사업",
+   "visible": false
+  },
+  {
+   "label": "조기취업형 계약학과 사업",
+   "visible": false
+  },
+  {
+   "label": "서울RISE사업단",
+   "visible": false
+  },
+  {
+   "label": "반도체연구센터",
+   "visible": false
+  },
+  {
+   "label": "AI·SW융합교육원",
+   "visible": false
+  },
+  {
+   "label": "연구산학",
+   "visible": true
+  },
+  {
+   "label": "연구-산학",
+   "visible": false
+  },
+  {
+   "label": "연구처-산학협력단",
+   "visible": false
+  },
+  {
+   "label": "연구자정보(PURE)",
+   "visible": false
+  },
+  {
+   "label": "연구원",
+   "visible": false
+  },
+  {
+   "label": "도시과학연구원",
+   "visible": false
+  },
+  {
+   "label": "공학연구원",
+   "visible": false
+  },
+  {
+   "label": "도시과학빅데이터 AI연구원",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스생활",
+   "visible": true
+  },
+  {
+   "label": "학생민원서비스",
+   "visible": false
+  },
+  {
+   "label": "학생증 발급",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스자료실",
+   "visible": false
+  },
+  {
+   "label": "취업/고시반",
+   "visible": false
+  },
+  {
+   "label": "취업/고시반",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "장학/학자금대출",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "교내주요사이트",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "등록안내",
+   "visible": false
+  },
+  {
+   "label": "등록금납부안내",
+   "visible": false
+  },
+  {
+   "label": "등록금반환",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "병무행정",
+   "visible": false
+  },
+  {
+   "label": "학생군사교육단",
+   "visible": false
+  },
+  {
+   "label": "대학직장예비군연대",
+   "visible": false
+  },
+  {
+   "label": "시설이용",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "식당 및 식단표",
+   "visible": false
+  },
+  {
+   "label": "체육시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 흡연구역 안내",
+   "visible": false
+  },
+  {
+   "label": "강의실 사용 신청",
+   "visible": false
+  },
+  {
+   "label": "다중이용시설 사용예약 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스생활",
+   "visible": false
+  },
+  {
+   "label": "축제",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "새내기가이드",
+   "visible": false
+  },
+  {
+   "label": "학교배상책임보험",
+   "visible": false
+  },
+  {
+   "label": "학생자치기구",
+   "visible": false
+  },
+  {
+   "label": "UOS공지",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "직원채용",
+   "visible": false
+  },
+  {
+   "label": "창업공지",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "시설공사",
+   "visible": false
+  },
+  {
+   "label": "행사안내",
+   "visible": false
+  },
+  {
+   "label": "UOStory(비교과/진로/취업/상담)",
+   "visible": false
+  },
+  {
+   "label": "개인정보보호",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "학사관련",
+   "visible": false
+  },
+  {
+   "label": "입학관련",
+   "visible": false
+  },
+  {
+   "label": "장학관련",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "Home",
+   "visible": true
+  },
+  {
+   "label": "LOGIN (새 창 열림)",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "본문 시작",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": true
+  },
+  {
+   "label": "UOS포털",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "UOStory",
+   "visible": true
+  },
+  {
+   "label": "주요서비스",
+   "visible": true
+  },
+  {
+   "label": "식당 및 식단표",
+   "visible": false
+  },
+  {
+   "label": "교직원 전화번호",
+   "visible": false
+  },
+  {
+   "label": "교수검색",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "IT 서비스",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "총장에게바란다",
+   "visible": false
+  },
+  {
+   "label": "총학생회 공지사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "직원채용",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "창업공지",
+   "visible": false
+  },
+  {
+   "label": "추천채용",
+   "visible": false
+  },
+  {
+   "label": "🌍 2027학년도 2학기 해외파견 교환학생 선발 공고 🌍",
+   "visible": false
+  },
+  {
+   "label": "💙홍보대사 이루미 22기 합격자 발표💙",
+   "visible": false
+  },
+  {
+   "label": "홈페이지 보안사고 관련 개인정보 유출 안내",
+   "visible": false
+  },
+  {
+   "label": "전체검색",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "#Yura Kim",
+   "visible": false
+  },
+  {
+   "label": "#도서관 이용시간",
+   "visible": false
+  },
+  {
+   "label": "#도서관",
+   "visible": false
+  },
+  {
+   "label": "#무역학과",
+   "visible": false
+  },
+  {
+   "label": "#Kim",
+   "visible": false
+  },
+  {
+   "label": "퀵메뉴 닫기",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "UOS는 지금 더보기",
+   "visible": true
+  },
+  {
+   "label": "UOS 인터뷰 더보기",
+   "visible": true
+  },
+  {
+   "label": "연구성과 더보기",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "공지사항 바로가기 >>",
+   "visible": true
+  },
+  {
+   "label": "총장에게 바란다",
+   "visible": true
+  },
+  {
+   "label": "클린신고센터",
+   "visible": true
+  },
+  {
+   "label": "UOS포털",
+   "visible": true
+  },
+  {
+   "label": "IT 서비스",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "학생심리상담",
+   "visible": true
+  },
+  {
+   "label": "인권센터",
+   "visible": true
+  },
+  {
+   "label": "도시과학연구원",
+   "visible": true
+  },
+  {
+   "label": "현장실습 온라인시스템",
+   "visible": true
+  },
+  {
+   "label": "UOStory",
+   "visible": true
+  },
+  {
+   "label": "대학보건소",
+   "visible": true
+  },
+  {
+   "label": "대학평의원회",
+   "visible": true
+  },
+  {
+   "label": "서울RISE사업단",
+   "visible": true
+  },
+  {
+   "label": "AI·SW융합교육원",
+   "visible": true
+  },
+  {
+   "label": "행복인문학최고위과정",
+   "visible": true
+  },
+  {
+   "label": "강촌수련원",
+   "visible": true
+  },
+  {
+   "label": "생활관",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": true
+  },
+  {
+   "label": "스포츠건강진흥원",
+   "visible": true
+  },
+  {
+   "label": "박물관",
+   "visible": true
+  },
+  {
+   "label": "국제처",
+   "visible": true
+  },
+  {
+   "label": "한국어교육센터",
+   "visible": true
+  },
+  {
+   "label": "평생교육원",
+   "visible": true
+  },
+  {
+   "label": "창업지원단",
+   "visible": true
+  },
+  {
+   "label": "총동문회",
+   "visible": true
+  },
+  {
+   "label": "교육혁신원",
+   "visible": true
+  },
+  {
+   "label": "서울시립대신문",
+   "visible": true
+  },
+  {
+   "label": "The UOS Times",
+   "visible": true
+  },
+  {
+   "label": "대학방송국(JBS)",
+   "visible": true
+  },
+  {
+   "label": "공동기기센터",
+   "visible": true
+  },
+  {
+   "label": "100주년 홈페이지",
+   "visible": true
+  },
+  {
+   "label": "교수학습개발센터",
+   "visible": true
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "교수회",
+   "visible": true
+  },
+  {
+   "label": "반도체연구센터",
+   "visible": true
+  },
+  {
+   "label": "재정지원통합조회",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가",
+   "visible": true
+  },
+  {
+   "label": "교직원전화번호",
+   "visible": true
+  },
+  {
+   "label": "오시는길",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  }
+ ]
+}

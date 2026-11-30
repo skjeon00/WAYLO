@@ -1,0 +1,346 @@
+{
+ "url": "https://www.efine.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "조회",
+   "visible": true
+  },
+  {
+   "label": "신청",
+   "visible": true
+  },
+  {
+   "label": "통지·공고",
+   "visible": true
+  },
+  {
+   "label": "알림",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "인증서 내보내기",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "최근단속내역",
+   "visible": false
+  },
+  {
+   "label": "미납과태료",
+   "visible": false
+  },
+  {
+   "label": "기납과태료",
+   "visible": false
+  },
+  {
+   "label": "미납범칙금",
+   "visible": false
+  },
+  {
+   "label": "기납범칙금",
+   "visible": false
+  },
+  {
+   "label": "사실확인요청",
+   "visible": false
+  },
+  {
+   "label": "교통사고 사실확인원",
+   "visible": false
+  },
+  {
+   "label": "운전면허증 진위여부",
+   "visible": false
+  },
+  {
+   "label": "운전면허",
+   "visible": false
+  },
+  {
+   "label": "국제운전면허",
+   "visible": false
+  },
+  {
+   "label": "운전면허 벌점",
+   "visible": false
+  },
+  {
+   "label": "운전면허 정지기간",
+   "visible": false
+  },
+  {
+   "label": "운전면허 결격기간",
+   "visible": false
+  },
+  {
+   "label": "7년 무사고",
+   "visible": false
+  },
+  {
+   "label": "운전 경력증명서",
+   "visible": false
+  },
+  {
+   "label": "운전 경력증명서 (영문)",
+   "visible": false
+  },
+  {
+   "label": "과태료 의견 제출",
+   "visible": false
+  },
+  {
+   "label": "이중납부환급신청",
+   "visible": false
+  },
+  {
+   "label": "범칙금전환",
+   "visible": false
+  },
+  {
+   "label": "범칙금 이의신청",
+   "visible": false
+  },
+  {
+   "label": "법인신청",
+   "visible": false
+  },
+  {
+   "label": "착한운전마일리지신청",
+   "visible": false
+  },
+  {
+   "label": "교통사고조사예약 신청",
+   "visible": false
+  },
+  {
+   "label": "문자 알림 서비스 신청",
+   "visible": false
+  },
+  {
+   "label": "모바일전자고지 발송안내",
+   "visible": false
+  },
+  {
+   "label": "공인전자주소 발송안내",
+   "visible": false
+  },
+  {
+   "label": "2차과태료",
+   "visible": false
+  },
+  {
+   "label": "인도명령서",
+   "visible": false
+  },
+  {
+   "label": "압류(예고)통지서",
+   "visible": false
+  },
+  {
+   "label": "영치통지서",
+   "visible": false
+  },
+  {
+   "label": "면허정지사전공고",
+   "visible": false
+  },
+  {
+   "label": "면허정지결정공고",
+   "visible": false
+  },
+  {
+   "label": "면허취소사전공고",
+   "visible": false
+  },
+  {
+   "label": "면허취소결정공고",
+   "visible": false
+  },
+  {
+   "label": "면허조건부취소결정공고",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "법인사업자(차량)의 과태료 확인 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "법인사업자의 법인(민원) 신청 및 자료조회 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "교통민원24(이파인)에서 범칙금의 과태료 전환하는 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드멈춤",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "최근단속내역",
+   "visible": true
+  },
+  {
+   "label": "미납과태료",
+   "visible": true
+  },
+  {
+   "label": "미납범칙금",
+   "visible": true
+  },
+  {
+   "label": "교통법규위반",
+   "visible": true
+  },
+  {
+   "label": "운전면허조회",
+   "visible": true
+  },
+  {
+   "label": "착한운전 마일리지",
+   "visible": true
+  },
+  {
+   "label": "교통사고 확인원",
+   "visible": true
+  },
+  {
+   "label": "교통사고 조사예약",
+   "visible": true
+  },
+  {
+   "label": "간편인증",
+   "visible": true
+  },
+  {
+   "label": "금융인증서 로그인",
+   "visible": true
+  },
+  {
+   "label": "공동인증서 (구 공인) 로그인",
+   "visible": true
+  },
+  {
+   "label": "모바일신분증",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "모바일신분증 인증서비스 중단안내",
+   "visible": true
+  },
+  {
+   "label": "운전경력증명서(영문) 서비스 중단 안내",
+   "visible": true
+  },
+  {
+   "label": "모바일신분증 인증서비스 중단 안내",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 열지않음",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 열지않음",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "주정차 위반 과태료 조회 위택스 홈페이지 문의전화 110번",
+   "visible": true
+  },
+  {
+   "label": "주정차 위반과태료(서울) 서울특별시 교통위반(주정차 등) 단속 조회",
+   "visible": true
+  }
+ ]
+}

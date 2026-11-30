@@ -1,0 +1,2570 @@
+{
+ "url": "https://www.seoul.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 내용 바로가기",
+   "visible": true
+  },
+  {
+   "label": "스토리 in 서울",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "시정소식 문자알림",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "나의서울",
+   "visible": false
+  },
+  {
+   "label": "언어선택",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "日本語",
+   "visible": false
+  },
+  {
+   "label": "简体中文",
+   "visible": false
+  },
+  {
+   "label": "繁体中文",
+   "visible": false
+  },
+  {
+   "label": "WorldWide",
+   "visible": false
+  },
+  {
+   "label": "화면크기 확대",
+   "visible": true
+  },
+  {
+   "label": "화면크기 축소",
+   "visible": true
+  },
+  {
+   "label": "서울특별시",
+   "visible": true
+  },
+  {
+   "label": "분야별 정보",
+   "visible": true
+  },
+  {
+   "label": "지금 서울",
+   "visible": true
+  },
+  {
+   "label": "제안·참여",
+   "visible": true
+  },
+  {
+   "label": "부서안내",
+   "visible": true
+  },
+  {
+   "label": "서울소개",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "민원",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "주택",
+   "visible": false
+  },
+  {
+   "label": "경제",
+   "visible": false
+  },
+  {
+   "label": "교통",
+   "visible": false
+  },
+  {
+   "label": "환경",
+   "visible": false
+  },
+  {
+   "label": "복지",
+   "visible": false
+  },
+  {
+   "label": "안전",
+   "visible": false
+  },
+  {
+   "label": "문화",
+   "visible": false
+  },
+  {
+   "label": "행정",
+   "visible": false
+  },
+  {
+   "label": "분야별 새소식",
+   "visible": false
+  },
+  {
+   "label": "신청·행사 참여",
+   "visible": false
+  },
+  {
+   "label": "자치구 주요뉴스",
+   "visible": false
+  },
+  {
+   "label": "강좌교육",
+   "visible": false
+  },
+  {
+   "label": "시정소식 문자알림",
+   "visible": false
+  },
+  {
+   "label": "인사발령",
+   "visible": false
+  },
+  {
+   "label": "서울시 정책 뉴스",
+   "visible": false
+  },
+  {
+   "label": "서울시 영상",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "수의계약내역",
+   "visible": false
+  },
+  {
+   "label": "채용시험",
+   "visible": false
+  },
+  {
+   "label": "서울시보",
+   "visible": false
+  },
+  {
+   "label": "고시공고",
+   "visible": false
+  },
+  {
+   "label": "도시관리계획안 열람공고",
+   "visible": false
+  },
+  {
+   "label": "석면해체·제거일정",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "해명자료",
+   "visible": false
+  },
+  {
+   "label": "내 손안에 서울",
+   "visible": false
+  },
+  {
+   "label": "서울사랑",
+   "visible": false
+  },
+  {
+   "label": "내친구서울",
+   "visible": false
+  },
+  {
+   "label": "시민제안(상상대로 서울)",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "불합리한 규제 신고센터",
+   "visible": false
+  },
+  {
+   "label": "규제 입증 요청",
+   "visible": false
+  },
+  {
+   "label": "참여입법",
+   "visible": false
+  },
+  {
+   "label": "시민감사옴부즈만위원회",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "온라인여론조사",
+   "visible": false
+  },
+  {
+   "label": "공모전",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "본부·사업소",
+   "visible": false
+  },
+  {
+   "label": "공사·출연기관",
+   "visible": false
+  },
+  {
+   "label": "자원봉사센터",
+   "visible": false
+  },
+  {
+   "label": "시의회",
+   "visible": false
+  },
+  {
+   "label": "자치구",
+   "visible": false
+  },
+  {
+   "label": "자치구별 동 현황",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "청사안내",
+   "visible": false
+  },
+  {
+   "label": "휘장",
+   "visible": false
+  },
+  {
+   "label": "브랜드",
+   "visible": false
+  },
+  {
+   "label": "해치 심벌",
+   "visible": false
+  },
+  {
+   "label": "해치 캐릭터",
+   "visible": false
+  },
+  {
+   "label": "꽃·나무·새",
+   "visible": false
+  },
+  {
+   "label": "슬로건",
+   "visible": false
+  },
+  {
+   "label": "색",
+   "visible": false
+  },
+  {
+   "label": "서체",
+   "visible": false
+  },
+  {
+   "label": "역대서울시장",
+   "visible": false
+  },
+  {
+   "label": "시의회변천",
+   "visible": false
+  },
+  {
+   "label": "서울정보",
+   "visible": false
+  },
+  {
+   "label": "서울인포그래픽+",
+   "visible": false
+  },
+  {
+   "label": "스토리인서울",
+   "visible": false
+  },
+  {
+   "label": "데이터로 본 서울",
+   "visible": false
+  },
+  {
+   "label": "사진으로 본 서울",
+   "visible": false
+  },
+  {
+   "label": "영상으로 본 서울",
+   "visible": false
+  },
+  {
+   "label": "서울 통계",
+   "visible": false
+  },
+  {
+   "label": "시민상 · 시민표창",
+   "visible": false
+  },
+  {
+   "label": "서울홍보대사",
+   "visible": false
+  },
+  {
+   "label": "서울시청 선수단 소개",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "뷰어프로그램다운로드",
+   "visible": false
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보 제3자 제공",
+   "visible": false
+  },
+  {
+   "label": "개인정보 영향평가",
+   "visible": false
+  },
+  {
+   "label": "개인정보 가명처리",
+   "visible": false
+  },
+  {
+   "label": "영상정보처리기기 운영·관리 방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보침해신고",
+   "visible": false
+  },
+  {
+   "label": "개인정보보호 FAQ",
+   "visible": false
+  },
+  {
+   "label": "저작권 정책",
+   "visible": false
+  },
+  {
+   "label": "웹접근성 품질마크",
+   "visible": false
+  },
+  {
+   "label": "누리집지도",
+   "visible": false
+  },
+  {
+   "label": "홈추가",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "언어선택",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "日本語",
+   "visible": false
+  },
+  {
+   "label": "简体中文",
+   "visible": false
+  },
+  {
+   "label": "繁体中文",
+   "visible": false
+  },
+  {
+   "label": "WorldWide",
+   "visible": false
+  },
+  {
+   "label": "설정",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "나의서울",
+   "visible": false
+  },
+  {
+   "label": "분야별 정보선택됨",
+   "visible": false
+  },
+  {
+   "label": "주택",
+   "visible": false
+  },
+  {
+   "label": "경제",
+   "visible": false
+  },
+  {
+   "label": "교통",
+   "visible": false
+  },
+  {
+   "label": "환경",
+   "visible": false
+  },
+  {
+   "label": "복지",
+   "visible": false
+  },
+  {
+   "label": "안전",
+   "visible": false
+  },
+  {
+   "label": "문화",
+   "visible": false
+  },
+  {
+   "label": "행정",
+   "visible": false
+  },
+  {
+   "label": "지금 서울선택하기",
+   "visible": false
+  },
+  {
+   "label": "새소식메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "분야별 새소식",
+   "visible": false
+  },
+  {
+   "label": "신청·행사 참여",
+   "visible": false
+  },
+  {
+   "label": "자치구 주요뉴스",
+   "visible": false
+  },
+  {
+   "label": "강좌교육",
+   "visible": false
+  },
+  {
+   "label": "시정소식 문자알림",
+   "visible": false
+  },
+  {
+   "label": "인사발령",
+   "visible": false
+  },
+  {
+   "label": "서울시 정책뉴스",
+   "visible": false
+  },
+  {
+   "label": "서울시 영상",
+   "visible": false
+  },
+  {
+   "label": "공고메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "수의계약내역",
+   "visible": false
+  },
+  {
+   "label": "채용시험",
+   "visible": false
+  },
+  {
+   "label": "서울시보",
+   "visible": false
+  },
+  {
+   "label": "고시공고",
+   "visible": false
+  },
+  {
+   "label": "도시관리계획안 열람공고",
+   "visible": false
+  },
+  {
+   "label": "석면해체·제거일정",
+   "visible": false
+  },
+  {
+   "label": "보도·해명자료메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "해명자료",
+   "visible": false
+  },
+  {
+   "label": "내 손안에 서울",
+   "visible": false
+  },
+  {
+   "label": "서울사랑",
+   "visible": false
+  },
+  {
+   "label": "내친구서울",
+   "visible": false
+  },
+  {
+   "label": "제안·참여 선택하기",
+   "visible": false
+  },
+  {
+   "label": "시민청원/제안메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "시민제안(상상대로 서울)",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "불합리한 규제 신고센터",
+   "visible": false
+  },
+  {
+   "label": "규제 입증 요청",
+   "visible": false
+  },
+  {
+   "label": "참여입법",
+   "visible": false
+  },
+  {
+   "label": "시민감사옴부즈만위원회",
+   "visible": false
+  },
+  {
+   "label": "시민의견메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "온라인여론조사",
+   "visible": false
+  },
+  {
+   "label": "공모전",
+   "visible": false
+  },
+  {
+   "label": "부서안내선택하기",
+   "visible": false
+  },
+  {
+   "label": "서울소개선택하기",
+   "visible": false
+  },
+  {
+   "label": "시청안내메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "본부·사업소",
+   "visible": false
+  },
+  {
+   "label": "공사·출연기관",
+   "visible": false
+  },
+  {
+   "label": "자원봉사센터",
+   "visible": false
+  },
+  {
+   "label": "시의회",
+   "visible": false
+  },
+  {
+   "label": "자치구",
+   "visible": false
+  },
+  {
+   "label": "자치구별 동 현황",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "청사안내",
+   "visible": false
+  },
+  {
+   "label": "서울의 상징물(조례)메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "휘장",
+   "visible": false
+  },
+  {
+   "label": "브랜드",
+   "visible": false
+  },
+  {
+   "label": "해치 심벌",
+   "visible": false
+  },
+  {
+   "label": "해치 캐릭터",
+   "visible": false
+  },
+  {
+   "label": "꽃·나무·새",
+   "visible": false
+  },
+  {
+   "label": "서울의 상징메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "슬로건",
+   "visible": false
+  },
+  {
+   "label": "색",
+   "visible": false
+  },
+  {
+   "label": "서체",
+   "visible": false
+  },
+  {
+   "label": "서울의 역사메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "역대서울시장",
+   "visible": false
+  },
+  {
+   "label": "시의회변천",
+   "visible": false
+  },
+  {
+   "label": "서울정보메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "서울정보",
+   "visible": false
+  },
+  {
+   "label": "서울인포그래픽+",
+   "visible": false
+  },
+  {
+   "label": "스토리인서울",
+   "visible": false
+  },
+  {
+   "label": "데이터로 본 서울",
+   "visible": false
+  },
+  {
+   "label": "사진으로 본 서울",
+   "visible": false
+  },
+  {
+   "label": "영상으로 본 서울",
+   "visible": false
+  },
+  {
+   "label": "서울 통계",
+   "visible": false
+  },
+  {
+   "label": "시민상·시민표창",
+   "visible": false
+  },
+  {
+   "label": "서울홍보대사",
+   "visible": false
+  },
+  {
+   "label": "서울시청 선수단 소개",
+   "visible": false
+  },
+  {
+   "label": "정보공개선택하기",
+   "visible": false
+  },
+  {
+   "label": "민원(응답소)선택하기",
+   "visible": false
+  },
+  {
+   "label": "삶의 질 특별시 서울",
+   "visible": true
+  },
+  {
+   "label": "삶의 질 특별시 서울",
+   "visible": true
+  },
+  {
+   "label": "검색어 입력",
+   "visible": true
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "#보도자료",
+   "visible": true
+  },
+  {
+   "label": "#키즈카페",
+   "visible": true
+  },
+  {
+   "label": "#채용시험",
+   "visible": true
+  },
+  {
+   "label": "#취업날개",
+   "visible": true
+  },
+  {
+   "label": "#동행일자리",
+   "visible": true
+  },
+  {
+   "label": "첫단어보기",
+   "visible": false
+  },
+  {
+   "label": "끝단어보기",
+   "visible": false
+  },
+  {
+   "label": "9.8℃ 약한비계속",
+   "visible": true
+  },
+  {
+   "label": "미세먼지 보통 초미세먼지 보통",
+   "visible": true
+  },
+  {
+   "label": "이전 배너",
+   "visible": true
+  },
+  {
+   "label": "배너 자동재생 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 배너",
+   "visible": true
+  },
+  {
+   "label": "배너 전체보기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "서울특별시장 누리집 바로가기(새 창)",
+   "visible": true
+  },
+  {
+   "label": "시정뉴스 전체보기",
+   "visible": true
+  },
+  {
+   "label": "공약실천/이행",
+   "visible": true
+  },
+  {
+   "label": "시장에게 바란다",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "주택",
+   "visible": true
+  },
+  {
+   "label": "경제",
+   "visible": true
+  },
+  {
+   "label": "교통",
+   "visible": true
+  },
+  {
+   "label": "환경",
+   "visible": true
+  },
+  {
+   "label": "복지",
+   "visible": true
+  },
+  {
+   "label": "안전",
+   "visible": true
+  },
+  {
+   "label": "문화",
+   "visible": true
+  },
+  {
+   "label": "행정",
+   "visible": true
+  },
+  {
+   "label": "공공서비스예약",
+   "visible": true
+  },
+  {
+   "label": "내 손안에 서울",
+   "visible": true
+  },
+  {
+   "label": "부동산정보광장",
+   "visible": true
+  },
+  {
+   "label": "상상대로 서울",
+   "visible": true
+  },
+  {
+   "label": "서울런",
+   "visible": true
+  },
+  {
+   "label": "서울복지포털",
+   "visible": true
+  },
+  {
+   "label": "평생학습포털",
+   "visible": true
+  },
+  {
+   "label": "서울일자리포털",
+   "visible": true
+  },
+  {
+   "label": "서울주거포털",
+   "visible": true
+  },
+  {
+   "label": "청년몽땅정보통",
+   "visible": true
+  },
+  {
+   "label": "펀서울(Fun Seoul)",
+   "visible": true
+  },
+  {
+   "label": "시의회",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "정비사업 정보몽땅",
+   "visible": false
+  },
+  {
+   "label": "부동산정보조회",
+   "visible": false
+  },
+  {
+   "label": "공동주택 통합정보마당",
+   "visible": false
+  },
+  {
+   "label": "도시공간포털",
+   "visible": false
+  },
+  {
+   "label": "프로젝트 서울",
+   "visible": false
+  },
+  {
+   "label": "SH마곡도시개발사업",
+   "visible": false
+  },
+  {
+   "label": "서울도시공간포털",
+   "visible": false
+  },
+  {
+   "label": "부동산정보광장",
+   "visible": false
+  },
+  {
+   "label": "부동산정보조회",
+   "visible": false
+  },
+  {
+   "label": "토지이음",
+   "visible": false
+  },
+  {
+   "label": "서울균형발전포털",
+   "visible": false
+  },
+  {
+   "label": "정비사업 정보몽땅",
+   "visible": false
+  },
+  {
+   "label": "집수리닷컴",
+   "visible": false
+  },
+  {
+   "label": "서울한옥포털",
+   "visible": false
+  },
+  {
+   "label": "프로젝트 서울",
+   "visible": false
+  },
+  {
+   "label": "서울도시건축비엔날레",
+   "visible": false
+  },
+  {
+   "label": "서울도시건축센터",
+   "visible": false
+  },
+  {
+   "label": "서울도시건축전시관",
+   "visible": false
+  },
+  {
+   "label": "건설알림이",
+   "visible": false
+  },
+  {
+   "label": "신기술 인증 관리 시스템",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "민생경제안심센터",
+   "visible": false
+  },
+  {
+   "label": "서울농부포털",
+   "visible": false
+  },
+  {
+   "label": "서울시 상권분석서비스",
+   "visible": false
+  },
+  {
+   "label": "농업기술센터",
+   "visible": false
+  },
+  {
+   "label": "서울시전자상거래센터",
+   "visible": false
+  },
+  {
+   "label": "서울경제진흥원",
+   "visible": false
+  },
+  {
+   "label": "서울기업지원센터",
+   "visible": false
+  },
+  {
+   "label": "영화창작공간",
+   "visible": false
+  },
+  {
+   "label": "서울농부포털",
+   "visible": false
+  },
+  {
+   "label": "G밸리산업박물관",
+   "visible": false
+  },
+  {
+   "label": "서울퓨처랩",
+   "visible": false
+  },
+  {
+   "label": "서울일자리포털",
+   "visible": false
+  },
+  {
+   "label": "스타트업플러스",
+   "visible": false
+  },
+  {
+   "label": "서울노동권익센터",
+   "visible": false
+  },
+  {
+   "label": "서울신용보증재단",
+   "visible": false
+  },
+  {
+   "label": "자영업지원센터",
+   "visible": false
+  },
+  {
+   "label": "서울시 상권분석서비스",
+   "visible": false
+  },
+  {
+   "label": "서울먹거리창업센터",
+   "visible": false
+  },
+  {
+   "label": "서울AI허브",
+   "visible": false
+  },
+  {
+   "label": "서울바이오허브",
+   "visible": false
+  },
+  {
+   "label": "민생경제안심센터",
+   "visible": false
+  },
+  {
+   "label": "대부업체조회",
+   "visible": false
+  },
+  {
+   "label": "서전자상거래센터",
+   "visible": false
+  },
+  {
+   "label": "물가정보",
+   "visible": false
+  },
+  {
+   "label": "함께누리몰",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "한강버스",
+   "visible": false
+  },
+  {
+   "label": "자전거 따릉이",
+   "visible": false
+  },
+  {
+   "label": "서울시 도시고속도로",
+   "visible": false
+  },
+  {
+   "label": "교통위반 단속조회",
+   "visible": false
+  },
+  {
+   "label": "주차정보안내",
+   "visible": false
+  },
+  {
+   "label": "버스도착정보",
+   "visible": false
+  },
+  {
+   "label": "지하철도착정보",
+   "visible": false
+  },
+  {
+   "label": "한강버스 운항정보",
+   "visible": false
+  },
+  {
+   "label": "도시고속도로",
+   "visible": false
+  },
+  {
+   "label": "교통카드(스마트카드)",
+   "visible": false
+  },
+  {
+   "label": "대중교통 분실물 찾기",
+   "visible": false
+  },
+  {
+   "label": "장애인 콜택시",
+   "visible": false
+  },
+  {
+   "label": "택시회사채용정보",
+   "visible": false
+  },
+  {
+   "label": "서울자전거 따릉이",
+   "visible": false
+  },
+  {
+   "label": "e-서울자전거 웹진",
+   "visible": false
+  },
+  {
+   "label": "교통유발부담금",
+   "visible": false
+  },
+  {
+   "label": "주차정보안내",
+   "visible": false
+  },
+  {
+   "label": "교통위반 단속조회",
+   "visible": false
+  },
+  {
+   "label": "혼잡통행료",
+   "visible": false
+  },
+  {
+   "label": "자동차 부품 가격 조회",
+   "visible": false
+  },
+  {
+   "label": "번호판영치 간편민원",
+   "visible": false
+  },
+  {
+   "label": "교통안전시설물",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "에코마일리지",
+   "visible": false
+  },
+  {
+   "label": "서울아리수본부",
+   "visible": false
+  },
+  {
+   "label": "한강공원",
+   "visible": false
+  },
+  {
+   "label": "서울대공원",
+   "visible": false
+  },
+  {
+   "label": "서울의 공원",
+   "visible": false
+  },
+  {
+   "label": "에코마일리지",
+   "visible": false
+  },
+  {
+   "label": "서울특별시환경교육센터",
+   "visible": false
+  },
+  {
+   "label": "에너지정보",
+   "visible": false
+  },
+  {
+   "label": "대기환경정보",
+   "visible": false
+  },
+  {
+   "label": "건물에너지효율화사업(BRP) 지원시스템",
+   "visible": false
+  },
+  {
+   "label": "저탄소건물지원센터",
+   "visible": false
+  },
+  {
+   "label": "환경영향평가시스템",
+   "visible": false
+  },
+  {
+   "label": "자원회수시설",
+   "visible": false
+  },
+  {
+   "label": "서울시환경분쟁조정피해구제위원회",
+   "visible": false
+  },
+  {
+   "label": "정원도시서울(서울의 공원)",
+   "visible": false
+  },
+  {
+   "label": "서울식물원",
+   "visible": false
+  },
+  {
+   "label": "서울대공원",
+   "visible": false
+  },
+  {
+   "label": "서울정원박람회",
+   "visible": false
+  },
+  {
+   "label": "국가동물보호관리시스템",
+   "visible": false
+  },
+  {
+   "label": "서울아리수본부",
+   "visible": false
+  },
+  {
+   "label": "아리수 사이버고객센터",
+   "visible": false
+  },
+  {
+   "label": "물순환정보공개시스템",
+   "visible": false
+  },
+  {
+   "label": "물재생시설공단",
+   "visible": false
+  },
+  {
+   "label": "서울하수도과학관",
+   "visible": false
+  },
+  {
+   "label": "미래한강본부(한강공원)",
+   "visible": false
+  },
+  {
+   "label": "도시생태현황도",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "탄생육아 몽땅정보통",
+   "visible": false
+  },
+  {
+   "label": "1인가구포털",
+   "visible": false
+  },
+  {
+   "label": "50플러스포털",
+   "visible": false
+  },
+  {
+   "label": "외국인포털",
+   "visible": false
+  },
+  {
+   "label": "든든급식",
+   "visible": false
+  },
+  {
+   "label": "탄생육아 몽땅정보통",
+   "visible": false
+  },
+  {
+   "label": "우리동네키움포털",
+   "visible": false
+  },
+  {
+   "label": "우리동네키움센터",
+   "visible": false
+  },
+  {
+   "label": "육아종합지원센터",
+   "visible": false
+  },
+  {
+   "label": "서울보육포털",
+   "visible": false
+  },
+  {
+   "label": "직장맘지원센터",
+   "visible": false
+  },
+  {
+   "label": "한부모가족지원센터",
+   "visible": false
+  },
+  {
+   "label": "패밀리서울",
+   "visible": false
+  },
+  {
+   "label": "서울1인가구 포털",
+   "visible": false
+  },
+  {
+   "label": "서울상상나라",
+   "visible": false
+  },
+  {
+   "label": "아동복지센터",
+   "visible": false
+  },
+  {
+   "label": "서울자립전담기관",
+   "visible": false
+  },
+  {
+   "label": "50플러스포털",
+   "visible": false
+  },
+  {
+   "label": "50플러스재단",
+   "visible": false
+  },
+  {
+   "label": "서울노인복지센터",
+   "visible": false
+  },
+  {
+   "label": "서울복지포털",
+   "visible": false
+  },
+  {
+   "label": "복지로(보건복지부)",
+   "visible": false
+  },
+  {
+   "label": "서울시복지재단",
+   "visible": false
+  },
+  {
+   "label": "서울디딤돌소득",
+   "visible": false
+  },
+  {
+   "label": "여성능력개발원",
+   "visible": false
+  },
+  {
+   "label": "여성긴급전화1366",
+   "visible": false
+  },
+  {
+   "label": "한울타리(다문화)",
+   "visible": false
+  },
+  {
+   "label": "서울외국인포털",
+   "visible": false
+  },
+  {
+   "label": "장애인복지",
+   "visible": false
+  },
+  {
+   "label": "장애인일자리센터",
+   "visible": false
+  },
+  {
+   "label": "서울시민 건강포털",
+   "visible": false
+  },
+  {
+   "label": "식품안전정보",
+   "visible": false
+  },
+  {
+   "label": "보건환경연구원",
+   "visible": false
+  },
+  {
+   "label": "산후조리원요금공개",
+   "visible": false
+  },
+  {
+   "label": "임신출산정보센터",
+   "visible": false
+  },
+  {
+   "label": "서울런",
+   "visible": false
+  },
+  {
+   "label": "서울시평생학습포털",
+   "visible": false
+  },
+  {
+   "label": "서울든든급식",
+   "visible": false
+  },
+  {
+   "label": "서울시립병원",
+   "visible": false
+  },
+  {
+   "label": "장사(화장·추모)시설",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "서울안전누리",
+   "visible": false
+  },
+  {
+   "label": "자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "소방재난본부",
+   "visible": false
+  },
+  {
+   "label": "도로굴착복구시스템",
+   "visible": false
+  },
+  {
+   "label": "서울안전누리",
+   "visible": false
+  },
+  {
+   "label": "도로굴착복구시스템",
+   "visible": false
+  },
+  {
+   "label": "자치경찰위원회",
+   "visible": false
+  },
+  {
+   "label": "소방재난본부",
+   "visible": false
+  },
+  {
+   "label": "서울안전한마당",
+   "visible": false
+  },
+  {
+   "label": "민방위교육일정",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "서울도서관",
+   "visible": false
+  },
+  {
+   "label": "서울문화포털",
+   "visible": false
+  },
+  {
+   "label": "서울공예박물관",
+   "visible": false
+  },
+  {
+   "label": "서울역사박물관",
+   "visible": false
+  },
+  {
+   "label": "생활체육포털",
+   "visible": false
+  },
+  {
+   "label": "서울문화포털",
+   "visible": false
+  },
+  {
+   "label": "서울시립미술관",
+   "visible": false
+  },
+  {
+   "label": "서울도서관",
+   "visible": false
+  },
+  {
+   "label": "서울시립과학관",
+   "visible": false
+  },
+  {
+   "label": "서울공예박물관",
+   "visible": false
+  },
+  {
+   "label": "세종문화회관",
+   "visible": false
+  },
+  {
+   "label": "서울문화재단",
+   "visible": false
+  },
+  {
+   "label": "서울시립교향악단",
+   "visible": false
+  },
+  {
+   "label": "DDP",
+   "visible": false
+  },
+  {
+   "label": "감사의 정원",
+   "visible": false
+  },
+  {
+   "label": "서울역사박물관",
+   "visible": false
+  },
+  {
+   "label": "한성백제박물관",
+   "visible": false
+  },
+  {
+   "label": "남산골한옥마을",
+   "visible": false
+  },
+  {
+   "label": "서울한옥포털",
+   "visible": false
+  },
+  {
+   "label": "서울한양도성",
+   "visible": false
+  },
+  {
+   "label": "운현궁",
+   "visible": false
+  },
+  {
+   "label": "서울역사편찬원",
+   "visible": false
+  },
+  {
+   "label": "서울미래유산",
+   "visible": false
+  },
+  {
+   "label": "서울우리소리박물관",
+   "visible": false
+  },
+  {
+   "label": "펀서울(Fun Seoul)",
+   "visible": false
+  },
+  {
+   "label": "서울관광",
+   "visible": false
+  },
+  {
+   "label": "전국지역 관광지 할인",
+   "visible": false
+  },
+  {
+   "label": "디자인 서울",
+   "visible": false
+  },
+  {
+   "label": "서울우수공공디자인 인증제",
+   "visible": false
+  },
+  {
+   "label": "서울디자인재단",
+   "visible": false
+  },
+  {
+   "label": "체육시설사업관리소",
+   "visible": false
+  },
+  {
+   "label": "서울시 체육회",
+   "visible": false
+  },
+  {
+   "label": "서울시 생활체육포털",
+   "visible": false
+  },
+  {
+   "label": "서울야경명소",
+   "visible": false
+  },
+  {
+   "label": "서울좋은간판",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "분야메인",
+   "visible": false
+  },
+  {
+   "label": "세금납부(ETAX)",
+   "visible": false
+  },
+  {
+   "label": "스마트서울맵",
+   "visible": false
+  },
+  {
+   "label": "열린데이터광장",
+   "visible": false
+  },
+  {
+   "label": "서울사랑",
+   "visible": false
+  },
+  {
+   "label": "계약마당",
+   "visible": false
+  },
+  {
+   "label": "서울광장",
+   "visible": false
+  },
+  {
+   "label": "서울시공무원원서접수",
+   "visible": false
+  },
+  {
+   "label": "내손안에서울",
+   "visible": false
+  },
+  {
+   "label": "상상대로 서울",
+   "visible": false
+  },
+  {
+   "label": "서울사랑",
+   "visible": false
+  },
+  {
+   "label": "내친구서울",
+   "visible": false
+  },
+  {
+   "label": "라이브서울",
+   "visible": false
+  },
+  {
+   "label": "온라인 여론조사",
+   "visible": false
+  },
+  {
+   "label": "서울갤러리",
+   "visible": false
+  },
+  {
+   "label": "청년몽땅정보통",
+   "visible": false
+  },
+  {
+   "label": "인권침해신고(민원)",
+   "visible": false
+  },
+  {
+   "label": "스마트서울맵",
+   "visible": false
+  },
+  {
+   "label": "열린데이터광장",
+   "visible": false
+  },
+  {
+   "label": "서울재정포털",
+   "visible": false
+  },
+  {
+   "label": "참여예산",
+   "visible": false
+  },
+  {
+   "label": "서울시 계약마당",
+   "visible": false
+  },
+  {
+   "label": "세금납부(ETAX)",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "채용시험",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "입찰공고",
+   "visible": true
+  },
+  {
+   "label": "고시공고",
+   "visible": true
+  },
+  {
+   "label": "신청·행사 참여",
+   "visible": true
+  },
+  {
+   "label": "이전 탭",
+   "visible": true
+  },
+  {
+   "label": "자동 롤링 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 탭",
+   "visible": true
+  },
+  {
+   "label": "채용시험 더보기",
+   "visible": true
+  },
+  {
+   "label": "보도자료 더보기",
+   "visible": false
+  },
+  {
+   "label": "시립청소년활동진흥센터 재위탁 적격자심의위원회 결과 공고2026.11.19",
+   "visible": false
+  },
+  {
+   "label": "입찰공고 더보기",
+   "visible": false
+  },
+  {
+   "label": "고시공고 더보기",
+   "visible": false
+  },
+  {
+   "label": "환경 시원한 여름과 따뜻한 겨울을 위해 에너지바우처 신청하세요!",
+   "visible": false
+  },
+  {
+   "label": "문화 2026 서울시 공공미술 작품전시 《평화의 잔상》 개장",
+   "visible": false
+  },
+  {
+   "label": "복지 서울체력장, 내 체력을 관리하는 첫걸음",
+   "visible": false
+  },
+  {
+   "label": "경제 서울 동행일자리",
+   "visible": false
+  },
+  {
+   "label": "신청·행사 참여 더보기",
+   "visible": false
+  },
+  {
+   "label": "서울영상",
+   "visible": true
+  },
+  {
+   "label": "서울녹서",
+   "visible": true
+  },
+  {
+   "label": "서울시 영상 더보기",
+   "visible": true
+  },
+  {
+   "label": "서울녹서 더보기",
+   "visible": false
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "카카오스토리",
+   "visible": true
+  },
+  {
+   "label": "X",
+   "visible": true
+  },
+  {
+   "label": "카카오",
+   "visible": true
+  },
+  {
+   "label": "YouTube 알고보는서울 한강다리점검",
+   "visible": true
+  },
+  {
+   "label": "kakaoStory '남산 한국숲정원' 야간정원으로 새단장",
+   "visible": true
+  },
+  {
+   "label": "Facebook 서울 한정판 그래놀라 출시!",
+   "visible": true
+  },
+  {
+   "label": "서울시 SNS 전체보기",
+   "visible": true
+  },
+  {
+   "label": "서울시 SNS 전체보기",
+   "visible": true
+  },
+  {
+   "label": "새창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "이전 배너",
+   "visible": true
+  },
+  {
+   "label": "배너 자동재생 정지",
+   "visible": true
+  },
+  {
+   "label": "다음 배너",
+   "visible": true
+  },
+  {
+   "label": "배너 전체보기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "직속기관·사업소 펼치기",
+   "visible": true
+  },
+  {
+   "label": "서울시립대학교",
+   "visible": false
+  },
+  {
+   "label": "보건환경연구원",
+   "visible": false
+  },
+  {
+   "label": "인재개발원",
+   "visible": false
+  },
+  {
+   "label": "농업기술센터",
+   "visible": false
+  },
+  {
+   "label": "서울종합방재센터",
+   "visible": false
+  },
+  {
+   "label": "119특수구조단",
+   "visible": false
+  },
+  {
+   "label": "소방서",
+   "visible": false
+  },
+  {
+   "label": "소방학교",
+   "visible": false
+  },
+  {
+   "label": "서울아리수본부",
+   "visible": false
+  },
+  {
+   "label": "미래한강본부",
+   "visible": false
+  },
+  {
+   "label": "물재생센터",
+   "visible": false
+  },
+  {
+   "label": "서북병원",
+   "visible": false
+  },
+  {
+   "label": "어린이병원",
+   "visible": false
+  },
+  {
+   "label": "은평병원",
+   "visible": false
+  },
+  {
+   "label": "서울역사박물관",
+   "visible": false
+  },
+  {
+   "label": "한성백제박물관",
+   "visible": false
+  },
+  {
+   "label": "서울공예박물관",
+   "visible": false
+  },
+  {
+   "label": "시립미술관",
+   "visible": false
+  },
+  {
+   "label": "체육시설관리사업소",
+   "visible": false
+  },
+  {
+   "label": "서울도서관",
+   "visible": false
+  },
+  {
+   "label": "서울역사편찬원",
+   "visible": false
+  },
+  {
+   "label": "품질시험소",
+   "visible": false
+  },
+  {
+   "label": "서울대공원",
+   "visible": false
+  },
+  {
+   "label": "동부공원녹지사업소",
+   "visible": false
+  },
+  {
+   "label": "중부공원녹지사업소",
+   "visible": false
+  },
+  {
+   "label": "서부공원녹지사업소",
+   "visible": false
+  },
+  {
+   "label": "북부공원녹지사업소",
+   "visible": false
+  },
+  {
+   "label": "서울시립과학관",
+   "visible": false
+  },
+  {
+   "label": "서울식물원",
+   "visible": false
+  },
+  {
+   "label": "서울기록원",
+   "visible": false
+  },
+  {
+   "label": "아동복지센터",
+   "visible": false
+  },
+  {
+   "label": "공무원수련원",
+   "visible": false
+  },
+  {
+   "label": "시민안전체험관",
+   "visible": false
+  },
+  {
+   "label": "공사·출연기관 펼치기",
+   "visible": true
+  },
+  {
+   "label": "서울교통공사",
+   "visible": false
+  },
+  {
+   "label": "서울시설공단",
+   "visible": false
+  },
+  {
+   "label": "서울특별시 농수산식품공사",
+   "visible": false
+  },
+  {
+   "label": "서울주택도시개발공사",
+   "visible": false
+  },
+  {
+   "label": "서울에너지공사",
+   "visible": false
+  },
+  {
+   "label": "서울물재생시설공단",
+   "visible": false
+  },
+  {
+   "label": "서울의료원",
+   "visible": false
+  },
+  {
+   "label": "서울연구원",
+   "visible": false
+  },
+  {
+   "label": "서울경제진흥원",
+   "visible": false
+  },
+  {
+   "label": "서울신용보증재단",
+   "visible": false
+  },
+  {
+   "label": "세종문화회관",
+   "visible": false
+  },
+  {
+   "label": "서울특별시 여성가족재단",
+   "visible": false
+  },
+  {
+   "label": "서울시복지재단",
+   "visible": false
+  },
+  {
+   "label": "서울문화재단",
+   "visible": false
+  },
+  {
+   "label": "서울시립교향악단",
+   "visible": false
+  },
+  {
+   "label": "서울디자인재단",
+   "visible": false
+  },
+  {
+   "label": "서울미래인재재단",
+   "visible": false
+  },
+  {
+   "label": "서울특별시 평생교육진흥원",
+   "visible": false
+  },
+  {
+   "label": "서울관광재단",
+   "visible": false
+  },
+  {
+   "label": "서울특별시 50플러스재단",
+   "visible": false
+  },
+  {
+   "label": "서울AI재단",
+   "visible": false
+  },
+  {
+   "label": "서울특별시 120다산콜재단",
+   "visible": false
+  },
+  {
+   "label": "서울투자진흥재단",
+   "visible": false
+  },
+  {
+   "label": "자치구 펼치기",
+   "visible": true
+  },
+  {
+   "label": "강남구",
+   "visible": false
+  },
+  {
+   "label": "강동구",
+   "visible": false
+  },
+  {
+   "label": "강북구",
+   "visible": false
+  },
+  {
+   "label": "강서구",
+   "visible": false
+  },
+  {
+   "label": "관악구",
+   "visible": false
+  },
+  {
+   "label": "광진구",
+   "visible": false
+  },
+  {
+   "label": "구로구",
+   "visible": false
+  },
+  {
+   "label": "금천구",
+   "visible": false
+  },
+  {
+   "label": "노원구",
+   "visible": false
+  },
+  {
+   "label": "도봉구",
+   "visible": false
+  },
+  {
+   "label": "동대문구",
+   "visible": false
+  },
+  {
+   "label": "동작구",
+   "visible": false
+  },
+  {
+   "label": "마포구",
+   "visible": false
+  },
+  {
+   "label": "서대문구",
+   "visible": false
+  },
+  {
+   "label": "서초구",
+   "visible": false
+  },
+  {
+   "label": "성동구",
+   "visible": false
+  },
+  {
+   "label": "성북구",
+   "visible": false
+  },
+  {
+   "label": "송파구",
+   "visible": false
+  },
+  {
+   "label": "양천구",
+   "visible": false
+  },
+  {
+   "label": "영등포구",
+   "visible": false
+  },
+  {
+   "label": "용산구",
+   "visible": false
+  },
+  {
+   "label": "은평구",
+   "visible": false
+  },
+  {
+   "label": "종로구",
+   "visible": false
+  },
+  {
+   "label": "중구",
+   "visible": false
+  },
+  {
+   "label": "중랑구",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": true
+  },
+  {
+   "label": "지방자치단체 펼치기",
+   "visible": true
+  },
+  {
+   "label": "서울특별시",
+   "visible": false
+  },
+  {
+   "label": "부산광역시",
+   "visible": false
+  },
+  {
+   "label": "대구광역시",
+   "visible": false
+  },
+  {
+   "label": "인천광역시",
+   "visible": false
+  },
+  {
+   "label": "대전광역시",
+   "visible": false
+  },
+  {
+   "label": "울산광역시",
+   "visible": false
+  },
+  {
+   "label": "세종특별자치시",
+   "visible": false
+  },
+  {
+   "label": "경기도",
+   "visible": false
+  },
+  {
+   "label": "강원특별자치도",
+   "visible": false
+  },
+  {
+   "label": "충청북도",
+   "visible": false
+  },
+  {
+   "label": "충청남도",
+   "visible": false
+  },
+  {
+   "label": "전북특별자치도",
+   "visible": false
+  },
+  {
+   "label": "전남광주통합특별시",
+   "visible": false
+  },
+  {
+   "label": "경상북도",
+   "visible": false
+  },
+  {
+   "label": "경상남도",
+   "visible": false
+  },
+  {
+   "label": "제주특별자치도",
+   "visible": false
+  },
+  {
+   "label": "누리집 도우미",
+   "visible": true
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "저작권 정책",
+   "visible": true
+  },
+  {
+   "label": "영상정보처리기기 운영·관리 방침",
+   "visible": true
+  },
+  {
+   "label": "누리집 바로잡기",
+   "visible": true
+  },
+  {
+   "label": "누리집지도",
+   "visible": true
+  },
+  {
+   "label": "서울시 채널추가 새 창",
+   "visible": true
+  },
+  {
+   "label": "문의 ☎ 120 120다산콜재단",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길 →",
+   "visible": true
+  },
+  {
+   "label": "i",
+   "visible": true
+  },
+  {
+   "label": "×",
+   "visible": false
+  },
+  {
+   "label": "서울톡",
+   "visible": true
+  },
+  {
+   "label": "Seoul My Soul",
+   "visible": true
+  },
+  {
+   "label": "서울시 웹접근성 품질마크 페이지로 이동",
+   "visible": false
+  },
+  {
+   "label": "상단으로 이동",
+   "visible": true
+  }
+ ]
+}

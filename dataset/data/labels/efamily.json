@@ -1,0 +1,1342 @@
+{
+ "url": "https://efamily.scourt.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "中國語",
+   "visible": true
+  },
+  {
+   "label": "日本語",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "증명서발급",
+   "visible": true
+  },
+  {
+   "label": "가족관계등록부",
+   "visible": false
+  },
+  {
+   "label": "가족관계증명서",
+   "visible": false
+  },
+  {
+   "label": "기본증명서",
+   "visible": false
+  },
+  {
+   "label": "혼인관계증명서",
+   "visible": false
+  },
+  {
+   "label": "입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "친양자입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "영문증명서",
+   "visible": false
+  },
+  {
+   "label": "제적부",
+   "visible": false
+  },
+  {
+   "label": "제적등본",
+   "visible": false
+  },
+  {
+   "label": "제적초본",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부 열람 및 발급 신청",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부 열람 및 발급 내역",
+   "visible": false
+  },
+  {
+   "label": "나의 발급 이력",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": false
+  },
+  {
+   "label": "인터넷신고",
+   "visible": true
+  },
+  {
+   "label": "출생 신고",
+   "visible": false
+  },
+  {
+   "label": "개명 신고",
+   "visible": false
+  },
+  {
+   "label": "등록부정정 신청",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 성본창설 신고",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록창설 신고",
+   "visible": false
+  },
+  {
+   "label": "등록기준지변경 신고",
+   "visible": false
+  },
+  {
+   "label": "신고서 수정/제출",
+   "visible": false
+  },
+  {
+   "label": "처리내역 확인",
+   "visible": false
+  },
+  {
+   "label": "민원안내",
+   "visible": true
+  },
+  {
+   "label": "가족관계등록제도 개요",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "가족관계증명서",
+   "visible": false
+  },
+  {
+   "label": "기본증명서",
+   "visible": false
+  },
+  {
+   "label": "혼인관계증명서",
+   "visible": false
+  },
+  {
+   "label": "입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "친양자입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "영문증명서",
+   "visible": false
+  },
+  {
+   "label": "제적등·초본",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "출생 신고",
+   "visible": false
+  },
+  {
+   "label": "개명 신고",
+   "visible": false
+  },
+  {
+   "label": "등록부정정 신청",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 성·본창설 신고",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록창설 신고",
+   "visible": false
+  },
+  {
+   "label": "사망 신고",
+   "visible": false
+  },
+  {
+   "label": "혼인 신고",
+   "visible": false
+  },
+  {
+   "label": "이혼 신고",
+   "visible": false
+  },
+  {
+   "label": "친권에 관한 신고",
+   "visible": false
+  },
+  {
+   "label": "등록기준지변경 신고",
+   "visible": false
+  },
+  {
+   "label": "입양 신고",
+   "visible": false
+  },
+  {
+   "label": "친양자입양 및 친양자파양 신고",
+   "visible": false
+  },
+  {
+   "label": "인지 신고",
+   "visible": false
+  },
+  {
+   "label": "재외국민 가족관계등록창설, 가족관계등록부 정정 및 정리",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록비송",
+   "visible": false
+  },
+  {
+   "label": "개명 허가",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록부정정 허가",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 성·본창설 허가",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록창설 허가",
+   "visible": false
+  },
+  {
+   "label": "과태료 및 벌칙",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록예규 및 선례",
+   "visible": false
+  },
+  {
+   "label": "목적에 따른 증명서의 분류예시표",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자주 하는 질문",
+   "visible": false
+  },
+  {
+   "label": "사이트이용안내",
+   "visible": false
+  },
+  {
+   "label": "인터넷 증명서 발급 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "인터넷 신고 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "아포스티유 안내",
+   "visible": false
+  },
+  {
+   "label": "인증서 가져오기/내보내기",
+   "visible": false
+  },
+  {
+   "label": "신청서 양식 다운로드",
+   "visible": false
+  },
+  {
+   "label": "무인증명서발급기 위치 조회",
+   "visible": false
+  },
+  {
+   "label": "국어의 로마자 표기 조회",
+   "visible": false
+  },
+  {
+   "label": "인명용 한자 조회",
+   "visible": false
+  },
+  {
+   "label": "위변조 확인 프로그램",
+   "visible": false
+  },
+  {
+   "label": "설치 프로그램",
+   "visible": false
+  },
+  {
+   "label": "웹 접근성 안내",
+   "visible": false
+  },
+  {
+   "label": "통계",
+   "visible": true
+  },
+  {
+   "label": "통계서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "출생",
+   "visible": false
+  },
+  {
+   "label": "출생 현황",
+   "visible": false
+  },
+  {
+   "label": "혼인중/혼인외 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "성별 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "다문화가정 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "상위 출생신고 이름 현황",
+   "visible": false
+  },
+  {
+   "label": "인지 및 입양",
+   "visible": false
+  },
+  {
+   "label": "인지 현황",
+   "visible": false
+  },
+  {
+   "label": "양자의 성별 입양 현황",
+   "visible": false
+  },
+  {
+   "label": "국제 · 국내입양에 관한 특별법/친양자입양 현황",
+   "visible": false
+  },
+  {
+   "label": "혼인 및 이혼",
+   "visible": false
+  },
+  {
+   "label": "혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "협의/재판 이혼 현황",
+   "visible": false
+  },
+  {
+   "label": "내국인의 연령별 국제혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "배우자 국적별 국제혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "배우자 국적별 국제이혼 현황",
+   "visible": false
+  },
+  {
+   "label": "사망 · 실종선고 · 부재선고",
+   "visible": false
+  },
+  {
+   "label": "사망 현황",
+   "visible": false
+  },
+  {
+   "label": "성별 사망 현황",
+   "visible": false
+  },
+  {
+   "label": "실종선고 현황",
+   "visible": false
+  },
+  {
+   "label": "부재선고 현황",
+   "visible": false
+  },
+  {
+   "label": "개명 및 창설",
+   "visible": false
+  },
+  {
+   "label": "성별 개명 현황",
+   "visible": false
+  },
+  {
+   "label": "상위 개명신고 이름 현황",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 창성 현황",
+   "visible": false
+  },
+  {
+   "label": "복합통계",
+   "visible": false
+  },
+  {
+   "label": "사건별 처리 현황",
+   "visible": false
+  },
+  {
+   "label": "기간별 처리 현황",
+   "visible": false
+  },
+  {
+   "label": "성별 처리 현황",
+   "visible": false
+  },
+  {
+   "label": "테마통계",
+   "visible": false
+  },
+  {
+   "label": "단태아/다태아 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "모 1인당 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "혼인 후 출산까지의 소요기간 현황",
+   "visible": false
+  },
+  {
+   "label": "국제혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "연령대별 혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "이혼사건에서의 혼인유지기간 현황",
+   "visible": false
+  },
+  {
+   "label": "입양자 수별 양부모 현황",
+   "visible": false
+  },
+  {
+   "label": "부부의 연령 차이 현황",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록부상 성씨 현황",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 열기",
+   "visible": true
+  },
+  {
+   "label": "하위메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "中國語",
+   "visible": false
+  },
+  {
+   "label": "日本語",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록부",
+   "visible": false
+  },
+  {
+   "label": "가족관계증명서",
+   "visible": false
+  },
+  {
+   "label": "기본증명서",
+   "visible": false
+  },
+  {
+   "label": "혼인관계증명서",
+   "visible": false
+  },
+  {
+   "label": "입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "친양자입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "영문증명서",
+   "visible": false
+  },
+  {
+   "label": "제적부",
+   "visible": false
+  },
+  {
+   "label": "제적등본",
+   "visible": false
+  },
+  {
+   "label": "제적초본",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부 열람 및 발급 신청",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부 열람 및 발급 내역",
+   "visible": false
+  },
+  {
+   "label": "나의 발급 이력",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": false
+  },
+  {
+   "label": "인터넷신고",
+   "visible": false
+  },
+  {
+   "label": "출생 신고",
+   "visible": false
+  },
+  {
+   "label": "개명 신고",
+   "visible": false
+  },
+  {
+   "label": "등록부정정 신청",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 성본창설 신고",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록창설 신고",
+   "visible": false
+  },
+  {
+   "label": "등록기준지변경 신고",
+   "visible": false
+  },
+  {
+   "label": "신고서 수정/제출",
+   "visible": false
+  },
+  {
+   "label": "처리내역 확인",
+   "visible": false
+  },
+  {
+   "label": "민원안내",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록제도 개요",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "가족관계증명서",
+   "visible": false
+  },
+  {
+   "label": "기본증명서",
+   "visible": false
+  },
+  {
+   "label": "혼인관계증명서",
+   "visible": false
+  },
+  {
+   "label": "입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "친양자입양관계증명서",
+   "visible": false
+  },
+  {
+   "label": "영문증명서",
+   "visible": false
+  },
+  {
+   "label": "제적등·초본",
+   "visible": false
+  },
+  {
+   "label": "이미지 제적부",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "출생 신고",
+   "visible": false
+  },
+  {
+   "label": "개명 신고",
+   "visible": false
+  },
+  {
+   "label": "등록부정정 신청",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 성·본창설 신고",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록창설 신고",
+   "visible": false
+  },
+  {
+   "label": "사망 신고",
+   "visible": false
+  },
+  {
+   "label": "혼인 신고",
+   "visible": false
+  },
+  {
+   "label": "이혼 신고",
+   "visible": false
+  },
+  {
+   "label": "친권에 관한 신고",
+   "visible": false
+  },
+  {
+   "label": "등록기준지변경 신고",
+   "visible": false
+  },
+  {
+   "label": "입양 신고",
+   "visible": false
+  },
+  {
+   "label": "친양자입양 및 친양자파양 신고",
+   "visible": false
+  },
+  {
+   "label": "인지 신고",
+   "visible": false
+  },
+  {
+   "label": "재외국민 가족관계등록창설, 가족관계등록부 정정 및 정리",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록비송",
+   "visible": false
+  },
+  {
+   "label": "개명 허가",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록부정정 허가",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 성·본창설 허가",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록창설 허가",
+   "visible": false
+  },
+  {
+   "label": "과태료 및 벌칙",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록예규 및 선례",
+   "visible": false
+  },
+  {
+   "label": "목적에 따른 증명서의 분류예시표",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자주 하는 질문",
+   "visible": false
+  },
+  {
+   "label": "사이트이용안내",
+   "visible": false
+  },
+  {
+   "label": "인터넷 증명서 발급 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "인터넷 신고 방법 안내",
+   "visible": false
+  },
+  {
+   "label": "아포스티유 안내",
+   "visible": false
+  },
+  {
+   "label": "인증서 가져오기/내보내기",
+   "visible": false
+  },
+  {
+   "label": "신청서 양식 다운로드",
+   "visible": false
+  },
+  {
+   "label": "무인증명서발급기 위치 조회",
+   "visible": false
+  },
+  {
+   "label": "국어의 로마자 표기 조회",
+   "visible": false
+  },
+  {
+   "label": "인명용 한자 조회",
+   "visible": false
+  },
+  {
+   "label": "위변조 확인 프로그램",
+   "visible": false
+  },
+  {
+   "label": "설치 프로그램",
+   "visible": false
+  },
+  {
+   "label": "웹 접근성 안내",
+   "visible": false
+  },
+  {
+   "label": "통계",
+   "visible": false
+  },
+  {
+   "label": "통계서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "출생",
+   "visible": false
+  },
+  {
+   "label": "출생 현황",
+   "visible": false
+  },
+  {
+   "label": "혼인중/혼인외 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "성별 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "다문화가정 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "상위 출생신고 이름 현황",
+   "visible": false
+  },
+  {
+   "label": "인지 및 입양",
+   "visible": false
+  },
+  {
+   "label": "인지 현황",
+   "visible": false
+  },
+  {
+   "label": "양자의 성별 입양 현황",
+   "visible": false
+  },
+  {
+   "label": "국제 · 국내입양에 관한 특별법/친양자입양 현황",
+   "visible": false
+  },
+  {
+   "label": "혼인 및 이혼",
+   "visible": false
+  },
+  {
+   "label": "혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "협의/재판 이혼 현황",
+   "visible": false
+  },
+  {
+   "label": "내국인의 연령별 국제혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "배우자 국적별 국제혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "배우자 국적별 국제이혼 현황",
+   "visible": false
+  },
+  {
+   "label": "사망 · 실종선고 · 부재선고",
+   "visible": false
+  },
+  {
+   "label": "사망 현황",
+   "visible": false
+  },
+  {
+   "label": "성별 사망 현황",
+   "visible": false
+  },
+  {
+   "label": "실종선고 현황",
+   "visible": false
+  },
+  {
+   "label": "부재선고 현황",
+   "visible": false
+  },
+  {
+   "label": "개명 및 창설",
+   "visible": false
+  },
+  {
+   "label": "성별 개명 현황",
+   "visible": false
+  },
+  {
+   "label": "상위 개명신고 이름 현황",
+   "visible": false
+  },
+  {
+   "label": "국적취득자의 창성 현황",
+   "visible": false
+  },
+  {
+   "label": "복합통계",
+   "visible": false
+  },
+  {
+   "label": "사건별 처리 현황",
+   "visible": false
+  },
+  {
+   "label": "기간별 처리 현황",
+   "visible": false
+  },
+  {
+   "label": "성별 처리 현황",
+   "visible": false
+  },
+  {
+   "label": "테마통계",
+   "visible": false
+  },
+  {
+   "label": "단태아/다태아 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "모 1인당 출생 현황",
+   "visible": false
+  },
+  {
+   "label": "혼인 후 출산까지의 소요기간 현황",
+   "visible": false
+  },
+  {
+   "label": "국제혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "연령대별 혼인 현황",
+   "visible": false
+  },
+  {
+   "label": "이혼사건에서의 혼인유지기간 현황",
+   "visible": false
+  },
+  {
+   "label": "입양자 수별 양부모 현황",
+   "visible": false
+  },
+  {
+   "label": "부부의 연령 차이 현황",
+   "visible": false
+  },
+  {
+   "label": "가족관계등록부상 성씨 현황",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "인터넷 신고",
+   "visible": false
+  },
+  {
+   "label": "가족관계 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "기본 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "혼인관계 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "입양관계 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "친양자입양관계 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "영문 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "제적 등본",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "제적 초본",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "특정 증명서",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "이미지제적 등본",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "자세히 보기",
+   "visible": false
+  },
+  {
+   "label": "이동하기",
+   "visible": false
+  },
+  {
+   "label": "증명서 진위확인",
+   "visible": true
+  },
+  {
+   "label": "증명서발급 민원안내",
+   "visible": true
+  },
+  {
+   "label": "Verification of Certificate Authenticity",
+   "visible": true
+  },
+  {
+   "label": "신청서양식 다운로드",
+   "visible": true
+  },
+  {
+   "label": "출생",
+   "visible": true
+  },
+  {
+   "label": "개명",
+   "visible": true
+  },
+  {
+   "label": "가족관계 등록부정정",
+   "visible": true
+  },
+  {
+   "label": "국적취득자의 성·본창설",
+   "visible": true
+  },
+  {
+   "label": "가족관계 등록창설",
+   "visible": true
+  },
+  {
+   "label": "등록기준지 변경",
+   "visible": true
+  },
+  {
+   "label": "처리내역 확인",
+   "visible": true
+  },
+  {
+   "label": "인터넷신고 민원안내",
+   "visible": true
+  },
+  {
+   "label": "출생증명서 첨부",
+   "visible": false
+  },
+  {
+   "label": "증명서를 파일이나 팩스로 발급받을 수 있나요?",
+   "visible": true
+  },
+  {
+   "label": "자녀나 배우자, 부모의 증명서를 발급받을 수 있나요?",
+   "visible": true
+  },
+  {
+   "label": "자주하는질문 전체보기",
+   "visible": true
+  },
+  {
+   "label": "후견등기사항부존재 증명서",
+   "visible": true
+  },
+  {
+   "label": "무인증명서발급기 위치",
+   "visible": true
+  },
+  {
+   "label": "인명용한자 조회",
+   "visible": true
+  },
+  {
+   "label": "국어의 로마자 표기 조회",
+   "visible": true
+  },
+  {
+   "label": "전자가족관계등록시스템 일부 서비스 점검 안내 2026-11-20",
+   "visible": true
+  },
+  {
+   "label": "한시적 유예 신청기관별 스크래핑 현황 등 안내 2026-09-11",
+   "visible": true
+  },
+  {
+   "label": "가족관계증명서 인터넷 발급 시 스크래핑 가부 안내 2026-08-12",
+   "visible": true
+  },
+  {
+   "label": "스크래핑 차단 사전 안내 2026-07-16",
+   "visible": true
+  },
+  {
+   "label": "새소식 전체보기",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "7",
+   "visible": true
+  },
+  {
+   "label": "‹ 이전",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "› 다음",
+   "visible": true
+  },
+  {
+   "label": "대한민국 법원",
+   "visible": true
+  },
+  {
+   "label": "사법정보공개포털",
+   "visible": true
+  },
+  {
+   "label": "전자후견등기시스템",
+   "visible": true
+  },
+  {
+   "label": "재외국민 가족관계등록사무소",
+   "visible": true
+  },
+  {
+   "label": "인터넷등기소",
+   "visible": true
+  },
+  {
+   "label": "전자소송포털",
+   "visible": true
+  },
+  {
+   "label": "등기정보광장",
+   "visible": true
+  },
+  {
+   "label": "‹ 이전",
+   "visible": true
+  },
+  {
+   "label": "› 다음",
+   "visible": true
+  },
+  {
+   "label": "1899-2732",
+   "visible": false
+  },
+  {
+   "label": "031-776-7878",
+   "visible": false
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보 처리방침",
+   "visible": true
+  },
+  {
+   "label": "저작권 보호 정책",
+   "visible": true
+  },
+  {
+   "label": "링크 시 유의사항",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  }
+ ]
+}

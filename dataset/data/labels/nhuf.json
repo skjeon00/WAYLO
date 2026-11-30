@@ -1,0 +1,1846 @@
+{
+ "url": "https://nhuf.molit.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "기금안내",
+   "visible": true
+  },
+  {
+   "label": "주택도시기금소개",
+   "visible": false
+  },
+  {
+   "label": "개편방향",
+   "visible": false
+  },
+  {
+   "label": "기금의 역할",
+   "visible": false
+  },
+  {
+   "label": "조성재원 및 용도",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금 연혁",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금 재무현황",
+   "visible": false
+  },
+  {
+   "label": "기금업무체계",
+   "visible": false
+  },
+  {
+   "label": "기금업무체계",
+   "visible": false
+  },
+  {
+   "label": "수탁은행평가결과",
+   "visible": false
+  },
+  {
+   "label": "주거복지사업",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 개요",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 정책",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 성과",
+   "visible": false
+  },
+  {
+   "label": "주택도시보증공사소개",
+   "visible": false
+  },
+  {
+   "label": "공사개요",
+   "visible": false
+  },
+  {
+   "label": "경영전략",
+   "visible": false
+  },
+  {
+   "label": "개인상품",
+   "visible": true
+  },
+  {
+   "label": "개인상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금대출",
+   "visible": false
+  },
+  {
+   "label": "청년전용 보증부월세대출",
+   "visible": false
+  },
+  {
+   "label": "청년전용 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "신생아 특례 버팀목대출",
+   "visible": false
+  },
+  {
+   "label": "주거취약계층 이주지원 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세피해 임차인 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세피해임차인대상 버팀목전세대출대환",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 최우선변제금 버팀목 전세자금 대출",
+   "visible": false
+  },
+  {
+   "label": "주거안정월세대출",
+   "visible": false
+  },
+  {
+   "label": "신혼부부전용 전세자금",
+   "visible": false
+  },
+  {
+   "label": "버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "갱신만료 임차인 지원 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세금안심대출보증",
+   "visible": false
+  },
+  {
+   "label": "이의제기 처리방법",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금대출",
+   "visible": false
+  },
+  {
+   "label": "신혼부부전용 구입자금",
+   "visible": false
+  },
+  {
+   "label": "신혼희망타운전용 주택담보장기대출",
+   "visible": false
+  },
+  {
+   "label": "내집마련디딤돌대출",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 전용 디딤돌 대출",
+   "visible": false
+  },
+  {
+   "label": "신생아 특례 디딤돌대출",
+   "visible": false
+  },
+  {
+   "label": "청년 주택드림 디딤돌 대출",
+   "visible": false
+  },
+  {
+   "label": "수익공유형모기지",
+   "visible": false
+  },
+  {
+   "label": "손익공유형모기지",
+   "visible": false
+  },
+  {
+   "label": "오피스텔구입자금",
+   "visible": false
+  },
+  {
+   "label": "재해주택복구 및 구입자금",
+   "visible": false
+  },
+  {
+   "label": "뉴홈 전용 디딤돌(토지임대부 분양주택) 대출",
+   "visible": false
+  },
+  {
+   "label": "기타주택자금대출",
+   "visible": false
+  },
+  {
+   "label": "부도임대주택경락자금",
+   "visible": false
+  },
+  {
+   "label": "부도임대주택퇴거자전세자금",
+   "visible": false
+  },
+  {
+   "label": "사업자대출입주자앞대환",
+   "visible": false
+  },
+  {
+   "label": "기업상품",
+   "visible": true
+  },
+  {
+   "label": "기업상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "임대주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "공공임대주택자금",
+   "visible": false
+  },
+  {
+   "label": "민간임대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "민간임대주택매입자금",
+   "visible": false
+  },
+  {
+   "label": "사회임대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "사회임대주택매입자금",
+   "visible": false
+  },
+  {
+   "label": "분양주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "공공분양주택자금",
+   "visible": false
+  },
+  {
+   "label": "후분양주택자금",
+   "visible": false
+  },
+  {
+   "label": "도시형생활주택자금",
+   "visible": false
+  },
+  {
+   "label": "다세대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "다가구주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "청약/채권",
+   "visible": true
+  },
+  {
+   "label": "주택청약상품",
+   "visible": false
+  },
+  {
+   "label": "주택청약종합저축상품",
+   "visible": false
+  },
+  {
+   "label": "청약예금・청약부금 등 주택청약종합저축 전환",
+   "visible": false
+  },
+  {
+   "label": "청년 주택드림 청약통장 상품",
+   "visible": false
+  },
+  {
+   "label": "청약저축(신규가입중단)",
+   "visible": false
+  },
+  {
+   "label": "청약가이드",
+   "visible": false
+  },
+  {
+   "label": "청약주택안내",
+   "visible": false
+  },
+  {
+   "label": "청약면적변경",
+   "visible": false
+  },
+  {
+   "label": "청약가점제안내",
+   "visible": false
+  },
+  {
+   "label": "청약방법등",
+   "visible": false
+  },
+  {
+   "label": "당첨자선정",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권안내",
+   "visible": false
+  },
+  {
+   "label": "셀프 채권매입 도우미",
+   "visible": false
+  },
+  {
+   "label": "제1종국민주택채권",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "중도상환",
+   "visible": false
+  },
+  {
+   "label": "매입의무면제기준",
+   "visible": false
+  },
+  {
+   "label": "채권매도단가/수익률/할인율",
+   "visible": false
+  },
+  {
+   "label": "매입대상금액조회",
+   "visible": false
+  },
+  {
+   "label": "고객부담금조회",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권매입",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권매입내역조회",
+   "visible": false
+  },
+  {
+   "label": "소멸시효안내",
+   "visible": false
+  },
+  {
+   "label": "제2종국민주택채권(발행폐지)",
+   "visible": false
+  },
+  {
+   "label": "채권매도단가/수익률/할인율",
+   "visible": false
+  },
+  {
+   "label": "예상손실률조회",
+   "visible": false
+  },
+  {
+   "label": "소멸시효안내",
+   "visible": false
+  },
+  {
+   "label": "고객서비스",
+   "visible": true
+  },
+  {
+   "label": "내집마련마법사",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "오피스텔구입자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "보증부월세계산마법사",
+   "visible": false
+  },
+  {
+   "label": "내집마련123",
+   "visible": false
+  },
+  {
+   "label": "사전준비",
+   "visible": false
+  },
+  {
+   "label": "정보수집",
+   "visible": false
+  },
+  {
+   "label": "계약",
+   "visible": false
+  },
+  {
+   "label": "소유권이전등기",
+   "visible": false
+  },
+  {
+   "label": "이사하기",
+   "visible": false
+  },
+  {
+   "label": "부동산정보",
+   "visible": false
+  },
+  {
+   "label": "분양정보",
+   "visible": false
+  },
+  {
+   "label": "매물정보찾기",
+   "visible": false
+  },
+  {
+   "label": "주택 실거래가 조회",
+   "visible": false
+  },
+  {
+   "label": "도시재생 안내",
+   "visible": false
+  },
+  {
+   "label": "도시재생 소식",
+   "visible": false
+  },
+  {
+   "label": "도시재생기금지도",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "자주하는질문",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이전 개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "자산심사 및 금리안내",
+   "visible": false
+  },
+  {
+   "label": "자산 심사 안내",
+   "visible": false
+  },
+  {
+   "label": "이의 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "가산 금리 안내",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "기금안내",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금소개",
+   "visible": false
+  },
+  {
+   "label": "개편방향",
+   "visible": false
+  },
+  {
+   "label": "기금의 역할",
+   "visible": false
+  },
+  {
+   "label": "조성재원 및 용도",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금 연혁",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금 재무현황",
+   "visible": false
+  },
+  {
+   "label": "기금업무체계",
+   "visible": false
+  },
+  {
+   "label": "기금업무체계",
+   "visible": false
+  },
+  {
+   "label": "수탁은행평가결과",
+   "visible": false
+  },
+  {
+   "label": "주거복지사업",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 개요",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 정책",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 성과",
+   "visible": false
+  },
+  {
+   "label": "주택도시보증공사소개",
+   "visible": false
+  },
+  {
+   "label": "공사개요",
+   "visible": false
+  },
+  {
+   "label": "경영전략",
+   "visible": false
+  },
+  {
+   "label": "개인상품",
+   "visible": false
+  },
+  {
+   "label": "개인상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금대출",
+   "visible": false
+  },
+  {
+   "label": "청년전용 보증부월세대출",
+   "visible": false
+  },
+  {
+   "label": "청년전용 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "신생아 특례 버팀목대출",
+   "visible": false
+  },
+  {
+   "label": "주거취약계층 이주지원 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세피해 임차인 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세피해임차인대상 버팀목전세대출대환",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 최우선변제금 버팀목 전세자금 대출",
+   "visible": false
+  },
+  {
+   "label": "주거안정월세대출",
+   "visible": false
+  },
+  {
+   "label": "신혼부부전용 전세자금",
+   "visible": false
+  },
+  {
+   "label": "버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "갱신만료 임차인 지원 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세금안심대출보증",
+   "visible": false
+  },
+  {
+   "label": "이의제기 처리방법",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금대출",
+   "visible": false
+  },
+  {
+   "label": "신혼부부전용 구입자금",
+   "visible": false
+  },
+  {
+   "label": "신혼희망타운전용 주택담보장기대출",
+   "visible": false
+  },
+  {
+   "label": "내집마련디딤돌대출",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 전용 디딤돌 대출",
+   "visible": false
+  },
+  {
+   "label": "신생아 특례 디딤돌대출",
+   "visible": false
+  },
+  {
+   "label": "청년 주택드림 디딤돌 대출",
+   "visible": false
+  },
+  {
+   "label": "수익공유형모기지",
+   "visible": false
+  },
+  {
+   "label": "손익공유형모기지",
+   "visible": false
+  },
+  {
+   "label": "오피스텔구입자금",
+   "visible": false
+  },
+  {
+   "label": "재해주택복구 및 구입자금",
+   "visible": false
+  },
+  {
+   "label": "뉴홈 전용 디딤돌(토지임대부 분양주택) 대출",
+   "visible": false
+  },
+  {
+   "label": "기타주택자금대출",
+   "visible": false
+  },
+  {
+   "label": "부도임대주택경락자금",
+   "visible": false
+  },
+  {
+   "label": "부도임대주택퇴거자전세자금",
+   "visible": false
+  },
+  {
+   "label": "사업자대출입주자앞대환",
+   "visible": false
+  },
+  {
+   "label": "기업상품",
+   "visible": false
+  },
+  {
+   "label": "기업상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "임대주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "공공임대주택자금",
+   "visible": false
+  },
+  {
+   "label": "민간임대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "민간임대주택매입자금",
+   "visible": false
+  },
+  {
+   "label": "사회임대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "사회임대주택매입자금",
+   "visible": false
+  },
+  {
+   "label": "분양주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "공공분양주택자금",
+   "visible": false
+  },
+  {
+   "label": "후분양주택자금",
+   "visible": false
+  },
+  {
+   "label": "도시형생활주택자금",
+   "visible": false
+  },
+  {
+   "label": "다세대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "다가구주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "청약/채권",
+   "visible": false
+  },
+  {
+   "label": "주택청약상품",
+   "visible": false
+  },
+  {
+   "label": "주택청약종합저축상품",
+   "visible": false
+  },
+  {
+   "label": "청약예금・청약부금 등 주택청약종합저축 전환",
+   "visible": false
+  },
+  {
+   "label": "청년 주택드림 청약통장 상품",
+   "visible": false
+  },
+  {
+   "label": "청약저축(신규가입중단)",
+   "visible": false
+  },
+  {
+   "label": "청약가이드",
+   "visible": false
+  },
+  {
+   "label": "청약주택안내",
+   "visible": false
+  },
+  {
+   "label": "청약면적변경",
+   "visible": false
+  },
+  {
+   "label": "청약가점제안내",
+   "visible": false
+  },
+  {
+   "label": "청약방법등",
+   "visible": false
+  },
+  {
+   "label": "당첨자선정",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권안내",
+   "visible": false
+  },
+  {
+   "label": "셀프 채권매입 도우미",
+   "visible": false
+  },
+  {
+   "label": "제1종국민주택채권",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "중도상환",
+   "visible": false
+  },
+  {
+   "label": "매입의무면제기준",
+   "visible": false
+  },
+  {
+   "label": "채권매도단가/수익률/할인율",
+   "visible": false
+  },
+  {
+   "label": "매입대상금액조회",
+   "visible": false
+  },
+  {
+   "label": "고객부담금조회",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권매입",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권매입내역조회",
+   "visible": false
+  },
+  {
+   "label": "소멸시효안내",
+   "visible": false
+  },
+  {
+   "label": "제2종국민주택채권(발행폐지)",
+   "visible": false
+  },
+  {
+   "label": "채권매도단가/수익률/할인율",
+   "visible": false
+  },
+  {
+   "label": "예상손실률조회",
+   "visible": false
+  },
+  {
+   "label": "소멸시효안내",
+   "visible": false
+  },
+  {
+   "label": "고객서비스",
+   "visible": false
+  },
+  {
+   "label": "내집마련마법사",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "오피스텔구입자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "보증부월세계산마법사",
+   "visible": false
+  },
+  {
+   "label": "내집마련123",
+   "visible": false
+  },
+  {
+   "label": "사전준비",
+   "visible": false
+  },
+  {
+   "label": "정보수집",
+   "visible": false
+  },
+  {
+   "label": "계약",
+   "visible": false
+  },
+  {
+   "label": "소유권이전등기",
+   "visible": false
+  },
+  {
+   "label": "이사하기",
+   "visible": false
+  },
+  {
+   "label": "부동산정보",
+   "visible": false
+  },
+  {
+   "label": "분양정보",
+   "visible": false
+  },
+  {
+   "label": "매물정보찾기",
+   "visible": false
+  },
+  {
+   "label": "주택 실거래가 조회",
+   "visible": false
+  },
+  {
+   "label": "도시재생 안내",
+   "visible": false
+  },
+  {
+   "label": "도시재생 소식",
+   "visible": false
+  },
+  {
+   "label": "도시재생기금지도",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "자주하는질문",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이전 개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "자산심사 및 금리안내",
+   "visible": false
+  },
+  {
+   "label": "자산 심사 안내",
+   "visible": false
+  },
+  {
+   "label": "이의 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "가산 금리 안내",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "stop",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "기금소개",
+   "visible": false
+  },
+  {
+   "label": "HUG소개",
+   "visible": false
+  },
+  {
+   "label": "주거복지사업",
+   "visible": false
+  },
+  {
+   "label": "도시재생사업",
+   "visible": false
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "자산심사 안내",
+   "visible": false
+  },
+  {
+   "label": "이의신청 안내",
+   "visible": false
+  },
+  {
+   "label": "가산금리 안내",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "개인상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금대출",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금대출",
+   "visible": false
+  },
+  {
+   "label": "기타주택자금대출",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "기업상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "임대주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "분양주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "다세대/다가구건설지원",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "도시재생사업지원",
+   "visible": false
+  },
+  {
+   "label": "비대면도시재생설명회",
+   "visible": false
+  },
+  {
+   "label": "도시재생기금지도",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "뉴홈 전용 버팀목 대출 지원 안내",
+   "visible": true
+  },
+  {
+   "label": "기금대출 신혼부부 소득요건 합리화 관련 안내",
+   "visible": true
+  },
+  {
+   "label": "토지임대부 분양주택 대출 지원 안내",
+   "visible": true
+  },
+  {
+   "label": "주택도시기금 여유자금 전담운용기관 선정 정성평가 관련 공지사항",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "청년주택드림청약통장, 2월 21일 출시",
+   "visible": true
+  },
+  {
+   "label": "버팀목 전세대출 이용이 편리해집니다",
+   "visible": true
+  },
+  {
+   "label": "주택도시기금 대출, 종이서류 없이 인터넷, 모바일로 간편하게 신청하세요!",
+   "visible": true
+  },
+  {
+   "label": "디딤돌・버팀목 대출 종이서류 없어지고 은행은 한 번만!",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": false
+  },
+  {
+   "label": "기금대출은행",
+   "visible": false
+  },
+  {
+   "label": "우리은행 1599-0800",
+   "visible": false
+  },
+  {
+   "label": "KB 국민은행 1599-1771",
+   "visible": false
+  },
+  {
+   "label": "KEB하나은행 1599-1111",
+   "visible": false
+  },
+  {
+   "label": "NH 농협 1588-2100",
+   "visible": false
+  },
+  {
+   "label": "신한은행 1599-8000",
+   "visible": false
+  },
+  {
+   "label": ">BNK 부산은행 1588-6200",
+   "visible": false
+  },
+  {
+   "label": "다음 페이지",
+   "visible": false
+  },
+  {
+   "label": "이전 페이지",
+   "visible": false
+  },
+  {
+   "label": "IM뱅크 1566-5050",
+   "visible": false
+  },
+  {
+   "label": "청약저축은행",
+   "visible": false
+  },
+  {
+   "label": "우리은행 1599-0800",
+   "visible": false
+  },
+  {
+   "label": "KB 국민은행 1599-1771",
+   "visible": false
+  },
+  {
+   "label": "IBK 기업은행 1566-2566",
+   "visible": false
+  },
+  {
+   "label": "NH 농협 1588-2100",
+   "visible": false
+  },
+  {
+   "label": "신한은행 1599-8000",
+   "visible": false
+  },
+  {
+   "label": "KEB하나은행 1599-1111",
+   "visible": false
+  },
+  {
+   "label": "다음 페이지",
+   "visible": false
+  },
+  {
+   "label": "이전 페이지",
+   "visible": false
+  },
+  {
+   "label": "IM뱅크 1566-5050",
+   "visible": false
+  },
+  {
+   "label": "BNK 부산은행 1588-6200",
+   "visible": false
+  },
+  {
+   "label": "경남은행 1600-8585",
+   "visible": false
+  },
+  {
+   "label": "내집마련 마법사",
+   "visible": true
+  },
+  {
+   "label": "기금대출 부당거절 신고센터",
+   "visible": true
+  },
+  {
+   "label": "×",
+   "visible": false
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "접수",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "뷰어프로그램",
+   "visible": true
+  },
+  {
+   "label": "새창 이동",
+   "visible": true
+  },
+  {
+   "label": "새창 이동",
+   "visible": true
+  },
+  {
+   "label": "새창 이동",
+   "visible": true
+  },
+  {
+   "label": "국토부 페이스북",
+   "visible": true
+  },
+  {
+   "label": "국토부 트위터",
+   "visible": true
+  },
+  {
+   "label": "국토부 블로그",
+   "visible": true
+  },
+  {
+   "label": "국토부 유튜브",
+   "visible": true
+  },
+  {
+   "label": "위로",
+   "visible": true
+  },
+  {
+   "label": "기금안내",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금소개",
+   "visible": false
+  },
+  {
+   "label": "개편방향",
+   "visible": false
+  },
+  {
+   "label": "기금의 역할",
+   "visible": false
+  },
+  {
+   "label": "조성재원 및 용도",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금 연혁",
+   "visible": false
+  },
+  {
+   "label": "주택도시기금 재무현황",
+   "visible": false
+  },
+  {
+   "label": "기금업무체계",
+   "visible": false
+  },
+  {
+   "label": "기금업무체계",
+   "visible": false
+  },
+  {
+   "label": "수탁은행평가결과",
+   "visible": false
+  },
+  {
+   "label": "주거복지사업",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 개요",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 정책",
+   "visible": false
+  },
+  {
+   "label": "여유자금운용 성과",
+   "visible": false
+  },
+  {
+   "label": "주택도시보증공사소개",
+   "visible": false
+  },
+  {
+   "label": "공사개요",
+   "visible": false
+  },
+  {
+   "label": "경영전략",
+   "visible": false
+  },
+  {
+   "label": "개인상품",
+   "visible": false
+  },
+  {
+   "label": "개인상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금대출",
+   "visible": false
+  },
+  {
+   "label": "청년전용 보증부월세대출",
+   "visible": false
+  },
+  {
+   "label": "청년전용 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "신생아 특례 버팀목대출",
+   "visible": false
+  },
+  {
+   "label": "주거취약계층 이주지원 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세피해 임차인 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세피해임차인대상 버팀목전세대출대환",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 최우선변제금 버팀목 전세자금 대출",
+   "visible": false
+  },
+  {
+   "label": "주거안정월세대출",
+   "visible": false
+  },
+  {
+   "label": "신혼부부전용 전세자금",
+   "visible": false
+  },
+  {
+   "label": "버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "갱신만료 임차인 지원 버팀목전세자금",
+   "visible": false
+  },
+  {
+   "label": "전세금안심대출보증",
+   "visible": false
+  },
+  {
+   "label": "이의제기 처리방법",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금대출",
+   "visible": false
+  },
+  {
+   "label": "신혼부부전용 구입자금",
+   "visible": false
+  },
+  {
+   "label": "신혼희망타운전용 주택담보장기대출",
+   "visible": false
+  },
+  {
+   "label": "내집마련디딤돌대출",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 전용 디딤돌 대출",
+   "visible": false
+  },
+  {
+   "label": "신생아 특례 디딤돌대출",
+   "visible": false
+  },
+  {
+   "label": "청년 주택드림 디딤돌 대출",
+   "visible": false
+  },
+  {
+   "label": "수익공유형모기지",
+   "visible": false
+  },
+  {
+   "label": "손익공유형모기지",
+   "visible": false
+  },
+  {
+   "label": "오피스텔구입자금",
+   "visible": false
+  },
+  {
+   "label": "재해주택복구 및 구입자금",
+   "visible": false
+  },
+  {
+   "label": "뉴홈 전용 디딤돌(토지임대부 분양주택) 대출",
+   "visible": false
+  },
+  {
+   "label": "기타주택자금대출",
+   "visible": false
+  },
+  {
+   "label": "부도임대주택경락자금",
+   "visible": false
+  },
+  {
+   "label": "부도임대주택퇴거자전세자금",
+   "visible": false
+  },
+  {
+   "label": "사업자대출입주자앞대환",
+   "visible": false
+  },
+  {
+   "label": "기업상품",
+   "visible": false
+  },
+  {
+   "label": "기업상품 전체보기",
+   "visible": false
+  },
+  {
+   "label": "임대주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "공공임대주택자금",
+   "visible": false
+  },
+  {
+   "label": "민간임대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "민간임대주택매입자금",
+   "visible": false
+  },
+  {
+   "label": "사회임대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "사회임대주택매입자금",
+   "visible": false
+  },
+  {
+   "label": "분양주택건설지원",
+   "visible": false
+  },
+  {
+   "label": "공공분양주택자금",
+   "visible": false
+  },
+  {
+   "label": "후분양주택자금",
+   "visible": false
+  },
+  {
+   "label": "도시형생활주택자금",
+   "visible": false
+  },
+  {
+   "label": "다세대주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "다가구주택건설자금",
+   "visible": false
+  },
+  {
+   "label": "청약/채권",
+   "visible": false
+  },
+  {
+   "label": "주택청약상품",
+   "visible": false
+  },
+  {
+   "label": "주택청약종합저축상품",
+   "visible": false
+  },
+  {
+   "label": "청약예금・청약부금 등 주택청약종합저축 전환",
+   "visible": false
+  },
+  {
+   "label": "청년 주택드림 청약통장 상품",
+   "visible": false
+  },
+  {
+   "label": "청약저축(신규가입중단)",
+   "visible": false
+  },
+  {
+   "label": "청약가이드",
+   "visible": false
+  },
+  {
+   "label": "청약주택안내",
+   "visible": false
+  },
+  {
+   "label": "청약면적변경",
+   "visible": false
+  },
+  {
+   "label": "청약가점제안내",
+   "visible": false
+  },
+  {
+   "label": "청약방법등",
+   "visible": false
+  },
+  {
+   "label": "당첨자선정",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권안내",
+   "visible": false
+  },
+  {
+   "label": "셀프 채권매입 도우미",
+   "visible": false
+  },
+  {
+   "label": "제1종국민주택채권",
+   "visible": false
+  },
+  {
+   "label": "개요",
+   "visible": false
+  },
+  {
+   "label": "중도상환",
+   "visible": false
+  },
+  {
+   "label": "매입의무면제기준",
+   "visible": false
+  },
+  {
+   "label": "채권매도단가/수익률/할인율",
+   "visible": false
+  },
+  {
+   "label": "매입대상금액조회",
+   "visible": false
+  },
+  {
+   "label": "고객부담금조회",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권매입",
+   "visible": false
+  },
+  {
+   "label": "국민주택채권매입내역조회",
+   "visible": false
+  },
+  {
+   "label": "소멸시효안내",
+   "visible": false
+  },
+  {
+   "label": "제2종국민주택채권(발행폐지)",
+   "visible": false
+  },
+  {
+   "label": "채권매도단가/수익률/할인율",
+   "visible": false
+  },
+  {
+   "label": "예상손실률조회",
+   "visible": false
+  },
+  {
+   "label": "소멸시효안내",
+   "visible": false
+  },
+  {
+   "label": "고객서비스",
+   "visible": false
+  },
+  {
+   "label": "내집마련마법사",
+   "visible": false
+  },
+  {
+   "label": "주택전세자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "주택구입자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "오피스텔구입자금계산마법사",
+   "visible": false
+  },
+  {
+   "label": "보증부월세계산마법사",
+   "visible": false
+  },
+  {
+   "label": "내집마련123",
+   "visible": false
+  },
+  {
+   "label": "사전준비",
+   "visible": false
+  },
+  {
+   "label": "정보수집",
+   "visible": false
+  },
+  {
+   "label": "계약",
+   "visible": false
+  },
+  {
+   "label": "소유권이전등기",
+   "visible": false
+  },
+  {
+   "label": "이사하기",
+   "visible": false
+  },
+  {
+   "label": "부동산정보",
+   "visible": false
+  },
+  {
+   "label": "분양정보",
+   "visible": false
+  },
+  {
+   "label": "매물정보찾기",
+   "visible": false
+  },
+  {
+   "label": "주택 실거래가 조회",
+   "visible": false
+  },
+  {
+   "label": "도시재생 안내",
+   "visible": false
+  },
+  {
+   "label": "도시재생 소식",
+   "visible": false
+  },
+  {
+   "label": "도시재생기금지도",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "자주하는질문",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이전 개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "자산심사 및 금리안내",
+   "visible": false
+  },
+  {
+   "label": "자산 심사 안내",
+   "visible": false
+  },
+  {
+   "label": "이의 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "가산 금리 안내",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  }
+ ]
+}

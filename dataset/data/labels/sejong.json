@@ -1,0 +1,5258 @@
+{
+ "url": "https://www.sejong.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "세종소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "약력",
+   "visible": true
+  },
+  {
+   "label": "열린총장실",
+   "visible": true
+  },
+  {
+   "label": "역대총장",
+   "visible": true
+  },
+  {
+   "label": "업무추진비",
+   "visible": true
+  },
+  {
+   "label": "세종비전",
+   "visible": true
+  },
+  {
+   "label": "교육비전",
+   "visible": true
+  },
+  {
+   "label": "발전계획",
+   "visible": true
+  },
+  {
+   "label": "세종상징ㆍ역사",
+   "visible": true
+  },
+  {
+   "label": "UI",
+   "visible": true
+  },
+  {
+   "label": "교화",
+   "visible": true
+  },
+  {
+   "label": "교가",
+   "visible": true
+  },
+  {
+   "label": "연혁",
+   "visible": true
+  },
+  {
+   "label": "학교법인",
+   "visible": true
+  },
+  {
+   "label": "임원현황",
+   "visible": true
+  },
+  {
+   "label": "이사회 회의록",
+   "visible": true
+  },
+  {
+   "label": "기부현황",
+   "visible": true
+  },
+  {
+   "label": "법인 공지사항",
+   "visible": true
+  },
+  {
+   "label": "대학현황",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가",
+   "visible": true
+  },
+  {
+   "label": "규정",
+   "visible": true
+  },
+  {
+   "label": "예ㆍ결산공고",
+   "visible": true
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": true
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": true
+  },
+  {
+   "label": "대학평의원회",
+   "visible": true
+  },
+  {
+   "label": "요람",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "오시는 길",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "교내명소",
+   "visible": true
+  },
+  {
+   "label": "기관안내",
+   "visible": true
+  },
+  {
+   "label": "조직도",
+   "visible": true
+  },
+  {
+   "label": "대학교 본부",
+   "visible": true
+  },
+  {
+   "label": "부속기관",
+   "visible": true
+  },
+  {
+   "label": "기타기관",
+   "visible": true
+  },
+  {
+   "label": "정보광장",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "FAQ",
+   "visible": true
+  },
+  {
+   "label": "Q&A",
+   "visible": true
+  },
+  {
+   "label": "교내양식",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "대학 입학",
+   "visible": true
+  },
+  {
+   "label": "대학원 입학",
+   "visible": true
+  },
+  {
+   "label": "외국인 입학",
+   "visible": true
+  },
+  {
+   "label": "기타과정",
+   "visible": true
+  },
+  {
+   "label": "대학ㆍ대학원",
+   "visible": true
+  },
+  {
+   "label": "대학Undergraduate",
+   "visible": true
+  },
+  {
+   "label": "학과 전체보기",
+   "visible": true
+  },
+  {
+   "label": "인문과학대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "국어국문학과",
+   "visible": true
+  },
+  {
+   "label": "국제학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "영어데이터융합",
+   "visible": false
+  },
+  {
+   "label": "국제일본학",
+   "visible": false
+  },
+  {
+   "label": "중국통상학",
+   "visible": false
+  },
+  {
+   "label": "역사학과",
+   "visible": true
+  },
+  {
+   "label": "교육학과",
+   "visible": true
+  },
+  {
+   "label": "글로벌인재학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "한국언어문화",
+   "visible": false
+  },
+  {
+   "label": "국제통상",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "행정학과",
+   "visible": true
+  },
+  {
+   "label": "미디어커뮤니케이션학과",
+   "visible": true
+  },
+  {
+   "label": "법학과",
+   "visible": true
+  },
+  {
+   "label": "경영경제대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "경영학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "경제학과",
+   "visible": true
+  },
+  {
+   "label": "호텔관광대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "호텔관광외식경영학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "호텔관광경영학",
+   "visible": false
+  },
+  {
+   "label": "외식경영학",
+   "visible": false
+  },
+  {
+   "label": "호텔외식관광프랜차이즈경영학과",
+   "visible": true
+  },
+  {
+   "label": "조리서비스경영학과",
+   "visible": true
+  },
+  {
+   "label": "호텔외식비즈니스학과",
+   "visible": true
+  },
+  {
+   "label": "자연과학대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "수학통계학과",
+   "visible": true
+  },
+  {
+   "label": "물리천문학과",
+   "visible": true
+  },
+  {
+   "label": "화학과",
+   "visible": true
+  },
+  {
+   "label": "생명과학대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "생명시스템학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "식품생명공학",
+   "visible": false
+  },
+  {
+   "label": "바이오융합공학",
+   "visible": false
+  },
+  {
+   "label": "바이오산업자원공학",
+   "visible": false
+  },
+  {
+   "label": "스마트생명산업융합학과",
+   "visible": true
+  },
+  {
+   "label": "인공지능융합대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "AI융합전자공학과",
+   "visible": true
+  },
+  {
+   "label": "반도체시스템공학과",
+   "visible": true
+  },
+  {
+   "label": "컴퓨터공학과",
+   "visible": true
+  },
+  {
+   "label": "정보보호학과",
+   "visible": true
+  },
+  {
+   "label": "양자지능정보학과",
+   "visible": true
+  },
+  {
+   "label": "창의소프트학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "디자인이노베이션",
+   "visible": false
+  },
+  {
+   "label": "만화애니메이션텍",
+   "visible": false
+  },
+  {
+   "label": "지능IoT학과",
+   "visible": true
+  },
+  {
+   "label": "사이버국방학과",
+   "visible": true
+  },
+  {
+   "label": "국방AI로봇융합공학과",
+   "visible": true
+  },
+  {
+   "label": "인공지능데이터사이언스학과",
+   "visible": true
+  },
+  {
+   "label": "AI로봇학과",
+   "visible": true
+  },
+  {
+   "label": "지능정보융합학과",
+   "visible": true
+  },
+  {
+   "label": "콘텐츠소프트웨어학과/소프트웨어학과",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "건축공학과",
+   "visible": true
+  },
+  {
+   "label": "건축학과",
+   "visible": true
+  },
+  {
+   "label": "건설환경공학과",
+   "visible": true
+  },
+  {
+   "label": "환경융합공학과",
+   "visible": true
+  },
+  {
+   "label": "에너지자원공학과",
+   "visible": true
+  },
+  {
+   "label": "기계공학과",
+   "visible": true
+  },
+  {
+   "label": "우주항공시스템공학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "우주항공공학",
+   "visible": false
+  },
+  {
+   "label": "지능형드론융합",
+   "visible": false
+  },
+  {
+   "label": "항공시스템공학",
+   "visible": false
+  },
+  {
+   "label": "나노신소재공학과",
+   "visible": true
+  },
+  {
+   "label": "양자원자력공학과",
+   "visible": true
+  },
+  {
+   "label": "국방AI융합시스템공학과",
+   "visible": true
+  },
+  {
+   "label": "예체능대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "회화과",
+   "visible": true
+  },
+  {
+   "label": "패션디자인학과",
+   "visible": true
+  },
+  {
+   "label": "음악과",
+   "visible": true
+  },
+  {
+   "label": "체육학과",
+   "visible": true
+  },
+  {
+   "label": "무용과",
+   "visible": true
+  },
+  {
+   "label": "영화예술학과",
+   "visible": true
+  },
+  {
+   "label": "대양휴머니티칼리지",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "자유전공학부",
+   "visible": true
+  },
+  {
+   "label": "대양글로벌칼리지",
+   "visible": true
+  },
+  {
+   "label": "대학소개 (2027학년도 기준)",
+   "visible": true
+  },
+  {
+   "label": "글로벌자유전공학부",
+   "visible": true
+  },
+  {
+   "label": "국제인문사회학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "한국언어문화교육",
+   "visible": false
+  },
+  {
+   "label": "국제통상",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "융합기술학부",
+   "visible": true
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "AI소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "스마트모빌리티",
+   "visible": false
+  },
+  {
+   "label": "엔터테인먼트콘텐츠학부",
+   "visible": true
+  },
+  {
+   "label": "학부 소개",
+   "visible": false
+  },
+  {
+   "label": "케이팝엔터테인먼트",
+   "visible": false
+  },
+  {
+   "label": "공연영상콘텐츠",
+   "visible": false
+  },
+  {
+   "label": "현대음악",
+   "visible": false
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": true
+  },
+  {
+   "label": "자유전공학부(유형1)",
+   "visible": true
+  },
+  {
+   "label": "계열별 통합모집(유형2)",
+   "visible": true
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "경상호텔관광계열",
+   "visible": false
+  },
+  {
+   "label": "자연생명계열",
+   "visible": false
+  },
+  {
+   "label": "IT계열",
+   "visible": false
+  },
+  {
+   "label": "첨단융합계열",
+   "visible": false
+  },
+  {
+   "label": "공과계열",
+   "visible": false
+  },
+  {
+   "label": "대학원Graduate",
+   "visible": true
+  },
+  {
+   "label": "대학원 전체보기",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "공공정책대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "관광대학원",
+   "visible": false
+  },
+  {
+   "label": "융합예술대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "기타(각 센터)",
+   "visible": true
+  },
+  {
+   "label": "공과대학 산하",
+   "visible": false
+  },
+  {
+   "label": "공학교육센터",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학 산하",
+   "visible": false
+  },
+  {
+   "label": "경영교육인증센터",
+   "visible": false
+  },
+  {
+   "label": "대양글로벌칼리지 산하",
+   "visible": false
+  },
+  {
+   "label": "세종한국어문화교육센터",
+   "visible": false
+  },
+  {
+   "label": "연구ㆍ산학",
+   "visible": true
+  },
+  {
+   "label": "주요연구",
+   "visible": true
+  },
+  {
+   "label": "연구기관",
+   "visible": true
+  },
+  {
+   "label": "연구소",
+   "visible": true
+  },
+  {
+   "label": "공동기기원",
+   "visible": true
+  },
+  {
+   "label": "산학협력단",
+   "visible": true
+  },
+  {
+   "label": "연구진현황 PURE",
+   "visible": true
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "교과과정",
+   "visible": true
+  },
+  {
+   "label": "교과과정 이수안내",
+   "visible": true
+  },
+  {
+   "label": "연도별 교과과정",
+   "visible": true
+  },
+  {
+   "label": "수업",
+   "visible": true
+  },
+  {
+   "label": "학점이수",
+   "visible": true
+  },
+  {
+   "label": "수강신청",
+   "visible": true
+  },
+  {
+   "label": "계절학기",
+   "visible": true
+  },
+  {
+   "label": "강의시간표/수업계획서",
+   "visible": true
+  },
+  {
+   "label": "마이크로디그리",
+   "visible": true
+  },
+  {
+   "label": "AI마이크로디그리",
+   "visible": true
+  },
+  {
+   "label": "학적",
+   "visible": true
+  },
+  {
+   "label": "등록",
+   "visible": true
+  },
+  {
+   "label": "휴학ㆍ복학",
+   "visible": true
+  },
+  {
+   "label": "제적ㆍ자퇴ㆍ재입학",
+   "visible": true
+  },
+  {
+   "label": "전과",
+   "visible": true
+  },
+  {
+   "label": "전공배정",
+   "visible": true
+  },
+  {
+   "label": "복수·부전공/제2전공",
+   "visible": true
+  },
+  {
+   "label": "연계융합전공",
+   "visible": true
+  },
+  {
+   "label": "세종인재자기설계전공",
+   "visible": true
+  },
+  {
+   "label": "학적정정ㆍ주소변경",
+   "visible": true
+  },
+  {
+   "label": "성적ㆍ졸업",
+   "visible": true
+  },
+  {
+   "label": "학업성적",
+   "visible": true
+  },
+  {
+   "label": "졸업",
+   "visible": true
+  },
+  {
+   "label": "조기졸업",
+   "visible": true
+  },
+  {
+   "label": "백분율 환산 기준",
+   "visible": true
+  },
+  {
+   "label": "교직이수",
+   "visible": true
+  },
+  {
+   "label": "인증제안내",
+   "visible": true
+  },
+  {
+   "label": "공학교육인증 안내",
+   "visible": true
+  },
+  {
+   "label": "경영교육인증(AACSB) 안내",
+   "visible": true
+  },
+  {
+   "label": "장학제도",
+   "visible": true
+  },
+  {
+   "label": "장학금 주요사항",
+   "visible": true
+  },
+  {
+   "label": "신입생장학금",
+   "visible": true
+  },
+  {
+   "label": "교내장학금",
+   "visible": true
+  },
+  {
+   "label": "교외장학금",
+   "visible": true
+  },
+  {
+   "label": "국가장학금",
+   "visible": true
+  },
+  {
+   "label": "학자금융자",
+   "visible": true
+  },
+  {
+   "label": "증명서발급ㆍ자격증",
+   "visible": true
+  },
+  {
+   "label": "증명서발급안내",
+   "visible": true
+  },
+  {
+   "label": "학생증",
+   "visible": true
+  },
+  {
+   "label": "자격증안내",
+   "visible": true
+  },
+  {
+   "label": "병무안내",
+   "visible": true
+  },
+  {
+   "label": "현역입영안내",
+   "visible": true
+  },
+  {
+   "label": "예비군 훈련안내",
+   "visible": true
+  },
+  {
+   "label": "학군단 안내",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "해외파견PROGRAM",
+   "visible": true
+  },
+  {
+   "label": "해외봉사활동",
+   "visible": true
+  },
+  {
+   "label": "세종어학원",
+   "visible": true
+  },
+  {
+   "label": "진로취업",
+   "visible": true
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "총학생회",
+   "visible": true
+  },
+  {
+   "label": "동아리",
+   "visible": true
+  },
+  {
+   "label": "신문방송국",
+   "visible": true
+  },
+  {
+   "label": "총동문회",
+   "visible": true
+  },
+  {
+   "label": "복지시설",
+   "visible": true
+  },
+  {
+   "label": "학생생활상담소",
+   "visible": true
+  },
+  {
+   "label": "보건실",
+   "visible": true
+  },
+  {
+   "label": "교내시설",
+   "visible": true
+  },
+  {
+   "label": "편의시설",
+   "visible": true
+  },
+  {
+   "label": "식당안내",
+   "visible": true
+  },
+  {
+   "label": "기숙사",
+   "visible": true
+  },
+  {
+   "label": "주차",
+   "visible": true
+  },
+  {
+   "label": "대학서적/세종대기념품점",
+   "visible": true
+  },
+  {
+   "label": "IT서비스",
+   "visible": true
+  },
+  {
+   "label": "무선인터넷(WiFi)안내",
+   "visible": true
+  },
+  {
+   "label": "Virus백신설치(교내)",
+   "visible": true
+  },
+  {
+   "label": "메일서비스안내",
+   "visible": true
+  },
+  {
+   "label": "오피스365계정신청",
+   "visible": true
+  },
+  {
+   "label": "공용소프트웨어안내(교내)",
+   "visible": true
+  },
+  {
+   "label": "유선인터넷설정",
+   "visible": true
+  },
+  {
+   "label": "IP주소(케이블)신청",
+   "visible": true
+  },
+  {
+   "label": "PC원격상담",
+   "visible": true
+  },
+  {
+   "label": "새내기가이드",
+   "visible": true
+  },
+  {
+   "label": "세종대신문",
+   "visible": true
+  },
+  {
+   "label": "세종 뉴스룸",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "CHN",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "사이트맵 열기",
+   "visible": true
+  },
+  {
+   "label": "모바일 메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "세종소개",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "열린총장실",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "업무추진비",
+   "visible": false
+  },
+  {
+   "label": "세종비전",
+   "visible": false
+  },
+  {
+   "label": "교육비전",
+   "visible": false
+  },
+  {
+   "label": "발전계획",
+   "visible": false
+  },
+  {
+   "label": "세종상징ㆍ역사",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "교화",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "임원현황",
+   "visible": false
+  },
+  {
+   "label": "이사회 회의록",
+   "visible": false
+  },
+  {
+   "label": "기부현황",
+   "visible": false
+  },
+  {
+   "label": "법인 공지사항",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "규정",
+   "visible": false
+  },
+  {
+   "label": "규정현황",
+   "visible": false
+  },
+  {
+   "label": "학칙·규정공포",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "구성원의견",
+   "visible": false
+  },
+  {
+   "label": "폐지규정",
+   "visible": false
+  },
+  {
+   "label": "예ㆍ결산공고",
+   "visible": false
+  },
+  {
+   "label": "학교법인 대양학원",
+   "visible": false
+  },
+  {
+   "label": "세종대학교",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": false
+  },
+  {
+   "label": "세종대학교",
+   "visible": false
+  },
+  {
+   "label": "학교법인 대양학원",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "회의개최사전공개",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "평의원명단",
+   "visible": false
+  },
+  {
+   "label": "개최공지",
+   "visible": false
+  },
+  {
+   "label": "회의록",
+   "visible": false
+  },
+  {
+   "label": "개방이사추천위원회",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "오시는 길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "교내명소",
+   "visible": false
+  },
+  {
+   "label": "세종박물관",
+   "visible": false
+  },
+  {
+   "label": "대양홀",
+   "visible": false
+  },
+  {
+   "label": "컨벤션센터",
+   "visible": false
+  },
+  {
+   "label": "세종뮤지엄갤러리",
+   "visible": false
+  },
+  {
+   "label": "기관안내",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "대학교 본부",
+   "visible": false
+  },
+  {
+   "label": "비서실",
+   "visible": false
+  },
+  {
+   "label": "법무감사실",
+   "visible": false
+  },
+  {
+   "label": "세종나눔봉사단",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스타운조성단",
+   "visible": false
+  },
+  {
+   "label": "창업지원단",
+   "visible": false
+  },
+  {
+   "label": "세종과학기술원",
+   "visible": false
+  },
+  {
+   "label": "앵커사업단",
+   "visible": false
+  },
+  {
+   "label": "AX혁신원",
+   "visible": false
+  },
+  {
+   "label": "재무과",
+   "visible": false
+  },
+  {
+   "label": "대학안전관리센터",
+   "visible": false
+  },
+  {
+   "label": "기획처",
+   "visible": false
+  },
+  {
+   "label": "교무처",
+   "visible": false
+  },
+  {
+   "label": "교육혁신처",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "학생지원처",
+   "visible": false
+  },
+  {
+   "label": "학생경력개발처",
+   "visible": false
+  },
+  {
+   "label": "연구산학협력처",
+   "visible": false
+  },
+  {
+   "label": "대외협력처",
+   "visible": false
+  },
+  {
+   "label": "전산정보처",
+   "visible": false
+  },
+  {
+   "label": "총무처",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스개발처",
+   "visible": false
+  },
+  {
+   "label": "부속기관",
+   "visible": false
+  },
+  {
+   "label": "학술정보원",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "천문대",
+   "visible": false
+  },
+  {
+   "label": "신문방송국",
+   "visible": false
+  },
+  {
+   "label": "직장예비군",
+   "visible": false
+  },
+  {
+   "label": "학군단",
+   "visible": false
+  },
+  {
+   "label": "보건실",
+   "visible": false
+  },
+  {
+   "label": "출판부",
+   "visible": false
+  },
+  {
+   "label": "세종어학원",
+   "visible": false
+  },
+  {
+   "label": "미래교육원",
+   "visible": false
+  },
+  {
+   "label": "글로벌미디어소프트웨어융합센터",
+   "visible": false
+  },
+  {
+   "label": "SW중심대학사업단",
+   "visible": false
+  },
+  {
+   "label": "대학일자리플러스사업단",
+   "visible": false
+  },
+  {
+   "label": "사물인터넷혁신융합대학사업단",
+   "visible": false
+  },
+  {
+   "label": "엔터테인먼트소프트웨어센터",
+   "visible": false
+  },
+  {
+   "label": "기타기관",
+   "visible": false
+  },
+  {
+   "label": "교목실",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "정보광장",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "입학공지",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "국제교류(KR)",
+   "visible": false
+  },
+  {
+   "label": "국제교류(EN)",
+   "visible": false
+  },
+  {
+   "label": "취업",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "채용/모집",
+   "visible": false
+  },
+  {
+   "label": "법무감사",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "학사",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "시설",
+   "visible": false
+  },
+  {
+   "label": "전산",
+   "visible": false
+  },
+  {
+   "label": "장애학생",
+   "visible": false
+  },
+  {
+   "label": "교내양식",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "대학 입학",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학",
+   "visible": false
+  },
+  {
+   "label": "기타과정",
+   "visible": false
+  },
+  {
+   "label": "대학ㆍ대학원",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "학과 전체보기",
+   "visible": false
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "국어국문학과",
+   "visible": false
+  },
+  {
+   "label": "국제학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "영어데이터융합",
+   "visible": false
+  },
+  {
+   "label": "국제일본학",
+   "visible": false
+  },
+  {
+   "label": "중국통상학",
+   "visible": false
+  },
+  {
+   "label": "역사학과",
+   "visible": false
+  },
+  {
+   "label": "교육학과",
+   "visible": false
+  },
+  {
+   "label": "글로벌인재학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "한국언어문화",
+   "visible": false
+  },
+  {
+   "label": "국제통상",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "행정학과",
+   "visible": false
+  },
+  {
+   "label": "미디어커뮤니케이션학과",
+   "visible": false
+  },
+  {
+   "label": "법학과",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "경영학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "경제학과",
+   "visible": false
+  },
+  {
+   "label": "호텔관광대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "호텔관광외식경영학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "호텔관광경영학",
+   "visible": false
+  },
+  {
+   "label": "외식경영학",
+   "visible": false
+  },
+  {
+   "label": "호텔외식관광프랜차이즈경영학과",
+   "visible": false
+  },
+  {
+   "label": "조리서비스경영학과",
+   "visible": false
+  },
+  {
+   "label": "호텔외식비즈니스학과",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "수학통계학과",
+   "visible": false
+  },
+  {
+   "label": "물리천문학과",
+   "visible": false
+  },
+  {
+   "label": "화학과",
+   "visible": false
+  },
+  {
+   "label": "생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "생명시스템학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "식품생명공학",
+   "visible": false
+  },
+  {
+   "label": "바이오융합공학",
+   "visible": false
+  },
+  {
+   "label": "바이오산업자원공학",
+   "visible": false
+  },
+  {
+   "label": "스마트생명산업융합학과",
+   "visible": false
+  },
+  {
+   "label": "인공지능융합대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "AI융합전자공학과",
+   "visible": false
+  },
+  {
+   "label": "반도체시스템공학과",
+   "visible": false
+  },
+  {
+   "label": "컴퓨터공학과",
+   "visible": false
+  },
+  {
+   "label": "정보보호학과",
+   "visible": false
+  },
+  {
+   "label": "양자지능정보학과",
+   "visible": false
+  },
+  {
+   "label": "창의소프트학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "디자인이노베이션",
+   "visible": false
+  },
+  {
+   "label": "만화애니메이션텍",
+   "visible": false
+  },
+  {
+   "label": "지능IoT학과",
+   "visible": false
+  },
+  {
+   "label": "사이버국방학과",
+   "visible": false
+  },
+  {
+   "label": "국방AI로봇융합공학과",
+   "visible": false
+  },
+  {
+   "label": "인공지능데이터사이언스학과",
+   "visible": false
+  },
+  {
+   "label": "AI로봇학과",
+   "visible": false
+  },
+  {
+   "label": "지능정보융합학과",
+   "visible": false
+  },
+  {
+   "label": "콘텐츠소프트웨어학과/소프트웨어학과",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "건축공학과",
+   "visible": false
+  },
+  {
+   "label": "건축학과",
+   "visible": false
+  },
+  {
+   "label": "건설환경공학과",
+   "visible": false
+  },
+  {
+   "label": "환경융합공학과",
+   "visible": false
+  },
+  {
+   "label": "에너지자원공학과",
+   "visible": false
+  },
+  {
+   "label": "기계공학과",
+   "visible": false
+  },
+  {
+   "label": "우주항공시스템공학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "우주항공공학",
+   "visible": false
+  },
+  {
+   "label": "지능형드론융합",
+   "visible": false
+  },
+  {
+   "label": "항공시스템공학",
+   "visible": false
+  },
+  {
+   "label": "나노신소재공학과",
+   "visible": false
+  },
+  {
+   "label": "양자원자력공학과",
+   "visible": false
+  },
+  {
+   "label": "국방AI융합시스템공학과",
+   "visible": false
+  },
+  {
+   "label": "예체능대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "회화과",
+   "visible": false
+  },
+  {
+   "label": "패션디자인학과",
+   "visible": false
+  },
+  {
+   "label": "음악과",
+   "visible": false
+  },
+  {
+   "label": "체육학과",
+   "visible": false
+  },
+  {
+   "label": "무용과",
+   "visible": false
+  },
+  {
+   "label": "영화예술학과",
+   "visible": false
+  },
+  {
+   "label": "대양휴머니티칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "대양글로벌칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학소개 (2027학년도 기준)",
+   "visible": false
+  },
+  {
+   "label": "글로벌자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "국제인문사회학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "한국언어문화교육",
+   "visible": false
+  },
+  {
+   "label": "국제통상",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "융합기술학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "AI소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "스마트모빌리티",
+   "visible": false
+  },
+  {
+   "label": "엔터테인먼트콘텐츠학부",
+   "visible": false
+  },
+  {
+   "label": "학부 소개",
+   "visible": false
+  },
+  {
+   "label": "케이팝엔터테인먼트",
+   "visible": false
+  },
+  {
+   "label": "공연영상콘텐츠",
+   "visible": false
+  },
+  {
+   "label": "현대음악",
+   "visible": false
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부(유형1)",
+   "visible": false
+  },
+  {
+   "label": "계열별 통합모집(유형2)",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "경상호텔관광계열",
+   "visible": false
+  },
+  {
+   "label": "자연생명계열",
+   "visible": false
+  },
+  {
+   "label": "IT계열",
+   "visible": false
+  },
+  {
+   "label": "첨단융합계열",
+   "visible": false
+  },
+  {
+   "label": "공과계열",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원 전체보기",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "공공정책대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "관광대학원",
+   "visible": false
+  },
+  {
+   "label": "융합예술대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "기타(각 센터)",
+   "visible": false
+  },
+  {
+   "label": "공과대학 산하",
+   "visible": false
+  },
+  {
+   "label": "공학교육센터",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학 산하",
+   "visible": false
+  },
+  {
+   "label": "경영교육인증센터",
+   "visible": false
+  },
+  {
+   "label": "대양글로벌칼리지 산하",
+   "visible": false
+  },
+  {
+   "label": "세종한국어문화교육센터",
+   "visible": false
+  },
+  {
+   "label": "연구ㆍ산학",
+   "visible": false
+  },
+  {
+   "label": "주요연구",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구소",
+   "visible": false
+  },
+  {
+   "label": "가 ~ 다",
+   "visible": false
+  },
+  {
+   "label": "라 ~ 바",
+   "visible": false
+  },
+  {
+   "label": "사 ~ 아",
+   "visible": false
+  },
+  {
+   "label": "자 ~ 하",
+   "visible": false
+  },
+  {
+   "label": "A ~ Z",
+   "visible": false
+  },
+  {
+   "label": "공동기기원",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "연구진현황 PURE",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "교과과정 이수안내",
+   "visible": false
+  },
+  {
+   "label": "연도별 교과과정",
+   "visible": false
+  },
+  {
+   "label": "2025학년도",
+   "visible": false
+  },
+  {
+   "label": "2024학년도",
+   "visible": false
+  },
+  {
+   "label": "2023학년도",
+   "visible": false
+  },
+  {
+   "label": "2022학년도",
+   "visible": false
+  },
+  {
+   "label": "2021학년도",
+   "visible": false
+  },
+  {
+   "label": "2020학년도",
+   "visible": false
+  },
+  {
+   "label": "2019학년도",
+   "visible": false
+  },
+  {
+   "label": "2018학년도",
+   "visible": false
+  },
+  {
+   "label": "2017학년도",
+   "visible": false
+  },
+  {
+   "label": "2016학년도",
+   "visible": false
+  },
+  {
+   "label": "수업",
+   "visible": false
+  },
+  {
+   "label": "학점이수",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "강의시간표/수업계획서",
+   "visible": false
+  },
+  {
+   "label": "마이크로디그리",
+   "visible": false
+  },
+  {
+   "label": "AI마이크로디그리",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "휴학ㆍ복학",
+   "visible": false
+  },
+  {
+   "label": "제적ㆍ자퇴ㆍ재입학",
+   "visible": false
+  },
+  {
+   "label": "전과",
+   "visible": false
+  },
+  {
+   "label": "전공배정",
+   "visible": false
+  },
+  {
+   "label": "복수·부전공/제2전공",
+   "visible": false
+  },
+  {
+   "label": "연계융합전공",
+   "visible": false
+  },
+  {
+   "label": "세종인재자기설계전공",
+   "visible": false
+  },
+  {
+   "label": "학적정정ㆍ주소변경",
+   "visible": false
+  },
+  {
+   "label": "성적ㆍ졸업",
+   "visible": false
+  },
+  {
+   "label": "학업성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "조기졸업",
+   "visible": false
+  },
+  {
+   "label": "백분율 환산 기준",
+   "visible": false
+  },
+  {
+   "label": "교직이수",
+   "visible": false
+  },
+  {
+   "label": "인증제안내",
+   "visible": false
+  },
+  {
+   "label": "공학교육인증 안내",
+   "visible": false
+  },
+  {
+   "label": "경영교육인증(AACSB) 안내",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": false
+  },
+  {
+   "label": "장학금 주요사항",
+   "visible": false
+  },
+  {
+   "label": "신입생장학금",
+   "visible": false
+  },
+  {
+   "label": "2027",
+   "visible": false
+  },
+  {
+   "label": "교내장학금",
+   "visible": false
+  },
+  {
+   "label": "교외장학금",
+   "visible": false
+  },
+  {
+   "label": "국가장학금",
+   "visible": false
+  },
+  {
+   "label": "학자금융자",
+   "visible": false
+  },
+  {
+   "label": "증명서발급ㆍ자격증",
+   "visible": false
+  },
+  {
+   "label": "증명서발급안내",
+   "visible": false
+  },
+  {
+   "label": "제증명 신청방법",
+   "visible": false
+  },
+  {
+   "label": "증명서 종류와 수수료",
+   "visible": false
+  },
+  {
+   "label": "학생증",
+   "visible": false
+  },
+  {
+   "label": "학생증발급",
+   "visible": false
+  },
+  {
+   "label": "국제학생증(ISIC)발급",
+   "visible": false
+  },
+  {
+   "label": "자격증안내",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "현역입영안내",
+   "visible": false
+  },
+  {
+   "label": "예비군 훈련안내",
+   "visible": false
+  },
+  {
+   "label": "학군단 안내",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "해외파견PROGRAM",
+   "visible": false
+  },
+  {
+   "label": "해외봉사활동",
+   "visible": false
+  },
+  {
+   "label": "세종어학원",
+   "visible": false
+  },
+  {
+   "label": "진로취업",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "신문방송국",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "복지시설",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담소",
+   "visible": false
+  },
+  {
+   "label": "보건실",
+   "visible": false
+  },
+  {
+   "label": "교내시설",
+   "visible": false
+  },
+  {
+   "label": "학술정보원/도서관",
+   "visible": false
+  },
+  {
+   "label": "학생회관(층별안내)",
+   "visible": false
+  },
+  {
+   "label": "시설물 이용안내",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "식당안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "주차",
+   "visible": false
+  },
+  {
+   "label": "대학서적/세종대기념품점",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "무선인터넷(WiFi)안내",
+   "visible": false
+  },
+  {
+   "label": "Virus백신설치(교내)",
+   "visible": false
+  },
+  {
+   "label": "메일서비스안내",
+   "visible": false
+  },
+  {
+   "label": "오피스365계정신청",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어안내(교내)",
+   "visible": false
+  },
+  {
+   "label": "유선인터넷설정",
+   "visible": false
+  },
+  {
+   "label": "IP주소(케이블)신청",
+   "visible": false
+  },
+  {
+   "label": "PC원격상담",
+   "visible": false
+  },
+  {
+   "label": "새내기가이드",
+   "visible": false
+  },
+  {
+   "label": "세종대신문",
+   "visible": false
+  },
+  {
+   "label": "세종 뉴스룸",
+   "visible": false
+  },
+  {
+   "label": "사이트맵 닫기",
+   "visible": false
+  },
+  {
+   "label": "세종소개",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "열린총장실",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "업무추진비",
+   "visible": false
+  },
+  {
+   "label": "세종비전",
+   "visible": false
+  },
+  {
+   "label": "교육비전",
+   "visible": false
+  },
+  {
+   "label": "발전계획",
+   "visible": false
+  },
+  {
+   "label": "세종상징ㆍ역사",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "교화",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "임원현황",
+   "visible": false
+  },
+  {
+   "label": "이사회 회의록",
+   "visible": false
+  },
+  {
+   "label": "기부현황",
+   "visible": false
+  },
+  {
+   "label": "법인 공지사항",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "규정",
+   "visible": false
+  },
+  {
+   "label": "예ㆍ결산공고",
+   "visible": false
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "오시는 길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "교내명소",
+   "visible": false
+  },
+  {
+   "label": "기관안내",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "대학교 본부",
+   "visible": false
+  },
+  {
+   "label": "부속기관",
+   "visible": false
+  },
+  {
+   "label": "기타기관",
+   "visible": false
+  },
+  {
+   "label": "정보광장",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "교내양식",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "대학 입학",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학",
+   "visible": false
+  },
+  {
+   "label": "기타과정",
+   "visible": false
+  },
+  {
+   "label": "대학ㆍ대학원",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "학과 전체보기",
+   "visible": false
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "국어국문학과",
+   "visible": false
+  },
+  {
+   "label": "국제학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "영어데이터융합",
+   "visible": false
+  },
+  {
+   "label": "국제일본학",
+   "visible": false
+  },
+  {
+   "label": "중국통상학",
+   "visible": false
+  },
+  {
+   "label": "역사학과",
+   "visible": false
+  },
+  {
+   "label": "교육학과",
+   "visible": false
+  },
+  {
+   "label": "글로벌인재학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "한국언어문화",
+   "visible": false
+  },
+  {
+   "label": "국제통상",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "행정학과",
+   "visible": false
+  },
+  {
+   "label": "미디어커뮤니케이션학과",
+   "visible": false
+  },
+  {
+   "label": "법학과",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "경영학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "경제학과",
+   "visible": false
+  },
+  {
+   "label": "호텔관광대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "호텔관광외식경영학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "호텔관광경영학",
+   "visible": false
+  },
+  {
+   "label": "외식경영학",
+   "visible": false
+  },
+  {
+   "label": "호텔외식관광프랜차이즈경영학과",
+   "visible": false
+  },
+  {
+   "label": "조리서비스경영학과",
+   "visible": false
+  },
+  {
+   "label": "호텔외식비즈니스학과",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "수학통계학과",
+   "visible": false
+  },
+  {
+   "label": "물리천문학과",
+   "visible": false
+  },
+  {
+   "label": "화학과",
+   "visible": false
+  },
+  {
+   "label": "생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "생명시스템학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "식품생명공학",
+   "visible": false
+  },
+  {
+   "label": "바이오융합공학",
+   "visible": false
+  },
+  {
+   "label": "바이오산업자원공학",
+   "visible": false
+  },
+  {
+   "label": "스마트생명산업융합학과",
+   "visible": false
+  },
+  {
+   "label": "인공지능융합대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "AI융합전자공학과",
+   "visible": false
+  },
+  {
+   "label": "반도체시스템공학과",
+   "visible": false
+  },
+  {
+   "label": "컴퓨터공학과",
+   "visible": false
+  },
+  {
+   "label": "정보보호학과",
+   "visible": false
+  },
+  {
+   "label": "양자지능정보학과",
+   "visible": false
+  },
+  {
+   "label": "창의소프트학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "디자인이노베이션",
+   "visible": false
+  },
+  {
+   "label": "만화애니메이션텍",
+   "visible": false
+  },
+  {
+   "label": "지능IoT학과",
+   "visible": false
+  },
+  {
+   "label": "사이버국방학과",
+   "visible": false
+  },
+  {
+   "label": "국방AI로봇융합공학과",
+   "visible": false
+  },
+  {
+   "label": "인공지능데이터사이언스학과",
+   "visible": false
+  },
+  {
+   "label": "AI로봇학과",
+   "visible": false
+  },
+  {
+   "label": "지능정보융합학과",
+   "visible": false
+  },
+  {
+   "label": "콘텐츠소프트웨어학과/소프트웨어학과",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "건축공학과",
+   "visible": false
+  },
+  {
+   "label": "건축학과",
+   "visible": false
+  },
+  {
+   "label": "건설환경공학과",
+   "visible": false
+  },
+  {
+   "label": "환경융합공학과",
+   "visible": false
+  },
+  {
+   "label": "에너지자원공학과",
+   "visible": false
+  },
+  {
+   "label": "기계공학과",
+   "visible": false
+  },
+  {
+   "label": "우주항공시스템공학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "우주항공공학",
+   "visible": false
+  },
+  {
+   "label": "지능형드론융합",
+   "visible": false
+  },
+  {
+   "label": "항공시스템공학",
+   "visible": false
+  },
+  {
+   "label": "나노신소재공학과",
+   "visible": false
+  },
+  {
+   "label": "양자원자력공학과",
+   "visible": false
+  },
+  {
+   "label": "국방AI융합시스템공학과",
+   "visible": false
+  },
+  {
+   "label": "예체능대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "회화과",
+   "visible": false
+  },
+  {
+   "label": "패션디자인학과",
+   "visible": false
+  },
+  {
+   "label": "음악과",
+   "visible": false
+  },
+  {
+   "label": "체육학과",
+   "visible": false
+  },
+  {
+   "label": "무용과",
+   "visible": false
+  },
+  {
+   "label": "영화예술학과",
+   "visible": false
+  },
+  {
+   "label": "대양휴머니티칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "대양글로벌칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학소개 (2027학년도 기준)",
+   "visible": false
+  },
+  {
+   "label": "글로벌자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "국제인문사회학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "한국언어문화교육",
+   "visible": false
+  },
+  {
+   "label": "국제통상",
+   "visible": false
+  },
+  {
+   "label": "국제협력",
+   "visible": false
+  },
+  {
+   "label": "융합기술학부",
+   "visible": false
+  },
+  {
+   "label": "학부소개",
+   "visible": false
+  },
+  {
+   "label": "AI소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "스마트모빌리티",
+   "visible": false
+  },
+  {
+   "label": "엔터테인먼트콘텐츠학부",
+   "visible": false
+  },
+  {
+   "label": "학부 소개",
+   "visible": false
+  },
+  {
+   "label": "케이팝엔터테인먼트",
+   "visible": false
+  },
+  {
+   "label": "공연영상콘텐츠",
+   "visible": false
+  },
+  {
+   "label": "현대음악",
+   "visible": false
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부(유형1)",
+   "visible": false
+  },
+  {
+   "label": "계열별 통합모집(유형2)",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "경상호텔관광계열",
+   "visible": false
+  },
+  {
+   "label": "자연생명계열",
+   "visible": false
+  },
+  {
+   "label": "IT계열",
+   "visible": false
+  },
+  {
+   "label": "첨단융합계열",
+   "visible": false
+  },
+  {
+   "label": "공과계열",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원 전체보기",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "공공정책대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "관광대학원",
+   "visible": false
+  },
+  {
+   "label": "융합예술대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "기타(각 센터)",
+   "visible": false
+  },
+  {
+   "label": "공과대학 산하",
+   "visible": false
+  },
+  {
+   "label": "공학교육센터",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학 산하",
+   "visible": false
+  },
+  {
+   "label": "경영교육인증센터",
+   "visible": false
+  },
+  {
+   "label": "대양글로벌칼리지 산하",
+   "visible": false
+  },
+  {
+   "label": "세종한국어문화교육센터",
+   "visible": false
+  },
+  {
+   "label": "연구ㆍ산학",
+   "visible": false
+  },
+  {
+   "label": "주요연구",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구소",
+   "visible": false
+  },
+  {
+   "label": "공동기기원",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "연구진현황 PURE",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "교과과정 이수안내",
+   "visible": false
+  },
+  {
+   "label": "연도별 교과과정",
+   "visible": false
+  },
+  {
+   "label": "수업",
+   "visible": false
+  },
+  {
+   "label": "학점이수",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "강의시간표/수업계획서",
+   "visible": false
+  },
+  {
+   "label": "마이크로디그리",
+   "visible": false
+  },
+  {
+   "label": "AI마이크로디그리",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "휴학ㆍ복학",
+   "visible": false
+  },
+  {
+   "label": "제적ㆍ자퇴ㆍ재입학",
+   "visible": false
+  },
+  {
+   "label": "전과",
+   "visible": false
+  },
+  {
+   "label": "전공배정",
+   "visible": false
+  },
+  {
+   "label": "복수·부전공/제2전공",
+   "visible": false
+  },
+  {
+   "label": "연계융합전공",
+   "visible": false
+  },
+  {
+   "label": "세종인재자기설계전공",
+   "visible": false
+  },
+  {
+   "label": "학적정정ㆍ주소변경",
+   "visible": false
+  },
+  {
+   "label": "성적ㆍ졸업",
+   "visible": false
+  },
+  {
+   "label": "학업성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "조기졸업",
+   "visible": false
+  },
+  {
+   "label": "백분율 환산 기준",
+   "visible": false
+  },
+  {
+   "label": "교직이수",
+   "visible": false
+  },
+  {
+   "label": "인증제안내",
+   "visible": false
+  },
+  {
+   "label": "공학교육인증 안내",
+   "visible": false
+  },
+  {
+   "label": "경영교육인증(AACSB) 안내",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": false
+  },
+  {
+   "label": "장학금 주요사항",
+   "visible": false
+  },
+  {
+   "label": "신입생장학금",
+   "visible": false
+  },
+  {
+   "label": "교내장학금",
+   "visible": false
+  },
+  {
+   "label": "교외장학금",
+   "visible": false
+  },
+  {
+   "label": "국가장학금",
+   "visible": false
+  },
+  {
+   "label": "학자금융자",
+   "visible": false
+  },
+  {
+   "label": "증명서발급ㆍ자격증",
+   "visible": false
+  },
+  {
+   "label": "증명서발급안내",
+   "visible": false
+  },
+  {
+   "label": "학생증",
+   "visible": false
+  },
+  {
+   "label": "자격증안내",
+   "visible": false
+  },
+  {
+   "label": "병무안내",
+   "visible": false
+  },
+  {
+   "label": "현역입영안내",
+   "visible": false
+  },
+  {
+   "label": "예비군 훈련안내",
+   "visible": false
+  },
+  {
+   "label": "학군단 안내",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "해외파견PROGRAM",
+   "visible": false
+  },
+  {
+   "label": "해외봉사활동",
+   "visible": false
+  },
+  {
+   "label": "세종어학원",
+   "visible": false
+  },
+  {
+   "label": "진로취업",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "신문방송국",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "복지시설",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담소",
+   "visible": false
+  },
+  {
+   "label": "보건실",
+   "visible": false
+  },
+  {
+   "label": "교내시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "식당안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "주차",
+   "visible": false
+  },
+  {
+   "label": "대학서적/세종대기념품점",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "무선인터넷(WiFi)안내",
+   "visible": false
+  },
+  {
+   "label": "Virus백신설치(교내)",
+   "visible": false
+  },
+  {
+   "label": "메일서비스안내",
+   "visible": false
+  },
+  {
+   "label": "오피스365계정신청",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어안내(교내)",
+   "visible": false
+  },
+  {
+   "label": "유선인터넷설정",
+   "visible": false
+  },
+  {
+   "label": "IP주소(케이블)신청",
+   "visible": false
+  },
+  {
+   "label": "PC원격상담",
+   "visible": false
+  },
+  {
+   "label": "새내기가이드",
+   "visible": false
+  },
+  {
+   "label": "세종대신문",
+   "visible": false
+  },
+  {
+   "label": "세종 뉴스룸",
+   "visible": false
+  },
+  {
+   "label": "학생",
+   "visible": false
+  },
+  {
+   "label": "공학인증",
+   "visible": false
+  },
+  {
+   "label": "비교과통합관리시스템",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "수강편람",
+   "visible": false
+  },
+  {
+   "label": "연구실통합포털",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": false
+  },
+  {
+   "label": "재학생메일",
+   "visible": false
+  },
+  {
+   "label": "집현캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "학사정보시스템",
+   "visible": false
+  },
+  {
+   "label": "학사Q&A",
+   "visible": false
+  },
+  {
+   "label": "학생경력개발시스템",
+   "visible": false
+  },
+  {
+   "label": "학생증발급",
+   "visible": false
+  },
+  {
+   "label": "학술정보 가이드",
+   "visible": false
+  },
+  {
+   "label": "학술정보원",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "PC원격지원",
+   "visible": false
+  },
+  {
+   "label": "모바일(WIFI)",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "virus백신",
+   "visible": false
+  },
+  {
+   "label": "메일서비스",
+   "visible": false
+  },
+  {
+   "label": "인터넷접속설정",
+   "visible": false
+  },
+  {
+   "label": "전산FAQ",
+   "visible": false
+  },
+  {
+   "label": "IP주소신청안내",
+   "visible": false
+  },
+  {
+   "label": "오피스365계정신청",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "세종포털",
+   "visible": false
+  },
+  {
+   "label": "통합정보시스템",
+   "visible": false
+  },
+  {
+   "label": "교직원메일",
+   "visible": false
+  },
+  {
+   "label": "그룹웨어",
+   "visible": false
+  },
+  {
+   "label": "집현캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "연구행정통합시스템",
+   "visible": false
+  },
+  {
+   "label": "비교과통합관리시스템",
+   "visible": false
+  },
+  {
+   "label": "연구실통합포털",
+   "visible": false
+  },
+  {
+   "label": "공학인증",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "규정집",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "교직원증명서발급",
+   "visible": false
+  },
+  {
+   "label": "예비세종인",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "새내기가이드",
+   "visible": false
+  },
+  {
+   "label": "입학Q&A",
+   "visible": false
+  },
+  {
+   "label": "입학공지",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "세종갤러리",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "대학신입생장학안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "세종소개",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "수강편람",
+   "visible": false
+  },
+  {
+   "label": "논술",
+   "visible": false
+  },
+  {
+   "label": "졸업증명서",
+   "visible": false
+  },
+  {
+   "label": "재입학",
+   "visible": false
+  },
+  {
+   "label": "수시",
+   "visible": false
+  },
+  {
+   "label": "교수",
+   "visible": false
+  },
+  {
+   "label": "계절학기",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "증명서",
+   "visible": false
+  },
+  {
+   "label": "공결",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "비디오 재생/정지",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": false
+  },
+  {
+   "label": "챗봇",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "퀵메뉴 열기",
+   "visible": true
+  },
+  {
+   "label": "학생",
+   "visible": false
+  },
+  {
+   "label": "공학인증",
+   "visible": false
+  },
+  {
+   "label": "비교과통합관리시스템",
+   "visible": false
+  },
+  {
+   "label": "사회봉사",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "수강편람",
+   "visible": false
+  },
+  {
+   "label": "연구실통합포털",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": false
+  },
+  {
+   "label": "재학생메일",
+   "visible": false
+  },
+  {
+   "label": "집현캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "학사정보시스템",
+   "visible": false
+  },
+  {
+   "label": "학사Q&A",
+   "visible": false
+  },
+  {
+   "label": "학생경력개발시스템",
+   "visible": false
+  },
+  {
+   "label": "학생증발급",
+   "visible": false
+  },
+  {
+   "label": "학술정보 가이드",
+   "visible": false
+  },
+  {
+   "label": "학술정보원",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "PC원격지원",
+   "visible": false
+  },
+  {
+   "label": "모바일(WIFI)",
+   "visible": false
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": false
+  },
+  {
+   "label": "virus백신",
+   "visible": false
+  },
+  {
+   "label": "메일서비스",
+   "visible": false
+  },
+  {
+   "label": "인터넷접속설정",
+   "visible": false
+  },
+  {
+   "label": "전산FAQ",
+   "visible": false
+  },
+  {
+   "label": "IP주소신청안내",
+   "visible": false
+  },
+  {
+   "label": "오피스365계정신청",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "세종포털",
+   "visible": false
+  },
+  {
+   "label": "통합정보시스템",
+   "visible": false
+  },
+  {
+   "label": "교직원메일",
+   "visible": false
+  },
+  {
+   "label": "그룹웨어",
+   "visible": false
+  },
+  {
+   "label": "집현캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "연구행정통합시스템",
+   "visible": false
+  },
+  {
+   "label": "비교과통합관리시스템",
+   "visible": false
+  },
+  {
+   "label": "연구실통합포털",
+   "visible": false
+  },
+  {
+   "label": "공학인증",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "규정집",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "교직원증명서발급",
+   "visible": false
+  },
+  {
+   "label": "예비세종인",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "새내기가이드",
+   "visible": false
+  },
+  {
+   "label": "입학Q&A",
+   "visible": false
+  },
+  {
+   "label": "입학공지",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "세종갤러리",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "대학신입생장학안내",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "세종소개",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "퀵메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "상단으로",
+   "visible": true
+  },
+  {
+   "label": "세종대학교 뉴스룸 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 5",
+   "visible": true
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "세종뉴스 more",
+   "visible": true
+  },
+  {
+   "label": "세종 원스탑서비스 바로가기",
+   "visible": true
+  },
+  {
+   "label": "SEJONG UNIVERSITY . CREATE.SEJONG",
+   "visible": true
+  },
+  {
+   "label": "SEJONG UNIVERSITY . CREATE.SEJONG",
+   "visible": true
+  },
+  {
+   "label": "일반공지",
+   "visible": true
+  },
+  {
+   "label": "웹툰으로 알아보는 상담소 이용 가이드 ⑧탄 - 가족",
+   "visible": true
+  },
+  {
+   "label": "공지 「2026 OPEN LAB WEEK」 참가 학생 모집 안내",
+   "visible": true
+  },
+  {
+   "label": "웹툰으로 알아보는 상담소 이용 가이드 ⑦탄 - 자기이해와 자존감",
+   "visible": true
+  },
+  {
+   "label": "웹툰으로 알아보는 상담소 이용 가이드 ⑥탄 - 대학생활 적응",
+   "visible": true
+  },
+  {
+   "label": "웹툰으로 알아보는 상담소 이용 가이드 ⑤탄 - 연애와 이별",
+   "visible": true
+  },
+  {
+   "label": "웹툰으로 알아보는 상담소 이용 가이드 ④탄 - 학업",
+   "visible": true
+  },
+  {
+   "label": "입학공지",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 편입학모집 모집요강 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 수시모집 원서접수 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 정시모집 모집요강 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 수시모집 모집요강 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 대학입학전형 시행계획(안) 안내",
+   "visible": false
+  },
+  {
+   "label": "2025학년도 추가모집 원서접수 안내",
+   "visible": false
+  },
+  {
+   "label": "2025학년도 정시모집 원서접수 안내",
+   "visible": false
+  },
+  {
+   "label": "2025학년도 편입학모집 원서접수 안내",
+   "visible": false
+  },
+  {
+   "label": "2025학년도 수시모집 원서접수 안내",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 동계 계절학기 세종사이버대학교 e-러닝 강의 수강 안내",
+   "visible": false
+  },
+  {
+   "label": "공지 2027-1학기 재입학 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 동계 계절학기 등록 및 수강신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 수업실연 경진대회 수상자 공지",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 전공배정 안내",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 동계 계절학기 운영 안내",
+   "visible": false
+  },
+  {
+   "label": "국제교류(KR)",
+   "visible": true
+  },
+  {
+   "label": "2027-2028 이스라엘 정부초청 장학생 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "국제교류(EN)",
+   "visible": true
+  },
+  {
+   "label": "취업",
+   "visible": true
+  },
+  {
+   "label": "[현장실습] 2026학년도 동계 계절학기 현장실습학기제 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "[현장참여 가능] 2026 세종대학교 채용직무박람회 안내",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "공지 2027-1학기 국가근로 장학생 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2 국가이공계 일시지원 장학생 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2 성적향상장학금 선발결과 안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2학기 국가근로장학 동계방학 집중근로 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 한국지도자육성장학재단 신규 장학생 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2 성적향상장학금 신청안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2학기 국가근로 장학생 3차 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026-2 학업수석총장장학금 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "채용/모집",
+   "visible": true
+  },
+  {
+   "label": "생명과학대학 행정실 계약직원 모집",
+   "visible": false
+  },
+  {
+   "label": "인공지능융합대학 행정실 계약직원 모집",
+   "visible": false
+  },
+  {
+   "label": "세종대학교 미래교육원 전문교육과정 운영강사 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "세종대학교 일반사무 계약직 모집공고 (원스탑서비스센터)(~11/8)",
+   "visible": false
+  },
+  {
+   "label": "[대양글로벌칼리지] 행정조교 모집 (~11/13 금요일)",
+   "visible": false
+  },
+  {
+   "label": "[공학교육센터] 조교 모집",
+   "visible": false
+  },
+  {
+   "label": "[호텔외식비즈니스학과] 계약직원 모집",
+   "visible": false
+  },
+  {
+   "label": "[대양글로벌칼리지] 행정조교 모집 (~10/16 금요일)",
+   "visible": false
+  },
+  {
+   "label": "세종대학교 계약직원(사서직) 채용공고",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "공지사항 more",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": false
+  },
+  {
+   "label": "학생",
+   "visible": true
+  },
+  {
+   "label": "공학인증",
+   "visible": true
+  },
+  {
+   "label": "비교과통합관리시스템",
+   "visible": true
+  },
+  {
+   "label": "사회봉사",
+   "visible": true
+  },
+  {
+   "label": "수강신청",
+   "visible": true
+  },
+  {
+   "label": "수강편람",
+   "visible": true
+  },
+  {
+   "label": "연구실통합포털",
+   "visible": true
+  },
+  {
+   "label": "장학제도",
+   "visible": true
+  },
+  {
+   "label": "재학생메일",
+   "visible": true
+  },
+  {
+   "label": "집현캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "편의시설",
+   "visible": true
+  },
+  {
+   "label": "학교양식",
+   "visible": true
+  },
+  {
+   "label": "학사공지",
+   "visible": true
+  },
+  {
+   "label": "학사정보시스템",
+   "visible": true
+  },
+  {
+   "label": "학사Q&A",
+   "visible": true
+  },
+  {
+   "label": "학생경력개발시스템",
+   "visible": true
+  },
+  {
+   "label": "학생증발급",
+   "visible": true
+  },
+  {
+   "label": "학술정보 가이드",
+   "visible": true
+  },
+  {
+   "label": "학술정보원",
+   "visible": true
+  },
+  {
+   "label": "IT서비스",
+   "visible": true
+  },
+  {
+   "label": "PC원격지원",
+   "visible": true
+  },
+  {
+   "label": "모바일(WIFI)",
+   "visible": true
+  },
+  {
+   "label": "공용소프트웨어",
+   "visible": true
+  },
+  {
+   "label": "virus백신",
+   "visible": true
+  },
+  {
+   "label": "메일서비스",
+   "visible": true
+  },
+  {
+   "label": "인터넷접속설정",
+   "visible": true
+  },
+  {
+   "label": "전산FAQ",
+   "visible": true
+  },
+  {
+   "label": "IP주소신청안내",
+   "visible": true
+  },
+  {
+   "label": "오피스365계정신청",
+   "visible": true
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "세종포털",
+   "visible": true
+  },
+  {
+   "label": "통합정보시스템",
+   "visible": true
+  },
+  {
+   "label": "교직원메일",
+   "visible": true
+  },
+  {
+   "label": "그룹웨어",
+   "visible": true
+  },
+  {
+   "label": "집현캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "연구행정통합시스템",
+   "visible": true
+  },
+  {
+   "label": "비교과통합관리시스템",
+   "visible": true
+  },
+  {
+   "label": "연구실통합포털",
+   "visible": true
+  },
+  {
+   "label": "공학인증",
+   "visible": true
+  },
+  {
+   "label": "산학협력단",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "규정집",
+   "visible": true
+  },
+  {
+   "label": "학교양식",
+   "visible": true
+  },
+  {
+   "label": "교직원증명서발급",
+   "visible": true
+  },
+  {
+   "label": "예비세종인",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "새내기가이드",
+   "visible": true
+  },
+  {
+   "label": "입학Q&A",
+   "visible": true
+  },
+  {
+   "label": "입학공지",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": true
+  },
+  {
+   "label": "세종갤러리",
+   "visible": true
+  },
+  {
+   "label": "편의시설",
+   "visible": true
+  },
+  {
+   "label": "대학신입생장학안내",
+   "visible": true
+  },
+  {
+   "label": "기숙사",
+   "visible": true
+  },
+  {
+   "label": "세종소개",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "연구성과 바로가기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "SEJONG UNIVERSITY . CREATE.SEJONG",
+   "visible": true
+  },
+  {
+   "label": "SEJONG UNIVERSITY . CREATE.SEJONG",
+   "visible": true
+  },
+  {
+   "label": "세종 컨벤션센터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "세종뮤지엄갤러리 바로가기",
+   "visible": true
+  },
+  {
+   "label": "세종 컨벤션센터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "세종뮤지엄갤러리 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": false
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": false
+  },
+  {
+   "label": "대학/대학원 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Undergraduate대학",
+   "visible": false
+  },
+  {
+   "label": "인문과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "국어국문학과",
+   "visible": false
+  },
+  {
+   "label": "국제학부",
+   "visible": false
+  },
+  {
+   "label": "역사학과",
+   "visible": false
+  },
+  {
+   "label": "교육학과",
+   "visible": false
+  },
+  {
+   "label": "글로벌인재학부",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "행정학과",
+   "visible": false
+  },
+  {
+   "label": "미디어커뮤니케이션학과",
+   "visible": false
+  },
+  {
+   "label": "법학과",
+   "visible": false
+  },
+  {
+   "label": "경영경제대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "경영학부",
+   "visible": false
+  },
+  {
+   "label": "경제학과",
+   "visible": false
+  },
+  {
+   "label": "호텔관광대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "호텔관광외식경영학부",
+   "visible": false
+  },
+  {
+   "label": "호텔외식관광프랜차이즈경영학과",
+   "visible": false
+  },
+  {
+   "label": "조리서비스경영학과",
+   "visible": false
+  },
+  {
+   "label": "호텔외식비즈니스학과",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "수학통계학과",
+   "visible": false
+  },
+  {
+   "label": "물리천문학과",
+   "visible": false
+  },
+  {
+   "label": "화학과",
+   "visible": false
+  },
+  {
+   "label": "생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "생명시스템학부",
+   "visible": false
+  },
+  {
+   "label": "스마트생명산업융합학과",
+   "visible": false
+  },
+  {
+   "label": "인공지능융합대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "AI융합전자공학과",
+   "visible": false
+  },
+  {
+   "label": "반도체시스템공학과",
+   "visible": false
+  },
+  {
+   "label": "컴퓨터공학과",
+   "visible": false
+  },
+  {
+   "label": "정보보호학과",
+   "visible": false
+  },
+  {
+   "label": "양자지능정보학과",
+   "visible": false
+  },
+  {
+   "label": "창의소프트학부",
+   "visible": false
+  },
+  {
+   "label": "지능IoT학과",
+   "visible": false
+  },
+  {
+   "label": "사이버국방학과",
+   "visible": false
+  },
+  {
+   "label": "국방AI로봇융합공학과",
+   "visible": false
+  },
+  {
+   "label": "인공지능데이터사이언스학과",
+   "visible": false
+  },
+  {
+   "label": "AI로봇학과",
+   "visible": false
+  },
+  {
+   "label": "지능정보융합학과",
+   "visible": false
+  },
+  {
+   "label": "콘텐츠소프트웨어학과/소프트웨어학과",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "건축공학과",
+   "visible": false
+  },
+  {
+   "label": "건축학과",
+   "visible": false
+  },
+  {
+   "label": "건설환경공학과",
+   "visible": false
+  },
+  {
+   "label": "환경융합공학과",
+   "visible": false
+  },
+  {
+   "label": "에너지자원공학과",
+   "visible": false
+  },
+  {
+   "label": "기계공학과",
+   "visible": false
+  },
+  {
+   "label": "우주항공시스템공학부",
+   "visible": false
+  },
+  {
+   "label": "나노신소재공학과",
+   "visible": false
+  },
+  {
+   "label": "양자원자력공학과",
+   "visible": false
+  },
+  {
+   "label": "국방AI융합시스템공학과",
+   "visible": false
+  },
+  {
+   "label": "예체능대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "회화과",
+   "visible": false
+  },
+  {
+   "label": "패션디자인학과",
+   "visible": false
+  },
+  {
+   "label": "음악과",
+   "visible": false
+  },
+  {
+   "label": "체육학과",
+   "visible": false
+  },
+  {
+   "label": "무용과",
+   "visible": false
+  },
+  {
+   "label": "영화예술학과",
+   "visible": false
+  },
+  {
+   "label": "대양휴머니티칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "대양글로벌칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학소개 (2027학년도 기준)",
+   "visible": false
+  },
+  {
+   "label": "글로벌자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "국제인문사회학부",
+   "visible": false
+  },
+  {
+   "label": "융합기술학부",
+   "visible": false
+  },
+  {
+   "label": "엔터테인먼트콘텐츠학부",
+   "visible": false
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부(유형1)",
+   "visible": false
+  },
+  {
+   "label": "계열별 통합모집(유형2)",
+   "visible": false
+  },
+  {
+   "label": "Graduate대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "공공정책대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "관광대학원",
+   "visible": false
+  },
+  {
+   "label": "융합예술대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "관련사이트 바로가기",
+   "visible": true
+  },
+  {
+   "label": "세종사이버대학교",
+   "visible": false
+  },
+  {
+   "label": "서울세종고등학교",
+   "visible": false
+  },
+  {
+   "label": "세종초등학교",
+   "visible": false
+  },
+  {
+   "label": "세종호텔",
+   "visible": false
+  },
+  {
+   "label": "02-3408-3114",
+   "visible": true
+  },
+  {
+   "label": "youtube",
+   "visible": true
+  },
+  {
+   "label": "instagram",
+   "visible": true
+  },
+  {
+   "label": "facebook",
+   "visible": true
+  },
+  {
+   "label": "blog",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "규정공고",
+   "visible": true
+  },
+  {
+   "label": "예·결산공고",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  }
+ ]
+}

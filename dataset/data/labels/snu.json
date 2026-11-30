@@ -1,0 +1,1742 @@
+{
+ "url": "https://www.snu.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 영역 바로가기",
+   "visible": true
+  },
+  {
+   "label": "메뉴열기",
+   "visible": true
+  },
+  {
+   "label": "서울대학교",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "학부대학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "공개강좌",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "전공설계",
+   "visible": false
+  },
+  {
+   "label": "비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "학점교류",
+   "visible": false
+  },
+  {
+   "label": "국제교육프로그램",
+   "visible": false
+  },
+  {
+   "label": "외국어교육프로그램",
+   "visible": false
+  },
+  {
+   "label": "교수학습지원",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구현황",
+   "visible": false
+  },
+  {
+   "label": "연구자정보(PURE)",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구시설",
+   "visible": false
+  },
+  {
+   "label": "국가지원연구센터",
+   "visible": false
+  },
+  {
+   "label": "4단계 두뇌한국(BK)21사업",
+   "visible": false
+  },
+  {
+   "label": "HK사업단",
+   "visible": false
+  },
+  {
+   "label": "연구지원",
+   "visible": false
+  },
+  {
+   "label": "중점연구지원",
+   "visible": false
+  },
+  {
+   "label": "학술연구지원",
+   "visible": false
+  },
+  {
+   "label": "한국학 통일학지원",
+   "visible": false
+  },
+  {
+   "label": "연구기자재지원",
+   "visible": false
+  },
+  {
+   "label": "연구실 안전관리",
+   "visible": false
+  },
+  {
+   "label": "연구윤리",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "COVID-19",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "입학메인",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "수시",
+   "visible": false
+  },
+  {
+   "label": "정시",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "계약학과",
+   "visible": false
+  },
+  {
+   "label": "예비 대학원생",
+   "visible": false
+  },
+  {
+   "label": "편입학",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "편입학",
+   "visible": false
+  },
+  {
+   "label": "글로벌",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "학사신입",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "입학도우미",
+   "visible": false
+  },
+  {
+   "label": "전형결과",
+   "visible": false
+  },
+  {
+   "label": "모집안내",
+   "visible": false
+  },
+  {
+   "label": "입학자료실",
+   "visible": false
+  },
+  {
+   "label": "입학정보",
+   "visible": false
+  },
+  {
+   "label": "입학 웹진 아로리",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "학생봉사",
+   "visible": false
+  },
+  {
+   "label": "학생기구",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스생활",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "관악학생생활관",
+   "visible": false
+  },
+  {
+   "label": "경력개발센터",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "글로벌사회공헌단",
+   "visible": false
+  },
+  {
+   "label": "대학생활문화원",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "학생지원서비스",
+   "visible": false
+  },
+  {
+   "label": "정보화서비스",
+   "visible": false
+  },
+  {
+   "label": "의료보건서비스",
+   "visible": false
+  },
+  {
+   "label": "문화서비스",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "등록금납부",
+   "visible": false
+  },
+  {
+   "label": "수업",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "장학금·학자금",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "교직원행정",
+   "visible": false
+  },
+  {
+   "label": "행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "서울대뉴스",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론 속 서울대",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "SNUNOW",
+   "visible": false
+  },
+  {
+   "label": "서울대사람들",
+   "visible": false
+  },
+  {
+   "label": "소셜미디어",
+   "visible": false
+  },
+  {
+   "label": "스누새편지",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "채용공지",
+   "visible": false
+  },
+  {
+   "label": "입찰공지",
+   "visible": false
+  },
+  {
+   "label": "SNU Awards",
+   "visible": false
+  },
+  {
+   "label": "자랑스러운 서울대인",
+   "visible": false
+  },
+  {
+   "label": "학술연구교육상(교육부문)",
+   "visible": false
+  },
+  {
+   "label": "학술연구교육상(연구부문)",
+   "visible": false
+  },
+  {
+   "label": "발전공로상",
+   "visible": false
+  },
+  {
+   "label": "사회봉사상",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "비전",
+   "visible": false
+  },
+  {
+   "label": "현황",
+   "visible": false
+  },
+  {
+   "label": "재무정보공시",
+   "visible": false
+  },
+  {
+   "label": "학칙 및 규정",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "정장",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "기념엠블럼",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "연설모음",
+   "visible": false
+  },
+  {
+   "label": "최근활동",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "사진으로 보는 역사",
+   "visible": false
+  },
+  {
+   "label": "기록으로 만나는 서울대",
+   "visible": false
+  },
+  {
+   "label": "나눔SNU",
+   "visible": false
+  },
+  {
+   "label": "지식나눔",
+   "visible": false
+  },
+  {
+   "label": "대중강연 · 문화행사",
+   "visible": false
+  },
+  {
+   "label": "어린이·청소년프로그램",
+   "visible": false
+  },
+  {
+   "label": "열린공간",
+   "visible": false
+  },
+  {
+   "label": "소개자료",
+   "visible": false
+  },
+  {
+   "label": "소개영상",
+   "visible": false
+  },
+  {
+   "label": "브로슈어",
+   "visible": false
+  },
+  {
+   "label": "갤러리",
+   "visible": false
+  },
+  {
+   "label": "관악캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "오시는 길",
+   "visible": false
+  },
+  {
+   "label": "학내교통",
+   "visible": false
+  },
+  {
+   "label": "주차",
+   "visible": false
+  },
+  {
+   "label": "견학",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "멀티캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "연건캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "평창캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "시흥캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "기타캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "후원하기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "검색창 닫기",
+   "visible": false
+  },
+  {
+   "label": "교내기관 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "메뉴 열기 / 닫기",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "학부대학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "공개강좌",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "전공설계",
+   "visible": false
+  },
+  {
+   "label": "비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "학점교류",
+   "visible": false
+  },
+  {
+   "label": "국제교육프로그램",
+   "visible": false
+  },
+  {
+   "label": "외국어교육프로그램",
+   "visible": false
+  },
+  {
+   "label": "교수학습지원",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구현황",
+   "visible": false
+  },
+  {
+   "label": "연구자정보(PURE)",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "연구시설",
+   "visible": false
+  },
+  {
+   "label": "국가지원연구센터",
+   "visible": false
+  },
+  {
+   "label": "4단계 두뇌한국(BK)21사업",
+   "visible": false
+  },
+  {
+   "label": "HK사업단",
+   "visible": false
+  },
+  {
+   "label": "연구지원",
+   "visible": false
+  },
+  {
+   "label": "중점연구지원",
+   "visible": false
+  },
+  {
+   "label": "학술연구지원",
+   "visible": false
+  },
+  {
+   "label": "한국학 통일학지원",
+   "visible": false
+  },
+  {
+   "label": "연구기자재지원",
+   "visible": false
+  },
+  {
+   "label": "연구실 안전관리",
+   "visible": false
+  },
+  {
+   "label": "연구윤리",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "COVID-19",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "입학메인",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "수시",
+   "visible": false
+  },
+  {
+   "label": "정시",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "계약학과",
+   "visible": false
+  },
+  {
+   "label": "예비 대학원생",
+   "visible": false
+  },
+  {
+   "label": "편입학",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "편입학",
+   "visible": false
+  },
+  {
+   "label": "글로벌",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "학사신입",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "입학도우미",
+   "visible": false
+  },
+  {
+   "label": "전형결과",
+   "visible": false
+  },
+  {
+   "label": "모집안내",
+   "visible": false
+  },
+  {
+   "label": "입학자료실",
+   "visible": false
+  },
+  {
+   "label": "입학정보",
+   "visible": false
+  },
+  {
+   "label": "입학 웹진 아로리",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "학생봉사",
+   "visible": false
+  },
+  {
+   "label": "학생기구",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스생활",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "관악학생생활관",
+   "visible": false
+  },
+  {
+   "label": "경력개발센터",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "글로벌사회공헌단",
+   "visible": false
+  },
+  {
+   "label": "대학생활문화원",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "학생지원서비스",
+   "visible": false
+  },
+  {
+   "label": "정보화서비스",
+   "visible": false
+  },
+  {
+   "label": "의료보건서비스",
+   "visible": false
+  },
+  {
+   "label": "문화서비스",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "등록금납부",
+   "visible": false
+  },
+  {
+   "label": "수업",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "장학금·학자금",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "교직원행정",
+   "visible": false
+  },
+  {
+   "label": "행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "서울대뉴스",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론 속 서울대",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "SNUNOW",
+   "visible": false
+  },
+  {
+   "label": "서울대사람들",
+   "visible": false
+  },
+  {
+   "label": "소셜미디어",
+   "visible": false
+  },
+  {
+   "label": "스누새편지",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "채용공지",
+   "visible": false
+  },
+  {
+   "label": "입찰공지",
+   "visible": false
+  },
+  {
+   "label": "SNU Awards",
+   "visible": false
+  },
+  {
+   "label": "자랑스러운 서울대인",
+   "visible": false
+  },
+  {
+   "label": "학술연구교육상(교육부문)",
+   "visible": false
+  },
+  {
+   "label": "학술연구교육상(연구부문)",
+   "visible": false
+  },
+  {
+   "label": "발전공로상",
+   "visible": false
+  },
+  {
+   "label": "사회봉사상",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "비전",
+   "visible": false
+  },
+  {
+   "label": "현황",
+   "visible": false
+  },
+  {
+   "label": "재무정보공시",
+   "visible": false
+  },
+  {
+   "label": "학칙 및 규정",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "정장",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "기념엠블럼",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "연설모음",
+   "visible": false
+  },
+  {
+   "label": "최근활동",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "사진으로 보는 역사",
+   "visible": false
+  },
+  {
+   "label": "기록으로 만나는 서울대",
+   "visible": false
+  },
+  {
+   "label": "나눔SNU",
+   "visible": false
+  },
+  {
+   "label": "지식나눔",
+   "visible": false
+  },
+  {
+   "label": "대중강연 · 문화행사",
+   "visible": false
+  },
+  {
+   "label": "어린이·청소년프로그램",
+   "visible": false
+  },
+  {
+   "label": "열린공간",
+   "visible": false
+  },
+  {
+   "label": "소개자료",
+   "visible": false
+  },
+  {
+   "label": "소개영상",
+   "visible": false
+  },
+  {
+   "label": "브로슈어",
+   "visible": false
+  },
+  {
+   "label": "갤러리",
+   "visible": false
+  },
+  {
+   "label": "관악캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "오시는 길",
+   "visible": false
+  },
+  {
+   "label": "학내교통",
+   "visible": false
+  },
+  {
+   "label": "주차",
+   "visible": false
+  },
+  {
+   "label": "견학",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "멀티캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "연건캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "평창캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "시흥캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "기타캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "후원하기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "교내기관 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "방문자메뉴 열기 / 닫기",
+   "visible": false
+  },
+  {
+   "label": "방문객",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "견학안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵(관악)",
+   "visible": false
+  },
+  {
+   "label": "멀티캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "편의시설(식당)",
+   "visible": false
+  },
+  {
+   "label": "기념품몰",
+   "visible": false
+  },
+  {
+   "label": "규장각",
+   "visible": false
+  },
+  {
+   "label": "미술관",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "예비신입생",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "입학도우미",
+   "visible": false
+  },
+  {
+   "label": "입학공지(대학)",
+   "visible": false
+  },
+  {
+   "label": "입학공지(대학원)",
+   "visible": false
+  },
+  {
+   "label": "입학 웹진 아로리",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "기념품몰",
+   "visible": false
+  },
+  {
+   "label": "견학안내",
+   "visible": false
+  },
+  {
+   "label": "교수 및 연구진",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구지원",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "교직원행정",
+   "visible": false
+  },
+  {
+   "label": "SNU Awards",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론 속 서울대",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "발전재단",
+   "visible": false
+  },
+  {
+   "label": "총동창회",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "포털(마이스누)",
+   "visible": false
+  },
+  {
+   "label": "스누식단",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "장학금·학자금",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스생활",
+   "visible": false
+  },
+  {
+   "label": "학생지원서비스",
+   "visible": false
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": false
+  },
+  {
+   "label": "방문객",
+   "visible": true
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "견학안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵(관악)",
+   "visible": false
+  },
+  {
+   "label": "멀티캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "편의시설(식당)",
+   "visible": false
+  },
+  {
+   "label": "기념품몰",
+   "visible": false
+  },
+  {
+   "label": "규장각",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "미술관",
+   "visible": false
+  },
+  {
+   "label": "예비신입생",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "입학도우미",
+   "visible": false
+  },
+  {
+   "label": "입학공지(대학)",
+   "visible": false
+  },
+  {
+   "label": "입학공지(대학원)",
+   "visible": false
+  },
+  {
+   "label": "입학 웹진 아로리",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "기념품몰",
+   "visible": false
+  },
+  {
+   "label": "견학안내",
+   "visible": false
+  },
+  {
+   "label": "교수 및 연구진",
+   "visible": true
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구지원",
+   "visible": false
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "교직원행정",
+   "visible": false
+  },
+  {
+   "label": "SNU Awards",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론 속 서울대",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": true
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "발전재단",
+   "visible": false
+  },
+  {
+   "label": "총동창회",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": true
+  },
+  {
+   "label": "SNU 캘린더",
+   "visible": false
+  },
+  {
+   "label": "포털(마이스누)",
+   "visible": false
+  },
+  {
+   "label": "스누식단",
+   "visible": false
+  },
+  {
+   "label": "서울대 소식",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "장학금·학자금",
+   "visible": false
+  },
+  {
+   "label": "SNU 미디어",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스생활",
+   "visible": false
+  },
+  {
+   "label": "학생지원서비스",
+   "visible": false
+  },
+  {
+   "label": "재생/정지 버튼",
+   "visible": false
+  },
+  {
+   "label": "재생/정지 버튼",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": false
+  },
+  {
+   "label": "2",
+   "visible": false
+  },
+  {
+   "label": "3",
+   "visible": false
+  },
+  {
+   "label": "4",
+   "visible": false
+  },
+  {
+   "label": "영상 정지",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "인스타그램 SOUND of SNU 서울대학교에서는 무슨 소리가 날까?",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "SNU 캘린더 더보기",
+   "visible": true
+  },
+  {
+   "label": "정보공시",
+   "visible": true
+  },
+  {
+   "label": "교내기관 안내",
+   "visible": true
+  },
+  {
+   "label": "서울대포털",
+   "visible": true
+  },
+  {
+   "label": "클린행정센터",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "복지보조금 부정 신고",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "(02) 880-5114",
+   "visible": true
+  },
+  {
+   "label": "새창으로 열림",
+   "visible": true
+  }
+ ]
+}

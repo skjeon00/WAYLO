@@ -1,0 +1,1746 @@
+{
+ "url": "https://www.ajou.ac.kr/kr/index.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "서브메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "HOME",
+   "visible": true
+  },
+  {
+   "label": "LOGIN",
+   "visible": true
+  },
+  {
+   "label": "PORTAL",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "LANGUAGE",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "CHINESE",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "아주대학교",
+   "visible": true
+  },
+  {
+   "label": "대학정보",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "이념",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "교육목표/인재상",
+   "visible": false
+  },
+  {
+   "label": "개교 50주년",
+   "visible": false
+  },
+  {
+   "label": "아주비전 5.0",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "50주년 엠블럼/슬로건",
+   "visible": false
+  },
+  {
+   "label": "전용서체",
+   "visible": false
+  },
+  {
+   "label": "캐릭터",
+   "visible": false
+  },
+  {
+   "label": "대학 상징 아카이브",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학기구",
+   "visible": false
+  },
+  {
+   "label": "규정↗",
+   "visible": false
+  },
+  {
+   "label": "통계",
+   "visible": false
+  },
+  {
+   "label": "대학정보공개",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "연설문",
+   "visible": false
+  },
+  {
+   "label": "총장레터",
+   "visible": false
+  },
+  {
+   "label": "동정",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "교내전화번호↗",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "이사장",
+   "visible": false
+  },
+  {
+   "label": "연혁/조직",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "학부 입학(입학처)↗",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학↗",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "진행중인 모집요강",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "부설교육",
+   "visible": false
+  },
+  {
+   "label": "부설교육",
+   "visible": false
+  },
+  {
+   "label": "열린교육",
+   "visible": false
+  },
+  {
+   "label": "AI Hub↗",
+   "visible": false
+  },
+  {
+   "label": "Open Source Education↗",
+   "visible": false
+  },
+  {
+   "label": "AUT",
+   "visible": false
+  },
+  {
+   "label": "AUT Introduction",
+   "visible": false
+  },
+  {
+   "label": "AUT Activities",
+   "visible": false
+  },
+  {
+   "label": "연구/산학",
+   "visible": true
+  },
+  {
+   "label": "연구현황",
+   "visible": false
+  },
+  {
+   "label": "주요 연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구자검색↗",
+   "visible": false
+  },
+  {
+   "label": "연구뉴스레터",
+   "visible": false
+  },
+  {
+   "label": "연구업적물 AURORA↗",
+   "visible": false
+  },
+  {
+   "label": "관련사이트",
+   "visible": false
+  },
+  {
+   "label": "산학협력단/연구정보처↗",
+   "visible": false
+  },
+  {
+   "label": "앵커사업단↗",
+   "visible": false
+  },
+  {
+   "label": "창업지원단↗",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21사업",
+   "visible": false
+  },
+  {
+   "label": "혁신융합원↗",
+   "visible": false
+  },
+  {
+   "label": "G-램프(LAMP) 사업단↗",
+   "visible": false
+  },
+  {
+   "label": "연구기관↗",
+   "visible": false
+  },
+  {
+   "label": "연구윤리",
+   "visible": false
+  },
+  {
+   "label": "기관생명윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "세미나/포럼",
+   "visible": false
+  },
+  {
+   "label": "학사지원",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "등록/장학",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "장학생 선발",
+   "visible": false
+  },
+  {
+   "label": "교내장학",
+   "visible": false
+  },
+  {
+   "label": "교외장학",
+   "visible": false
+  },
+  {
+   "label": "학자금대출",
+   "visible": false
+  },
+  {
+   "label": "아주동행 긴급장학",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "교육과정",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "수업",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": false
+  },
+  {
+   "label": "학사자료실",
+   "visible": false
+  },
+  {
+   "label": "다시듣고 싶은 명강의",
+   "visible": false
+  },
+  {
+   "label": "함께하고 싶은 나의 교수님",
+   "visible": false
+  },
+  {
+   "label": "학사Q&A",
+   "visible": false
+  },
+  {
+   "label": "요람/규정집",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "규정집↗",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "종합지원센터",
+   "visible": false
+  },
+  {
+   "label": "커리어",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원실↗",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "학생상담",
+   "visible": false
+  },
+  {
+   "label": "성평등상담소↗",
+   "visible": false
+  },
+  {
+   "label": "인권상담소↗",
+   "visible": false
+  },
+  {
+   "label": "병무",
+   "visible": false
+  },
+  {
+   "label": "시설이용",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "교내식당",
+   "visible": false
+  },
+  {
+   "label": "체육시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "학교버스",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관↗",
+   "visible": false
+  },
+  {
+   "label": "무선인터넷 안내",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서신청/발급 안내",
+   "visible": false
+  },
+  {
+   "label": "인터넷우편발송 신청/조회",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명서 즉시발급",
+   "visible": false
+  },
+  {
+   "label": "교육비납입증명서 출력",
+   "visible": false
+  },
+  {
+   "label": "학생문화",
+   "visible": false
+  },
+  {
+   "label": "학생기구",
+   "visible": false
+  },
+  {
+   "label": "학보사↗",
+   "visible": false
+  },
+  {
+   "label": "영자신문사↗",
+   "visible": false
+  },
+  {
+   "label": "교육방송국↗",
+   "visible": false
+  },
+  {
+   "label": "스마트캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "학생증",
+   "visible": false
+  },
+  {
+   "label": "아주광장",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "캘린더",
+   "visible": false
+  },
+  {
+   "label": "미디어센터",
+   "visible": false
+  },
+  {
+   "label": "Ajou News",
+   "visible": false
+  },
+  {
+   "label": "학생 활동·수상 소식",
+   "visible": false
+  },
+  {
+   "label": "교내소식",
+   "visible": false
+  },
+  {
+   "label": "아주인칼럼",
+   "visible": false
+  },
+  {
+   "label": "아주인사이트",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "학교에 바라는 글",
+   "visible": false
+  },
+  {
+   "label": "아주교차로",
+   "visible": false
+  },
+  {
+   "label": "개인정보 제3자 제공",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법",
+   "visible": false
+  },
+  {
+   "label": "검색 열기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "HOME",
+   "visible": false
+  },
+  {
+   "label": "LOGIN",
+   "visible": false
+  },
+  {
+   "label": "PORTAL",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "대학정보",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "이념",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "교육목표/인재상",
+   "visible": false
+  },
+  {
+   "label": "개교 50주년",
+   "visible": false
+  },
+  {
+   "label": "아주비전 5.0",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "50주년 엠블럼/슬로건",
+   "visible": false
+  },
+  {
+   "label": "전용서체",
+   "visible": false
+  },
+  {
+   "label": "캐릭터",
+   "visible": false
+  },
+  {
+   "label": "대학 상징 아카이브",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학기구",
+   "visible": false
+  },
+  {
+   "label": "규정↗",
+   "visible": false
+  },
+  {
+   "label": "통계",
+   "visible": false
+  },
+  {
+   "label": "대학정보공개",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "약력",
+   "visible": false
+  },
+  {
+   "label": "연설문",
+   "visible": false
+  },
+  {
+   "label": "총장레터",
+   "visible": false
+  },
+  {
+   "label": "동정",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "교내전화번호↗",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "이사장",
+   "visible": false
+  },
+  {
+   "label": "연혁/조직",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "학부 입학(입학처)↗",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학↗",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "진행중인 모집요강",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "부설교육",
+   "visible": false
+  },
+  {
+   "label": "부설교육",
+   "visible": false
+  },
+  {
+   "label": "열린교육",
+   "visible": false
+  },
+  {
+   "label": "AI Hub↗",
+   "visible": false
+  },
+  {
+   "label": "Open Source Education↗",
+   "visible": false
+  },
+  {
+   "label": "AUT",
+   "visible": false
+  },
+  {
+   "label": "AUT Introduction",
+   "visible": false
+  },
+  {
+   "label": "AUT Activities",
+   "visible": false
+  },
+  {
+   "label": "연구/산학",
+   "visible": false
+  },
+  {
+   "label": "연구현황",
+   "visible": false
+  },
+  {
+   "label": "주요 연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구자검색↗",
+   "visible": false
+  },
+  {
+   "label": "연구뉴스레터",
+   "visible": false
+  },
+  {
+   "label": "연구업적물 AURORA↗",
+   "visible": false
+  },
+  {
+   "label": "관련사이트",
+   "visible": false
+  },
+  {
+   "label": "산학협력단/연구정보처↗",
+   "visible": false
+  },
+  {
+   "label": "앵커사업단↗",
+   "visible": false
+  },
+  {
+   "label": "창업지원단↗",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21사업",
+   "visible": false
+  },
+  {
+   "label": "혁신융합원↗",
+   "visible": false
+  },
+  {
+   "label": "G-램프(LAMP) 사업단↗",
+   "visible": false
+  },
+  {
+   "label": "연구기관↗",
+   "visible": false
+  },
+  {
+   "label": "연구윤리",
+   "visible": false
+  },
+  {
+   "label": "기관생명윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "세미나/포럼",
+   "visible": false
+  },
+  {
+   "label": "학사지원",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "등록/장학",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "장학생 선발",
+   "visible": false
+  },
+  {
+   "label": "교내장학",
+   "visible": false
+  },
+  {
+   "label": "교외장학",
+   "visible": false
+  },
+  {
+   "label": "학자금대출",
+   "visible": false
+  },
+  {
+   "label": "아주동행 긴급장학",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "교육과정",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "수업",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "전공자율선택제",
+   "visible": false
+  },
+  {
+   "label": "학사자료실",
+   "visible": false
+  },
+  {
+   "label": "다시듣고 싶은 명강의",
+   "visible": false
+  },
+  {
+   "label": "함께하고 싶은 나의 교수님",
+   "visible": false
+  },
+  {
+   "label": "학사Q&A",
+   "visible": false
+  },
+  {
+   "label": "요람/규정집",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "규정집↗",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "종합지원센터",
+   "visible": false
+  },
+  {
+   "label": "커리어",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원실↗",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "학생상담",
+   "visible": false
+  },
+  {
+   "label": "성평등상담소↗",
+   "visible": false
+  },
+  {
+   "label": "인권상담소↗",
+   "visible": false
+  },
+  {
+   "label": "병무",
+   "visible": false
+  },
+  {
+   "label": "시설이용",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "교내식당",
+   "visible": false
+  },
+  {
+   "label": "체육시설",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "학교버스",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관↗",
+   "visible": false
+  },
+  {
+   "label": "무선인터넷 안내",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서신청/발급 안내",
+   "visible": false
+  },
+  {
+   "label": "인터넷우편발송 신청/조회",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명서 즉시발급",
+   "visible": false
+  },
+  {
+   "label": "교육비납입증명서 출력",
+   "visible": false
+  },
+  {
+   "label": "학생문화",
+   "visible": false
+  },
+  {
+   "label": "학생기구",
+   "visible": false
+  },
+  {
+   "label": "학보사↗",
+   "visible": false
+  },
+  {
+   "label": "영자신문사↗",
+   "visible": false
+  },
+  {
+   "label": "교육방송국↗",
+   "visible": false
+  },
+  {
+   "label": "스마트캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "학생증",
+   "visible": false
+  },
+  {
+   "label": "아주광장",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "캘린더",
+   "visible": false
+  },
+  {
+   "label": "미디어센터",
+   "visible": false
+  },
+  {
+   "label": "Ajou News",
+   "visible": false
+  },
+  {
+   "label": "학생 활동·수상 소식",
+   "visible": false
+  },
+  {
+   "label": "교내소식",
+   "visible": false
+  },
+  {
+   "label": "아주인칼럼",
+   "visible": false
+  },
+  {
+   "label": "아주인사이트",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "학교에 바라는 글",
+   "visible": false
+  },
+  {
+   "label": "아주교차로",
+   "visible": false
+  },
+  {
+   "label": "개인정보 제3자 제공",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "KOREAN",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "CHINESE",
+   "visible": false
+  },
+  {
+   "label": "prev",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": false
+  },
+  {
+   "label": "next",
+   "visible": false
+  },
+  {
+   "label": "QUICK",
+   "visible": true
+  },
+  {
+   "label": "학생",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수업계획서",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "식당",
+   "visible": false
+  },
+  {
+   "label": "캘린더",
+   "visible": false
+  },
+  {
+   "label": "대학규정",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": false
+  },
+  {
+   "label": "Ajou News",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "아주인칼럼",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "아주대병원",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Ajou News",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "PORTAL",
+   "visible": false
+  },
+  {
+   "label": "교직원검색",
+   "visible": false
+  },
+  {
+   "label": "아주대병원",
+   "visible": false
+  },
+  {
+   "label": "일반인",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "교수채용",
+   "visible": false
+  },
+  {
+   "label": "직원채용",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "캘린더",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "아주대병원",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "인공지능융합전공 14기 2차 학생모집[복수/부전공]",
+   "visible": true
+  },
+  {
+   "label": "[학습법] 2026-2학기 학습법 컨설팅 안내",
+   "visible": true
+  },
+  {
+   "label": "[국제교육센터] 유학생 서포터즈 2기 모집 안내",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "김종현 교수팀, 핵심 광물 부상 ‘구리’ 사용 줄일 대체 소재 개발",
+   "visible": true
+  },
+  {
+   "label": "김종현 교수팀, 핵심 광물 부상 ‘구리’ 사용 줄일 대체 소재 개발",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "강의로 아주를 빛낸 12인의 교수님! \"아주 티칭 어워드 우수상 수상자\"",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "[Renewal Open] 새단장 중앙도서관 둘러보기",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "건축 인생 70년, 거장의 건축 이야기",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "모두의 안전을 위해👀 캠퍼스 내 PM 이용은 🚫NO!🚫",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "AUT에서 아주로✈️ GSIS 글로벌 캠퍼스 라이프🌏",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "함께 뛰고 서로 응원하며 국적과 언어를 넘어 하나 되는 시간👋",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "가을에도 우리는 아주🧡💙",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "개강을 맞은 아주 풍경👀 새학기도 화이팅🔥",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "강의로 아주를 빛낸 12인의 교수님! \"아주 티칭 어워드 우수상 수상자\"",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "[Renewal Open] 새단장 중앙도서관 둘러보기",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "건축 인생 70년, 거장의 건축 이야기",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "모두의 안전을 위해👀 캠퍼스 내 PM 이용은 🚫NO!🚫",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "AUT에서 아주로✈️ GSIS 글로벌 캠퍼스 라이프🌏",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "함께 뛰고 서로 응원하며 국적과 언어를 넘어 하나 되는 시간👋",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "가을에도 우리는 아주🧡💙",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "개강을 맞은 아주 풍경👀 새학기도 화이팅🔥",
+   "visible": true
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "아주대학교 (Ajou University)",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "‘2026년 하반기 과학기술정책대학원 학술대회’ 수상",
+   "visible": true
+  },
+  {
+   "label": "수학과 정경진 학생, ‘한국산업응용수학회’ 포스터우수상",
+   "visible": true
+  },
+  {
+   "label": "prev",
+   "visible": true
+  },
+  {
+   "label": "next",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "취업/진로",
+   "visible": true
+  },
+  {
+   "label": "증명서발급",
+   "visible": true
+  },
+  {
+   "label": "구매입찰",
+   "visible": true
+  },
+  {
+   "label": "수강신청안내",
+   "visible": true
+  },
+  {
+   "label": "교내기관",
+   "visible": true
+  },
+  {
+   "label": "교내연락처",
+   "visible": true
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "교수채용",
+   "visible": false
+  },
+  {
+   "label": "직원채용",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "관련 사이트",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "아주대병원",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "AIMS",
+   "visible": false
+  },
+  {
+   "label": "총동문회",
+   "visible": false
+  },
+  {
+   "label": "아주자동차대학",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "예/결산공고",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가",
+   "visible": true
+  },
+  {
+   "label": "행정서비스헌장",
+   "visible": true
+  },
+  {
+   "label": "청탁금지법",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "031-219-2114",
+   "visible": true
+  },
+  {
+   "label": "관리자메일보내기",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  }
+ ]
+}

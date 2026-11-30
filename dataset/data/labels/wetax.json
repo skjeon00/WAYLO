@@ -1,0 +1,1338 @@
+{
+ "url": "https://www.wetax.go.kr/",
+ "split": "test",
+ "labels": [
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "본문으로 이동",
+   "visible": true
+  },
+  {
+   "label": "하단으로 이동",
+   "visible": true
+  },
+  {
+   "label": "위택스",
+   "visible": true
+  },
+  {
+   "label": "통합검색 열기",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "화면 확대",
+   "visible": true
+  },
+  {
+   "label": "100%",
+   "visible": true
+  },
+  {
+   "label": "화면 축소",
+   "visible": true
+  },
+  {
+   "label": "신고",
+   "visible": true
+  },
+  {
+   "label": "취득세",
+   "visible": false
+  },
+  {
+   "label": "취득세 신고",
+   "visible": false
+  },
+  {
+   "label": "취득세 신고내역",
+   "visible": false
+  },
+  {
+   "label": "등록면허세",
+   "visible": false
+  },
+  {
+   "label": "등록분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "등록분 신고",
+   "visible": false
+  },
+  {
+   "label": "등록분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "면허분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "면허분 신고",
+   "visible": false
+  },
+  {
+   "label": "면허분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "레저세",
+   "visible": false
+  },
+  {
+   "label": "레저세 신고",
+   "visible": false
+  },
+  {
+   "label": "레저세 신고내역",
+   "visible": false
+  },
+  {
+   "label": "지역자원시설세",
+   "visible": false
+  },
+  {
+   "label": "지역자원시설세 신고",
+   "visible": false
+  },
+  {
+   "label": "지역자원시설세 신고내역",
+   "visible": false
+  },
+  {
+   "label": "담배소비세",
+   "visible": false
+  },
+  {
+   "label": "반출전신고",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "담배소비세 반출전신고",
+   "visible": false
+  },
+  {
+   "label": "담배소비세 반출전신고 신고내역",
+   "visible": false
+  },
+  {
+   "label": "반출신고",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "담배반출신고",
+   "visible": false
+  },
+  {
+   "label": "담배반출 신고내역",
+   "visible": false
+  },
+  {
+   "label": "면세담배공급신고",
+   "visible": false
+  },
+  {
+   "label": "면세담배공급 신고내역",
+   "visible": false
+  },
+  {
+   "label": "담배소비세 신고",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "제조자용 신고",
+   "visible": false
+  },
+  {
+   "label": "제조자용 신고내역",
+   "visible": false
+  },
+  {
+   "label": "수입판매업자용 신고",
+   "visible": false
+  },
+  {
+   "label": "수입판매업자용 신고내역",
+   "visible": false
+  },
+  {
+   "label": "주민세",
+   "visible": false
+  },
+  {
+   "label": "종업원분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "종업원분 신고",
+   "visible": false
+  },
+  {
+   "label": "종업원분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "사업소분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "사업소분 신고",
+   "visible": false
+  },
+  {
+   "label": "사업소분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "사업소분 사전고지",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "건물사용명세서 신고",
+   "visible": false
+  },
+  {
+   "label": "건물사용명세서 신고내역",
+   "visible": false
+  },
+  {
+   "label": "지방소득세",
+   "visible": false
+  },
+  {
+   "label": "특별징수",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "특별징수신고",
+   "visible": false
+  },
+  {
+   "label": "특별징수 신고내역",
+   "visible": false
+  },
+  {
+   "label": "종합소득분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "종합소득분신고",
+   "visible": false
+  },
+  {
+   "label": "종합소득분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "토지등매매차익예정 신고내역",
+   "visible": false
+  },
+  {
+   "label": "양도소득분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "양도소득분신고",
+   "visible": false
+  },
+  {
+   "label": "양도소득분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "법인소득분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "법인소득분신고",
+   "visible": false
+  },
+  {
+   "label": "법인소득분 신고내역",
+   "visible": false
+  },
+  {
+   "label": "법인소득분 신고내역(법인별)",
+   "visible": false
+  },
+  {
+   "label": "자동차세",
+   "visible": false
+  },
+  {
+   "label": "주행분",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "자동차세(주행분) 신고",
+   "visible": false
+  },
+  {
+   "label": "자동차세(주행분) 신고내역",
+   "visible": false
+  },
+  {
+   "label": "세외수입",
+   "visible": false
+  },
+  {
+   "label": "증지수수료신고",
+   "visible": false
+  },
+  {
+   "label": "증지수수료 신고내역",
+   "visible": false
+  },
+  {
+   "label": "납세관리인",
+   "visible": false
+  },
+  {
+   "label": "납세관리인 지정 신고",
+   "visible": false
+  },
+  {
+   "label": "납세관리인 신고내역",
+   "visible": false
+  },
+  {
+   "label": "납세관리인 변경/해임 신고",
+   "visible": false
+  },
+  {
+   "label": "신청",
+   "visible": true
+  },
+  {
+   "label": "자동납부",
+   "visible": false
+  },
+  {
+   "label": "자동납부 신청",
+   "visible": false
+  },
+  {
+   "label": "자동납부 신청내역",
+   "visible": false
+  },
+  {
+   "label": "일반납부 변경신청",
+   "visible": false
+  },
+  {
+   "label": "일반납부 변경신청 내역",
+   "visible": false
+  },
+  {
+   "label": "연세액납부",
+   "visible": false
+  },
+  {
+   "label": "자동차세",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "연세액납부 신청",
+   "visible": false
+  },
+  {
+   "label": "연세액납부 신청내역",
+   "visible": false
+  },
+  {
+   "label": "환경개선부담금",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "연납 신청",
+   "visible": false
+  },
+  {
+   "label": "연납 신청내역",
+   "visible": false
+  },
+  {
+   "label": "재산세 분할납부",
+   "visible": false
+  },
+  {
+   "label": "재산세 분할납부 신청",
+   "visible": false
+  },
+  {
+   "label": "재산세 분할납부 신청내역",
+   "visible": false
+  },
+  {
+   "label": "전자송달",
+   "visible": false
+  },
+  {
+   "label": "전자송달 신청",
+   "visible": false
+  },
+  {
+   "label": "전자송달 신청내역",
+   "visible": false
+  },
+  {
+   "label": "고지서송달장소",
+   "visible": false
+  },
+  {
+   "label": "송달장소 신고",
+   "visible": false
+  },
+  {
+   "label": "송달장소 신고내역",
+   "visible": false
+  },
+  {
+   "label": "징수유예",
+   "visible": false
+  },
+  {
+   "label": "징수유예 신청",
+   "visible": false
+  },
+  {
+   "label": "징수유예 신청내역",
+   "visible": false
+  },
+  {
+   "label": "재산세 주택 수 산정 제외",
+   "visible": false
+  },
+  {
+   "label": "주택 수 산정 제외 신청",
+   "visible": false
+  },
+  {
+   "label": "주택 수 산정 제외 신청내역",
+   "visible": false
+  },
+  {
+   "label": "체납처분유예",
+   "visible": false
+  },
+  {
+   "label": "체납처분유예 신청",
+   "visible": false
+  },
+  {
+   "label": "체납처분유예 신청내역",
+   "visible": false
+  },
+  {
+   "label": "납부",
+   "visible": true
+  },
+  {
+   "label": "지방세 납부대상",
+   "visible": false
+  },
+  {
+   "label": "지방세외수입 납부대상",
+   "visible": false
+  },
+  {
+   "label": "환경개선부담금 납부대상",
+   "visible": false
+  },
+  {
+   "label": "상하수도요금 납부대상",
+   "visible": false
+  },
+  {
+   "label": "열요금 납부대상",
+   "visible": false
+  },
+  {
+   "label": "납부대상 조회",
+   "visible": false
+  },
+  {
+   "label": "납부바구니 확인",
+   "visible": false
+  },
+  {
+   "label": "납부바구니 납부내역",
+   "visible": false
+  },
+  {
+   "label": "지방세 납부내역",
+   "visible": false
+  },
+  {
+   "label": "지방세외수입 납부내역",
+   "visible": false
+  },
+  {
+   "label": "환경개선부담금 납부내역",
+   "visible": false
+  },
+  {
+   "label": "상하수도요금 납부내역",
+   "visible": false
+  },
+  {
+   "label": "열요금 납부내역",
+   "visible": false
+  },
+  {
+   "label": "예약납부 결과확인",
+   "visible": false
+  },
+  {
+   "label": "납부영수증 보관함",
+   "visible": false
+  },
+  {
+   "label": "환급",
+   "visible": true
+  },
+  {
+   "label": "환급 신청",
+   "visible": false
+  },
+  {
+   "label": "환급금 빠른조회",
+   "visible": false
+  },
+  {
+   "label": "환급금 신청",
+   "visible": false
+  },
+  {
+   "label": "환급금 권리양도 요구",
+   "visible": false
+  },
+  {
+   "label": "연말정산 환급금 신청",
+   "visible": false
+  },
+  {
+   "label": "환급 신청내역",
+   "visible": false
+  },
+  {
+   "label": "환급계좌 신고",
+   "visible": false
+  },
+  {
+   "label": "환급계좌 신고",
+   "visible": false
+  },
+  {
+   "label": "환급계좌 신고내역",
+   "visible": false
+  },
+  {
+   "label": "담배소비세 환급신청",
+   "visible": false
+  },
+  {
+   "label": "담배소비세 환급신청",
+   "visible": false
+  },
+  {
+   "label": "담배소비세 환급 신청내역",
+   "visible": false
+  },
+  {
+   "label": "발급",
+   "visible": true
+  },
+  {
+   "label": "문서발급 안내 및 발급",
+   "visible": false
+  },
+  {
+   "label": "문서발급 신청내역",
+   "visible": false
+  },
+  {
+   "label": "진위확인",
+   "visible": false
+  },
+  {
+   "label": "권리보호",
+   "visible": true
+  },
+  {
+   "label": "납세자보호관 안내",
+   "visible": false
+  },
+  {
+   "label": "납세자보호관 상담신청",
+   "visible": false
+  },
+  {
+   "label": "납세자보호관 상담신청내역",
+   "visible": false
+  },
+  {
+   "label": "납세자 권리헌장",
+   "visible": false
+  },
+  {
+   "label": "불복청구안내",
+   "visible": false
+  },
+  {
+   "label": "불복청구 신청내역",
+   "visible": false
+  },
+  {
+   "label": "과태료 의견제출신청",
+   "visible": false
+  },
+  {
+   "label": "과태료 의견제출 신청내역",
+   "visible": false
+  },
+  {
+   "label": "위임",
+   "visible": true
+  },
+  {
+   "label": "위임",
+   "visible": false
+  },
+  {
+   "label": "위임등록",
+   "visible": false
+  },
+  {
+   "label": "위임이력",
+   "visible": false
+  },
+  {
+   "label": "위임동의",
+   "visible": false
+  },
+  {
+   "label": "수임",
+   "visible": false
+  },
+  {
+   "label": "수임신청",
+   "visible": false
+  },
+  {
+   "label": "수임이력",
+   "visible": false
+  },
+  {
+   "label": "간편위임 가능 업무",
+   "visible": false
+  },
+  {
+   "label": "등록면허세(등록분)",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "납부확인서 발급",
+   "visible": false
+  },
+  {
+   "label": "등록면허세(면허분)",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "납부확인서 발급",
+   "visible": false
+  },
+  {
+   "label": "취득세",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "납부확인서 발급",
+   "visible": false
+  },
+  {
+   "label": "지방세정보",
+   "visible": true
+  },
+  {
+   "label": "지방세 자료실",
+   "visible": false
+  },
+  {
+   "label": "지방세 BI 안내",
+   "visible": false
+  },
+  {
+   "label": "지방세 미리계산",
+   "visible": false
+  },
+  {
+   "label": "지방세 안내",
+   "visible": false
+  },
+  {
+   "label": "법령개정사항 안내",
+   "visible": false
+  },
+  {
+   "label": "구제제도 안내",
+   "visible": false
+  },
+  {
+   "label": "지방세일정안내",
+   "visible": false
+  },
+  {
+   "label": "지방납세자보호관",
+   "visible": false
+  },
+  {
+   "label": "이용약관",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자주묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "온라인설문",
+   "visible": false
+  },
+  {
+   "label": "탈세제보하기",
+   "visible": false
+  },
+  {
+   "label": "탈세제보 내역",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": false
+  },
+  {
+   "label": "하위 메뉴 보기",
+   "visible": false
+  },
+  {
+   "label": "인증센터",
+   "visible": false
+  },
+  {
+   "label": "납부방법안내",
+   "visible": false
+  },
+  {
+   "label": "위택스 이용안내",
+   "visible": false
+  },
+  {
+   "label": "이용자 가이드",
+   "visible": false
+  },
+  {
+   "label": "마을세무사조회",
+   "visible": false
+  },
+  {
+   "label": "전국 세무부서 찾기",
+   "visible": false
+  },
+  {
+   "label": "지역별 공지사항",
+   "visible": false
+  },
+  {
+   "label": "고액체납자명단공개",
+   "visible": false
+  },
+  {
+   "label": "고액체납자 지도검색",
+   "visible": false
+  },
+  {
+   "label": "시가표준액 조회",
+   "visible": false
+  },
+  {
+   "label": "시가인정액 조회",
+   "visible": false
+  },
+  {
+   "label": "공시송달내역",
+   "visible": false
+  },
+  {
+   "label": "나의위택스",
+   "visible": true
+  },
+  {
+   "label": "나의위택스",
+   "visible": false
+  },
+  {
+   "label": "압류내역",
+   "visible": false
+  },
+  {
+   "label": "세액공제내역 관리",
+   "visible": false
+  },
+  {
+   "label": "전자사서함",
+   "visible": false
+  },
+  {
+   "label": "나의 세무대리 이력",
+   "visible": false
+  },
+  {
+   "label": "자주 사용하는 메뉴관리",
+   "visible": false
+  },
+  {
+   "label": "My위택스",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "지방세 고지서, 모바일로 간편하게 받자! 고지서 전자송달을 신청해보세요!",
+   "visible": true
+  },
+  {
+   "label": "지방세, 위택스로 납부하세요! 더욱 더 쉽고 편리한 서비스",
+   "visible": true
+  },
+  {
+   "label": "지방세·지방행정제재부과금 고액 상습 체납자 명단공개",
+   "visible": true
+  },
+  {
+   "label": "잠자고 있는 지방세 환급금을 찾아드립니다. 지금 바로 확인하세요!",
+   "visible": true
+  },
+  {
+   "label": "지방세 고지서, 모바일로 간편하게 받자! 고지서 전자송달을 신청해보세요!",
+   "visible": true
+  },
+  {
+   "label": "지방세, 위택스로 납부하세요! 더욱 더 쉽고 편리한 서비스",
+   "visible": true
+  },
+  {
+   "label": "지방세·지방행정제재부과금 고액 상습 체납자 명단공개",
+   "visible": true
+  },
+  {
+   "label": "잠자고 있는 지방세 환급금을 찾아드립니다. 지금 바로 확인하세요!",
+   "visible": true
+  },
+  {
+   "label": "지방세 고지서, 모바일로 간편하게 받자! 고지서 전자송달을 신청해보세요!",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "전자송달신청",
+   "visible": true
+  },
+  {
+   "label": "자동납부신청",
+   "visible": true
+  },
+  {
+   "label": "송달장소신청",
+   "visible": true
+  },
+  {
+   "label": "전자위임신청·동의",
+   "visible": true
+  },
+  {
+   "label": "지방세미리계산",
+   "visible": true
+  },
+  {
+   "label": "탈세제보",
+   "visible": true
+  },
+  {
+   "label": "지방세",
+   "visible": false
+  },
+  {
+   "label": "지방세외수입",
+   "visible": false
+  },
+  {
+   "label": "환경개선부담금",
+   "visible": false
+  },
+  {
+   "label": "상하수도요금",
+   "visible": false
+  },
+  {
+   "label": "환급",
+   "visible": false
+  },
+  {
+   "label": "불복청구",
+   "visible": false
+  },
+  {
+   "label": "전자사서함",
+   "visible": false
+  },
+  {
+   "label": "전자납부번호",
+   "visible": true
+  },
+  {
+   "label": "전자납부번호",
+   "visible": false
+  },
+  {
+   "label": "전자수용가번호",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "납부번호 확인방법",
+   "visible": true
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "세무대리인 자격검증",
+   "visible": true
+  },
+  {
+   "label": "취득세",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "등록면허세(등록분)",
+   "visible": true
+  },
+  {
+   "label": "특별징수",
+   "visible": true
+  },
+  {
+   "label": "자동납부신청",
+   "visible": true
+  },
+  {
+   "label": "지방세 납부대상",
+   "visible": true
+  },
+  {
+   "label": "지방세 납부내역",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "월별 지방세 일정안내",
+   "visible": true
+  },
+  {
+   "label": "지방소득세(특별징수)",
+   "visible": true
+  },
+  {
+   "label": "주민세(종업원분)",
+   "visible": true
+  },
+  {
+   "label": "지역자원시설세",
+   "visible": true
+  },
+  {
+   "label": "레저세",
+   "visible": true
+  },
+  {
+   "label": "더 보기",
+   "visible": true
+  },
+  {
+   "label": "신고하기",
+   "visible": true
+  },
+  {
+   "label": "신고내역",
+   "visible": true
+  },
+  {
+   "label": "납부하기",
+   "visible": true
+  },
+  {
+   "label": "지방소득세(특별징수) 자주 묻는 질문 FAQ바로가기",
+   "visible": true
+  },
+  {
+   "label": "미리 계산해보는 납부 예상 금액 지방세 미리계산",
+   "visible": true
+  },
+  {
+   "label": "지방소득세(특별징수) 이용자가이드 시작하기",
+   "visible": true
+  },
+  {
+   "label": "더 보기",
+   "visible": false
+  },
+  {
+   "label": "신고하기",
+   "visible": false
+  },
+  {
+   "label": "신고내역",
+   "visible": false
+  },
+  {
+   "label": "납부하기",
+   "visible": false
+  },
+  {
+   "label": "주민세(종업원분) 자주 묻는 질문FAQ바로가기",
+   "visible": false
+  },
+  {
+   "label": "미리 계산해보는 납부 예상 금액지방세 미리계산",
+   "visible": false
+  },
+  {
+   "label": "주민세(종업원분) 이용자가이드시작하기",
+   "visible": false
+  },
+  {
+   "label": "더 보기",
+   "visible": false
+  },
+  {
+   "label": "신고하기",
+   "visible": false
+  },
+  {
+   "label": "신고내역",
+   "visible": false
+  },
+  {
+   "label": "납부하기",
+   "visible": false
+  },
+  {
+   "label": "지역자원시설세 자주 묻는 질문FAQ바로가기",
+   "visible": false
+  },
+  {
+   "label": "미리 계산해보는 납부 예상 금액지방세 미리계산",
+   "visible": false
+  },
+  {
+   "label": "지역자원시설세 이용자가이드시작하기",
+   "visible": false
+  },
+  {
+   "label": "더 보기",
+   "visible": false
+  },
+  {
+   "label": "신고하기",
+   "visible": false
+  },
+  {
+   "label": "신고내역",
+   "visible": false
+  },
+  {
+   "label": "납부하기",
+   "visible": false
+  },
+  {
+   "label": "레저세 자주 묻는 질문FAQ바로가기",
+   "visible": false
+  },
+  {
+   "label": "레저세 이용자가이드시작하기",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "취소",
+   "visible": false
+  },
+  {
+   "label": "이동",
+   "visible": false
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "https://www.110.go.kr",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "인증센터",
+   "visible": true
+  },
+  {
+   "label": "전국세무부서찾기",
+   "visible": true
+  },
+  {
+   "label": "자주묻는질문",
+   "visible": true
+  },
+  {
+   "label": "이용자가이드",
+   "visible": true
+  },
+  {
+   "label": "관련사이트",
+   "visible": true
+  },
+  {
+   "label": "행정안전부",
+   "visible": false
+  },
+  {
+   "label": "정부24",
+   "visible": false
+  },
+  {
+   "label": "인터넷지로",
+   "visible": false
+  },
+  {
+   "label": "인터넷등기소",
+   "visible": false
+  },
+  {
+   "label": "국세청홈택스",
+   "visible": false
+  },
+  {
+   "label": "지방세법령정보시스템",
+   "visible": false
+  },
+  {
+   "label": "한국지방세연구원",
+   "visible": false
+  },
+  {
+   "label": "스마트위택스",
+   "visible": true
+  },
+  {
+   "label": "행정안전부",
+   "visible": true
+  },
+  {
+   "label": "한국지역정보개발원",
+   "visible": true
+  },
+  {
+   "label": "퀵 메뉴 확장됨",
+   "visible": true
+  },
+  {
+   "label": "위텍스봇",
+   "visible": true
+  },
+  {
+   "label": "상단바로가기",
+   "visible": true
+  },
+  {
+   "label": "나의 메뉴 열기",
+   "visible": true
+  },
+  {
+   "label": "이달의 추천 메뉴 열기",
+   "visible": true
+  }
+ ]
+}

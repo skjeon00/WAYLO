@@ -1,0 +1,6850 @@
+{
+ "url": "https://www.kosaf.go.kr/ko/main.do",
+ "frames": 1,
+ "labels": [
+  {
+   "label": "본문으로 이동",
+   "visible": true
+  },
+  {
+   "label": "대메뉴로 이동",
+   "visible": true
+  },
+  {
+   "label": "퀵메뉴로 이동",
+   "visible": true
+  },
+  {
+   "label": "풋터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "희망봇 새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "희망봇 닫기",
+   "visible": true
+  },
+  {
+   "label": "x",
+   "visible": false
+  },
+  {
+   "label": "돌아가기",
+   "visible": false
+  },
+  {
+   "label": "로그인하러 가기",
+   "visible": false
+  },
+  {
+   "label": "교육급여바우처",
+   "visible": true
+  },
+  {
+   "label": "기부",
+   "visible": true
+  },
+  {
+   "label": "고졸만JOB",
+   "visible": true
+  },
+  {
+   "label": "누리집안내지도",
+   "visible": true
+  },
+  {
+   "label": "화면크기 열기",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "한국어",
+   "visible": false
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "中文",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "서비스 이용자 등록",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": false
+  },
+  {
+   "label": "장학금",
+   "visible": true
+  },
+  {
+   "label": "장학금 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "장학금 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "소득인정액 모의계산",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 최신화 신청",
+   "visible": false
+  },
+  {
+   "label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "visible": false
+  },
+  {
+   "label": "(학생용)가구원 정보제공 동의현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고 현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고결과 모니터링",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "소득연계형 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "소득연계형 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 알리미",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 I유형(학생직접지원형)",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 II유형(대학연계지원형)",
+   "visible": false
+  },
+  {
+   "label": "다자녀 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "지방 국립대학 전액장학금",
+   "visible": false
+  },
+  {
+   "label": "지역인재장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로 및 취업연계 장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로 및 취업연계 장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로장학금",
+   "visible": false
+  },
+  {
+   "label": "중소기업 취업연계 장학금(희망사다리 I유형)",
+   "visible": false
+  },
+  {
+   "label": "고졸 후학습자 장학금(희망사다리 II유형)",
+   "visible": false
+  },
+  {
+   "label": "고교 취업연계 장려금",
+   "visible": false
+  },
+  {
+   "label": "현장실습 지원금",
+   "visible": false
+  },
+  {
+   "label": "현장실습 기업현장교육 지원",
+   "visible": false
+  },
+  {
+   "label": "국가우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "국가우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "대학원대통령과학장학금",
+   "visible": false
+  },
+  {
+   "label": "대통령과학장학금",
+   "visible": false
+  },
+  {
+   "label": "국가우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "석사우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "박사우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "인문100년장학금",
+   "visible": false
+  },
+  {
+   "label": "예술체육비전장학금",
+   "visible": false
+  },
+  {
+   "label": "우수고등학생 해외유학 장학금(드림장학금)",
+   "visible": false
+  },
+  {
+   "label": "전문기술인재장학금",
+   "visible": false
+  },
+  {
+   "label": "주거안정장학금",
+   "visible": false
+  },
+  {
+   "label": "주거안정장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "교육이수 및 장학생서약서 제출",
+   "visible": false
+  },
+  {
+   "label": "지급요청서 작성",
+   "visible": false
+  },
+  {
+   "label": "지급요청서 승인현황",
+   "visible": false
+  },
+  {
+   "label": "포기(반환)서약서 제출",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학사업",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학사업",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "기부장학금",
+   "visible": false
+  },
+  {
+   "label": "기부장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 기부장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 기부장학금(2차)",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 한국수력원자력 K-원전 장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 삼성기부장학금",
+   "visible": false
+  },
+  {
+   "label": "장학금신청",
+   "visible": false
+  },
+  {
+   "label": "장학금신청",
+   "visible": false
+  },
+  {
+   "label": "신청가이드",
+   "visible": false
+  },
+  {
+   "label": "신청서작성",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 진행현황",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "서류제출현황",
+   "visible": false
+  },
+  {
+   "label": "계좌정보수정",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "신청증명서발급",
+   "visible": false
+  },
+  {
+   "label": "장학증서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 통지서 발급",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "중복지원방지 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중복지원현황 조회",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정신청",
+   "visible": false
+  },
+  {
+   "label": "상환유예 및 채무승인 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출",
+   "visible": true
+  },
+  {
+   "label": "학자금대출 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신용회복관리",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청가이드",
+   "visible": false
+  },
+  {
+   "label": "사전신청현황",
+   "visible": false
+  },
+  {
+   "label": "서류제출현황",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금대출실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "학점은행제 학습자 학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "농촌학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금뱅킹",
+   "visible": false
+  },
+  {
+   "label": "학자금뱅킹",
+   "visible": false
+  },
+  {
+   "label": "학자금대출상환",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환지원",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 사후관리",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급 이력",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 최신화 신청",
+   "visible": false
+  },
+  {
+   "label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "visible": false
+  },
+  {
+   "label": "(학생용)가구원 정보제공 동의현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고 현황",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "중복지원방지 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중복지원현황 조회",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정신청",
+   "visible": false
+  },
+  {
+   "label": "상환유예 및 채무승인 신청",
+   "visible": false
+  },
+  {
+   "label": "금융교육",
+   "visible": false
+  },
+  {
+   "label": "금융교육",
+   "visible": false
+  },
+  {
+   "label": "인재육성",
+   "visible": true
+  },
+  {
+   "label": "인재육성 소개",
+   "visible": false
+  },
+  {
+   "label": "인재육성 소개",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링 안내",
+   "visible": false
+  },
+  {
+   "label": "멘토소개",
+   "visible": false
+  },
+  {
+   "label": "활동엿보기",
+   "visible": false
+  },
+  {
+   "label": "멘토링 신청하기",
+   "visible": false
+  },
+  {
+   "label": "멘토링 활동 관리",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링이란",
+   "visible": false
+  },
+  {
+   "label": "대학생 재능봉사 캠프 사업",
+   "visible": false
+  },
+  {
+   "label": "다문화·탈북학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "대학생 청소년교육지원장학금",
+   "visible": false
+  },
+  {
+   "label": "대학생 청소년 AI 교육지원장학금",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "해외연수 지원(공지사항)",
+   "visible": false
+  },
+  {
+   "label": "해외연수 지원(공지사항)",
+   "visible": false
+  },
+  {
+   "label": "파란사다리",
+   "visible": false
+  },
+  {
+   "label": "한·일 대학생 연수",
+   "visible": false
+  },
+  {
+   "label": "통학로(路)(통합 학생지원 정보로)",
+   "visible": false
+  },
+  {
+   "label": "통학로(路)(통합 학생지원 정보로)",
+   "visible": false
+  },
+  {
+   "label": "통학로 홈",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색",
+   "visible": false
+  },
+  {
+   "label": "청년지원 사이트",
+   "visible": false
+  },
+  {
+   "label": "취업정보",
+   "visible": false
+  },
+  {
+   "label": "청년지원 프로그램",
+   "visible": false
+  },
+  {
+   "label": "자유학기제",
+   "visible": false
+  },
+  {
+   "label": "자유학기제",
+   "visible": false
+  },
+  {
+   "label": "프로그램 안내",
+   "visible": false
+  },
+  {
+   "label": "운영현황",
+   "visible": false
+  },
+  {
+   "label": "프로그램 미리보기",
+   "visible": false
+  },
+  {
+   "label": "프로그램 신청안내",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상 사업 안내",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청 및 심사현황",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": true
+  },
+  {
+   "label": "기숙사소개",
+   "visible": false
+  },
+  {
+   "label": "기숙사소개",
+   "visible": false
+  },
+  {
+   "label": "연합생활관",
+   "visible": false
+  },
+  {
+   "label": "연합생활관",
+   "visible": false
+  },
+  {
+   "label": "사업연혁",
+   "visible": false
+  },
+  {
+   "label": "생활관현황",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "시설안내",
+   "visible": false
+  },
+  {
+   "label": "시설안내",
+   "visible": false
+  },
+  {
+   "label": "주요시설안내",
+   "visible": false
+  },
+  {
+   "label": "관생실/장애인실",
+   "visible": false
+  },
+  {
+   "label": "생활관전경",
+   "visible": false
+  },
+  {
+   "label": "가족룸",
+   "visible": false
+  },
+  {
+   "label": "생활안내",
+   "visible": false
+  },
+  {
+   "label": "생활안내",
+   "visible": false
+  },
+  {
+   "label": "생활수칙",
+   "visible": false
+  },
+  {
+   "label": "입주및퇴실",
+   "visible": false
+  },
+  {
+   "label": "입주및퇴실",
+   "visible": false
+  },
+  {
+   "label": "입주안내",
+   "visible": false
+  },
+  {
+   "label": "비용안내",
+   "visible": false
+  },
+  {
+   "label": "퇴실안내",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "입주신청",
+   "visible": false
+  },
+  {
+   "label": "신청정보조회",
+   "visible": false
+  },
+  {
+   "label": "수납/고지서 발급",
+   "visible": false
+  },
+  {
+   "label": "나의정보",
+   "visible": false
+  },
+  {
+   "label": "외출외박신청",
+   "visible": false
+  },
+  {
+   "label": "가족룸신청",
+   "visible": false
+  },
+  {
+   "label": "공용시설신청",
+   "visible": false
+  },
+  {
+   "label": "호실변경신청",
+   "visible": false
+  },
+  {
+   "label": "상담신청",
+   "visible": false
+  },
+  {
+   "label": "퇴실신청",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "국내 연합기숙사 통합 안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "시설고장신고",
+   "visible": false
+  },
+  {
+   "label": "주간식단표",
+   "visible": false
+  },
+  {
+   "label": "포토갤러리",
+   "visible": false
+  },
+  {
+   "label": "자치위원회",
+   "visible": false
+  },
+  {
+   "label": "창업기숙사",
+   "visible": false
+  },
+  {
+   "label": "창업기숙사",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "입주신청",
+   "visible": false
+  },
+  {
+   "label": "나의정보",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공간예약",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "고객센터 소개",
+   "visible": false
+  },
+  {
+   "label": "고객센터 소개",
+   "visible": false
+  },
+  {
+   "label": "먼저확인해요",
+   "visible": false
+  },
+  {
+   "label": "먼저확인해요",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "질문있어요",
+   "visible": false
+  },
+  {
+   "label": "질문있어요",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "채팅·챗봇 상담",
+   "visible": false
+  },
+  {
+   "label": "화면공유상담",
+   "visible": false
+  },
+  {
+   "label": "전화상담",
+   "visible": false
+  },
+  {
+   "label": "방문상담",
+   "visible": false
+  },
+  {
+   "label": "의견있어요",
+   "visible": false
+  },
+  {
+   "label": "의견있어요",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "고객제안",
+   "visible": false
+  },
+  {
+   "label": "전자민원",
+   "visible": false
+  },
+  {
+   "label": "행정심판",
+   "visible": false
+  },
+  {
+   "label": "공공재정환수",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "기업민원 보호 서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "재단소개",
+   "visible": true
+  },
+  {
+   "label": "기관현황",
+   "visible": false
+  },
+  {
+   "label": "기관현황",
+   "visible": false
+  },
+  {
+   "label": "이사장 소개",
+   "visible": false
+  },
+  {
+   "label": "임원현황",
+   "visible": false
+  },
+  {
+   "label": "조직도 및 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "업무협약 체결현황",
+   "visible": false
+  },
+  {
+   "label": "CI/캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "재단이 걸어온 길",
+   "visible": false
+  },
+  {
+   "label": "재단이 걸어온 길",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역대이사장",
+   "visible": false
+  },
+  {
+   "label": "한국장학재단 역사",
+   "visible": false
+  },
+  {
+   "label": "경영이념",
+   "visible": false
+  },
+  {
+   "label": "경영이념",
+   "visible": false
+  },
+  {
+   "label": "설립취지",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "감사활동",
+   "visible": false
+  },
+  {
+   "label": "감사활동",
+   "visible": false
+  },
+  {
+   "label": "감사제보센터",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "반부패 청렴",
+   "visible": false
+  },
+  {
+   "label": "갑질근절",
+   "visible": false
+  },
+  {
+   "label": "외부주요평가",
+   "visible": false
+  },
+  {
+   "label": "업무공개",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영 추진실적",
+   "visible": false
+  },
+  {
+   "label": "안전보건경영",
+   "visible": false
+  },
+  {
+   "label": "안전보건경영",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "재단 동정",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "입찰 및 계약정보",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보실",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보실",
+   "visible": false
+  },
+  {
+   "label": "소셜미디어",
+   "visible": false
+  },
+  {
+   "label": "한국장학 리뷰",
+   "visible": false
+  },
+  {
+   "label": "한국장학 매거진",
+   "visible": false
+  },
+  {
+   "label": "대학생홍보대사",
+   "visible": false
+  },
+  {
+   "label": "국제학자금포럼",
+   "visible": false
+  },
+  {
+   "label": "사업설명회",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이메일집단수집거부",
+   "visible": false
+  },
+  {
+   "label": "저작권정책",
+   "visible": false
+  },
+  {
+   "label": "웹 접근성 품질인증 마크 획득",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "정보공개청구",
+   "visible": false
+  },
+  {
+   "label": "정보공개현황",
+   "visible": false
+  },
+  {
+   "label": "사업실명제",
+   "visible": false
+  },
+  {
+   "label": "정보공개 고객의 소리함",
+   "visible": false
+  },
+  {
+   "label": "정보공개 모니터단",
+   "visible": false
+  },
+  {
+   "label": "정보공개심의회 회의 결과",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 안내",
+   "visible": false
+  },
+  {
+   "label": "경영공시 연혁",
+   "visible": false
+  },
+  {
+   "label": "경영공시담당자",
+   "visible": false
+  },
+  {
+   "label": "통합공시",
+   "visible": false
+  },
+  {
+   "label": "자체공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 개선의견",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": true
+  },
+  {
+   "label": "교육급여바우처",
+   "visible": true
+  },
+  {
+   "label": "기부",
+   "visible": true
+  },
+  {
+   "label": "고졸만JOB",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": true
+  },
+  {
+   "label": "원클릭 신청",
+   "visible": true
+  },
+  {
+   "label": "학자금 지원구간정보조회",
+   "visible": true
+  },
+  {
+   "label": "증명서발급(학자금대출)",
+   "visible": true
+  },
+  {
+   "label": "출근부 관리(국가근로장학금)",
+   "visible": true
+  },
+  {
+   "label": "부실채무현황",
+   "visible": true
+  },
+  {
+   "label": "금융교육",
+   "visible": true
+  },
+  {
+   "label": "이자계산기",
+   "visible": true
+  },
+  {
+   "label": "졸업생",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "대출내역",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급(학자금대출)",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 학자금대출 이체약정 등록",
+   "visible": false
+  },
+  {
+   "label": "부실채무현황",
+   "visible": false
+  },
+  {
+   "label": "학부모",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "가구원 정보제공 동의 하기",
+   "visible": false
+  },
+  {
+   "label": "학부모 알리미",
+   "visible": false
+  },
+  {
+   "label": "기업/기관",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "고졸만JOB",
+   "visible": false
+  },
+  {
+   "label": "기업/기관 로그인",
+   "visible": false
+  },
+  {
+   "label": "장학금",
+   "visible": true
+  },
+  {
+   "label": "장학금 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "소득인정액 모의계산",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 최신화 신청",
+   "visible": false
+  },
+  {
+   "label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "visible": false
+  },
+  {
+   "label": "(학생용)가구원 정보제공 동의현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고 현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고결과 모니터링",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "소득연계형 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 알리미",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 I유형(학생직접지원형)",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 II유형(대학연계지원형)",
+   "visible": false
+  },
+  {
+   "label": "다자녀 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "지방 국립대학 전액장학금",
+   "visible": false
+  },
+  {
+   "label": "지역인재장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로 및 취업연계 장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로장학금",
+   "visible": false
+  },
+  {
+   "label": "중소기업 취업연계 장학금(희망사다리 I유형)",
+   "visible": false
+  },
+  {
+   "label": "고졸 후학습자 장학금(희망사다리 II유형)",
+   "visible": false
+  },
+  {
+   "label": "고교 취업연계 장려금",
+   "visible": false
+  },
+  {
+   "label": "현장실습 지원금",
+   "visible": false
+  },
+  {
+   "label": "현장실습 기업현장교육 지원",
+   "visible": false
+  },
+  {
+   "label": "국가우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "대학원대통령과학장학금",
+   "visible": false
+  },
+  {
+   "label": "대통령과학장학금",
+   "visible": false
+  },
+  {
+   "label": "국가우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "석사우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "박사우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "인문100년장학금",
+   "visible": false
+  },
+  {
+   "label": "예술체육비전장학금",
+   "visible": false
+  },
+  {
+   "label": "우수고등학생 해외유학 장학금(드림장학금)",
+   "visible": false
+  },
+  {
+   "label": "전문기술인재장학금",
+   "visible": false
+  },
+  {
+   "label": "주거안정장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "교육이수 및 장학생서약서 제출",
+   "visible": false
+  },
+  {
+   "label": "지급요청서 작성",
+   "visible": false
+  },
+  {
+   "label": "지급요청서 승인현황",
+   "visible": false
+  },
+  {
+   "label": "포기(반환)서약서 제출",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학사업",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "기부장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 기부장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 기부장학금(2차)",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 한국수력원자력 K-원전 장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 삼성기부장학금",
+   "visible": false
+  },
+  {
+   "label": "장학금신청",
+   "visible": false
+  },
+  {
+   "label": "신청가이드",
+   "visible": false
+  },
+  {
+   "label": "신청서작성",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 진행현황",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "서류제출현황",
+   "visible": false
+  },
+  {
+   "label": "계좌정보수정",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "신청증명서발급",
+   "visible": false
+  },
+  {
+   "label": "장학증서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 통지서 발급",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "중복지원방지 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중복지원현황 조회",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정신청",
+   "visible": false
+  },
+  {
+   "label": "상환유예 및 채무승인 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출",
+   "visible": true
+  },
+  {
+   "label": "학자금대출 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신용회복관리",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청가이드",
+   "visible": false
+  },
+  {
+   "label": "사전신청현황",
+   "visible": false
+  },
+  {
+   "label": "서류제출현황",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금대출실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "학점은행제 학습자 학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "농촌학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금뱅킹",
+   "visible": false
+  },
+  {
+   "label": "학자금대출상환",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환지원",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 사후관리",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급 이력",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 최신화 신청",
+   "visible": false
+  },
+  {
+   "label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "visible": false
+  },
+  {
+   "label": "(학생용)가구원 정보제공 동의현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고 현황",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "중복지원방지 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중복지원현황 조회",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정신청",
+   "visible": false
+  },
+  {
+   "label": "상환유예 및 채무승인 신청",
+   "visible": false
+  },
+  {
+   "label": "금융교육",
+   "visible": false
+  },
+  {
+   "label": "인재육성",
+   "visible": true
+  },
+  {
+   "label": "인재육성 소개",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링 안내",
+   "visible": false
+  },
+  {
+   "label": "멘토소개",
+   "visible": false
+  },
+  {
+   "label": "활동엿보기",
+   "visible": false
+  },
+  {
+   "label": "멘토링 신청하기",
+   "visible": false
+  },
+  {
+   "label": "멘토링 활동 관리",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링이란",
+   "visible": false
+  },
+  {
+   "label": "대학생 재능봉사 캠프 사업",
+   "visible": false
+  },
+  {
+   "label": "다문화·탈북학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "대학생 청소년교육지원장학금",
+   "visible": false
+  },
+  {
+   "label": "대학생 청소년 AI 교육지원장학금",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "해외연수 지원(공지사항)",
+   "visible": false
+  },
+  {
+   "label": "파란사다리",
+   "visible": false
+  },
+  {
+   "label": "한·일 대학생 연수",
+   "visible": false
+  },
+  {
+   "label": "통학로(路)(통합 학생지원 정보로)",
+   "visible": false
+  },
+  {
+   "label": "통학로 홈",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색",
+   "visible": false
+  },
+  {
+   "label": "청년지원 사이트",
+   "visible": false
+  },
+  {
+   "label": "취업정보",
+   "visible": false
+  },
+  {
+   "label": "청년지원 프로그램",
+   "visible": false
+  },
+  {
+   "label": "자유학기제",
+   "visible": false
+  },
+  {
+   "label": "프로그램 안내",
+   "visible": false
+  },
+  {
+   "label": "운영현황",
+   "visible": false
+  },
+  {
+   "label": "프로그램 미리보기",
+   "visible": false
+  },
+  {
+   "label": "프로그램 신청안내",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상 사업 안내",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청 및 심사현황",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": true
+  },
+  {
+   "label": "기숙사소개",
+   "visible": false
+  },
+  {
+   "label": "연합생활관",
+   "visible": false
+  },
+  {
+   "label": "사업연혁",
+   "visible": false
+  },
+  {
+   "label": "생활관현황",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "시설안내",
+   "visible": false
+  },
+  {
+   "label": "주요시설안내",
+   "visible": false
+  },
+  {
+   "label": "관생실/장애인실",
+   "visible": false
+  },
+  {
+   "label": "생활관전경",
+   "visible": false
+  },
+  {
+   "label": "가족룸",
+   "visible": false
+  },
+  {
+   "label": "생활안내",
+   "visible": false
+  },
+  {
+   "label": "생활수칙",
+   "visible": false
+  },
+  {
+   "label": "입주및퇴실",
+   "visible": false
+  },
+  {
+   "label": "입주안내",
+   "visible": false
+  },
+  {
+   "label": "비용안내",
+   "visible": false
+  },
+  {
+   "label": "퇴실안내",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "입주신청",
+   "visible": false
+  },
+  {
+   "label": "신청정보조회",
+   "visible": false
+  },
+  {
+   "label": "수납/고지서 발급",
+   "visible": false
+  },
+  {
+   "label": "나의정보",
+   "visible": false
+  },
+  {
+   "label": "외출외박신청",
+   "visible": false
+  },
+  {
+   "label": "가족룸신청",
+   "visible": false
+  },
+  {
+   "label": "공용시설신청",
+   "visible": false
+  },
+  {
+   "label": "호실변경신청",
+   "visible": false
+  },
+  {
+   "label": "상담신청",
+   "visible": false
+  },
+  {
+   "label": "퇴실신청",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "국내 연합기숙사 통합 안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "시설고장신고",
+   "visible": false
+  },
+  {
+   "label": "주간식단표",
+   "visible": false
+  },
+  {
+   "label": "포토갤러리",
+   "visible": false
+  },
+  {
+   "label": "자치위원회",
+   "visible": false
+  },
+  {
+   "label": "창업기숙사",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "입주신청",
+   "visible": false
+  },
+  {
+   "label": "나의정보",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공간예약",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "고객센터 소개",
+   "visible": false
+  },
+  {
+   "label": "먼저확인해요",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "질문있어요",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "채팅·챗봇 상담",
+   "visible": false
+  },
+  {
+   "label": "화면공유상담",
+   "visible": false
+  },
+  {
+   "label": "전화상담",
+   "visible": false
+  },
+  {
+   "label": "방문상담",
+   "visible": false
+  },
+  {
+   "label": "의견있어요",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "고객제안",
+   "visible": false
+  },
+  {
+   "label": "전자민원",
+   "visible": false
+  },
+  {
+   "label": "행정심판",
+   "visible": false
+  },
+  {
+   "label": "공공재정환수",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "기업민원 보호 서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "재단소개",
+   "visible": true
+  },
+  {
+   "label": "기관현황",
+   "visible": false
+  },
+  {
+   "label": "이사장 소개",
+   "visible": false
+  },
+  {
+   "label": "임원현황",
+   "visible": false
+  },
+  {
+   "label": "조직도 및 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "업무협약 체결현황",
+   "visible": false
+  },
+  {
+   "label": "CI/캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "재단이 걸어온 길",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역대이사장",
+   "visible": false
+  },
+  {
+   "label": "한국장학재단 역사",
+   "visible": false
+  },
+  {
+   "label": "경영이념",
+   "visible": false
+  },
+  {
+   "label": "설립취지",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "감사활동",
+   "visible": false
+  },
+  {
+   "label": "감사제보센터",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "반부패 청렴",
+   "visible": false
+  },
+  {
+   "label": "갑질근절",
+   "visible": false
+  },
+  {
+   "label": "외부주요평가",
+   "visible": false
+  },
+  {
+   "label": "업무공개",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영 추진실적",
+   "visible": false
+  },
+  {
+   "label": "안전보건경영",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "재단 동정",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "입찰 및 계약정보",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보실",
+   "visible": false
+  },
+  {
+   "label": "소셜미디어",
+   "visible": false
+  },
+  {
+   "label": "한국장학 리뷰",
+   "visible": false
+  },
+  {
+   "label": "한국장학 매거진",
+   "visible": false
+  },
+  {
+   "label": "대학생홍보대사",
+   "visible": false
+  },
+  {
+   "label": "국제학자금포럼",
+   "visible": false
+  },
+  {
+   "label": "사업설명회",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이메일집단수집거부",
+   "visible": false
+  },
+  {
+   "label": "저작권정책",
+   "visible": false
+  },
+  {
+   "label": "웹 접근성 품질인증 마크 획득",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "정보공개청구",
+   "visible": false
+  },
+  {
+   "label": "정보공개현황",
+   "visible": false
+  },
+  {
+   "label": "사업실명제",
+   "visible": false
+  },
+  {
+   "label": "정보공개 고객의 소리함",
+   "visible": false
+  },
+  {
+   "label": "정보공개 모니터단",
+   "visible": false
+  },
+  {
+   "label": "정보공개심의회 회의 결과",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 안내",
+   "visible": false
+  },
+  {
+   "label": "경영공시 연혁",
+   "visible": false
+  },
+  {
+   "label": "경영공시담당자",
+   "visible": false
+  },
+  {
+   "label": "통합공시",
+   "visible": false
+  },
+  {
+   "label": "자체공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 개선의견",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "일시정지",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "장학금신청",
+   "visible": true
+  },
+  {
+   "label": "학자금대출신청",
+   "visible": true
+  },
+  {
+   "label": "조건변경",
+   "visible": true
+  },
+  {
+   "label": "멘토링신청",
+   "visible": true
+  },
+  {
+   "label": "출근부관리",
+   "visible": true
+  },
+  {
+   "label": "푸른등대기부",
+   "visible": true
+  },
+  {
+   "label": "교육급여바우처",
+   "visible": true
+  },
+  {
+   "label": "고졸취업지원",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "일시정지",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단, '제19회 대한민국소통어워즈' 2개 부문 대상 수상",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단, 푸른등대 NH농협은행 초록사다리 여름캠프 개최",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단, 인공지능(AI) 윤리원칙 선포 및 윤리 준수기관 지정",
+   "visible": true
+  },
+  {
+   "label": "공지사항 더보기",
+   "visible": true
+  },
+  {
+   "label": "모바일 신분증 서비스 일시 중단 안내",
+   "visible": true
+  },
+  {
+   "label": "학자금 지원구간 개편 안내",
+   "visible": true
+  },
+  {
+   "label": "2027년 학자금 지원구간 산정지침 안내",
+   "visible": true
+  },
+  {
+   "label": "2027년 1학기 국가장학금 1차 신청 일정 및 신청매뉴얼 안내",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "일시정지",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "[푸른등대 기부금 홍보영상-2편] 기부금의 행방",
+   "visible": true
+  },
+  {
+   "label": "[푸른등대 기부금 홍보영상-1편] 어디에 기부하면 좋을까",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단 공식 홍보영상ㅣ우리에겐 K가 있다",
+   "visible": true
+  },
+  {
+   "label": "보도자료 더보기",
+   "visible": true
+  },
+  {
+   "label": "[보도자료] 취업 후 상환 학자금대출 지역대학 8구간이하 이자면제 시행",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "일시정지",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "구글플레이 다운로드",
+   "visible": false
+  },
+  {
+   "label": "앱스토어 다운로드",
+   "visible": false
+  },
+  {
+   "label": "정부기관",
+   "visible": true
+  },
+  {
+   "label": "청와대",
+   "visible": false
+  },
+  {
+   "label": "국회",
+   "visible": false
+  },
+  {
+   "label": "대법원",
+   "visible": false
+  },
+  {
+   "label": "감사원",
+   "visible": false
+  },
+  {
+   "label": "국가정보원",
+   "visible": false
+  },
+  {
+   "label": "국가인권위원회",
+   "visible": false
+  },
+  {
+   "label": "방송미디어통신위원회",
+   "visible": false
+  },
+  {
+   "label": "중앙선거관리위원회",
+   "visible": false
+  },
+  {
+   "label": "헌법재판소",
+   "visible": false
+  },
+  {
+   "label": "국무조정실",
+   "visible": false
+  },
+  {
+   "label": "재정경제부",
+   "visible": false
+  },
+  {
+   "label": "과학기술정보통신부",
+   "visible": false
+  },
+  {
+   "label": "교육부",
+   "visible": false
+  },
+  {
+   "label": "외교부",
+   "visible": false
+  },
+  {
+   "label": "통일부",
+   "visible": false
+  },
+  {
+   "label": "법무부",
+   "visible": false
+  },
+  {
+   "label": "국방부",
+   "visible": false
+  },
+  {
+   "label": "행정안전부",
+   "visible": false
+  },
+  {
+   "label": "문화체육관광부",
+   "visible": false
+  },
+  {
+   "label": "농림축산식품부",
+   "visible": false
+  },
+  {
+   "label": "산업통상부",
+   "visible": false
+  },
+  {
+   "label": "보건복지부",
+   "visible": false
+  },
+  {
+   "label": "기후에너지환경부",
+   "visible": false
+  },
+  {
+   "label": "해양수산부",
+   "visible": false
+  },
+  {
+   "label": "성평등가족부",
+   "visible": false
+  },
+  {
+   "label": "국토교통부",
+   "visible": false
+  },
+  {
+   "label": "중소벤처기업부",
+   "visible": false
+  },
+  {
+   "label": "국가보훈부",
+   "visible": false
+  },
+  {
+   "label": "법제처",
+   "visible": false
+  },
+  {
+   "label": "식품의약품안전처",
+   "visible": false
+  },
+  {
+   "label": "공정거래위원회",
+   "visible": false
+  },
+  {
+   "label": "금융위원회",
+   "visible": false
+  },
+  {
+   "label": "규제정보포털",
+   "visible": false
+  },
+  {
+   "label": "해당 관련링크 닫기",
+   "visible": false
+  },
+  {
+   "label": "관련기관",
+   "visible": true
+  },
+  {
+   "label": "교육부",
+   "visible": false
+  },
+  {
+   "label": "한국대학교육협의회",
+   "visible": false
+  },
+  {
+   "label": "국세청 취업 후 학자금 상환",
+   "visible": false
+  },
+  {
+   "label": "국민권익위원회 공익신고",
+   "visible": false
+  },
+  {
+   "label": "임직원 부조리 익명신고시스템",
+   "visible": false
+  },
+  {
+   "label": "준법질의 시스템",
+   "visible": false
+  },
+  {
+   "label": "공공기관 알리오",
+   "visible": false
+  },
+  {
+   "label": "해당 관련링크 닫기",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "조직도 및 부서안내",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단 인스타그램 새 창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단 페이스북 새 창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단 엑스 새 창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단 블로그 새 창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "카카오스토리 새 창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "이메일집단수집거부",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "웹 접근성 품질인증 마크 획득",
+   "visible": true
+  },
+  {
+   "label": "신입생/재학생",
+   "visible": false
+  },
+  {
+   "label": "원클릭 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(학자금대출)",
+   "visible": false
+  },
+  {
+   "label": "출근부 관리(국가근로장학금)",
+   "visible": false
+  },
+  {
+   "label": "부실채무현황",
+   "visible": false
+  },
+  {
+   "label": "금융교육",
+   "visible": false
+  },
+  {
+   "label": "이자계산기",
+   "visible": false
+  },
+  {
+   "label": "ICL상환금 계산",
+   "visible": false
+  },
+  {
+   "label": "약관 및 동의서 등",
+   "visible": false
+  },
+  {
+   "label": "졸업생",
+   "visible": false
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "대출내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(학자금대출)",
+   "visible": false
+  },
+  {
+   "label": "취업후 상환 학자금대출 이체약정 등록",
+   "visible": false
+  },
+  {
+   "label": "부실채무현황",
+   "visible": false
+  },
+  {
+   "label": "학부모",
+   "visible": false
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "가구원 동의 하기",
+   "visible": false
+  },
+  {
+   "label": "만 14세미만 법정대리인 동의 하기",
+   "visible": false
+  },
+  {
+   "label": "학부모 알리미",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "기업/기관",
+   "visible": false
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "고졸만JOB",
+   "visible": false
+  },
+  {
+   "label": "기업/기관 로그인",
+   "visible": false
+  },
+  {
+   "label": "근로장학기관 포털",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "서비스 이용자 등록",
+   "visible": false
+  },
+  {
+   "label": "통합학생지원정보로",
+   "visible": false
+  },
+  {
+   "label": "장학금부정수급신고",
+   "visible": false
+  },
+  {
+   "label": "x",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "팝업창 닫기",
+   "visible": false
+  },
+  {
+   "label": "장학금",
+   "visible": false
+  },
+  {
+   "label": "학자금대출",
+   "visible": false
+  },
+  {
+   "label": "인재육성",
+   "visible": false
+  },
+  {
+   "label": "기숙사",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": false
+  },
+  {
+   "label": "재단소개",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "장학금 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 산정절차",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 경곗값 확인",
+   "visible": false
+  },
+  {
+   "label": "가구원 정보제공 동의",
+   "visible": false
+  },
+  {
+   "label": "소득인정액 산정방식",
+   "visible": false
+  },
+  {
+   "label": "계속 사용신청 안내",
+   "visible": false
+  },
+  {
+   "label": "최신화 신청안내",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고제 안내",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "소득인정액 모의계산",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 최신화 신청",
+   "visible": false
+  },
+  {
+   "label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "visible": false
+  },
+  {
+   "label": "(학생용)가구원 정보제공 동의현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고 현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고결과 모니터링",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "소득연계형 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 알리미",
+   "visible": false
+  },
+  {
+   "label": "알리미 소개",
+   "visible": false
+  },
+  {
+   "label": "알리미 신청하기",
+   "visible": false
+  },
+  {
+   "label": "알리미 조회하기",
+   "visible": false
+  },
+  {
+   "label": "알리미 취소하기",
+   "visible": false
+  },
+  {
+   "label": "알리미 연장하기",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 I유형(학생직접지원형)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 통합 신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 II유형(대학연계지원형)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 통합 신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "다자녀 국가장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 통합 신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "지방 국립대학 전액장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 통합 신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "지역인재장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 통합 신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "국가근로 및 취업연계 장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로장학금",
+   "visible": false
+  },
+  {
+   "label": "국가근로장학금 알리미",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "근로장학관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 작성 체크리스트",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청현황",
+   "visible": false
+  },
+  {
+   "label": "학업시간표 관리",
+   "visible": false
+  },
+  {
+   "label": "대학자체선발기준 및 선발 현황",
+   "visible": false
+  },
+  {
+   "label": "서약서/사이버오리엔테이션",
+   "visible": false
+  },
+  {
+   "label": "업무스케줄 관리",
+   "visible": false
+  },
+  {
+   "label": "교육 이수보고서 관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 관리",
+   "visible": false
+  },
+  {
+   "label": "위치기반 동의 관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 입력방식 변경",
+   "visible": false
+  },
+  {
+   "label": "근로중지 사전신고(해외여행 등)",
+   "visible": false
+  },
+  {
+   "label": "근로장학기관 평가",
+   "visible": false
+  },
+  {
+   "label": "참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "근로기관 참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "중소기업 취업연계 장학금(희망사다리 I유형)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "온라인 사전교육",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "교육이수보고서 제출",
+   "visible": false
+  },
+  {
+   "label": "의무종사/환수종합현황",
+   "visible": false
+  },
+  {
+   "label": "의무종사관리",
+   "visible": false
+  },
+  {
+   "label": "의무종사내역",
+   "visible": false
+  },
+  {
+   "label": "의무종사보고생성",
+   "visible": false
+  },
+  {
+   "label": "의무종사유예내역",
+   "visible": false
+  },
+  {
+   "label": "의무종사 추가유예신청",
+   "visible": false
+  },
+  {
+   "label": "환수관리",
+   "visible": false
+  },
+  {
+   "label": "환수약정내역",
+   "visible": false
+  },
+  {
+   "label": "계좌등록",
+   "visible": false
+  },
+  {
+   "label": "장학금환수 가상계좌 확인",
+   "visible": false
+  },
+  {
+   "label": "이의신청",
+   "visible": false
+  },
+  {
+   "label": "이의신청내역",
+   "visible": false
+  },
+  {
+   "label": "이의신청등록",
+   "visible": false
+  },
+  {
+   "label": "희망사다리 장학생 전용 채용관",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "고졸 후학습자 장학금(희망사다리 II유형)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "장학생 요건 확인",
+   "visible": false
+  },
+  {
+   "label": "의무재직/환수종합현황",
+   "visible": false
+  },
+  {
+   "label": "의무재직상시보고",
+   "visible": false
+  },
+  {
+   "label": "의무재직내역",
+   "visible": false
+  },
+  {
+   "label": "환수관리",
+   "visible": false
+  },
+  {
+   "label": "환수약정내역",
+   "visible": false
+  },
+  {
+   "label": "환수약정",
+   "visible": false
+  },
+  {
+   "label": "계좌등록",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "고교 취업연계 장려금",
+   "visible": false
+  },
+  {
+   "label": "취업연계 장려금 알리미",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "보완 서류 등록",
+   "visible": false
+  },
+  {
+   "label": "취업보고관리",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "장학증서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "의무종사/환수종합현황",
+   "visible": false
+  },
+  {
+   "label": "의무종사관리",
+   "visible": false
+  },
+  {
+   "label": "의무종사내역",
+   "visible": false
+  },
+  {
+   "label": "의무종사유예내역",
+   "visible": false
+  },
+  {
+   "label": "의무종사유예연장신청",
+   "visible": false
+  },
+  {
+   "label": "포기신청관리",
+   "visible": false
+  },
+  {
+   "label": "포기신청내역",
+   "visible": false
+  },
+  {
+   "label": "포기신청",
+   "visible": false
+  },
+  {
+   "label": "환수관리",
+   "visible": false
+  },
+  {
+   "label": "환수약정내역",
+   "visible": false
+  },
+  {
+   "label": "환수약정",
+   "visible": false
+  },
+  {
+   "label": "조건변경약정",
+   "visible": false
+  },
+  {
+   "label": "장려금환수 가상계좌 확인",
+   "visible": false
+  },
+  {
+   "label": "이의신청",
+   "visible": false
+  },
+  {
+   "label": "이의신청내역",
+   "visible": false
+  },
+  {
+   "label": "이의신청등록",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "현장실습 지원금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "현장실습정보 확인(신청 이어하기)",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "현장실습 기업현장교육 지원",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "현장실습정보 확인(신청 이어하기)",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "보완 서류 등록",
+   "visible": false
+  },
+  {
+   "label": "국가우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "대학원대통령과학장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "연구수행 평가 서류제출",
+   "visible": false
+  },
+  {
+   "label": "장학생 성과 제출",
+   "visible": false
+  },
+  {
+   "label": "대통령과학장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "최종서류 제출",
+   "visible": false
+  },
+  {
+   "label": "봉사활동 확인서 제출",
+   "visible": false
+  },
+  {
+   "label": "이공계열 활동내역 제출",
+   "visible": false
+  },
+  {
+   "label": "종료보고서 제출",
+   "visible": false
+  },
+  {
+   "label": "해외장학금(계속)신청",
+   "visible": false
+  },
+  {
+   "label": "의무종사/환수종합현황",
+   "visible": false
+  },
+  {
+   "label": "진로조사관리((구)의무종사관리)",
+   "visible": false
+  },
+  {
+   "label": "진로조사내역",
+   "visible": false
+  },
+  {
+   "label": "진로조사보고(시작/완료)",
+   "visible": false
+  },
+  {
+   "label": "진로조사 유예및중지내역((구)의무종사)",
+   "visible": false
+  },
+  {
+   "label": "환수관리",
+   "visible": false
+  },
+  {
+   "label": "환수약정내역",
+   "visible": false
+  },
+  {
+   "label": "환수약정",
+   "visible": false
+  },
+  {
+   "label": "조건변경약정",
+   "visible": false
+  },
+  {
+   "label": "계좌등록",
+   "visible": false
+  },
+  {
+   "label": "환수유예내역",
+   "visible": false
+  },
+  {
+   "label": "환수유예신청",
+   "visible": false
+  },
+  {
+   "label": "이의신청",
+   "visible": false
+  },
+  {
+   "label": "이의신청내역",
+   "visible": false
+  },
+  {
+   "label": "이의신청등록",
+   "visible": false
+  },
+  {
+   "label": "국가우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "의무종사/환수종합현황",
+   "visible": false
+  },
+  {
+   "label": "진로조사관리((구)의무종사관리)",
+   "visible": false
+  },
+  {
+   "label": "진로조사내역",
+   "visible": false
+  },
+  {
+   "label": "진로조사보고(시작/완료)",
+   "visible": false
+  },
+  {
+   "label": "진로조사 유예및중지내역((구)의무종사)",
+   "visible": false
+  },
+  {
+   "label": "환수관리",
+   "visible": false
+  },
+  {
+   "label": "환수약정내역",
+   "visible": false
+  },
+  {
+   "label": "환수약정",
+   "visible": false
+  },
+  {
+   "label": "조건변경약정",
+   "visible": false
+  },
+  {
+   "label": "계좌등록",
+   "visible": false
+  },
+  {
+   "label": "환수유예내역",
+   "visible": false
+  },
+  {
+   "label": "환수유예신청",
+   "visible": false
+  },
+  {
+   "label": "이의신청",
+   "visible": false
+  },
+  {
+   "label": "이의신청내역",
+   "visible": false
+  },
+  {
+   "label": "이의신청등록",
+   "visible": false
+  },
+  {
+   "label": "석사우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "장학생 성과 제출",
+   "visible": false
+  },
+  {
+   "label": "박사우수장학금(이공계)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "장학생 성과 제출",
+   "visible": false
+  },
+  {
+   "label": "인문100년장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "생활비(구. 학업장려비) 관리",
+   "visible": false
+  },
+  {
+   "label": "진도보고서 관리",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "예술체육비전장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "진도보고서 관리",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "우수고등학생 해외유학 장학금(드림장학금)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "해외장학금(계속)신청",
+   "visible": false
+  },
+  {
+   "label": "학업장려비(국내) 신청",
+   "visible": false
+  },
+  {
+   "label": "출입국 신고",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "전문기술인재장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "주거안정장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "교육이수 및 장학생서약서 제출",
+   "visible": false
+  },
+  {
+   "label": "지급요청서 작성",
+   "visible": false
+  },
+  {
+   "label": "지급요청서 승인현황",
+   "visible": false
+  },
+  {
+   "label": "포기(반환)서약서 제출",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학사업",
+   "visible": false
+  },
+  {
+   "label": "복권기금 꿈사다리 우수 장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청현황(학생용)",
+   "visible": false
+  },
+  {
+   "label": "신규장학금 신청",
+   "visible": false
+  },
+  {
+   "label": "장학금신청(학생)",
+   "visible": false
+  },
+  {
+   "label": "주보호자(법정대리인) 동의하기",
+   "visible": false
+  },
+  {
+   "label": "계속장학금신청",
+   "visible": false
+  },
+  {
+   "label": "장학금신청(학생)",
+   "visible": false
+  },
+  {
+   "label": "장학금지급관리",
+   "visible": false
+  },
+  {
+   "label": "장학금지급현황",
+   "visible": false
+  },
+  {
+   "label": "장학금사용현황",
+   "visible": false
+  },
+  {
+   "label": "부정사용소명신청",
+   "visible": false
+  },
+  {
+   "label": "학적정보변경신청",
+   "visible": false
+  },
+  {
+   "label": "학적정보변경신청(초중고)",
+   "visible": false
+  },
+  {
+   "label": "학적정보변경신청(대학생)",
+   "visible": false
+  },
+  {
+   "label": "멘토링 활동관리",
+   "visible": false
+  },
+  {
+   "label": "멘토 조회",
+   "visible": false
+  },
+  {
+   "label": "멘토링결과보고서 작성",
+   "visible": false
+  },
+  {
+   "label": "정보조회 및 멘토신청",
+   "visible": false
+  },
+  {
+   "label": "멘토링결과보고서 확인",
+   "visible": false
+  },
+  {
+   "label": "사회공헌활동(대학생)",
+   "visible": false
+  },
+  {
+   "label": "복꿈마일리지 현황",
+   "visible": false
+  },
+  {
+   "label": "장학생정보관리",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "기부장학금",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 기부장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "진행현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "보완서류 제출",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 기부장학금(2차)",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "보완서류 제출",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 한국수력원자력 K-원전 장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "보완서류 제출",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 삼성기부장학금",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "보완서류 제출",
+   "visible": false
+  },
+  {
+   "label": "장학금신청",
+   "visible": false
+  },
+  {
+   "label": "신청가이드",
+   "visible": false
+  },
+  {
+   "label": "신청서작성",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "신청현황",
+   "visible": false
+  },
+  {
+   "label": "국가장학금 진행현황",
+   "visible": false
+  },
+  {
+   "label": "선정결과",
+   "visible": false
+  },
+  {
+   "label": "수혜내역",
+   "visible": false
+  },
+  {
+   "label": "서류제출현황",
+   "visible": false
+  },
+  {
+   "label": "계좌정보수정",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "신청증명서발급",
+   "visible": false
+  },
+  {
+   "label": "장학증서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 통지서 발급",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "중복지원방지 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중복지원현황 조회",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정신청",
+   "visible": false
+  },
+  {
+   "label": "상환유예 및 채무승인 신청",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출안내",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 소개하기",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 일정",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 절차",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 금리",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 핵심설명서",
+   "visible": false
+  },
+  {
+   "label": "대출 신청/실행매뉴얼",
+   "visible": false
+  },
+  {
+   "label": "취업후 상환 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "생활비대출",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 전환대출",
+   "visible": false
+  },
+  {
+   "label": "기타제도",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "일반 상환 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "생활비대출",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 전환대출",
+   "visible": false
+  },
+  {
+   "label": "기타제도",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "AI학업장려 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "기타제도",
+   "visible": false
+  },
+  {
+   "label": "온라인 상담",
+   "visible": false
+  },
+  {
+   "label": "다학기제 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "농촌출신대학(원)생 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "기타제도",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "학점은행제 학습자 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "학점은행제 학습자 학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "기타제도",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "한·미 대학생 연수(WEST)프로그램 어학연수비대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "특별상환유예대출",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "현황보기",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환안내",
+   "visible": false
+  },
+  {
+   "label": "취업후 상환 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 학자금대출 상환안내",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 학자금대출 신고의무안내",
+   "visible": false
+  },
+  {
+   "label": "장기미상환자 업무프로세스",
+   "visible": false
+  },
+  {
+   "label": "장기미상환자 국세청 통보 이후 안내",
+   "visible": false
+  },
+  {
+   "label": "일반 상환 학자금대출",
+   "visible": false
+  },
+  {
+   "label": "상환안내",
+   "visible": false
+  },
+  {
+   "label": "상환 조건변경",
+   "visible": false
+  },
+  {
+   "label": "중도상환예약신청",
+   "visible": false
+  },
+  {
+   "label": "연체안내",
+   "visible": false
+  },
+  {
+   "label": "농촌학자금대출/무이자대여",
+   "visible": false
+  },
+  {
+   "label": "상환안내",
+   "visible": false
+  },
+  {
+   "label": "상환유예",
+   "visible": false
+  },
+  {
+   "label": "프리워크아웃",
+   "visible": false
+  },
+  {
+   "label": "조건변경",
+   "visible": false
+  },
+  {
+   "label": "연체안내",
+   "visible": false
+  },
+  {
+   "label": "군복무이자면제",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 학자금대출 이자면제",
+   "visible": false
+  },
+  {
+   "label": "일반 상환 학자금대출 이자면제",
+   "visible": false
+  },
+  {
+   "label": "보증부대출 이자면제",
+   "visible": false
+  },
+  {
+   "label": "취업후상환학자금대출 이자면제",
+   "visible": false
+  },
+  {
+   "label": "지자체 이자지원",
+   "visible": false
+  },
+  {
+   "label": "체크카드 포인트 상환",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환 조건변경",
+   "visible": false
+  },
+  {
+   "label": "프리워크아웃(사전채무조정)",
+   "visible": false
+  },
+  {
+   "label": "신용카드사회공헌재단 대학생 연체이자 지원사업",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 학자금대출 원리금 상환 지원",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "신용회복위원회 청년 재무·신용상담 지원",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "상담 서비스 제공을 위한 개인정보 제3자 제공 동의",
+   "visible": false
+  },
+  {
+   "label": "상담 서비스 제공을 위한 개인정보 제3자 제공 동의 현황 및 취소",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신용회복관리",
+   "visible": false
+  },
+  {
+   "label": "신용회복지원 제도 소개",
+   "visible": false
+  },
+  {
+   "label": "분할상환제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "약정내역조회",
+   "visible": false
+  },
+  {
+   "label": "손해금(지연배상금)감면제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "약정내역조회",
+   "visible": false
+  },
+  {
+   "label": "중소기업 재직자 분할상환약정제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정 조건변경 제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "사회적 배려계층 상환유예제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "신용도판단정보 회복제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "내역조회",
+   "visible": false
+  },
+  {
+   "label": "정상화(기한이익부활)제도",
+   "visible": false
+  },
+  {
+   "label": "전자채무승인제도",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "내역조회",
+   "visible": false
+  },
+  {
+   "label": "사망·심신장애인 학자금대출 채무면제",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온라인신청",
+   "visible": false
+  },
+  {
+   "label": "내역조회",
+   "visible": false
+  },
+  {
+   "label": "외부기관연계 신용회복지원",
+   "visible": false
+  },
+  {
+   "label": "지자체 연계 신용회복지원",
+   "visible": false
+  },
+  {
+   "label": "종합조회",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 신청가이드",
+   "visible": false
+  },
+  {
+   "label": "사전신청현황",
+   "visible": false
+  },
+  {
+   "label": "서류제출현황",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금대출실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "학점은행제 학습자 학자금대출 실행(신청현황)",
+   "visible": false
+  },
+  {
+   "label": "농촌학자금대출 실행",
+   "visible": false
+  },
+  {
+   "label": "학자금뱅킹",
+   "visible": false
+  },
+  {
+   "label": "학자금대출상환",
+   "visible": false
+  },
+  {
+   "label": "스마트 학자금 상환설계",
+   "visible": false
+  },
+  {
+   "label": "대출내역",
+   "visible": false
+  },
+  {
+   "label": "대출상환",
+   "visible": false
+  },
+  {
+   "label": "원리금상환",
+   "visible": false
+  },
+  {
+   "label": "중도상환",
+   "visible": false
+  },
+  {
+   "label": "상환일정(계좌별 선택)",
+   "visible": false
+  },
+  {
+   "label": "상환일정(모든계좌)",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 학자금대출 상환내역",
+   "visible": false
+  },
+  {
+   "label": "연체내역",
+   "visible": false
+  },
+  {
+   "label": "취업후 상환 학자금대출 이체약정",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "조회 및 해지",
+   "visible": false
+  },
+  {
+   "label": "중도상환예약",
+   "visible": false
+  },
+  {
+   "label": "신청(일반)",
+   "visible": false
+  },
+  {
+   "label": "신청(취업 후 상환)",
+   "visible": false
+  },
+  {
+   "label": "조회 및 해지",
+   "visible": false
+  },
+  {
+   "label": "취업 후 상환 학자금대출 전환약정",
+   "visible": false
+  },
+  {
+   "label": "신청",
+   "visible": false
+  },
+  {
+   "label": "결과 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 철회",
+   "visible": false
+  },
+  {
+   "label": "철회신청(현황)",
+   "visible": false
+  },
+  {
+   "label": "AI학업장려비 사용 결과보고서 등록",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 상환지원",
+   "visible": false
+  },
+  {
+   "label": "대출원리금 자동이체",
+   "visible": false
+  },
+  {
+   "label": "자동이체계좌 등록내역 조회",
+   "visible": false
+  },
+  {
+   "label": "자동이체계좌 등록/약정",
+   "visible": false
+  },
+  {
+   "label": "상환 조건변경",
+   "visible": false
+  },
+  {
+   "label": "신청",
+   "visible": false
+  },
+  {
+   "label": "현황조회",
+   "visible": false
+  },
+  {
+   "label": "채무자신고",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "신고내역",
+   "visible": false
+  },
+  {
+   "label": "해외이주/유학관리",
+   "visible": false
+  },
+  {
+   "label": "해외이주/유학신고",
+   "visible": false
+  },
+  {
+   "label": "보증인 등록",
+   "visible": false
+  },
+  {
+   "label": "보증인 등록·신청현황",
+   "visible": false
+  },
+  {
+   "label": "납부고지내역조회(채무자)",
+   "visible": false
+  },
+  {
+   "label": "전액상환현황조회(채무자)",
+   "visible": false
+  },
+  {
+   "label": "대출전액상환(채무자)",
+   "visible": false
+  },
+  {
+   "label": "납부고지내역조회(보증인)",
+   "visible": false
+  },
+  {
+   "label": "전액상환현황조회(보증인)",
+   "visible": false
+  },
+  {
+   "label": "대출전액상환(보증인)",
+   "visible": false
+  },
+  {
+   "label": "전액상환대상자소명신청",
+   "visible": false
+  },
+  {
+   "label": "전액상환대상자소명내역조회",
+   "visible": false
+  },
+  {
+   "label": "전자송달신청",
+   "visible": false
+  },
+  {
+   "label": "전자송달신청내역",
+   "visible": false
+  },
+  {
+   "label": "나의전자송달확인",
+   "visible": false
+  },
+  {
+   "label": "장기미상환자관리",
+   "visible": false
+  },
+  {
+   "label": "장기미상환 예정자 현황",
+   "visible": false
+  },
+  {
+   "label": "장기미상환자 현황",
+   "visible": false
+  },
+  {
+   "label": "장기미상환자소명신청",
+   "visible": false
+  },
+  {
+   "label": "군복무이자면제",
+   "visible": false
+  },
+  {
+   "label": "군복무이자면제 현황조회",
+   "visible": false
+  },
+  {
+   "label": "군복무이자면제 이의신청",
+   "visible": false
+  },
+  {
+   "label": "군복무이자면제 신청(보증)",
+   "visible": false
+  },
+  {
+   "label": "프리워크아웃",
+   "visible": false
+  },
+  {
+   "label": "신청",
+   "visible": false
+  },
+  {
+   "label": "현황조회",
+   "visible": false
+  },
+  {
+   "label": "농촌학자금대출/무이자대여",
+   "visible": false
+  },
+  {
+   "label": "상환용 가상계좌 조회/영수증 발급",
+   "visible": false
+  },
+  {
+   "label": "상환 유예 및 학적변동 신청",
+   "visible": false
+  },
+  {
+   "label": "상환 유예 이력조회",
+   "visible": false
+  },
+  {
+   "label": "조건변경 신청",
+   "visible": false
+  },
+  {
+   "label": "조건변경 현황조회",
+   "visible": false
+  },
+  {
+   "label": "유예대출",
+   "visible": false
+  },
+  {
+   "label": "특별상환유예대출 신청",
+   "visible": false
+  },
+  {
+   "label": "특별상환유예대출 현황",
+   "visible": false
+  },
+  {
+   "label": "특별상환유예대출 한도변경",
+   "visible": false
+  },
+  {
+   "label": "특별상환유예대출 지급현황",
+   "visible": false
+  },
+  {
+   "label": "군복무이자 납부 유예대출 현황조회",
+   "visible": false
+  },
+  {
+   "label": "미취업자 원리금 유예대출 현황조회",
+   "visible": false
+  },
+  {
+   "label": "전세사기피해자 학자금대출 원리금 상환 지원",
+   "visible": false
+  },
+  {
+   "label": "신청",
+   "visible": false
+  },
+  {
+   "label": "현황조회",
+   "visible": false
+  },
+  {
+   "label": "지자체 이자지원 지급내역 조회",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급 이력",
+   "visible": false
+  },
+  {
+   "label": "상환내역 조회(세액공제용)",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 추인",
+   "visible": false
+  },
+  {
+   "label": "WEST 재정지원 관리",
+   "visible": false
+  },
+  {
+   "label": "합격자 구비서류 등록",
+   "visible": false
+  },
+  {
+   "label": "입금계좌 등록",
+   "visible": false
+  },
+  {
+   "label": "WEST 재정지원금 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금대출 사후관리",
+   "visible": false
+  },
+  {
+   "label": "신용교육",
+   "visible": false
+  },
+  {
+   "label": "불법채권추심 사례 및 채무자권리 안내",
+   "visible": false
+  },
+  {
+   "label": "사후관리 자동이체",
+   "visible": false
+  },
+  {
+   "label": "자동이체계좌 등록내역 조회",
+   "visible": false
+  },
+  {
+   "label": "자동이체계좌 등록/해지",
+   "visible": false
+  },
+  {
+   "label": "신용정보 이용·제공 현황 조회",
+   "visible": false
+  },
+  {
+   "label": "부실채무현황",
+   "visible": false
+  },
+  {
+   "label": "부실채무상환 현황",
+   "visible": false
+  },
+  {
+   "label": "분할상환 약정내역",
+   "visible": false
+  },
+  {
+   "label": "분할상환 약정신청",
+   "visible": false
+  },
+  {
+   "label": "손해금(지연배상금)감면 분할상환약정 신청",
+   "visible": false
+  },
+  {
+   "label": "중소기업 근로자 분할상환약정 신청",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정 조건 변경 신청",
+   "visible": false
+  },
+  {
+   "label": "사회적배려계층 분할상환 유예 신청",
+   "visible": false
+  },
+  {
+   "label": "신용도판단정보 회복 신청",
+   "visible": false
+  },
+  {
+   "label": "신용도판단정보 회복 현황",
+   "visible": false
+  },
+  {
+   "label": "전자채무승인 체결",
+   "visible": false
+  },
+  {
+   "label": "전자채무승인 내역",
+   "visible": false
+  },
+  {
+   "label": "사망·심신장애인 학자금대출 채무면제 신청",
+   "visible": false
+  },
+  {
+   "label": "사망·심신장애인 학자금대출 채무면제 조회",
+   "visible": false
+  },
+  {
+   "label": "외부연계 신용회복지원사업(지자체제외) 신청",
+   "visible": false
+  },
+  {
+   "label": "외부연계 신용회복지원사업(지자체제외) 신청현황",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급 이력",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 학자금 지원구간",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 산정절차",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 경곗값 확인",
+   "visible": false
+  },
+  {
+   "label": "가구원 정보제공 동의",
+   "visible": false
+  },
+  {
+   "label": "소득인정액 산정방식",
+   "visible": false
+  },
+  {
+   "label": "계속 사용신청 안내",
+   "visible": false
+  },
+  {
+   "label": "최신화 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고제 안내",
+   "visible": false
+  },
+  {
+   "label": "소득인정액 모의계산",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 정보 조회",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원구간 최신화 신청",
+   "visible": false
+  },
+  {
+   "label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "visible": false
+  },
+  {
+   "label": "(학생용)가구원 정보제공 동의현황",
+   "visible": false
+  },
+  {
+   "label": "국외 소득·재산 신고 현황",
+   "visible": false
+  },
+  {
+   "label": "가구원 학자금 지원구간 산정 현황",
+   "visible": false
+  },
+  {
+   "label": "학자금 중복지원방지",
+   "visible": false
+  },
+  {
+   "label": "중복지원방지 제도 안내",
+   "visible": false
+  },
+  {
+   "label": "중복지원현황 조회",
+   "visible": false
+  },
+  {
+   "label": "분할상환약정신청",
+   "visible": false
+  },
+  {
+   "label": "상환유예 및 채무승인 신청",
+   "visible": false
+  },
+  {
+   "label": "금융교육",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "인재육성 소개",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "사회리더 대학생 멘토링 안내",
+   "visible": false
+  },
+  {
+   "label": "멘토소개",
+   "visible": false
+  },
+  {
+   "label": "활동엿보기",
+   "visible": false
+  },
+  {
+   "label": "멘토링 신청하기",
+   "visible": false
+  },
+  {
+   "label": "멘토링 활동 관리",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링",
+   "visible": false
+  },
+  {
+   "label": "대학생지식멘토링이란",
+   "visible": false
+  },
+  {
+   "label": "대학생 재능봉사 캠프 사업",
+   "visible": false
+  },
+  {
+   "label": "사업안내",
+   "visible": false
+  },
+  {
+   "label": "대학생 재능봉사 캠프",
+   "visible": false
+  },
+  {
+   "label": "푸른등대 NH농협 재능봉사 캠프",
+   "visible": false
+  },
+  {
+   "label": "멘토신청 (대학생 재능봉사 캠프)",
+   "visible": false
+  },
+  {
+   "label": "멘토신청 (푸른등대 NH농협 재능봉사 캠프)",
+   "visible": false
+  },
+  {
+   "label": "신청내역 조회",
+   "visible": false
+  },
+  {
+   "label": "활동현황 조회",
+   "visible": false
+  },
+  {
+   "label": "봉사활동확인서 발급",
+   "visible": false
+  },
+  {
+   "label": "봉사활동확인서 발급",
+   "visible": false
+  },
+  {
+   "label": "봉사활동확인서 발급이력 조회",
+   "visible": false
+  },
+  {
+   "label": "다문화·탈북학생 멘토링",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "사업신청",
+   "visible": false
+  },
+  {
+   "label": "학업시간표관리",
+   "visible": false
+  },
+  {
+   "label": "업무스케줄",
+   "visible": false
+  },
+  {
+   "label": "근로장학생(멘토서약서)",
+   "visible": false
+  },
+  {
+   "label": "출근부관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 작성 체크리스트",
+   "visible": false
+  },
+  {
+   "label": "출근부 관리",
+   "visible": false
+  },
+  {
+   "label": "위치기반 동의관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 입력방식 변경",
+   "visible": false
+  },
+  {
+   "label": "근로장학기관 평가",
+   "visible": false
+  },
+  {
+   "label": "근로중지 사전신고(해외여행 등)",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급(2012년)",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급(2013년 이후)",
+   "visible": false
+  },
+  {
+   "label": "온라인 사전교육",
+   "visible": false
+  },
+  {
+   "label": "참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "근로기관 참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "활동계획서 관리",
+   "visible": false
+  },
+  {
+   "label": "희망근로지",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청 현황",
+   "visible": false
+  },
+  {
+   "label": "대학생 청소년교육지원장학금",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "사업신청",
+   "visible": false
+  },
+  {
+   "label": "업무스케줄 관리(2021년도이후)",
+   "visible": false
+  },
+  {
+   "label": "서약서/온라인사전교육",
+   "visible": false
+  },
+  {
+   "label": "학업 시간표 관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 작성 체크리스트",
+   "visible": false
+  },
+  {
+   "label": "출근부 관리",
+   "visible": false
+  },
+  {
+   "label": "위치기반 동의 관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 입력방식 변경",
+   "visible": false
+  },
+  {
+   "label": "근로장학기관 평가",
+   "visible": false
+  },
+  {
+   "label": "근로중지 사전신고(해외여행 등)",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(2014년이전)",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(2015년이후)",
+   "visible": false
+  },
+  {
+   "label": "참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "근로기관 참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "희망근로지",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청 현황",
+   "visible": false
+  },
+  {
+   "label": "활동계획서 관리(2021년도이전)",
+   "visible": false
+  },
+  {
+   "label": "대학생 청소년 AI 교육지원장학금",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "사업신청",
+   "visible": false
+  },
+  {
+   "label": "업무스케줄 관리",
+   "visible": false
+  },
+  {
+   "label": "서약서/온라인사전교육",
+   "visible": false
+  },
+  {
+   "label": "학업 시간표 관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 작성 체크리스트",
+   "visible": false
+  },
+  {
+   "label": "출근부 관리",
+   "visible": false
+  },
+  {
+   "label": "위치기반 동의 관리",
+   "visible": false
+  },
+  {
+   "label": "출근부 입력방식 변경",
+   "visible": false
+  },
+  {
+   "label": "활동기관 평가",
+   "visible": false
+  },
+  {
+   "label": "근로중지 사전신고(해외여행 등)",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "근로기관 참여제한 관리",
+   "visible": false
+  },
+  {
+   "label": "희망근로지",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청",
+   "visible": false
+  },
+  {
+   "label": "희망근로지 신청 현황",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "해외연수 지원(공지사항)",
+   "visible": false
+  },
+  {
+   "label": "파란사다리",
+   "visible": false
+  },
+  {
+   "label": "한·일 대학생 연수",
+   "visible": false
+  },
+  {
+   "label": "통학로(路)(통합 학생지원 정보로)",
+   "visible": false
+  },
+  {
+   "label": "통학로 홈",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색(대학생)",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색(고등학생)",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색(해외유학)",
+   "visible": false
+  },
+  {
+   "label": "학자금 지원정보 통합검색(학점은행제)",
+   "visible": false
+  },
+  {
+   "label": "취업정보",
+   "visible": false
+  },
+  {
+   "label": "다른 학자금 추천받기",
+   "visible": false
+  },
+  {
+   "label": "다른 학자금 추천 이력 확인",
+   "visible": false
+  },
+  {
+   "label": "청년지원 사이트",
+   "visible": false
+  },
+  {
+   "label": "주거지원 정보",
+   "visible": false
+  },
+  {
+   "label": "자기학습 정보",
+   "visible": false
+  },
+  {
+   "label": "추천도서 정보",
+   "visible": false
+  },
+  {
+   "label": "봉사활동 정보",
+   "visible": false
+  },
+  {
+   "label": "해외연수 정보",
+   "visible": false
+  },
+  {
+   "label": "진로탐색 정보",
+   "visible": false
+  },
+  {
+   "label": "취업지원 정보",
+   "visible": false
+  },
+  {
+   "label": "청년지원 정보",
+   "visible": false
+  },
+  {
+   "label": "등록금 통계 정보",
+   "visible": false
+  },
+  {
+   "label": "장학금 통계 정보",
+   "visible": false
+  },
+  {
+   "label": "취업정보",
+   "visible": false
+  },
+  {
+   "label": "청년지원 프로그램",
+   "visible": false
+  },
+  {
+   "label": "자유학기제",
+   "visible": false
+  },
+  {
+   "label": "프로그램 안내",
+   "visible": false
+  },
+  {
+   "label": "운영현황",
+   "visible": false
+  },
+  {
+   "label": "프로그램 미리보기",
+   "visible": false
+  },
+  {
+   "label": "프로그램 신청안내",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상",
+   "visible": false
+  },
+  {
+   "label": "대한민국 인재상 사업 안내",
+   "visible": false
+  },
+  {
+   "label": "신청하기",
+   "visible": false
+  },
+  {
+   "label": "신청 및 심사현황",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "기숙사소개",
+   "visible": false
+  },
+  {
+   "label": "연합생활관",
+   "visible": false
+  },
+  {
+   "label": "사업연혁",
+   "visible": false
+  },
+  {
+   "label": "생활관현황",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "시설안내",
+   "visible": false
+  },
+  {
+   "label": "주요시설안내",
+   "visible": false
+  },
+  {
+   "label": "관생실/장애인실",
+   "visible": false
+  },
+  {
+   "label": "생활관전경",
+   "visible": false
+  },
+  {
+   "label": "가족룸",
+   "visible": false
+  },
+  {
+   "label": "생활안내",
+   "visible": false
+  },
+  {
+   "label": "생활수칙",
+   "visible": false
+  },
+  {
+   "label": "입주및퇴실",
+   "visible": false
+  },
+  {
+   "label": "입주안내",
+   "visible": false
+  },
+  {
+   "label": "비용안내",
+   "visible": false
+  },
+  {
+   "label": "퇴실안내",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "입주신청",
+   "visible": false
+  },
+  {
+   "label": "신청정보조회",
+   "visible": false
+  },
+  {
+   "label": "수납/고지서 발급",
+   "visible": false
+  },
+  {
+   "label": "나의정보",
+   "visible": false
+  },
+  {
+   "label": "외출외박신청",
+   "visible": false
+  },
+  {
+   "label": "가족룸신청",
+   "visible": false
+  },
+  {
+   "label": "공용시설신청",
+   "visible": false
+  },
+  {
+   "label": "호실변경신청",
+   "visible": false
+  },
+  {
+   "label": "상담신청",
+   "visible": false
+  },
+  {
+   "label": "퇴실신청",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "국내 연합기숙사 통합 안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "시설고장신고",
+   "visible": false
+  },
+  {
+   "label": "주간식단표",
+   "visible": false
+  },
+  {
+   "label": "포토갤러리",
+   "visible": false
+  },
+  {
+   "label": "자치위원회",
+   "visible": false
+  },
+  {
+   "label": "창업기숙사",
+   "visible": false
+  },
+  {
+   "label": "사업소개",
+   "visible": false
+  },
+  {
+   "label": "입주신청",
+   "visible": false
+  },
+  {
+   "label": "나의정보",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공간예약",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "고객센터 소개",
+   "visible": false
+  },
+  {
+   "label": "먼저확인해요",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "질문있어요",
+   "visible": false
+  },
+  {
+   "label": "온라인상담",
+   "visible": false
+  },
+  {
+   "label": "채팅·챗봇 상담",
+   "visible": false
+  },
+  {
+   "label": "화면공유상담",
+   "visible": false
+  },
+  {
+   "label": "전화상담",
+   "visible": false
+  },
+  {
+   "label": "방문상담",
+   "visible": false
+  },
+  {
+   "label": "의견있어요",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "고객제안",
+   "visible": false
+  },
+  {
+   "label": "전자민원",
+   "visible": false
+  },
+  {
+   "label": "행정심판",
+   "visible": false
+  },
+  {
+   "label": "공공재정환수",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "환수관리",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "규제입증 요청",
+   "visible": false
+  },
+  {
+   "label": "기업성장응답센터",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "거래희망 제안등록",
+   "visible": false
+  },
+  {
+   "label": "기업민원 피해신고",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "고객헌장",
+   "visible": false
+  },
+  {
+   "label": "기업민원 보호 서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "기관현황",
+   "visible": false
+  },
+  {
+   "label": "이사장 소개",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "임원현황",
+   "visible": false
+  },
+  {
+   "label": "조직도 및 부서 안내",
+   "visible": false
+  },
+  {
+   "label": "업무협약 체결현황",
+   "visible": false
+  },
+  {
+   "label": "CI/캐릭터 소개",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "재단이 걸어온 길",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역대이사장",
+   "visible": false
+  },
+  {
+   "label": "한국장학재단 역사",
+   "visible": false
+  },
+  {
+   "label": "경영이념",
+   "visible": false
+  },
+  {
+   "label": "설립취지",
+   "visible": false
+  },
+  {
+   "label": "이사회",
+   "visible": false
+  },
+  {
+   "label": "감사활동",
+   "visible": false
+  },
+  {
+   "label": "감사제보센터",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "상임감사신문고",
+   "visible": false
+  },
+  {
+   "label": "내부부조리신고",
+   "visible": false
+  },
+  {
+   "label": "공익신고센터",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "윤리경영",
+   "visible": false
+  },
+  {
+   "label": "반부패 청렴",
+   "visible": false
+  },
+  {
+   "label": "갑질근절",
+   "visible": false
+  },
+  {
+   "label": "외부주요평가",
+   "visible": false
+  },
+  {
+   "label": "업무공개",
+   "visible": false
+  },
+  {
+   "label": "사회공헌",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영",
+   "visible": false
+  },
+  {
+   "label": "인권경영 추진실적",
+   "visible": false
+  },
+  {
+   "label": "안전보건경영",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "재단 동정",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "입찰 및 계약정보",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보실",
+   "visible": false
+  },
+  {
+   "label": "소셜미디어",
+   "visible": false
+  },
+  {
+   "label": "한국장학 리뷰",
+   "visible": false
+  },
+  {
+   "label": "한국장학 매거진",
+   "visible": false
+  },
+  {
+   "label": "대학생홍보대사",
+   "visible": false
+  },
+  {
+   "label": "국제학자금포럼",
+   "visible": false
+  },
+  {
+   "label": "사업설명회",
+   "visible": false
+  },
+  {
+   "label": "신청서 작성",
+   "visible": false
+  },
+  {
+   "label": "접수확인",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이메일집단수집거부",
+   "visible": false
+  },
+  {
+   "label": "저작권정책",
+   "visible": false
+  },
+  {
+   "label": "웹 접근성 품질인증 마크 획득",
+   "visible": false
+  },
+  {
+   "label": "모두 열기",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "정보공개청구",
+   "visible": false
+  },
+  {
+   "label": "정보공개현황",
+   "visible": false
+  },
+  {
+   "label": "사업실명제",
+   "visible": false
+  },
+  {
+   "label": "정보공개 고객의 소리함",
+   "visible": false
+  },
+  {
+   "label": "정보공개 모니터단",
+   "visible": false
+  },
+  {
+   "label": "정보공개심의회 회의 결과",
+   "visible": false
+  },
+  {
+   "label": "경영공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 안내",
+   "visible": false
+  },
+  {
+   "label": "경영공시 연혁",
+   "visible": false
+  },
+  {
+   "label": "경영공시담당자",
+   "visible": false
+  },
+  {
+   "label": "통합공시",
+   "visible": false
+  },
+  {
+   "label": "자체공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 개선의견",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  }
+ ]
+}

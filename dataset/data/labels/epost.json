@@ -1,0 +1,1642 @@
+{
+ "url": "https://www.epost.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주 메뉴바로가기",
+   "visible": true
+  },
+  {
+   "label": "본문 내용바로가기",
+   "visible": true
+  },
+  {
+   "label": "하단 내용바로가기",
+   "visible": true
+  },
+  {
+   "label": "우편",
+   "visible": true
+  },
+  {
+   "label": "쇼핑",
+   "visible": true
+  },
+  {
+   "label": "우편",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "사이트 안내",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "메인이동",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "우편",
+   "visible": true
+  },
+  {
+   "label": "e-그린우편(舊 전자우편)",
+   "visible": true
+  },
+  {
+   "label": "e-그린우편",
+   "visible": true
+  },
+  {
+   "label": "맞춤형편지",
+   "visible": true
+  },
+  {
+   "label": "생활정보홍보우편",
+   "visible": true
+  },
+  {
+   "label": "신청접수",
+   "visible": true
+  },
+  {
+   "label": "제작/배달현황 조회",
+   "visible": true
+  },
+  {
+   "label": "증명서비스",
+   "visible": true
+  },
+  {
+   "label": "내용증명",
+   "visible": true
+  },
+  {
+   "label": "발송 후 내용증명",
+   "visible": true
+  },
+  {
+   "label": "발송 후 배달증명",
+   "visible": true
+  },
+  {
+   "label": "발송인용 등본파일",
+   "visible": true
+  },
+  {
+   "label": "간편사전접수",
+   "visible": true
+  },
+  {
+   "label": "우편함 준등기 (소형포장물)",
+   "visible": true
+  },
+  {
+   "label": "등기통상(편지·서류)",
+   "visible": true
+  },
+  {
+   "label": "창구소포「우체국/ (Eco)우체통」",
+   "visible": true
+  },
+  {
+   "label": "국제우편",
+   "visible": true
+  },
+  {
+   "label": "주소라벨인쇄 (등기통상)",
+   "visible": true
+  },
+  {
+   "label": "이용내역조회/취소",
+   "visible": true
+  },
+  {
+   "label": "부가서비스",
+   "visible": true
+  },
+  {
+   "label": "현금배달",
+   "visible": true
+  },
+  {
+   "label": "주거이전서비스 신청/결제/취소",
+   "visible": true
+  },
+  {
+   "label": "수취인 배달장소 변경서비스",
+   "visible": true
+  },
+  {
+   "label": "무인우체국 가입",
+   "visible": true
+  },
+  {
+   "label": "나의 이용정보",
+   "visible": true
+  },
+  {
+   "label": "이용내역 조회",
+   "visible": true
+  },
+  {
+   "label": "비회원 이용내역 조회",
+   "visible": true
+  },
+  {
+   "label": "방문결제영수증출력",
+   "visible": true
+  },
+  {
+   "label": "모바일영수증 보관함",
+   "visible": true
+  },
+  {
+   "label": "우체국쇼핑",
+   "visible": true
+  },
+  {
+   "label": "특산물",
+   "visible": true
+  },
+  {
+   "label": "꽃배달",
+   "visible": true
+  },
+  {
+   "label": "전통시장",
+   "visible": true
+  },
+  {
+   "label": "해외배송",
+   "visible": true
+  },
+  {
+   "label": "우체국B2B",
+   "visible": true
+  },
+  {
+   "label": "국내소포",
+   "visible": true
+  },
+  {
+   "label": "방문접수소포(픽업)",
+   "visible": true
+  },
+  {
+   "label": "방문접수소포 예약",
+   "visible": true
+  },
+  {
+   "label": "방문접수소포 반품예약",
+   "visible": true
+  },
+  {
+   "label": "예약조회/취소",
+   "visible": true
+  },
+  {
+   "label": "배달조회",
+   "visible": true
+  },
+  {
+   "label": "창구소포「우체국/ (Eco)우체통」",
+   "visible": true
+  },
+  {
+   "label": "창구소포 간편사전접수",
+   "visible": true
+  },
+  {
+   "label": "이용내역 조회/취소",
+   "visible": true
+  },
+  {
+   "label": "라벨 인쇄",
+   "visible": true
+  },
+  {
+   "label": "착불배달우편물 요금 결제/조회",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "요금안내",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "취급제한품목",
+   "visible": true
+  },
+  {
+   "label": "보험취급 및 손해배상",
+   "visible": true
+  },
+  {
+   "label": "EMS·국제우편",
+   "visible": true
+  },
+  {
+   "label": "EMS·국제우편 예약",
+   "visible": true
+  },
+  {
+   "label": "국제우편스마트접수",
+   "visible": true
+  },
+  {
+   "label": "예약조회/취소",
+   "visible": true
+  },
+  {
+   "label": "행방조회/조사청구",
+   "visible": true
+  },
+  {
+   "label": "인터넷 행방조회",
+   "visible": true
+  },
+  {
+   "label": "인터넷 행방조사청구",
+   "visible": true
+  },
+  {
+   "label": "서면 행방조사",
+   "visible": true
+  },
+  {
+   "label": "주요 우정청연락처",
+   "visible": true
+  },
+  {
+   "label": "손해배상규정",
+   "visible": true
+  },
+  {
+   "label": "통관절차대행수수료 납부/조회",
+   "visible": true
+  },
+  {
+   "label": "서비스안내",
+   "visible": true
+  },
+  {
+   "label": "서비스개요",
+   "visible": true
+  },
+  {
+   "label": "서비스절차",
+   "visible": true
+  },
+  {
+   "label": "접수가능국가",
+   "visible": true
+  },
+  {
+   "label": "보낼수있는물품/ 보낼수없는물품",
+   "visible": true
+  },
+  {
+   "label": "EMS/EMS프리미엄",
+   "visible": true
+  },
+  {
+   "label": "K-Packet",
+   "visible": true
+  },
+  {
+   "label": "국제 소포/통상",
+   "visible": true
+  },
+  {
+   "label": "EMS/K-Packet계약제도",
+   "visible": true
+  },
+  {
+   "label": "EMS이용계약안내",
+   "visible": true
+  },
+  {
+   "label": "K-Packet이용계약안내",
+   "visible": true
+  },
+  {
+   "label": "우체국 포워딩(국제물류) 서비스",
+   "visible": true
+  },
+  {
+   "label": "유용한 국제특송정보",
+   "visible": true
+  },
+  {
+   "label": "우표·엽서·카드",
+   "visible": true
+  },
+  {
+   "label": "기념우표 사전예약판매",
+   "visible": true
+  },
+  {
+   "label": "우표류",
+   "visible": true
+  },
+  {
+   "label": "기념우표",
+   "visible": true
+  },
+  {
+   "label": "일반우표",
+   "visible": true
+  },
+  {
+   "label": "우표책ㆍ첩",
+   "visible": true
+  },
+  {
+   "label": "초일봉투",
+   "visible": true
+  },
+  {
+   "label": "나만의우표",
+   "visible": true
+  },
+  {
+   "label": "인터넷우표",
+   "visible": true
+  },
+  {
+   "label": "엽서류",
+   "visible": true
+  },
+  {
+   "label": "그림엽서",
+   "visible": true
+  },
+  {
+   "label": "기념엽서",
+   "visible": true
+  },
+  {
+   "label": "e-그린엽서",
+   "visible": true
+  },
+  {
+   "label": "고객맞춤형엽서",
+   "visible": true
+  },
+  {
+   "label": "모바일엽서",
+   "visible": true
+  },
+  {
+   "label": "축하카드류",
+   "visible": true
+  },
+  {
+   "label": "축하카드",
+   "visible": true
+  },
+  {
+   "label": "연하카드",
+   "visible": true
+  },
+  {
+   "label": "맞춤형 카드",
+   "visible": true
+  },
+  {
+   "label": "한국우표포털",
+   "visible": true
+  },
+  {
+   "label": "나의 이용정보",
+   "visible": true
+  },
+  {
+   "label": "골드바·우체국알뜰폰",
+   "visible": true
+  },
+  {
+   "label": "골드바",
+   "visible": true
+  },
+  {
+   "label": "오롯골드바",
+   "visible": true
+  },
+  {
+   "label": "우표형골드바",
+   "visible": true
+  },
+  {
+   "label": "미니골드바",
+   "visible": true
+  },
+  {
+   "label": "카카오골드바",
+   "visible": true
+  },
+  {
+   "label": "십이지신골드바",
+   "visible": true
+  },
+  {
+   "label": "우체국알뜰폰",
+   "visible": true
+  },
+  {
+   "label": "추천 상품",
+   "visible": true
+  },
+  {
+   "label": "온라인전용요금제",
+   "visible": true
+  },
+  {
+   "label": "전체요금제",
+   "visible": true
+  },
+  {
+   "label": "단말기",
+   "visible": true
+  },
+  {
+   "label": "판매우체국찾기",
+   "visible": true
+  },
+  {
+   "label": "문의게시판",
+   "visible": true
+  },
+  {
+   "label": "신청내역조회(O2O불가)",
+   "visible": true
+  },
+  {
+   "label": "모바일우편함",
+   "visible": true
+  },
+  {
+   "label": "서비스 안내",
+   "visible": true
+  },
+  {
+   "label": "조회 서비스",
+   "visible": true
+  },
+  {
+   "label": "우편번호 안내/검색",
+   "visible": true
+  },
+  {
+   "label": "집배코드 부여 서비스",
+   "visible": true
+  },
+  {
+   "label": "국내우편 배송조회",
+   "visible": true
+  },
+  {
+   "label": "국내/국제 우편요금 조회",
+   "visible": true
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "이벤트",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "서식",
+   "visible": true
+  },
+  {
+   "label": "고객불편신고",
+   "visible": true
+  },
+  {
+   "label": "칭찬합니다",
+   "visible": true
+  },
+  {
+   "label": "국민신문고",
+   "visible": true
+  },
+  {
+   "label": "110채팅/화상(수화)상담",
+   "visible": true
+  },
+  {
+   "label": "전국 우체국 이용안내",
+   "visible": true
+  },
+  {
+   "label": "우편",
+   "visible": true
+  },
+  {
+   "label": "e-그린우편(舊 전자우편)",
+   "visible": true
+  },
+  {
+   "label": "e-그린우편",
+   "visible": true
+  },
+  {
+   "label": "맞춤형편지",
+   "visible": true
+  },
+  {
+   "label": "생활정보홍보우편",
+   "visible": true
+  },
+  {
+   "label": "신청접수",
+   "visible": true
+  },
+  {
+   "label": "제작/배달현황 조회",
+   "visible": true
+  },
+  {
+   "label": "증명서비스",
+   "visible": true
+  },
+  {
+   "label": "내용증명",
+   "visible": true
+  },
+  {
+   "label": "발송 후 내용증명",
+   "visible": true
+  },
+  {
+   "label": "발송 후 배달증명",
+   "visible": true
+  },
+  {
+   "label": "발송인용 등본파일",
+   "visible": true
+  },
+  {
+   "label": "간편사전접수",
+   "visible": true
+  },
+  {
+   "label": "우편함 준등기(소형포장물)",
+   "visible": true
+  },
+  {
+   "label": "등기통상(편지·서류)",
+   "visible": true
+  },
+  {
+   "label": "창구소포「우체국/(Eco)우체통」",
+   "visible": true
+  },
+  {
+   "label": "국제우편",
+   "visible": true
+  },
+  {
+   "label": "주소라벨인쇄(등기통상)",
+   "visible": true
+  },
+  {
+   "label": "이용내역조회/취소",
+   "visible": true
+  },
+  {
+   "label": "부가서비스",
+   "visible": true
+  },
+  {
+   "label": "현금배달",
+   "visible": true
+  },
+  {
+   "label": "주거이전서비스 신청/결제/취소",
+   "visible": true
+  },
+  {
+   "label": "수취인 배달장소 변경서비스",
+   "visible": true
+  },
+  {
+   "label": "무인우체국 가입",
+   "visible": true
+  },
+  {
+   "label": "나의 이용정보",
+   "visible": true
+  },
+  {
+   "label": "나의 이용정보",
+   "visible": true
+  },
+  {
+   "label": "비회원 이용내역 조회",
+   "visible": true
+  },
+  {
+   "label": "방문결제영수증출력",
+   "visible": true
+  },
+  {
+   "label": "모바일영수증 보관함",
+   "visible": true
+  },
+  {
+   "label": "우체국쇼핑",
+   "visible": true
+  },
+  {
+   "label": "특산물",
+   "visible": true
+  },
+  {
+   "label": "꽃배달",
+   "visible": true
+  },
+  {
+   "label": "전통시장",
+   "visible": true
+  },
+  {
+   "label": "해외배송",
+   "visible": true
+  },
+  {
+   "label": "우체국B2B",
+   "visible": true
+  },
+  {
+   "label": "국내소포",
+   "visible": true
+  },
+  {
+   "label": "방문접수소포(픽업)",
+   "visible": true
+  },
+  {
+   "label": "방문접수소포 예약",
+   "visible": true
+  },
+  {
+   "label": "방문접수소포 반품예약",
+   "visible": true
+  },
+  {
+   "label": "예약조회/취소",
+   "visible": true
+  },
+  {
+   "label": "배달조회",
+   "visible": true
+  },
+  {
+   "label": "창구소포「우체국/ (Eco)우체통」",
+   "visible": true
+  },
+  {
+   "label": "창구소포 간편사전접수",
+   "visible": true
+  },
+  {
+   "label": "이용내역 조회/취소",
+   "visible": true
+  },
+  {
+   "label": "라벨 인쇄",
+   "visible": true
+  },
+  {
+   "label": "착불배달우편물 요금 결제/조회",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "요금안내",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "취급제한품목",
+   "visible": true
+  },
+  {
+   "label": "보험취급 및 손해배상",
+   "visible": true
+  },
+  {
+   "label": "EMS·국제우편",
+   "visible": true
+  },
+  {
+   "label": "EMS·국제우편 예약",
+   "visible": true
+  },
+  {
+   "label": "국제우편스마트접수",
+   "visible": true
+  },
+  {
+   "label": "예약조회/취소",
+   "visible": true
+  },
+  {
+   "label": "국가별 요금안내",
+   "visible": true
+  },
+  {
+   "label": "배달소요일/요금조회",
+   "visible": true
+  },
+  {
+   "label": "국제우편 요금표",
+   "visible": true
+  },
+  {
+   "label": "국가별 요금적용 지역",
+   "visible": true
+  },
+  {
+   "label": "주요국가 휴일정보",
+   "visible": true
+  },
+  {
+   "label": "부가취급 수수료",
+   "visible": true
+  },
+  {
+   "label": "행방조회/조사청구",
+   "visible": true
+  },
+  {
+   "label": "인터넷 행방조회",
+   "visible": true
+  },
+  {
+   "label": "인터넷 행방조사청구",
+   "visible": true
+  },
+  {
+   "label": "서면 행방조사",
+   "visible": true
+  },
+  {
+   "label": "주요 우정청연락처",
+   "visible": true
+  },
+  {
+   "label": "손해배상규정",
+   "visible": true
+  },
+  {
+   "label": "통관절차대행수수료 납부/조회",
+   "visible": true
+  },
+  {
+   "label": "서비스안내",
+   "visible": true
+  },
+  {
+   "label": "서비스개요",
+   "visible": true
+  },
+  {
+   "label": "서비스절차",
+   "visible": true
+  },
+  {
+   "label": "접수가능국가",
+   "visible": true
+  },
+  {
+   "label": "보낼수있는물품/보낼수없는물품",
+   "visible": true
+  },
+  {
+   "label": "EMS/EMS프리미엄",
+   "visible": true
+  },
+  {
+   "label": "K-Packet",
+   "visible": true
+  },
+  {
+   "label": "국제 소포/통상",
+   "visible": true
+  },
+  {
+   "label": "EMS/K-Packet계약제도",
+   "visible": true
+  },
+  {
+   "label": "EMS이용계약안내",
+   "visible": true
+  },
+  {
+   "label": "K-Packet이용계약안내",
+   "visible": true
+  },
+  {
+   "label": "우체국 포워딩(국제물류) 서비스",
+   "visible": true
+  },
+  {
+   "label": "유용한 국제특송정보",
+   "visible": true
+  },
+  {
+   "label": "세계주요국가시간",
+   "visible": true
+  },
+  {
+   "label": "주요물품 영문표기",
+   "visible": true
+  },
+  {
+   "label": "상품(HSCODE)검색",
+   "visible": true
+  },
+  {
+   "label": "상업송장쓰는법",
+   "visible": true
+  },
+  {
+   "label": "수출우편물 발송확인",
+   "visible": true
+  },
+  {
+   "label": "미국행식품사전신고",
+   "visible": true
+  },
+  {
+   "label": "국제우편물 동·식물 검역 안내",
+   "visible": true
+  },
+  {
+   "label": "브러싱 스캠 안내",
+   "visible": true
+  },
+  {
+   "label": "우표ㆍ엽서ㆍ카드",
+   "visible": true
+  },
+  {
+   "label": "기념우표 사전예약판매",
+   "visible": true
+  },
+  {
+   "label": "우표류",
+   "visible": true
+  },
+  {
+   "label": "기념우표",
+   "visible": true
+  },
+  {
+   "label": "일반우표",
+   "visible": true
+  },
+  {
+   "label": "우표책ㆍ첩",
+   "visible": true
+  },
+  {
+   "label": "초일봉투",
+   "visible": true
+  },
+  {
+   "label": "나만의우표",
+   "visible": true
+  },
+  {
+   "label": "인터넷우표",
+   "visible": true
+  },
+  {
+   "label": "엽서류",
+   "visible": true
+  },
+  {
+   "label": "그림엽서",
+   "visible": true
+  },
+  {
+   "label": "기념엽서",
+   "visible": true
+  },
+  {
+   "label": "e-그린엽서",
+   "visible": true
+  },
+  {
+   "label": "고객맞춤형엽서",
+   "visible": true
+  },
+  {
+   "label": "모바일엽서",
+   "visible": true
+  },
+  {
+   "label": "축하카드류",
+   "visible": true
+  },
+  {
+   "label": "축하카드",
+   "visible": true
+  },
+  {
+   "label": "연하카드",
+   "visible": true
+  },
+  {
+   "label": "맞춤형 카드",
+   "visible": true
+  },
+  {
+   "label": "한국우표포털",
+   "visible": true
+  },
+  {
+   "label": "나의 이용정보",
+   "visible": true
+  },
+  {
+   "label": "골드바ㆍ우체국알뜰폰",
+   "visible": true
+  },
+  {
+   "label": "골드바",
+   "visible": true
+  },
+  {
+   "label": "오롯골드바",
+   "visible": true
+  },
+  {
+   "label": "우표형골드바",
+   "visible": true
+  },
+  {
+   "label": "미니골드바",
+   "visible": true
+  },
+  {
+   "label": "카카오골드바",
+   "visible": true
+  },
+  {
+   "label": "십이지신골드바",
+   "visible": true
+  },
+  {
+   "label": "우체국알뜰폰",
+   "visible": true
+  },
+  {
+   "label": "추천 상품",
+   "visible": true
+  },
+  {
+   "label": "온라인전용요금제",
+   "visible": true
+  },
+  {
+   "label": "전체요금제",
+   "visible": true
+  },
+  {
+   "label": "단말기",
+   "visible": true
+  },
+  {
+   "label": "알뜰폰 소개",
+   "visible": true
+  },
+  {
+   "label": "가입절차",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "판매우체국찾기",
+   "visible": true
+  },
+  {
+   "label": "문의게시판",
+   "visible": true
+  },
+  {
+   "label": "신청내역조회(O2O불가)",
+   "visible": true
+  },
+  {
+   "label": "모바일우편함",
+   "visible": true
+  },
+  {
+   "label": "서비스 안내",
+   "visible": true
+  },
+  {
+   "label": "계약고객전용",
+   "visible": true
+  },
+  {
+   "label": "우체국보험 다이렉트 고객만족도 설문 이벤트",
+   "visible": true
+  },
+  {
+   "label": "우체국 잇다플러스 정기예금 이벤트",
+   "visible": true
+  },
+  {
+   "label": "우체국쇼핑 40주년 포상 공고",
+   "visible": false
+  },
+  {
+   "label": "우체국 청년 미래적금 2차 판매 안내",
+   "visible": false
+  },
+  {
+   "label": "우체국 다이렉트 연금 저축보험 이벤트",
+   "visible": false
+  },
+  {
+   "label": "뉴든든자녀지킴이 우체국보험",
+   "visible": false
+  },
+  {
+   "label": "하나로OK 우체국보험",
+   "visible": false
+  },
+  {
+   "label": "계약 준등기(MINI) 우편서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "prev",
+   "visible": true
+  },
+  {
+   "label": "pause",
+   "visible": true
+  },
+  {
+   "label": "next",
+   "visible": true
+  },
+  {
+   "label": "MORE",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "조회",
+   "visible": true
+  },
+  {
+   "label": "전화번호로 조회",
+   "visible": true
+  },
+  {
+   "label": "영수증(접수)번호로 조회",
+   "visible": true
+  },
+  {
+   "label": "국내/국제 우편요금 조회",
+   "visible": true
+  },
+  {
+   "label": "연하카드",
+   "visible": true
+  },
+  {
+   "label": "쇼핑",
+   "visible": true
+  },
+  {
+   "label": "축하카드",
+   "visible": true
+  },
+  {
+   "label": "우표",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "2027 우체국 연하카드 사전예약 판매 이벤트",
+   "visible": true
+  },
+  {
+   "label": "우체국보험 다이렉트 고객만족도 설문 이벤트..",
+   "visible": true
+  },
+  {
+   "label": "EMS 프리미엄 관부가세 관련 유의사항",
+   "visible": true
+  },
+  {
+   "label": "브러싱스캠 대국민 행동요령 안내",
+   "visible": true
+  },
+  {
+   "label": "우체국 청년 미래적금 2차 판매 안내",
+   "visible": true
+  },
+  {
+   "label": "우체국 다이렉트 연금 저축보험 이벤트",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "이벤트",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "우체국 알뜰폰",
+   "visible": true
+  },
+  {
+   "label": "국내소포",
+   "visible": true
+  },
+  {
+   "label": "국제우편",
+   "visible": true
+  },
+  {
+   "label": "소형포장물",
+   "visible": true
+  },
+  {
+   "label": "국내등기",
+   "visible": true
+  },
+  {
+   "label": "국내소포",
+   "visible": true
+  },
+  {
+   "label": "국제우편",
+   "visible": true
+  },
+  {
+   "label": "나의이용정보",
+   "visible": true
+  },
+  {
+   "label": "집배코드부여",
+   "visible": true
+  },
+  {
+   "label": "우편번호찾기",
+   "visible": true
+  },
+  {
+   "label": "서비스이용안내",
+   "visible": true
+  },
+  {
+   "label": "전국우체국안내",
+   "visible": true
+  },
+  {
+   "label": "자주묻는질문",
+   "visible": true
+  },
+  {
+   "label": "착불우편결제",
+   "visible": true
+  },
+  {
+   "label": "요금조회",
+   "visible": true
+  },
+  {
+   "label": "우체국택배 간편견적",
+   "visible": true
+  },
+  {
+   "label": "인터넷우체국소개",
+   "visible": true
+  },
+  {
+   "label": "전국 우체국 이용안내",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "웹접근성정책",
+   "visible": true
+  },
+  {
+   "label": "우체국예금/보험",
+   "visible": true
+  },
+  {
+   "label": "이동",
+   "visible": true
+  },
+  {
+   "label": "채팅상담",
+   "visible": true
+  },
+  {
+   "label": "복 한송이, 정미년_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복 한송이,...",
+   "visible": true
+  },
+  {
+   "label": "양의 기운이 솟아나는 2027_사전예약",
+   "visible": true
+  },
+  {
+   "label": "양의 기운이...",
+   "visible": true
+  },
+  {
+   "label": "붉은 양의 새해 인사_사전예약",
+   "visible": true
+  },
+  {
+   "label": "붉은 양의 ...",
+   "visible": true
+  },
+  {
+   "label": "양(羊)껏 복 받으세요_사전예약",
+   "visible": true
+  },
+  {
+   "label": "양(羊)껏 ...",
+   "visible": true
+  },
+  {
+   "label": "풍요기원(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "풍요기원(행...",
+   "visible": true
+  },
+  {
+   "label": "복이 술술(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복이 술술(...",
+   "visible": true
+  },
+  {
+   "label": "복 많이 받으세요(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복 많이 받...",
+   "visible": true
+  },
+  {
+   "label": "새해인사(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "새해인사(행...",
+   "visible": true
+  },
+  {
+   "label": "한올의 안부(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "한올의 안부...",
+   "visible": true
+  },
+  {
+   "label": "경쾌한 새해(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "경쾌한 새해...",
+   "visible": true
+  },
+  {
+   "label": "복 한송이, 정미년(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복 한송이,...",
+   "visible": true
+  },
+  {
+   "label": "양의 기운이 솟아나는 2027(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "양의 기운이...",
+   "visible": true
+  },
+  {
+   "label": "붉은 양의 새해 인사(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "붉은 양의 ...",
+   "visible": true
+  },
+  {
+   "label": "양(羊)껏 복 받으세요(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "양(羊)껏 ...",
+   "visible": true
+  },
+  {
+   "label": "풍요기원_사전예약",
+   "visible": true
+  },
+  {
+   "label": "풍요기원_사...",
+   "visible": true
+  },
+  {
+   "label": "복이 술술_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복이 술술_...",
+   "visible": true
+  },
+  {
+   "label": "복 많이 받으세요_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복 많이 받...",
+   "visible": true
+  },
+  {
+   "label": "새해인사_사전예약",
+   "visible": true
+  },
+  {
+   "label": "새해인사_사...",
+   "visible": true
+  },
+  {
+   "label": "한올의 안부_사전예약",
+   "visible": true
+  },
+  {
+   "label": "한올의 안부...",
+   "visible": true
+  },
+  {
+   "label": "경쾌한 새해_사전예약",
+   "visible": true
+  },
+  {
+   "label": "경쾌한 새해...",
+   "visible": true
+  },
+  {
+   "label": "복 한송이, 정미년_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복 한송이,...",
+   "visible": true
+  },
+  {
+   "label": "양의 기운이 솟아나는 2027_사전예약",
+   "visible": true
+  },
+  {
+   "label": "양의 기운이...",
+   "visible": true
+  },
+  {
+   "label": "붉은 양의 새해 인사_사전예약",
+   "visible": true
+  },
+  {
+   "label": "붉은 양의 ...",
+   "visible": true
+  },
+  {
+   "label": "양(羊)껏 복 받으세요_사전예약",
+   "visible": true
+  },
+  {
+   "label": "양(羊)껏 ...",
+   "visible": true
+  },
+  {
+   "label": "풍요기원(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "풍요기원(행...",
+   "visible": true
+  },
+  {
+   "label": "복이 술술(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복이 술술(...",
+   "visible": true
+  },
+  {
+   "label": "복 많이 받으세요(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "복 많이 받...",
+   "visible": true
+  },
+  {
+   "label": "새해인사(행운카드동봉)_사전예약",
+   "visible": true
+  },
+  {
+   "label": "새해인사(행...",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "Prev",
+   "visible": false
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "Start",
+   "visible": true
+  },
+  {
+   "label": "Stop",
+   "visible": false
+  },
+  {
+   "label": "춘천 이경자님의 춘천닭...",
+   "visible": false
+  },
+  {
+   "label": "[승혜축산] 한우 양지...",
+   "visible": false
+  },
+  {
+   "label": "천년취떡",
+   "visible": false
+  },
+  {
+   "label": "구록원 보은 대추즙 대...",
+   "visible": false
+  },
+  {
+   "label": "꿈을 향한 첫걸음",
+   "visible": false
+  },
+  {
+   "label": "꿈을 향한 첫걸음",
+   "visible": false
+  },
+  {
+   "label": "꽃다발 한가득",
+   "visible": false
+  },
+  {
+   "label": "꽃다발 한가득",
+   "visible": false
+  },
+  {
+   "label": "더 많은 기쁜 날",
+   "visible": false
+  },
+  {
+   "label": "더 많은 기쁜 날",
+   "visible": false
+  },
+  {
+   "label": "생일 축하",
+   "visible": false
+  },
+  {
+   "label": "생일 축하",
+   "visible": false
+  },
+  {
+   "label": "훈맹정음 반포 100...",
+   "visible": false
+  },
+  {
+   "label": "페이커 - 전설의 시...",
+   "visible": false
+  },
+  {
+   "label": "페이커 - 전설을 넘...",
+   "visible": false
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "url": "https://www.4insure.or.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험정보연계센터 자세히보기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": true
+  },
+  {
+   "label": "사업장 로그인",
+   "visible": true
+  },
+  {
+   "label": "개인 로그인",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "신고·신청",
+   "visible": true
+  },
+  {
+   "label": "사업장회원",
+   "visible": false
+  },
+  {
+   "label": "사업장 업무",
+   "visible": false
+  },
+  {
+   "label": "성립",
+   "visible": false
+  },
+  {
+   "label": "내용변경",
+   "visible": false
+  },
+  {
+   "label": "탈퇴",
+   "visible": false
+  },
+  {
+   "label": "두루누리 보험료지원",
+   "visible": false
+  },
+  {
+   "label": "가사근로자 보험료지원",
+   "visible": false
+  },
+  {
+   "label": "자동이체 신청",
+   "visible": false
+  },
+  {
+   "label": "가입자 업무",
+   "visible": false
+  },
+  {
+   "label": "자격취득",
+   "visible": false
+  },
+  {
+   "label": "내용변경",
+   "visible": false
+  },
+  {
+   "label": "자격상실",
+   "visible": false
+  },
+  {
+   "label": "피부양자 신고",
+   "visible": false
+  },
+  {
+   "label": "휴직 등",
+   "visible": false
+  },
+  {
+   "label": "보수월액",
+   "visible": false
+  },
+  {
+   "label": "이직확인서",
+   "visible": false
+  },
+  {
+   "label": "근무처 변동",
+   "visible": false
+  },
+  {
+   "label": "대량민원접수",
+   "visible": false
+  },
+  {
+   "label": "국민연금 소득총액신고",
+   "visible": false
+  },
+  {
+   "label": "개인 비회원",
+   "visible": false
+  },
+  {
+   "label": "지역가입자 업무",
+   "visible": false
+  },
+  {
+   "label": "자격취득",
+   "visible": false
+  },
+  {
+   "label": "자격상실",
+   "visible": false
+  },
+  {
+   "label": "자동이체",
+   "visible": false
+  },
+  {
+   "label": "자격변동 (건강)",
+   "visible": false
+  },
+  {
+   "label": "민원처리현황",
+   "visible": false
+  },
+  {
+   "label": "원격지원",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험 증명서",
+   "visible": false
+  },
+  {
+   "label": "증명서 신청/발급",
+   "visible": false
+  },
+  {
+   "label": "증명서 신청이력 조회",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급사실 확인",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": true
+  },
+  {
+   "label": "서식자료실",
+   "visible": false
+  },
+  {
+   "label": "법령자료실",
+   "visible": false
+  },
+  {
+   "label": "기타자료실",
+   "visible": false
+  },
+  {
+   "label": "용어사전",
+   "visible": false
+  },
+  {
+   "label": "조회·찾기",
+   "visible": true
+  },
+  {
+   "label": "정보검색",
+   "visible": false
+  },
+  {
+   "label": "기관별 공지사항",
+   "visible": false
+  },
+  {
+   "label": "관련사이트",
+   "visible": false
+  },
+  {
+   "label": "맞춤형 검색",
+   "visible": false
+  },
+  {
+   "label": "4대사회보험료 모의계산",
+   "visible": false
+  },
+  {
+   "label": "4대사회보험기관 지사찾기",
+   "visible": false
+  },
+  {
+   "label": "의료기관 찾기",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "업무 가이드",
+   "visible": false
+  },
+  {
+   "label": "신고·신청 도우미",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급 도우미",
+   "visible": false
+  },
+  {
+   "label": "홈페이지 이용 도우미",
+   "visible": false
+  },
+  {
+   "label": "포털사이트 이용 매뉴얼(e-book)",
+   "visible": false
+  },
+  {
+   "label": "포털사이트 이용 동영상",
+   "visible": false
+  },
+  {
+   "label": "시스템 지원",
+   "visible": false
+  },
+  {
+   "label": "오류해결 도우미",
+   "visible": false
+  },
+  {
+   "label": "공동인증서 안내",
+   "visible": false
+  },
+  {
+   "label": "보안서비스 안내",
+   "visible": false
+  },
+  {
+   "label": "금융인증서 안내",
+   "visible": false
+  },
+  {
+   "label": "교육·소통",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험 통합 교육",
+   "visible": false
+  },
+  {
+   "label": "4대사회보험 오프라인 통합 교육 신청·조회",
+   "visible": false
+  },
+  {
+   "label": "4대사회보험 통합 교육 e-Book",
+   "visible": false
+  },
+  {
+   "label": "양방향 소통",
+   "visible": false
+  },
+  {
+   "label": "묻고답하기",
+   "visible": false
+  },
+  {
+   "label": "자주묻는질문(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "고객의 소리(친절·불친철)",
+   "visible": false
+  },
+  {
+   "label": "참여 및 제안",
+   "visible": false
+  },
+  {
+   "label": "국민참여방",
+   "visible": false
+  },
+  {
+   "label": "IT 신기술 제안",
+   "visible": false
+  },
+  {
+   "label": "센터·제도",
+   "visible": true
+  },
+  {
+   "label": "기관 안내",
+   "visible": false
+  },
+  {
+   "label": "센터 소개",
+   "visible": false
+  },
+  {
+   "label": "CI 안내",
+   "visible": false
+  },
+  {
+   "label": "사회보장지식",
+   "visible": false
+  },
+  {
+   "label": "사회보장정의",
+   "visible": false
+  },
+  {
+   "label": "우리나라 사회보장 제도",
+   "visible": false
+  },
+  {
+   "label": "4대사회보험 지식",
+   "visible": false
+  },
+  {
+   "label": "사회보험 정의",
+   "visible": false
+  },
+  {
+   "label": "주요특성",
+   "visible": false
+  },
+  {
+   "label": "기관 및 주요업무",
+   "visible": false
+  },
+  {
+   "label": "민원 업무 안내",
+   "visible": false
+  },
+  {
+   "label": "특화 정보",
+   "visible": false
+  },
+  {
+   "label": "소상공인을 위한 4대사회보험 통합정보코너",
+   "visible": false
+  },
+  {
+   "label": "사업장 로그인",
+   "visible": true
+  },
+  {
+   "label": "개인 본인인증",
+   "visible": true
+  },
+  {
+   "label": "사업장 회원 가입",
+   "visible": true
+  },
+  {
+   "label": "자격취득",
+   "visible": true
+  },
+  {
+   "label": "자격상실",
+   "visible": true
+  },
+  {
+   "label": "내용변경",
+   "visible": true
+  },
+  {
+   "label": "보수월액 변경",
+   "visible": true
+  },
+  {
+   "label": "성립신고",
+   "visible": true
+  },
+  {
+   "label": "민원처리현황 조회",
+   "visible": true
+  },
+  {
+   "label": "내용변경",
+   "visible": true
+  },
+  {
+   "label": "탈퇴신고",
+   "visible": true
+  },
+  {
+   "label": "두루누리보험료지원",
+   "visible": true
+  },
+  {
+   "label": "자동이체",
+   "visible": true
+  },
+  {
+   "label": "가사근로자보험료지원",
+   "visible": true
+  },
+  {
+   "label": "피부양자 자격취득",
+   "visible": true
+  },
+  {
+   "label": "피부양자 자격상실",
+   "visible": true
+  },
+  {
+   "label": "지역가입자 자동이체",
+   "visible": true
+  },
+  {
+   "label": "민원처리현황 조회",
+   "visible": true
+  },
+  {
+   "label": "증명서 신청/발급",
+   "visible": true
+  },
+  {
+   "label": "증명서 신청 이력조회",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급사실 확인",
+   "visible": true
+  },
+  {
+   "label": "2027년 적용 최저임금 안내!!",
+   "visible": true
+  },
+  {
+   "label": "국민연금 점심시간 휴무제 실시 안내",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험 신고/증명서 발급방법을 숏폼 영상으로 확인",
+   "visible": true
+  },
+  {
+   "label": "낭비는 줄이 Go! 신뢰는 높이 Go! 함께하는 전자고지!",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험정보연계센터 알아보기",
+   "visible": true
+  },
+  {
+   "label": "건강보험공단 휴무제 안내 팝업",
+   "visible": true
+  },
+  {
+   "label": "2027년 적용 최저임금 안내!!",
+   "visible": true
+  },
+  {
+   "label": "국민연금 점심시간 휴무제 실시 안내",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험 신고/증명서 발급방법을 숏폼 영상으로 확인",
+   "visible": true
+  },
+  {
+   "label": "낭비는 줄이 Go! 신뢰는 높이 Go! 함께하는 전자고지!",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험정보연계센터 알아보기",
+   "visible": true
+  },
+  {
+   "label": "건강보험공단 휴무제 안내 팝업",
+   "visible": true
+  },
+  {
+   "label": "2027년 적용 최저임금 안내!!",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "7",
+   "visible": true
+  },
+  {
+   "label": "8",
+   "visible": true
+  },
+  {
+   "label": "9",
+   "visible": true
+  },
+  {
+   "label": "일시정지",
+   "visible": true
+  },
+  {
+   "label": "롤링재생",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "장기요양보험료 산정방식 변경 안내 2026-11-12",
+   "visible": true
+  },
+  {
+   "label": "국민건강보험공단 점심시간 휴무제 시범운영 확대 안내 2026-11-09",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험료를 모의계산 해보세요.",
+   "visible": true
+  },
+  {
+   "label": "새창열림-NPS국민연금공단",
+   "visible": true
+  },
+  {
+   "label": "새창열림-근로복지공단",
+   "visible": true
+  },
+  {
+   "label": "새창열림-h-well 국민건강보험",
+   "visible": true
+  },
+  {
+   "label": "새창열림-사회보험통합징수포털",
+   "visible": true
+  },
+  {
+   "label": "새창열림-정부24",
+   "visible": true
+  },
+  {
+   "label": "완납증명서(납부확인서) 발급",
+   "visible": true
+  },
+  {
+   "label": "보험료 부과내역 조회",
+   "visible": true
+  },
+  {
+   "label": "과거가입이력 조회",
+   "visible": true
+  },
+  {
+   "label": "4대보험제도 문의",
+   "visible": true
+  },
+  {
+   "label": "공동인증서 관리 공동인증서 관리를 직접 설정 하세요.",
+   "visible": true
+  },
+  {
+   "label": "지사찾기 4대사회보험기관의 전국지사를 알려드려요.",
+   "visible": true
+  },
+  {
+   "label": "자주묻는질문 빈도수 높은 질문의 답변을 확인하세요.",
+   "visible": true
+  },
+  {
+   "label": "포털사이트 이용매뉴얼 포털 사이트 이용방법을 맞춤으로 알아봐요.",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험 통합교육 4대사회보험 제도를 e-book으로 쉽게 배워요.",
+   "visible": true
+  },
+  {
+   "label": "서식자료실 4대사회보험 서식을 다운로드 받으세요.",
+   "visible": true
+  },
+  {
+   "label": "처리현황조회",
+   "visible": true
+  },
+  {
+   "label": "4대사회보험료 계산기",
+   "visible": true
+  },
+  {
+   "label": "챗봇상담",
+   "visible": true
+  },
+  {
+   "label": "위로 이동",
+   "visible": true
+  },
+  {
+   "label": "이동",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "무단이메일수집거부",
+   "visible": true
+  },
+  {
+   "label": "정보공개제도",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "도로명주소검색",
+   "visible": true
+  }
+ ]
+}

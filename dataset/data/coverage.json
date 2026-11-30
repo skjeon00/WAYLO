@@ -1,0 +1,369 @@
+{
+ "at": "2026-11-26T06:57:27.440Z",
+ "summary": {
+  "total": 29,
+  "정답(확신)": 11,
+  "정답(후보 1순위)": 13,
+  "후보 안에 있음": 0,
+  "틀린 후보": 1,
+  "못 찾음": 4,
+  "오안내": 0,
+  "열기 실패": 0
+ },
+ "rows": [
+  {
+   "site": "gachon",
+   "target": "증명서 발급",
+   "expect": "증명서출력|증명서발급|제증명",
+   "tier": "high",
+   "score": 0.86,
+   "picks": [
+    "증명서출력"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "gachon",
+   "target": "장학금 안내",
+   "expect": "장학안내|장학제도|^장학$",
+   "tier": "mid",
+   "score": 0.86,
+   "picks": [
+    "장학안내",
+    "장학"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "gachon",
+   "target": "학사 일정 확인",
+   "expect": "학사일정",
+   "tier": "mid",
+   "score": 0.72,
+   "picks": [
+    "학사일정"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "gachon",
+   "target": "수강신청",
+   "expect": "수강신청",
+   "tier": "mid",
+   "score": 0.74,
+   "picks": [
+    "수강신청/정정",
+    "수강신청/정정",
+    "수강"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "gachon",
+   "target": "등록금 납부",
+   "expect": "등록금수납|^등록금$",
+   "tier": "hidden",
+   "score": 0.82,
+   "picks": [
+    "등록금수납"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "gachon",
+   "target": "로그인",
+   "expect": "^로그인$",
+   "tier": "high",
+   "score": 1,
+   "picks": [
+    "로그인"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "kosaf",
+   "target": "국가장학금 신청",
+   "expect": "장학금신청|국가장학금|원클릭 신청",
+   "tier": "mid",
+   "score": 0.6,
+   "picks": [
+    "2027년 1학기 국가장학금 1차 신청 자세히보기"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "kosaf",
+   "target": "학자금 대출 신청",
+   "expect": "학자금대출\\s?신청$",
+   "tier": "mid",
+   "score": 0.62,
+   "picks": [
+    "학자금대출 사전신청 자세히보기",
+    "학자금대출 실행 및 신청현황 자세히보기"
+   ],
+   "outcome": "틀린 후보",
+   "model": "ready"
+  },
+  {
+   "site": "kosaf",
+   "target": "증명서 발급",
+   "expect": "증명서\\s?발급",
+   "tier": "none",
+   "score": 0,
+   "picks": [],
+   "outcome": "못 찾음",
+   "model": "ready"
+  },
+  {
+   "site": "kosaf",
+   "target": "소득구간 조회",
+   "expect": "지원구간",
+   "tier": "none",
+   "score": 0,
+   "picks": [],
+   "outcome": "못 찾음",
+   "model": "ready"
+  },
+  {
+   "site": "kosaf",
+   "target": "신청 현황 확인",
+   "expect": "신청현황|심사현황|신청정보조회",
+   "tier": "mid",
+   "score": 0.31,
+   "picks": [
+    "학자금대출 실행 및 신청현황 자세히보기"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "nhis",
+   "target": "자격득실확인서 발급",
+   "expect": "자격득실",
+   "tier": "high",
+   "score": 0.82,
+   "picks": [
+    "자격득실 확인서"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "nhis",
+   "target": "보험료 납부 확인서",
+   "expect": "납부확인서",
+   "tier": "high",
+   "score": 1,
+   "picks": [
+    "보험료 납부확인서"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "nhis",
+   "target": "건강검진 대상 확인",
+   "expect": "검진\\s?대상\\s?조회",
+   "tier": "high",
+   "score": 0.81,
+   "picks": [
+    "건강검진 대상조회"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "nhis",
+   "target": "환급금 신청",
+   "expect": "환급금",
+   "tier": "mid",
+   "score": 0.69,
+   "picks": [
+    "환급금 조회/신청",
+    "환급금동일"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "nhis",
+   "target": "보험료 조회",
+   "expect": "보험료",
+   "tier": "mid",
+   "score": 0.55,
+   "picks": [
+    "보험료 납부",
+    "보험료 납부확인서",
+    "보험료 고지내역 조회 타 사이트 이동"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "work24",
+   "target": "실업급여 신청",
+   "expect": "실업급여|수급자격",
+   "tier": "mid",
+   "score": 0.69,
+   "picks": [
+    "실업급여",
+    "2 실업급여",
+    "개별연장급여 신청"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "work24",
+   "target": "구직 등록",
+   "expect": "구직신청",
+   "tier": "mid",
+   "score": 0.31,
+   "picks": [
+    "구직신청",
+    "구직신청"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "work24",
+   "target": "내일배움카드 신청",
+   "expect": "내일배움카드|발급 신청",
+   "tier": "mid",
+   "score": 0.73,
+   "picks": [
+    "9 내일배움카드",
+    "국민내일배움카드",
+    "국민내일배움카드"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "work24",
+   "target": "경력증명서 발급",
+   "expect": "통합경력증명",
+   "tier": "high",
+   "score": 0.91,
+   "picks": [
+    "통합경력증명서 발급"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "work24",
+   "target": "육아휴직 급여 신청",
+   "expect": "육아휴직\\s?급여",
+   "tier": "high",
+   "score": 0.98,
+   "picks": [
+    "육아휴직급여 신청"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "hometax",
+   "target": "사업자등록 신청",
+   "expect": "사업자등록 신청",
+   "tier": "high",
+   "score": 0.85,
+   "picks": [
+    "개인 사업자등록 신청"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "hometax",
+   "target": "민원증명 발급",
+   "expect": "민원증명|즉시발급",
+   "tier": "mid",
+   "score": 0.74,
+   "picks": [
+    "민원증명"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "hometax",
+   "target": "현금영수증 조회",
+   "expect": "현금영수증.*조회|매출내역",
+   "tier": "mid",
+   "score": 0.68,
+   "picks": [
+    "현금영수증 매출총액 조회",
+    "현금영수증 매입총액 조회",
+    "현금영수증 매출내역 조회"
+   ],
+   "outcome": "정답(후보 1순위)",
+   "model": "ready"
+  },
+  {
+   "site": "hometax",
+   "target": "전자세금계산서 발급",
+   "expect": "계산서.*발급",
+   "tier": "high",
+   "score": 0.98,
+   "picks": [
+    "전자(세금)계산서 발급"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "hometax",
+   "target": "납부기한 연장 신청",
+   "expect": "납부기한 연장신청",
+   "tier": "high",
+   "score": 0.79,
+   "picks": [
+    "신고분 납부기한 연장신청"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "hometax",
+   "target": "폐업 신고",
+   "expect": "폐업",
+   "tier": "high",
+   "score": 0.83,
+   "picks": [
+    "휴업·폐업 신고"
+   ],
+   "outcome": "정답(확신)",
+   "model": "ready"
+  },
+  {
+   "site": "gov24",
+   "target": "주민등록등본 발급",
+   "expect": "주민등록",
+   "tier": "none",
+   "score": 0,
+   "picks": [],
+   "outcome": "못 찾음",
+   "model": "ready"
+  },
+  {
+   "site": "nps",
+   "target": "가입내역 조회",
+   "expect": "가입내역",
+   "tier": "none",
+   "score": 0,
+   "picks": [],
+   "outcome": "못 찾음",
+   "model": "ready"
+  }
+ ]
+}

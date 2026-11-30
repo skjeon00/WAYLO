@@ -1,0 +1,1114 @@
+{
+ "url": "https://www.epeople.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "국민권익위원회가 운영하는 국민신문고",
+   "visible": true
+  },
+  {
+   "label": "화면크기",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통선택됨",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "For Foreigners",
+   "visible": true
+  },
+  {
+   "label": "입력 검색어 초기화",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": true
+  },
+  {
+   "label": "민원소개",
+   "visible": false
+  },
+  {
+   "label": "일반민원",
+   "visible": false
+  },
+  {
+   "label": "일반민원",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원질의응답∙답변원문",
+   "visible": false
+  },
+  {
+   "label": "정책 통합조회",
+   "visible": false
+  },
+  {
+   "label": "적극행정 국민신청",
+   "visible": false
+  },
+  {
+   "label": "적극행정 국민신청",
+   "visible": false
+  },
+  {
+   "label": "적극행정국민신청 소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정국민신청",
+   "visible": false
+  },
+  {
+   "label": "적극∙소극행정 사례",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고센터",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고센터",
+   "visible": false
+  },
+  {
+   "label": "소극행정 소개",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": false
+  },
+  {
+   "label": "소극행정 재신고",
+   "visible": false
+  },
+  {
+   "label": "갑질피해 신고센터",
+   "visible": false
+  },
+  {
+   "label": "갑질피해 신고센터",
+   "visible": false
+  },
+  {
+   "label": "갑질피해 신고센터 안내",
+   "visible": false
+  },
+  {
+   "label": "갑질피해민원 신청",
+   "visible": false
+  },
+  {
+   "label": "민원상담",
+   "visible": false
+  },
+  {
+   "label": "민원상담",
+   "visible": false
+  },
+  {
+   "label": "민원상담 안내",
+   "visible": false
+  },
+  {
+   "label": "민원상담 신청",
+   "visible": false
+  },
+  {
+   "label": "민원평가 지도",
+   "visible": false
+  },
+  {
+   "label": "빛의 혁명의 기록",
+   "visible": true
+  },
+  {
+   "label": "빛의 위원회 소개",
+   "visible": false
+  },
+  {
+   "label": "기증 안내",
+   "visible": false
+  },
+  {
+   "label": "기증 하기",
+   "visible": false
+  },
+  {
+   "label": "기증 확인",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": true
+  },
+  {
+   "label": "국민제안 소개",
+   "visible": false
+  },
+  {
+   "label": "일반제안",
+   "visible": false
+  },
+  {
+   "label": "공개제안",
+   "visible": false
+  },
+  {
+   "label": "실시제안",
+   "visible": false
+  },
+  {
+   "label": "공무원제안",
+   "visible": false
+  },
+  {
+   "label": "예산낭비절감",
+   "visible": true
+  },
+  {
+   "label": "예산낭비신고 소개",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고 소개",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "예산성과금제도",
+   "visible": false
+  },
+  {
+   "label": "우수사례",
+   "visible": false
+  },
+  {
+   "label": "예산낭비 신고",
+   "visible": false
+  },
+  {
+   "label": "예산절감 제안",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": true
+  },
+  {
+   "label": "정책실현",
+   "visible": true
+  },
+  {
+   "label": "생각실현",
+   "visible": false
+  },
+  {
+   "label": "제도개선",
+   "visible": false
+  },
+  {
+   "label": "민원해결",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "국민신문고 소개",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 소개",
+   "visible": false
+  },
+  {
+   "label": "사이트소개",
+   "visible": false
+  },
+  {
+   "label": "배너",
+   "visible": false
+  },
+  {
+   "label": "관련법령",
+   "visible": false
+  },
+  {
+   "label": "이용약관",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "예산낭비",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "시각장애인 이용안내",
+   "visible": false
+  },
+  {
+   "label": "뷰어 다운로드",
+   "visible": false
+  },
+  {
+   "label": "고객문의",
+   "visible": false
+  },
+  {
+   "label": "고객문의",
+   "visible": false
+  },
+  {
+   "label": "자주 하는 질문",
+   "visible": false
+  },
+  {
+   "label": "오류신고·이용문의",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "신문고 소식",
+   "visible": false
+  },
+  {
+   "label": "For Foreigners",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "빛의 혁명의 기록",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "예산낭비절감",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "정책실현",
+   "visible": false
+  },
+  {
+   "label": "나의 신문고",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": false
+  },
+  {
+   "label": "민원소개",
+   "visible": false
+  },
+  {
+   "label": "일반민원",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원질의응답∙답변원문",
+   "visible": false
+  },
+  {
+   "label": "정책 통합조회",
+   "visible": false
+  },
+  {
+   "label": "적극행정 국민신청",
+   "visible": false
+  },
+  {
+   "label": "적극행정국민신청 소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정국민신청",
+   "visible": false
+  },
+  {
+   "label": "적극∙소극행정 사례",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고센터",
+   "visible": false
+  },
+  {
+   "label": "소극행정 소개",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": false
+  },
+  {
+   "label": "소극행정 재신고",
+   "visible": false
+  },
+  {
+   "label": "갑질피해 신고센터",
+   "visible": false
+  },
+  {
+   "label": "갑질피해 신고센터 안내",
+   "visible": false
+  },
+  {
+   "label": "갑질피해민원 신청",
+   "visible": false
+  },
+  {
+   "label": "민원상담",
+   "visible": false
+  },
+  {
+   "label": "민원상담 안내",
+   "visible": false
+  },
+  {
+   "label": "민원상담 신청",
+   "visible": false
+  },
+  {
+   "label": "민원평가 지도",
+   "visible": false
+  },
+  {
+   "label": "빛의 위원회 소개",
+   "visible": false
+  },
+  {
+   "label": "기증 안내",
+   "visible": false
+  },
+  {
+   "label": "기증 하기",
+   "visible": false
+  },
+  {
+   "label": "기증 확인",
+   "visible": false
+  },
+  {
+   "label": "국민제안 소개",
+   "visible": false
+  },
+  {
+   "label": "일반제안",
+   "visible": false
+  },
+  {
+   "label": "공개제안",
+   "visible": false
+  },
+  {
+   "label": "실시제안",
+   "visible": false
+  },
+  {
+   "label": "공무원제안",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고 소개",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고센터",
+   "visible": false
+  },
+  {
+   "label": "예산성과금제도",
+   "visible": false
+  },
+  {
+   "label": "우수사례",
+   "visible": false
+  },
+  {
+   "label": "예산낭비 신고",
+   "visible": false
+  },
+  {
+   "label": "예산절감 제안",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "생각실현",
+   "visible": false
+  },
+  {
+   "label": "제도개선",
+   "visible": false
+  },
+  {
+   "label": "민원해결",
+   "visible": false
+  },
+  {
+   "label": "나의 신문고",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "빛의 혁명의 기록",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "공무원제안",
+   "visible": false
+  },
+  {
+   "label": "예산낭비",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "정책 알림 서비스",
+   "visible": false
+  },
+  {
+   "label": "관심분야 정책정보 조회",
+   "visible": false
+  },
+  {
+   "label": "정책 알림 서비스 설정",
+   "visible": false
+  },
+  {
+   "label": "민원상담 신청결과",
+   "visible": false
+  },
+  {
+   "label": "오류신고∙이용문의",
+   "visible": false
+  },
+  {
+   "label": "나의 정보 관리",
+   "visible": false
+  },
+  {
+   "label": "정보수정",
+   "visible": false
+  },
+  {
+   "label": "회원탈퇴",
+   "visible": false
+  },
+  {
+   "label": "회원 개명신청",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 소개",
+   "visible": false
+  },
+  {
+   "label": "사이트소개",
+   "visible": false
+  },
+  {
+   "label": "배너",
+   "visible": false
+  },
+  {
+   "label": "관련법령",
+   "visible": false
+  },
+  {
+   "label": "이용약관",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "예산낭비",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "시각장애인 이용안내",
+   "visible": false
+  },
+  {
+   "label": "뷰어 다운로드",
+   "visible": false
+  },
+  {
+   "label": "고객문의",
+   "visible": false
+  },
+  {
+   "label": "자주 하는 질문",
+   "visible": false
+  },
+  {
+   "label": "오류신고·이용문의",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "신문고 소식",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "입력 검색어 초기화",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "1/1",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "정지",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "민원상담·안내",
+   "visible": true
+  },
+  {
+   "label": "제안신청",
+   "visible": true
+  },
+  {
+   "label": "결과조회",
+   "visible": true
+  },
+  {
+   "label": "부패·공익 신고 청렴포털 새창 열림",
+   "visible": true
+  },
+  {
+   "label": "적극행정신청",
+   "visible": true
+  },
+  {
+   "label": "소극행정신고",
+   "visible": true
+  },
+  {
+   "label": "갑질피해신고",
+   "visible": true
+  },
+  {
+   "label": "예산낭비신고",
+   "visible": true
+  },
+  {
+   "label": "행정심판청구 새창 열림",
+   "visible": true
+  },
+  {
+   "label": "국민제안 정책화 시스템 내생각엔(ThinkN) 바로가기 새창 열림",
+   "visible": true
+  },
+  {
+   "label": "국민생각함선택됨",
+   "visible": false
+  },
+  {
+   "label": "국민생각함선택됨",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 서비스 일시순단 안내('26.10.30~) 2026-10-30",
+   "visible": true
+  },
+  {
+   "label": "국민신문고 이용기관 조직개편 안내(10/2)2026-09-30",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 시스템 점검작업 안내(26.09.03)2026-08-31",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 조직개편 안내 (7/1)2026-06-26",
+   "visible": false
+  },
+  {
+   "label": "아이핀 본인인증 수단 제외 안내2025-11-04",
+   "visible": false
+  },
+  {
+   "label": "디지털원패스 서비스 종료 안내2025-10-29",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 서비스 재개 안내2025-10-27",
+   "visible": false
+  },
+  {
+   "label": "개인정보 수집•동의 절차 개선 안내2024-06-28",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 조직개편 안내(문화재청 → 국가유산청)2024-05-14",
+   "visible": false
+  },
+  {
+   "label": "전북특별자치도 출범에 따른 민원신청 안내2024-01-11",
+   "visible": false
+  },
+  {
+   "label": "공모제안 메뉴 제외 안내2023-12-27",
+   "visible": false
+  },
+  {
+   "label": "★(필독) 국민신문고 사칭 이메일 주의 안내2023-08-24",
+   "visible": false
+  },
+  {
+   "label": "SNS 로그인 수단 변경 안내2023-06-07",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 조직개편 안내2023-06-01",
+   "visible": false
+  },
+  {
+   "label": "★(필독) 국민신문고 사칭 이메일 주의 안내2023-03-07",
+   "visible": false
+  },
+  {
+   "label": "국민신문고 이용 관련 안내2023-02-23",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": false
+  },
+  {
+   "label": "멈춤",
+   "visible": true
+  },
+  {
+   "label": "남원시, 본인서명사실확인서 홍보물품 제작, 배포",
+   "visible": true
+  },
+  {
+   "label": "친환경 벌채 지원제도, 어떻게 하면 효과적으로 알릴 수 있을까요 ?",
+   "visible": true
+  },
+  {
+   "label": "산주 직접 산림사업 활성화 방안에 대한 의견을 들려주세요 !",
+   "visible": true
+  },
+  {
+   "label": "[평창국유림관리소] 평창 국민의숲 트레킹길, 여러분의 생각을 들려주세요!",
+   "visible": true
+  },
+  {
+   "label": "생각실현 더보기",
+   "visible": true
+  },
+  {
+   "label": "불법 주·정차 과태료 부과제외 관행 개선방안",
+   "visible": true
+  },
+  {
+   "label": "공영주차장 차량 부제 적용 시 정기주차권 이용자 권익 보호 방안",
+   "visible": true
+  },
+  {
+   "label": "생활폐기물 배출 편의·형평성 제고 방안",
+   "visible": true
+  },
+  {
+   "label": "지자체 소각시설 확충 시 주민수용성 제고 방안",
+   "visible": true
+  },
+  {
+   "label": "제도개선 더보기",
+   "visible": true
+  },
+  {
+   "label": "사업지구 밖 주택 및 토지 매수 요구",
+   "visible": true
+  },
+  {
+   "label": "사업지구 밖 토지 및 주택 매수 요구",
+   "visible": true
+  },
+  {
+   "label": "병적증명서 개선 요구",
+   "visible": true
+  },
+  {
+   "label": "군 관사 리모델링 공사 소음 피해 민원 처리 등 이의",
+   "visible": true
+  },
+  {
+   "label": "민원해결 더보기",
+   "visible": true
+  },
+  {
+   "label": "생각실현선택됨",
+   "visible": false
+  },
+  {
+   "label": "생각실현선택됨",
+   "visible": false
+  },
+  {
+   "label": "제도개선",
+   "visible": false
+  },
+  {
+   "label": "제도개선",
+   "visible": false
+  },
+  {
+   "label": "민원해결",
+   "visible": false
+  },
+  {
+   "label": "민원해결",
+   "visible": false
+  },
+  {
+   "label": "남원시, 본인서명사실확인서 홍보물품 제작, 배포",
+   "visible": false
+  },
+  {
+   "label": "친환경 벌채 지원제도, 어떻게 하면 효과적으로 알릴 수 있을까요 ?",
+   "visible": false
+  },
+  {
+   "label": "산주 직접 산림사업 활성화 방안에 대한 의견을 들려주세요 !",
+   "visible": false
+  },
+  {
+   "label": "[평창국유림관리소] 평창 국민의숲 트레킹길, 여러분의 생각을 들려주세요!",
+   "visible": false
+  },
+  {
+   "label": "생각실현 더보기",
+   "visible": false
+  },
+  {
+   "label": "불법 주·정차 과태료 부과제외 관행 개선방안",
+   "visible": false
+  },
+  {
+   "label": "공영주차장 차량 부제 적용 시 정기주차권 이용자 권익 보호 방안",
+   "visible": false
+  },
+  {
+   "label": "생활폐기물 배출 편의·형평성 제고 방안",
+   "visible": false
+  },
+  {
+   "label": "지자체 소각시설 확충 시 주민수용성 제고 방안",
+   "visible": false
+  },
+  {
+   "label": "제도개선 더보기",
+   "visible": false
+  },
+  {
+   "label": "사업지구 밖 주택 및 토지 매수 요구",
+   "visible": false
+  },
+  {
+   "label": "사업지구 밖 토지 및 주택 매수 요구",
+   "visible": false
+  },
+  {
+   "label": "병적증명서 개선 요구",
+   "visible": false
+  },
+  {
+   "label": "군 관사 리모델링 공사 소음 피해 민원 처리 등 이의",
+   "visible": false
+  },
+  {
+   "label": "민원해결 더보기",
+   "visible": false
+  },
+  {
+   "label": "오류신고·이용문의",
+   "visible": true
+  },
+  {
+   "label": "뷰어다운로드",
+   "visible": true
+  },
+  {
+   "label": "시각장애인 이용안내",
+   "visible": true
+  },
+  {
+   "label": "유관사이트",
+   "visible": true
+  },
+  {
+   "label": "110",
+   "visible": true
+  },
+  {
+   "label": "1600-8172",
+   "visible": true
+  },
+  {
+   "label": "070-4140-1458",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "국민권익위원회",
+   "visible": false
+  },
+  {
+   "label": "민원 빅데이터",
+   "visible": false
+  },
+  {
+   "label": "정부민원안내콜센터",
+   "visible": false
+  },
+  {
+   "label": "온라인행정심판",
+   "visible": false
+  },
+  {
+   "label": "정보공개포털",
+   "visible": false
+  },
+  {
+   "label": "정부24",
+   "visible": false
+  },
+  {
+   "label": "국가법령정보센터",
+   "visible": false
+  },
+  {
+   "label": "정책브리핑",
+   "visible": false
+  },
+  {
+   "label": "적극행정 통합 플랫폼",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "제일 상단으로 이동",
+   "visible": false
+  },
+  {
+   "label": "연장하기",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  }
+ ]
+}

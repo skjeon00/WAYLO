@@ -1,0 +1,1266 @@
+{
+ "url": "https://www.car365.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "주 메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": false
+  },
+  {
+   "label": "원격지원 바로가기",
+   "visible": true
+  },
+  {
+   "label": "업무포털 바로가기",
+   "visible": true
+  },
+  {
+   "label": "화면크기",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장 크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "자동차365",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": false
+  },
+  {
+   "label": "민원찾아요 열기",
+   "visible": true
+  },
+  {
+   "label": "민원안내",
+   "visible": true
+  },
+  {
+   "label": "민원신청안내",
+   "visible": true
+  },
+  {
+   "label": "민원신청서식다운로드",
+   "visible": true
+  },
+  {
+   "label": "온라인민원신청",
+   "visible": true
+  },
+  {
+   "label": "작성 중 민원",
+   "visible": false
+  },
+  {
+   "label": "등록민원",
+   "visible": false
+  },
+  {
+   "label": "발급열람민원",
+   "visible": false
+  },
+  {
+   "label": "불법운행자동차신고",
+   "visible": false
+  },
+  {
+   "label": "지역무관 공채(채권) 구매",
+   "visible": false
+  },
+  {
+   "label": "민원신청결과",
+   "visible": true
+  },
+  {
+   "label": "민원신청내역",
+   "visible": false
+  },
+  {
+   "label": "인터넷발급문서확인",
+   "visible": false
+  },
+  {
+   "label": "지역무관 공채(채권) 신청내역",
+   "visible": false
+  },
+  {
+   "label": "자동차라이프 열기",
+   "visible": true
+  },
+  {
+   "label": "신차정보안내",
+   "visible": true
+  },
+  {
+   "label": "제작사안내",
+   "visible": false
+  },
+  {
+   "label": "신차등록대수분석",
+   "visible": false
+  },
+  {
+   "label": "신차등록비용계산",
+   "visible": false
+  },
+  {
+   "label": "자동차보험",
+   "visible": true
+  },
+  {
+   "label": "자동차 보험가입확인",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험비교",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험 과실비율",
+   "visible": false
+  },
+  {
+   "label": "자동차모델별 보험요율등급",
+   "visible": false
+  },
+  {
+   "label": "운행하기",
+   "visible": true
+  },
+  {
+   "label": "검사예약 및 안내",
+   "visible": false
+  },
+  {
+   "label": "자동차정비 및 부품정보",
+   "visible": false
+  },
+  {
+   "label": "자동차 환경",
+   "visible": false
+  },
+  {
+   "label": "유가정보조회",
+   "visible": false
+  },
+  {
+   "label": "자동차 세금(예상)계산",
+   "visible": false
+  },
+  {
+   "label": "폐차안내",
+   "visible": true
+  },
+  {
+   "label": "폐차정보 및 안내",
+   "visible": false
+  },
+  {
+   "label": "중고차의모든것 열기",
+   "visible": true
+  },
+  {
+   "label": "시세및매물차량",
+   "visible": true
+  },
+  {
+   "label": "중고차 시세",
+   "visible": false
+  },
+  {
+   "label": "평균매매가조회",
+   "visible": false
+  },
+  {
+   "label": "매매용차량신속조회",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회",
+   "visible": true
+  },
+  {
+   "label": "통합이력조회 안내",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회 이용안내",
+   "visible": false
+  },
+  {
+   "label": "본인차량조회",
+   "visible": false
+  },
+  {
+   "label": "차량정보 공개설정",
+   "visible": false
+  },
+  {
+   "label": "타인차량조회(동의)",
+   "visible": false
+  },
+  {
+   "label": "타인차량조회(미동의)",
+   "visible": false
+  },
+  {
+   "label": "매매용차량조회",
+   "visible": false
+  },
+  {
+   "label": "중고차매매",
+   "visible": true
+  },
+  {
+   "label": "구매가이드",
+   "visible": false
+  },
+  {
+   "label": "판매가이드",
+   "visible": false
+  },
+  {
+   "label": "등록비용 간편계산",
+   "visible": false
+  },
+  {
+   "label": "침수정보 조회",
+   "visible": false
+  },
+  {
+   "label": "중고차 허위매물 점검",
+   "visible": false
+  },
+  {
+   "label": "성능·상태점검 책임보험",
+   "visible": false
+  },
+  {
+   "label": "중고차시장",
+   "visible": true
+  },
+  {
+   "label": "자동차매매사업조합연합회",
+   "visible": false
+  },
+  {
+   "label": "종사자조회",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 관리사업자(자동차매매) 정보",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 관리사업자(성능상태점검업체) 정보",
+   "visible": false
+  },
+  {
+   "label": "소통해요 열기",
+   "visible": true
+  },
+  {
+   "label": "알림마당",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "정보나눔",
+   "visible": true
+  },
+  {
+   "label": "차량등록관청안내",
+   "visible": false
+  },
+  {
+   "label": "신고센터",
+   "visible": true
+  },
+  {
+   "label": "불법 부실검사 익명신고 센터",
+   "visible": false
+  },
+  {
+   "label": "불법운행자동차 신고",
+   "visible": false
+  },
+  {
+   "label": "자동차 운행정지 요청",
+   "visible": false
+  },
+  {
+   "label": "허위매물 차량신고",
+   "visible": false
+  },
+  {
+   "label": "민원신청안내",
+   "visible": false
+  },
+  {
+   "label": "민원신청서식다운로드",
+   "visible": false
+  },
+  {
+   "label": "작성 중 민원",
+   "visible": false
+  },
+  {
+   "label": "등록민원",
+   "visible": false
+  },
+  {
+   "label": "발급열람민원",
+   "visible": false
+  },
+  {
+   "label": "불법운행자동차신고",
+   "visible": false
+  },
+  {
+   "label": "지역무관 공채(채권) 구매",
+   "visible": false
+  },
+  {
+   "label": "민원신청내역",
+   "visible": false
+  },
+  {
+   "label": "인터넷발급문서확인",
+   "visible": false
+  },
+  {
+   "label": "지역무관 공채(채권) 신청내역",
+   "visible": false
+  },
+  {
+   "label": "제작사안내",
+   "visible": false
+  },
+  {
+   "label": "신차등록대수분석",
+   "visible": false
+  },
+  {
+   "label": "신차등록비용계산",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험가입확인",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험비교",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험 과실비율",
+   "visible": false
+  },
+  {
+   "label": "자동차모델별 보험요율등급",
+   "visible": false
+  },
+  {
+   "label": "검사예약 및 안내",
+   "visible": false
+  },
+  {
+   "label": "자동차정비 및 부품정보",
+   "visible": false
+  },
+  {
+   "label": "자동차 환경",
+   "visible": false
+  },
+  {
+   "label": "유가정보조회",
+   "visible": false
+  },
+  {
+   "label": "자동차 세금(예상)계산",
+   "visible": false
+  },
+  {
+   "label": "폐차정보 및 안내",
+   "visible": false
+  },
+  {
+   "label": "중고차 시세",
+   "visible": false
+  },
+  {
+   "label": "평균매매가조회",
+   "visible": false
+  },
+  {
+   "label": "매매용차량신속조회",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회 안내",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회 이용안내",
+   "visible": false
+  },
+  {
+   "label": "본인차량조회",
+   "visible": false
+  },
+  {
+   "label": "차량정보 공개설정",
+   "visible": false
+  },
+  {
+   "label": "타인차량조회(동의)",
+   "visible": false
+  },
+  {
+   "label": "타인차량조회(미동의)",
+   "visible": false
+  },
+  {
+   "label": "매매용차량조회",
+   "visible": false
+  },
+  {
+   "label": "구매가이드",
+   "visible": false
+  },
+  {
+   "label": "판매가이드",
+   "visible": false
+  },
+  {
+   "label": "등록비용 간편계산",
+   "visible": false
+  },
+  {
+   "label": "침수정보 조회",
+   "visible": false
+  },
+  {
+   "label": "중고차 허위매물 점검",
+   "visible": false
+  },
+  {
+   "label": "성능·상태점검 책임보험",
+   "visible": false
+  },
+  {
+   "label": "자동차매매사업조합연합회",
+   "visible": false
+  },
+  {
+   "label": "종사자조회",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 관리사업자(자동차매매) 정보",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 관리사업자(성능상태점검업체) 정보",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "차량등록관청안내",
+   "visible": false
+  },
+  {
+   "label": "불법 부실검사 익명신고 센터",
+   "visible": false
+  },
+  {
+   "label": "불법운행자동차 신고",
+   "visible": false
+  },
+  {
+   "label": "자동차 운행정지 요청",
+   "visible": false
+  },
+  {
+   "label": "허위매물 차량신고",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "로그인을 해주세요",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "민원찾아요",
+   "visible": false
+  },
+  {
+   "label": "민원안내",
+   "visible": false
+  },
+  {
+   "label": "민원신청안내",
+   "visible": false
+  },
+  {
+   "label": "민원신청서식다운로드",
+   "visible": false
+  },
+  {
+   "label": "온라인민원신청",
+   "visible": false
+  },
+  {
+   "label": "작성 중 민원",
+   "visible": false
+  },
+  {
+   "label": "등록민원",
+   "visible": false
+  },
+  {
+   "label": "발급열람민원",
+   "visible": false
+  },
+  {
+   "label": "불법운행자동차신고",
+   "visible": false
+  },
+  {
+   "label": "지역무관 공채(채권) 구매",
+   "visible": false
+  },
+  {
+   "label": "민원신청결과",
+   "visible": false
+  },
+  {
+   "label": "민원신청내역",
+   "visible": false
+  },
+  {
+   "label": "인터넷발급문서확인",
+   "visible": false
+  },
+  {
+   "label": "지역무관 공채(채권) 신청내역",
+   "visible": false
+  },
+  {
+   "label": "자동차라이프",
+   "visible": false
+  },
+  {
+   "label": "신차정보안내",
+   "visible": false
+  },
+  {
+   "label": "제작사안내",
+   "visible": false
+  },
+  {
+   "label": "신차등록대수분석",
+   "visible": false
+  },
+  {
+   "label": "신차등록비용계산",
+   "visible": false
+  },
+  {
+   "label": "자동차보험",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험가입확인",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험비교",
+   "visible": false
+  },
+  {
+   "label": "자동차 보험 과실비율",
+   "visible": false
+  },
+  {
+   "label": "자동차모델별 보험요율등급",
+   "visible": false
+  },
+  {
+   "label": "운행하기",
+   "visible": false
+  },
+  {
+   "label": "검사예약 및 안내",
+   "visible": false
+  },
+  {
+   "label": "자동차정비 및 부품정보",
+   "visible": false
+  },
+  {
+   "label": "자동차 환경",
+   "visible": false
+  },
+  {
+   "label": "유가정보조회",
+   "visible": false
+  },
+  {
+   "label": "자동차 세금(예상)계산",
+   "visible": false
+  },
+  {
+   "label": "폐차안내",
+   "visible": false
+  },
+  {
+   "label": "폐차정보 및 안내",
+   "visible": false
+  },
+  {
+   "label": "중고차의모든것",
+   "visible": false
+  },
+  {
+   "label": "시세및매물차량",
+   "visible": false
+  },
+  {
+   "label": "중고차 시세",
+   "visible": false
+  },
+  {
+   "label": "평균매매가조회",
+   "visible": false
+  },
+  {
+   "label": "매매용차량신속조회",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회 안내",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회 이용안내",
+   "visible": false
+  },
+  {
+   "label": "본인차량조회",
+   "visible": false
+  },
+  {
+   "label": "차량정보 공개설정",
+   "visible": false
+  },
+  {
+   "label": "타인차량조회(동의)",
+   "visible": false
+  },
+  {
+   "label": "타인차량조회(미동의)",
+   "visible": false
+  },
+  {
+   "label": "매매용차량조회",
+   "visible": false
+  },
+  {
+   "label": "중고차매매",
+   "visible": false
+  },
+  {
+   "label": "구매가이드",
+   "visible": false
+  },
+  {
+   "label": "판매가이드",
+   "visible": false
+  },
+  {
+   "label": "등록비용 간편계산",
+   "visible": false
+  },
+  {
+   "label": "침수정보 조회",
+   "visible": false
+  },
+  {
+   "label": "중고차 허위매물 점검",
+   "visible": false
+  },
+  {
+   "label": "성능·상태점검 책임보험",
+   "visible": false
+  },
+  {
+   "label": "중고차시장",
+   "visible": false
+  },
+  {
+   "label": "자동차매매사업조합연합회",
+   "visible": false
+  },
+  {
+   "label": "종사자조회",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 관리사업자(자동차매매) 정보",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 관리사업자(성능상태점검업체) 정보",
+   "visible": false
+  },
+  {
+   "label": "소통해요",
+   "visible": false
+  },
+  {
+   "label": "알림마당",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "정보나눔",
+   "visible": false
+  },
+  {
+   "label": "차량등록관청안내",
+   "visible": false
+  },
+  {
+   "label": "신고센터",
+   "visible": false
+  },
+  {
+   "label": "불법 부실검사 익명신고 센터",
+   "visible": false
+  },
+  {
+   "label": "불법운행자동차 신고",
+   "visible": false
+  },
+  {
+   "label": "자동차 운행정지 요청",
+   "visible": false
+  },
+  {
+   "label": "허위매물 차량신고",
+   "visible": false
+  },
+  {
+   "label": "업무포털",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "시간연장",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "1차량동일-",
+   "visible": false
+  },
+  {
+   "label": "2자동차등록증동일-",
+   "visible": false
+  },
+  {
+   "label": "3차량조회동일-",
+   "visible": false
+  },
+  {
+   "label": "4자동차등록원부동일-",
+   "visible": false
+  },
+  {
+   "label": "5등록원부동일-",
+   "visible": false
+  },
+  {
+   "label": "6말소동일-",
+   "visible": false
+  },
+  {
+   "label": "7등록증상승1",
+   "visible": false
+  },
+  {
+   "label": "8검사하락-1",
+   "visible": false
+  },
+  {
+   "label": "9보험동일-",
+   "visible": false
+  },
+  {
+   "label": "10자동차 등록증동일-",
+   "visible": false
+  },
+  {
+   "label": "자동차 등록원부",
+   "visible": false
+  },
+  {
+   "label": "건설기계 등록원부",
+   "visible": false
+  },
+  {
+   "label": "이륜차 신고필증",
+   "visible": false
+  },
+  {
+   "label": "자동차 이전등록",
+   "visible": false
+  },
+  {
+   "label": "중고차시세",
+   "visible": false
+  },
+  {
+   "label": "신차등록비용",
+   "visible": false
+  },
+  {
+   "label": "통합이력조회",
+   "visible": false
+  },
+  {
+   "label": "침수정보조회",
+   "visible": false
+  },
+  {
+   "label": "안내 서",
+   "visible": false
+  },
+  {
+   "label": "자동완성 닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "10 자동차 등록증 동일 -",
+   "visible": true
+  },
+  {
+   "label": "1 차량 동일 -",
+   "visible": true
+  },
+  {
+   "label": "2 자동차등록증 동일 -",
+   "visible": true
+  },
+  {
+   "label": "3 차량조회 동일 -",
+   "visible": true
+  },
+  {
+   "label": "4 자동차등록원부 동일 -",
+   "visible": true
+  },
+  {
+   "label": "5 등록원부 동일 -",
+   "visible": true
+  },
+  {
+   "label": "6 말소 동일 -",
+   "visible": true
+  },
+  {
+   "label": "7 등록증 상승 1",
+   "visible": true
+  },
+  {
+   "label": "8 검사 하락 -1",
+   "visible": true
+  },
+  {
+   "label": "9 보험 동일 -",
+   "visible": true
+  },
+  {
+   "label": "10 자동차 등록증 동일 -",
+   "visible": true
+  },
+  {
+   "label": "1 차량 동일 -",
+   "visible": true
+  },
+  {
+   "label": "2 자동차등록증 동일 -",
+   "visible": true
+  },
+  {
+   "label": "3 차량조회 동일 -",
+   "visible": true
+  },
+  {
+   "label": "4 자동차등록원부 동일 -",
+   "visible": true
+  },
+  {
+   "label": "5 등록원부 동일 -",
+   "visible": true
+  },
+  {
+   "label": "6 말소 동일 -",
+   "visible": true
+  },
+  {
+   "label": "7 등록증 상승 1",
+   "visible": true
+  },
+  {
+   "label": "8 검사 하락 -1",
+   "visible": true
+  },
+  {
+   "label": "9 보험 동일 -",
+   "visible": true
+  },
+  {
+   "label": "10 자동차 등록증 동일 -",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "자동차등록원부",
+   "visible": true
+  },
+  {
+   "label": "건설기계등록원부",
+   "visible": true
+  },
+  {
+   "label": "이륜차 신고필증",
+   "visible": true
+  },
+  {
+   "label": "자동차이전등록",
+   "visible": true
+  },
+  {
+   "label": "매매용차량조회",
+   "visible": true
+  },
+  {
+   "label": "중고차시세",
+   "visible": true
+  },
+  {
+   "label": "신차등록비용",
+   "visible": true
+  },
+  {
+   "label": "통합이력조회",
+   "visible": true
+  },
+  {
+   "label": "침수정보조회",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "공지 전자민원신청정보 및 회원정보 파기 관련 공지 2025-11-06",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": false
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "관련기관",
+   "visible": true
+  },
+  {
+   "label": "업무별 누리집",
+   "visible": true
+  },
+  {
+   "label": "공공데이터 이용정책",
+   "visible": true
+  },
+  {
+   "label": "품질오류신고 및 확인",
+   "visible": true
+  },
+  {
+   "label": "유관기관 연락처보기",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침 EASY버전",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "국토교통부",
+   "visible": false
+  },
+  {
+   "label": "한국교통안전공단",
+   "visible": false
+  },
+  {
+   "label": "한국도로공사",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "신차교환환불e만족시스템",
+   "visible": false
+  },
+  {
+   "label": "자동차리콜센터",
+   "visible": false
+  },
+  {
+   "label": "정부24",
+   "visible": false
+  },
+  {
+   "label": "국토교통 통계누리",
+   "visible": false
+  },
+  {
+   "label": "국토교통부데이터통합채널",
+   "visible": false
+  },
+  {
+   "label": "기업지원플러스",
+   "visible": false
+  },
+  {
+   "label": "경찰청교통민원24",
+   "visible": false
+  },
+  {
+   "label": "국가대중교통정보센터",
+   "visible": false
+  },
+  {
+   "label": "사이버검사소",
+   "visible": false
+  },
+  {
+   "label": "지파스",
+   "visible": false
+  },
+  {
+   "label": "카히스토리",
+   "visible": false
+  },
+  {
+   "label": "오피넷",
+   "visible": false
+  },
+  {
+   "label": "법제처",
+   "visible": false
+  },
+  {
+   "label": "고속도로 통행료",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "상단으로",
+   "visible": true
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "아니요",
+   "visible": false
+  },
+  {
+   "label": "예",
+   "visible": false
+  }
+ ]
+}

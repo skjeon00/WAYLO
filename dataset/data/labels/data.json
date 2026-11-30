@@ -1,0 +1,778 @@
+{
+ "url": "https://www.data.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "콘텐츠 바로가기",
+   "visible": true
+  },
+  {
+   "label": "푸터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "DATA.GO.KR 공공데이터포털",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 열기",
+   "visible": true
+  },
+  {
+   "label": "공공데이터",
+   "visible": true
+  },
+  {
+   "label": "AI 검색",
+   "visible": false
+  },
+  {
+   "label": "데이터목록",
+   "visible": false
+  },
+  {
+   "label": "데이터 큐레이션",
+   "visible": false
+  },
+  {
+   "label": "국가중점데이터",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 제공신청",
+   "visible": false
+  },
+  {
+   "label": "분쟁조정 신청",
+   "visible": false
+  },
+  {
+   "label": "데이터활용",
+   "visible": true
+  },
+  {
+   "label": "공공데이터맵",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 시각화",
+   "visible": false
+  },
+  {
+   "label": "국민참여지도",
+   "visible": false
+  },
+  {
+   "label": "위치정보 시각화",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 활용사례",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 우수사례",
+   "visible": false
+  },
+  {
+   "label": "기업공공데이터 문제해결지원센터",
+   "visible": true
+  },
+  {
+   "label": "정보공유",
+   "visible": true
+  },
+  {
+   "label": "공공 Git저장소",
+   "visible": false
+  },
+  {
+   "label": "데이터 공유하기",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "포털뉴스",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "문의하기",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "이용가이드",
+   "visible": false
+  },
+  {
+   "label": "정책",
+   "visible": false
+  },
+  {
+   "label": "품질관리",
+   "visible": false
+  },
+  {
+   "label": "홈",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "로그인을 해주세요",
+   "visible": false
+  },
+  {
+   "label": "공공데이터",
+   "visible": false
+  },
+  {
+   "label": "데이터활용",
+   "visible": false
+  },
+  {
+   "label": "기업공공데이터 문제해결지원센터",
+   "visible": false
+  },
+  {
+   "label": "정보공유",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "AI 검색",
+   "visible": false
+  },
+  {
+   "label": "데이터목록",
+   "visible": false
+  },
+  {
+   "label": "데이터 큐레이션",
+   "visible": false
+  },
+  {
+   "label": "국가중점데이터",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 제공신청",
+   "visible": false
+  },
+  {
+   "label": "분쟁조정 신청",
+   "visible": false
+  },
+  {
+   "label": "공공데이터맵",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 시각화",
+   "visible": false
+  },
+  {
+   "label": "국민참여지도",
+   "visible": false
+  },
+  {
+   "label": "위치정보 시각화",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 활용사례",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 우수사례",
+   "visible": false
+  },
+  {
+   "label": "기업공공데이터 문제해결지원센터",
+   "visible": false
+  },
+  {
+   "label": "공공 Git저장소",
+   "visible": false
+  },
+  {
+   "label": "데이터 공유하기",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "포털뉴스",
+   "visible": false
+  },
+  {
+   "label": "문의하기",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "이용가이드",
+   "visible": false
+  },
+  {
+   "label": "정책",
+   "visible": false
+  },
+  {
+   "label": "품질관리",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "AI 검색",
+   "visible": false
+  },
+  {
+   "label": "데이터목록",
+   "visible": false
+  },
+  {
+   "label": "데이터 큐레이션",
+   "visible": false
+  },
+  {
+   "label": "국가중점데이터",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 제공신청",
+   "visible": false
+  },
+  {
+   "label": "분쟁조정 신청",
+   "visible": false
+  },
+  {
+   "label": "공공데이터맵",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 시각화",
+   "visible": false
+  },
+  {
+   "label": "국민참여지도",
+   "visible": false
+  },
+  {
+   "label": "위치정보 시각화",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 활용사례",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 우수사례",
+   "visible": false
+  },
+  {
+   "label": "기업공공데이터 문제해결지원센터",
+   "visible": false
+  },
+  {
+   "label": "공공 Git저장소",
+   "visible": false
+  },
+  {
+   "label": "데이터 공유하기",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "포털뉴스",
+   "visible": false
+  },
+  {
+   "label": "문의하기",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "이용가이드",
+   "visible": false
+  },
+  {
+   "label": "정책",
+   "visible": false
+  },
+  {
+   "label": "품질관리",
+   "visible": false
+  },
+  {
+   "label": "회원가입",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "공공데이터전략위원회",
+   "visible": false
+  },
+  {
+   "label": "공공데이터분쟁조정위원회",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 활용 창업경진대회",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 지원 오픈스퀘어-D",
+   "visible": false
+  },
+  {
+   "label": "오픈데이터 포럼",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "“서울시 지하철 노선별로 출발과 도착시간을 알수 있는 정보가 있을까?”",
+   "visible": true
+  },
+  {
+   "label": "“전국 주차공간 정보를 확인할 수 있는 데이터”",
+   "visible": true
+  },
+  {
+   "label": "예시 더보기",
+   "visible": false
+  },
+  {
+   "label": "파일 데이터 선택됨",
+   "visible": true
+  },
+  {
+   "label": "파일 데이터 선택됨",
+   "visible": true
+  },
+  {
+   "label": "오픈 API",
+   "visible": true
+  },
+  {
+   "label": "오픈 API",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "소상공인시장진흥공단_상가(상권)정보",
+   "visible": true
+  },
+  {
+   "label": "국민연금공단_국민연금 가입 사업장 내역",
+   "visible": true
+  },
+  {
+   "label": "기상청_단기예보",
+   "visible": true
+  },
+  {
+   "label": "경찰청_범죄 발생 지역별 통계",
+   "visible": true
+  },
+  {
+   "label": "지식재산처_KIPRIS_지식재산정보 검색서비스",
+   "visible": true
+  },
+  {
+   "label": "국세청_사업자등록정보 진위확인 및 상태조회 서비스",
+   "visible": false
+  },
+  {
+   "label": "기상청_단기예보 조회서비스",
+   "visible": false
+  },
+  {
+   "label": "금융위원회_기업 재무정보",
+   "visible": false
+  },
+  {
+   "label": "한국환경공단_에어코리아_대기오염정보",
+   "visible": false
+  },
+  {
+   "label": "한국관광공사_국문 관광정보 서비스_GW",
+   "visible": false
+  },
+  {
+   "label": "파일 데이터 선택됨",
+   "visible": true
+  },
+  {
+   "label": "파일 데이터 선택됨",
+   "visible": true
+  },
+  {
+   "label": "오픈 API",
+   "visible": true
+  },
+  {
+   "label": "오픈 API",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "경기도_ 좌석형 시내버스의 정류소별 운행 시간 및 잔여 좌석 이력",
+   "visible": true
+  },
+  {
+   "label": "산림청 산림교육원_강의실 현황",
+   "visible": true
+  },
+  {
+   "label": "산림청 산림교육원_본관 층별 구성 현황",
+   "visible": true
+  },
+  {
+   "label": "국민건강보험공단_간암 관련 상병코드별 진료 환자수",
+   "visible": true
+  },
+  {
+   "label": "경상북도 포항시_수질검사결과",
+   "visible": true
+  },
+  {
+   "label": "금융위원회_채권발행정보",
+   "visible": false
+  },
+  {
+   "label": "금융위원회_금융회사재무신용정보",
+   "visible": false
+  },
+  {
+   "label": "금융위원회_공시정보",
+   "visible": false
+  },
+  {
+   "label": "금융위원회_기업기본정보",
+   "visible": false
+  },
+  {
+   "label": "금융위원회_신주인수권증권발행정보",
+   "visible": false
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "공지사항 선택됨",
+   "visible": true
+  },
+  {
+   "label": "공지사항 선택됨",
+   "visible": true
+  },
+  {
+   "label": "API 공지사항",
+   "visible": true
+  },
+  {
+   "label": "API 공지사항",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "관련기관",
+   "visible": true
+  },
+  {
+   "label": "행정안전부",
+   "visible": false
+  },
+  {
+   "label": "한국지능정보사회진흥원",
+   "visible": false
+  },
+  {
+   "label": "오픈데이터포럼",
+   "visible": false
+  },
+  {
+   "label": "국가정보자원관리원",
+   "visible": false
+  },
+  {
+   "label": "한국지역정보개발원",
+   "visible": false
+  },
+  {
+   "label": "지역별 데이터포털",
+   "visible": true
+  },
+  {
+   "label": "서울 열린데이터광장",
+   "visible": false
+  },
+  {
+   "label": "경기데이터드림",
+   "visible": false
+  },
+  {
+   "label": "부산데이터웨이브",
+   "visible": false
+  },
+  {
+   "label": "D-데이터허브",
+   "visible": false
+  },
+  {
+   "label": "인천데이터포털",
+   "visible": false
+  },
+  {
+   "label": "울산광역시 데이터포털",
+   "visible": false
+  },
+  {
+   "label": "전남광주통합특별시 빅데이터 플랫폼",
+   "visible": false
+  },
+  {
+   "label": "대전광역시 데이터포털",
+   "visible": false
+  },
+  {
+   "label": "세종특별자치시 데이터포털",
+   "visible": false
+  },
+  {
+   "label": "충청북도 데이터허브",
+   "visible": false
+  },
+  {
+   "label": "분야별 데이터포털",
+   "visible": true
+  },
+  {
+   "label": "기상자료개방포털",
+   "visible": false
+  },
+  {
+   "label": "국토교통부 공간정보오픈플랫폼",
+   "visible": false
+  },
+  {
+   "label": "환경부 환경데이터포털",
+   "visible": false
+  },
+  {
+   "label": "문화데이터광장",
+   "visible": false
+  },
+  {
+   "label": "농림축산식품 공공데이터포털",
+   "visible": false
+  },
+  {
+   "label": "보건의료빅데이터개방시스템",
+   "visible": false
+  },
+  {
+   "label": "식품의약품안전처 데이터포털",
+   "visible": false
+  },
+  {
+   "label": "교육통계서비스",
+   "visible": false
+  },
+  {
+   "label": "공공데이터포털 바로가기",
+   "visible": true
+  },
+  {
+   "label": "1566-0025",
+   "visible": true
+  },
+  {
+   "label": "운영자 메일 상담 opendata_help@nia.or.kr",
+   "visible": true
+  },
+  {
+   "label": "이용가이드",
+   "visible": true
+  },
+  {
+   "label": "분쟁조정 신청",
+   "visible": true
+  },
+  {
+   "label": "문의하기",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "X",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "공공데이터포털 소개",
+   "visible": true
+  },
+  {
+   "label": "새로고침",
+   "visible": false
+  },
+  {
+   "label": "음성듣기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  }
+ ]
+}

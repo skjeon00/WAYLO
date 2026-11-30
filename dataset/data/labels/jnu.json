@@ -1,0 +1,2990 @@
+{
+ "url": "https://www.jnu.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주 메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "Previous",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "예비학생",
+   "visible": true
+  },
+  {
+   "label": "학부입학",
+   "visible": false
+  },
+  {
+   "label": "원클릭서비스",
+   "visible": false
+  },
+  {
+   "label": "대학원입학",
+   "visible": false
+  },
+  {
+   "label": "외국인입학",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "퀵 서비스 레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "언어교육원",
+   "visible": false
+  },
+  {
+   "label": "시설물바로고치미",
+   "visible": false
+  },
+  {
+   "label": "취업,진로(취업지원실)",
+   "visible": false
+  },
+  {
+   "label": "대학일자리플러스센터재학생 맞춤형 고용서비스",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "정보화본부",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "교육혁신본부",
+   "visible": false
+  },
+  {
+   "label": "국제협력본부",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "광주생활관",
+   "visible": false
+  },
+  {
+   "label": "여수생활관",
+   "visible": false
+  },
+  {
+   "label": "퀵 서비스 레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "교육혁신본부",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "PC병원",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "서비스데스크",
+   "visible": false
+  },
+  {
+   "label": "시설물바로고치미",
+   "visible": false
+  },
+  {
+   "label": "퀵 서비스 레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "동문·일반인",
+   "visible": true
+  },
+  {
+   "label": "총동창회",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "평생교육원",
+   "visible": false
+  },
+  {
+   "label": "언어교육원",
+   "visible": false
+  },
+  {
+   "label": "스포츠센터",
+   "visible": false
+  },
+  {
+   "label": "퀵 서비스 레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "세계대학평가",
+   "visible": true
+  },
+  {
+   "label": "QS Survey Pool",
+   "visible": false
+  },
+  {
+   "label": "Sustainable Development Goals",
+   "visible": false
+  },
+  {
+   "label": "퀵 서비스 레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "전남대포털",
+   "visible": true
+  },
+  {
+   "label": "팝업존 닫기",
+   "visible": false
+  },
+  {
+   "label": "SITEMAP",
+   "visible": true
+  },
+  {
+   "label": "전남대소개",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "열린총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "주요경력",
+   "visible": false
+  },
+  {
+   "label": "총장메시지",
+   "visible": false
+  },
+  {
+   "label": "총장동정",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "신문고",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "대학역사",
+   "visible": false
+  },
+  {
+   "label": "대학발전계획",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "대학보도자료",
+   "visible": false
+  },
+  {
+   "label": "미디어포털",
+   "visible": false
+  },
+  {
+   "label": "대학홍보물",
+   "visible": false
+  },
+  {
+   "label": "대학평가",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "대학기관",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "대학본부",
+   "visible": false
+  },
+  {
+   "label": "교수평의회",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학/직할학부",
+   "visible": false
+  },
+  {
+   "label": "교육기본시설/부속시설",
+   "visible": false
+  },
+  {
+   "label": "지원시설",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "감사센터",
+   "visible": false
+  },
+  {
+   "label": "규정/지침/요람",
+   "visible": false
+  },
+  {
+   "label": "규정",
+   "visible": false
+  },
+  {
+   "label": "지침",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "업무매뉴얼",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안전서비스",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어(방문, VR)",
+   "visible": false
+  },
+  {
+   "label": "전남대학교 민주길",
+   "visible": false
+  },
+  {
+   "label": "교내주차",
+   "visible": false
+  },
+  {
+   "label": "교내홈페이지",
+   "visible": false
+  },
+  {
+   "label": "입학·취업",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "학부 입학",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "International Admission",
+   "visible": false
+  },
+  {
+   "label": "취업안내",
+   "visible": false
+  },
+  {
+   "label": "취업·진로포털",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "대학일자리플러스센터 재학생 맞춤형 고용서비스",
+   "visible": false
+  },
+  {
+   "label": "구인신청",
+   "visible": false
+  },
+  {
+   "label": "대학·대학원",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "대학·학부",
+   "visible": false
+  },
+  {
+   "label": "대학·학부(과)",
+   "visible": false
+  },
+  {
+   "label": "AI융합대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "자율전공학부",
+   "visible": false
+  },
+  {
+   "label": "수의과대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학",
+   "visible": false
+  },
+  {
+   "label": "공학대학(여수)",
+   "visible": false
+  },
+  {
+   "label": "문화사회과학대학(여수)",
+   "visible": false
+  },
+  {
+   "label": "수산해양대학(여수)",
+   "visible": false
+  },
+  {
+   "label": "창의융합학부(여수)",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "문화전문대학원",
+   "visible": false
+  },
+  {
+   "label": "치의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "정책대학원",
+   "visible": false
+  },
+  {
+   "label": "식물방역대학원",
+   "visible": false
+  },
+  {
+   "label": "간호대학원",
+   "visible": false
+  },
+  {
+   "label": "농생명산업대학원",
+   "visible": false
+  },
+  {
+   "label": "산학협력대학원(여수)",
+   "visible": false
+  },
+  {
+   "label": "수산해양대학원(여수)",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "수업/성적",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "학생교류",
+   "visible": false
+  },
+  {
+   "label": "병무/학군단",
+   "visible": false
+  },
+  {
+   "label": "장학/학자금융자",
+   "visible": false
+  },
+  {
+   "label": "장학일반",
+   "visible": false
+  },
+  {
+   "label": "교내장학금",
+   "visible": false
+  },
+  {
+   "label": "교외장학금",
+   "visible": false
+  },
+  {
+   "label": "학자금대출안내",
+   "visible": false
+  },
+  {
+   "label": "신용교육콘텐츠",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "인재상 및 핵심역량",
+   "visible": false
+  },
+  {
+   "label": "교육과정",
+   "visible": false
+  },
+  {
+   "label": "평생교육사자격제도",
+   "visible": false
+  },
+  {
+   "label": "학점은행제",
+   "visible": false
+  },
+  {
+   "label": "교육과정검색",
+   "visible": false
+  },
+  {
+   "label": "비정규프로그램",
+   "visible": false
+  },
+  {
+   "label": "교직정보",
+   "visible": false
+  },
+  {
+   "label": "교직과정",
+   "visible": false
+  },
+  {
+   "label": "입학년도 결정기준",
+   "visible": false
+  },
+  {
+   "label": "교직이수자선발",
+   "visible": false
+  },
+  {
+   "label": "교원자격증 취득요건",
+   "visible": false
+  },
+  {
+   "label": "교원자격증 발급",
+   "visible": false
+  },
+  {
+   "label": "자격증 발급 유의사항",
+   "visible": false
+  },
+  {
+   "label": "교직정보 게시판",
+   "visible": false
+  },
+  {
+   "label": "후생복지",
+   "visible": false
+  },
+  {
+   "label": "학교버스",
+   "visible": false
+  },
+  {
+   "label": "도서관이용",
+   "visible": false
+  },
+  {
+   "label": "생활관(기숙사)",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "수련원",
+   "visible": false
+  },
+  {
+   "label": "전시시설",
+   "visible": false
+  },
+  {
+   "label": "생활협동조합",
+   "visible": false
+  },
+  {
+   "label": "교내식당",
+   "visible": false
+  },
+  {
+   "label": "바로고치미",
+   "visible": false
+  },
+  {
+   "label": "교육시설물",
+   "visible": false
+  },
+  {
+   "label": "스포츠센터",
+   "visible": false
+  },
+  {
+   "label": "학생상담지원",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리활동",
+   "visible": false
+  },
+  {
+   "label": "도서관 사물함",
+   "visible": false
+  },
+  {
+   "label": "정보서비스",
+   "visible": false
+  },
+  {
+   "label": "포털서비스",
+   "visible": false
+  },
+  {
+   "label": "전남대스토어",
+   "visible": false
+  },
+  {
+   "label": "무선랜서비스",
+   "visible": false
+  },
+  {
+   "label": "PC병원",
+   "visible": false
+  },
+  {
+   "label": "성장마루(비교과통합플랫폼)",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "학생증",
+   "visible": false
+  },
+  {
+   "label": "국제학생증",
+   "visible": false
+  },
+  {
+   "label": "연구·산학",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "Research Highlights",
+   "visible": false
+  },
+  {
+   "label": "SciVal(연구성과분석 솔루션)",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "연구지원 및 산학협력",
+   "visible": false
+  },
+  {
+   "label": "지적재산권",
+   "visible": false
+  },
+  {
+   "label": "기술이전",
+   "visible": false
+  },
+  {
+   "label": "창업보육",
+   "visible": false
+  },
+  {
+   "label": "기술지주회사",
+   "visible": false
+  },
+  {
+   "label": "연구소 및 사업단",
+   "visible": false
+  },
+  {
+   "label": "연구소현황",
+   "visible": false
+  },
+  {
+   "label": "사업단현황",
+   "visible": false
+  },
+  {
+   "label": "연구지원시설",
+   "visible": false
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": false
+  },
+  {
+   "label": "연구실안전관리센터",
+   "visible": false
+  },
+  {
+   "label": "인프라활용지원센터",
+   "visible": false
+  },
+  {
+   "label": "연구인력·장비·특허",
+   "visible": false
+  },
+  {
+   "label": "연구장비 공동활용 장비검색",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": true
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "묻고답하기",
+   "visible": false
+  },
+  {
+   "label": "묻고답하기",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "생활광장",
+   "visible": false
+  },
+  {
+   "label": "알뜰장터",
+   "visible": false
+  },
+  {
+   "label": "주거정보",
+   "visible": false
+  },
+  {
+   "label": "아르바이트",
+   "visible": false
+  },
+  {
+   "label": "분실물센터",
+   "visible": false
+  },
+  {
+   "label": "동아리소모임알림방",
+   "visible": false
+  },
+  {
+   "label": "우편물검색",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스갤러리",
+   "visible": false
+  },
+  {
+   "label": "사랑방",
+   "visible": false
+  },
+  {
+   "label": "인터넷은사랑을싣고",
+   "visible": false
+  },
+  {
+   "label": "칭찬릴레이(이달의 전남대인)",
+   "visible": false
+  },
+  {
+   "label": "청렴센터",
+   "visible": false
+  },
+  {
+   "label": "청렴센터 안내",
+   "visible": false
+  },
+  {
+   "label": "청렴 정책 및 규정 안내",
+   "visible": false
+  },
+  {
+   "label": "청렴 관련 자료 공개",
+   "visible": false
+  },
+  {
+   "label": "감사사례 공개",
+   "visible": false
+  },
+  {
+   "label": "행정정보 공개",
+   "visible": false
+  },
+  {
+   "label": "부패행위신고센터",
+   "visible": false
+  },
+  {
+   "label": "공익신고",
+   "visible": false
+  },
+  {
+   "label": "청렴제안방",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법",
+   "visible": false
+  },
+  {
+   "label": "클린신고",
+   "visible": false
+  },
+  {
+   "label": "갑질신고",
+   "visible": false
+  },
+  {
+   "label": "청렴마당",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "학부서식",
+   "visible": false
+  },
+  {
+   "label": "대학원서식",
+   "visible": false
+  },
+  {
+   "label": "대학정책제안방",
+   "visible": false
+  },
+  {
+   "label": "대학정책제안방",
+   "visible": false
+  },
+  {
+   "label": "주메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "SITEMAP",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "전남대포털",
+   "visible": false
+  },
+  {
+   "label": "전남대소개",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "열린총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "주요경력",
+   "visible": false
+  },
+  {
+   "label": "총장메시지",
+   "visible": false
+  },
+  {
+   "label": "총장동정",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "신문고",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "대학역사",
+   "visible": false
+  },
+  {
+   "label": "대학발전계획",
+   "visible": false
+  },
+  {
+   "label": "대학상징",
+   "visible": false
+  },
+  {
+   "label": "대학보도자료",
+   "visible": false
+  },
+  {
+   "label": "미디어포털",
+   "visible": false
+  },
+  {
+   "label": "대학홍보물",
+   "visible": false
+  },
+  {
+   "label": "대학평가",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회 회의록",
+   "visible": false
+  },
+  {
+   "label": "대학기관",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "대학본부",
+   "visible": false
+  },
+  {
+   "label": "교수평의회",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학/직할학부",
+   "visible": false
+  },
+  {
+   "label": "교육기본시설/부속시설",
+   "visible": false
+  },
+  {
+   "label": "지원시설",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "감사센터",
+   "visible": false
+  },
+  {
+   "label": "규정/지침/요람",
+   "visible": false
+  },
+  {
+   "label": "규정",
+   "visible": false
+  },
+  {
+   "label": "지침",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "업무매뉴얼",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안전서비스",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어(방문, VR)",
+   "visible": false
+  },
+  {
+   "label": "전남대학교 민주길",
+   "visible": false
+  },
+  {
+   "label": "교내주차",
+   "visible": false
+  },
+  {
+   "label": "교내홈페이지",
+   "visible": false
+  },
+  {
+   "label": "입학·취업",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": false
+  },
+  {
+   "label": "학부 입학",
+   "visible": false
+  },
+  {
+   "label": "대학원 입학",
+   "visible": false
+  },
+  {
+   "label": "International Admission",
+   "visible": false
+  },
+  {
+   "label": "취업안내",
+   "visible": false
+  },
+  {
+   "label": "취업·진로포털",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "대학일자리플러스센터 재학생 맞춤형 고용서비스",
+   "visible": false
+  },
+  {
+   "label": "구인신청",
+   "visible": false
+  },
+  {
+   "label": "대학·대학원",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "대학·학부",
+   "visible": false
+  },
+  {
+   "label": "대학·학부(과)",
+   "visible": false
+  },
+  {
+   "label": "AI융합대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "자율전공학부",
+   "visible": false
+  },
+  {
+   "label": "수의과대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학",
+   "visible": false
+  },
+  {
+   "label": "공학대학(여수)",
+   "visible": false
+  },
+  {
+   "label": "문화사회과학대학(여수)",
+   "visible": false
+  },
+  {
+   "label": "수산해양대학(여수)",
+   "visible": false
+  },
+  {
+   "label": "창의융합학부(여수)",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "문화전문대학원",
+   "visible": false
+  },
+  {
+   "label": "치의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "정책대학원",
+   "visible": false
+  },
+  {
+   "label": "식물방역대학원",
+   "visible": false
+  },
+  {
+   "label": "간호대학원",
+   "visible": false
+  },
+  {
+   "label": "농생명산업대학원",
+   "visible": false
+  },
+  {
+   "label": "산학협력대학원(여수)",
+   "visible": false
+  },
+  {
+   "label": "수산해양대학원(여수)",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "수업/성적",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "학생교류",
+   "visible": false
+  },
+  {
+   "label": "병무/학군단",
+   "visible": false
+  },
+  {
+   "label": "장학/학자금융자",
+   "visible": false
+  },
+  {
+   "label": "장학일반",
+   "visible": false
+  },
+  {
+   "label": "교내장학금",
+   "visible": false
+  },
+  {
+   "label": "교외장학금",
+   "visible": false
+  },
+  {
+   "label": "학자금대출안내",
+   "visible": false
+  },
+  {
+   "label": "신용교육콘텐츠",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "인재상 및 핵심역량",
+   "visible": false
+  },
+  {
+   "label": "교육과정",
+   "visible": false
+  },
+  {
+   "label": "평생교육사자격제도",
+   "visible": false
+  },
+  {
+   "label": "학점은행제",
+   "visible": false
+  },
+  {
+   "label": "교육과정검색",
+   "visible": false
+  },
+  {
+   "label": "비정규프로그램",
+   "visible": false
+  },
+  {
+   "label": "교직정보",
+   "visible": false
+  },
+  {
+   "label": "교직과정",
+   "visible": false
+  },
+  {
+   "label": "입학년도 결정기준",
+   "visible": false
+  },
+  {
+   "label": "교직이수자선발",
+   "visible": false
+  },
+  {
+   "label": "교원자격증 취득요건",
+   "visible": false
+  },
+  {
+   "label": "교원자격증 발급",
+   "visible": false
+  },
+  {
+   "label": "자격증 발급 유의사항",
+   "visible": false
+  },
+  {
+   "label": "교직정보 게시판",
+   "visible": false
+  },
+  {
+   "label": "후생복지",
+   "visible": false
+  },
+  {
+   "label": "학교버스",
+   "visible": false
+  },
+  {
+   "label": "도서관이용",
+   "visible": false
+  },
+  {
+   "label": "생활관(기숙사)",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "수련원",
+   "visible": false
+  },
+  {
+   "label": "전시시설",
+   "visible": false
+  },
+  {
+   "label": "생활협동조합",
+   "visible": false
+  },
+  {
+   "label": "교내식당",
+   "visible": false
+  },
+  {
+   "label": "바로고치미",
+   "visible": false
+  },
+  {
+   "label": "교육시설물",
+   "visible": false
+  },
+  {
+   "label": "스포츠센터",
+   "visible": false
+  },
+  {
+   "label": "학생상담지원",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "동아리활동",
+   "visible": false
+  },
+  {
+   "label": "도서관 사물함",
+   "visible": false
+  },
+  {
+   "label": "정보서비스",
+   "visible": false
+  },
+  {
+   "label": "포털서비스",
+   "visible": false
+  },
+  {
+   "label": "전남대스토어",
+   "visible": false
+  },
+  {
+   "label": "무선랜서비스",
+   "visible": false
+  },
+  {
+   "label": "PC병원",
+   "visible": false
+  },
+  {
+   "label": "성장마루(비교과통합플랫폼)",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "증명발급",
+   "visible": false
+  },
+  {
+   "label": "학생증",
+   "visible": false
+  },
+  {
+   "label": "국제학생증",
+   "visible": false
+  },
+  {
+   "label": "연구·산학",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "Research Highlights",
+   "visible": false
+  },
+  {
+   "label": "SciVal(연구성과분석 솔루션)",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "연구지원 및 산학협력",
+   "visible": false
+  },
+  {
+   "label": "지적재산권",
+   "visible": false
+  },
+  {
+   "label": "기술이전",
+   "visible": false
+  },
+  {
+   "label": "창업보육",
+   "visible": false
+  },
+  {
+   "label": "기술지주회사",
+   "visible": false
+  },
+  {
+   "label": "연구소 및 사업단",
+   "visible": false
+  },
+  {
+   "label": "연구소현황",
+   "visible": false
+  },
+  {
+   "label": "사업단현황",
+   "visible": false
+  },
+  {
+   "label": "연구지원시설",
+   "visible": false
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": false
+  },
+  {
+   "label": "연구실안전관리센터",
+   "visible": false
+  },
+  {
+   "label": "인프라활용지원센터",
+   "visible": false
+  },
+  {
+   "label": "연구인력·장비·특허",
+   "visible": false
+  },
+  {
+   "label": "연구장비 공동활용 장비검색",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "입학안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내 바로가기",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "묻고답하기",
+   "visible": false
+  },
+  {
+   "label": "묻고답하기",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "생활광장",
+   "visible": false
+  },
+  {
+   "label": "알뜰장터",
+   "visible": false
+  },
+  {
+   "label": "주거정보",
+   "visible": false
+  },
+  {
+   "label": "아르바이트",
+   "visible": false
+  },
+  {
+   "label": "분실물센터",
+   "visible": false
+  },
+  {
+   "label": "동아리소모임알림방",
+   "visible": false
+  },
+  {
+   "label": "우편물검색",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스갤러리",
+   "visible": false
+  },
+  {
+   "label": "사랑방",
+   "visible": false
+  },
+  {
+   "label": "인터넷은사랑을싣고",
+   "visible": false
+  },
+  {
+   "label": "칭찬릴레이(이달의 전남대인)",
+   "visible": false
+  },
+  {
+   "label": "청렴센터",
+   "visible": false
+  },
+  {
+   "label": "청렴센터 안내",
+   "visible": false
+  },
+  {
+   "label": "청렴 정책 및 규정 안내",
+   "visible": false
+  },
+  {
+   "label": "청렴 관련 자료 공개",
+   "visible": false
+  },
+  {
+   "label": "감사사례 공개",
+   "visible": false
+  },
+  {
+   "label": "행정정보 공개",
+   "visible": false
+  },
+  {
+   "label": "부패행위신고센터",
+   "visible": false
+  },
+  {
+   "label": "공익신고",
+   "visible": false
+  },
+  {
+   "label": "청렴제안방",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법",
+   "visible": false
+  },
+  {
+   "label": "클린신고",
+   "visible": false
+  },
+  {
+   "label": "갑질신고",
+   "visible": false
+  },
+  {
+   "label": "청렴마당",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "학부서식",
+   "visible": false
+  },
+  {
+   "label": "대학원서식",
+   "visible": false
+  },
+  {
+   "label": "대학정책제안방",
+   "visible": false
+  },
+  {
+   "label": "대학정책제안방",
+   "visible": false
+  },
+  {
+   "label": "Previous",
+   "visible": false
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "전남대포털 학사 행정지원 서비스",
+   "visible": true
+  },
+  {
+   "label": "미디어포털 전남대 소식",
+   "visible": true
+  },
+  {
+   "label": "취업진로 진로설계 및 취업지원 서비스",
+   "visible": true
+  },
+  {
+   "label": "발전기금재단 후원하기",
+   "visible": true
+  },
+  {
+   "label": "청렴센터 공익클린신고센터",
+   "visible": true
+  },
+  {
+   "label": "안전서비스 캠퍼스 안전 서비스",
+   "visible": true
+  },
+  {
+   "label": "교수초빙 전임교원 공개채용",
+   "visible": true
+  },
+  {
+   "label": "증명발급 인터넷 증명발급 신청",
+   "visible": true
+  },
+  {
+   "label": "전남대학교 CHONNAM NATIONAL UNIVERSITY",
+   "visible": false
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 동계 계절학기 운영 계획 안내",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 대학생활안내",
+   "visible": true
+  },
+  {
+   "label": "학사 관련 게시물 더보기",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 수시모집 실기고사 2차 유의사항 추가 ..",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 수시모집 실기고사 2차 유의사항 안내",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 편입학(일반/학사) 모집요강 안내",
+   "visible": false
+  },
+  {
+   "label": "2027년 지방 국립대학 전액 장학금 안내",
+   "visible": false
+  },
+  {
+   "label": "[수시모집] 2027학년도 수시모집 학생부종합(조기취..",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 수시모집 실기고사 응시확인서 조회 안..",
+   "visible": false
+  },
+  {
+   "label": "입학 관련 게시물 더보기",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 1학기 1차 국가근로장학금 학생 신청 안..",
+   "visible": false
+  },
+  {
+   "label": "2027학년도 1학기 국가장학금 1차 신청 안내(지방 ..",
+   "visible": false
+  },
+  {
+   "label": "[재단법인 전남인재평생교육진흥원] 2026년 영호남 ..",
+   "visible": false
+  },
+  {
+   "label": "[(사) 한국건설교통신기술협회] 미래 건설교통신기..",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 2학기 도전장학생(비상) 최종 선발 공고",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 미래성장 장학생 선발 안내",
+   "visible": false
+  },
+  {
+   "label": "장학 관련 게시물 더보기",
+   "visible": false
+  },
+  {
+   "label": "취업",
+   "visible": true
+  },
+  {
+   "label": "[★일정변경] 2026년 글로컬대학사업 「(직무부트캠프..",
+   "visible": false
+  },
+  {
+   "label": "2026 대학(전남대-목포대) 간 <광주전남 지역사회 ..",
+   "visible": false
+  },
+  {
+   "label": "[★일정변경] 2026년 글로컬대학사업 「(직무부트캠프..",
+   "visible": false
+  },
+  {
+   "label": "[한국필립모리스] 2026 Graduate Trainee 신입 채용..",
+   "visible": false
+  },
+  {
+   "label": "[한국미쓰비시전기오토메이션]상시 인재풀 채용(~채..",
+   "visible": false
+  },
+  {
+   "label": "[HL디앤아이한라]2026 하반기 신입사원 채용(~11.24..",
+   "visible": false
+  },
+  {
+   "label": "취업 관련 게시물 더보기",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "\"역사 탐구와 감각화\" 세미나 시리즈 2026-8 (역사..",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 대학생 대학 핵심역량 진단",
+   "visible": false
+  },
+  {
+   "label": "정보보안 컬로퀴엄 24차 특강(춘식이 달력을 준다!!..",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21 호남권 미래신약 개발 융합 교육연구단..",
+   "visible": false
+  },
+  {
+   "label": "2026 IP 챔피언스데이 시상식 안내",
+   "visible": false
+  },
+  {
+   "label": "[산업전환공동훈련센터] 2026년 2차 세미나 \"석유화..",
+   "visible": false
+  },
+  {
+   "label": "행사 관련 게시물 더보기",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "★학술연구교수/박사후연구원★ 채용(인문사회연구소..",
+   "visible": false
+  },
+  {
+   "label": "2026년 제3회 전남대학교 패키지 지원대학 사업 전..",
+   "visible": false
+  },
+  {
+   "label": "2026년 제3회 전남대학교 패키지 지원대학 사업 전..",
+   "visible": false
+  },
+  {
+   "label": "2026년 제12회 전남대학교 앵커사업단 직원 채용 공..",
+   "visible": false
+  },
+  {
+   "label": "제11회 앵커사업단 직원 채용 서류전 합격자 및 면..",
+   "visible": false
+  },
+  {
+   "label": "2026년 제10회 전남대학교 산학협력단 기간제 계약..",
+   "visible": false
+  },
+  {
+   "label": "채용 관련 게시물 더보기",
+   "visible": false
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 동계 계절학기 타 대학교(세한대) 교류..",
+   "visible": false
+  },
+  {
+   "label": "[성평등가족부] 2026년 여성청소년 생리용품 바우처..",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 동계 계절학기 수강료 납부 안내",
+   "visible": false
+  },
+  {
+   "label": "2027년 달력. ㄹ ㅏ우럴.",
+   "visible": false
+  },
+  {
+   "label": "★학술연구교수/박사후연구원★ 채용(인문사회연구소..",
+   "visible": false
+  },
+  {
+   "label": "[전남광주통합특별시 북구] 고향사랑기부제 「기아타..",
+   "visible": false
+  },
+  {
+   "label": "기타 관련 게시물 더보기",
+   "visible": false
+  },
+  {
+   "label": "Previous",
+   "visible": false
+  },
+  {
+   "label": "새창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "새창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "새창으로 이동",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "is 전남대학교 과잠 소개",
+   "visible": true
+  },
+  {
+   "label": "fb 2026 독서퀴즈대회 「한 책 마스터즈」 개최",
+   "visible": true
+  },
+  {
+   "label": "is 수험생 여러분을 응원합니다.",
+   "visible": true
+  },
+  {
+   "label": "yt 2026 국가거점국립대학교 제전 영상스케치",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "트위터",
+   "visible": true
+  },
+  {
+   "label": "입학안내 혁신 교육을 선도하는 맞춤형 교육 시스템",
+   "visible": true
+  },
+  {
+   "label": "대학일자리 플러스센터 꿈을 실현하는 취업과 진로보장",
+   "visible": true
+  },
+  {
+   "label": "학사일정 더보기",
+   "visible": true
+  },
+  {
+   "label": "제2학기 수업일수 3/4",
+   "visible": true
+  },
+  {
+   "label": "자체 보강일",
+   "visible": true
+  },
+  {
+   "label": "10. 5.(월) 개천절 대..",
+   "visible": true
+  },
+  {
+   "label": "9. 24.(목) 추석연휴 보강",
+   "visible": true
+  },
+  {
+   "label": "9. 25.(금) 추석연휴 보강",
+   "visible": true
+  },
+  {
+   "label": "이클래스",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "교수학습",
+   "visible": true
+  },
+  {
+   "label": "교양교육",
+   "visible": true
+  },
+  {
+   "label": "언어교육원",
+   "visible": true
+  },
+  {
+   "label": "성장마루",
+   "visible": true
+  },
+  {
+   "label": "G-RISE 공유대학 빛나래",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "대학 / 대학원",
+   "visible": true
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학",
+   "visible": false
+  },
+  {
+   "label": "수의과대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "AI융합대학",
+   "visible": false
+  },
+  {
+   "label": "자율전공학부(1년)",
+   "visible": false
+  },
+  {
+   "label": "자율전공학부(4년)",
+   "visible": false
+  },
+  {
+   "label": "공학대학",
+   "visible": false
+  },
+  {
+   "label": "문화사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "수산해양대학",
+   "visible": false
+  },
+  {
+   "label": "창의융합학부",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": false
+  },
+  {
+   "label": "문화전문대학원",
+   "visible": false
+  },
+  {
+   "label": "치의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "의학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "정책대학원",
+   "visible": false
+  },
+  {
+   "label": "식물방역대학원",
+   "visible": false
+  },
+  {
+   "label": "간호대학원",
+   "visible": false
+  },
+  {
+   "label": "농생명산업대학원",
+   "visible": false
+  },
+  {
+   "label": "산학협력대학원",
+   "visible": false
+  },
+  {
+   "label": "수산해양대학원",
+   "visible": false
+  },
+  {
+   "label": "대학본부",
+   "visible": true
+  },
+  {
+   "label": "교무처",
+   "visible": false
+  },
+  {
+   "label": "교무과",
+   "visible": false
+  },
+  {
+   "label": "학사과",
+   "visible": false
+  },
+  {
+   "label": "학생처",
+   "visible": false
+  },
+  {
+   "label": "학생과",
+   "visible": false
+  },
+  {
+   "label": "연구처",
+   "visible": false
+  },
+  {
+   "label": "연구행정과",
+   "visible": false
+  },
+  {
+   "label": "연구진흥과",
+   "visible": false
+  },
+  {
+   "label": "연구지원부",
+   "visible": false
+  },
+  {
+   "label": "산학연구지원실",
+   "visible": false
+  },
+  {
+   "label": "연구감사센터",
+   "visible": false
+  },
+  {
+   "label": "기획처",
+   "visible": false
+  },
+  {
+   "label": "기획조정과",
+   "visible": false
+  },
+  {
+   "label": "대외협력처",
+   "visible": false
+  },
+  {
+   "label": "대외협력과",
+   "visible": false
+  },
+  {
+   "label": "국제처",
+   "visible": false
+  },
+  {
+   "label": "국제협력과",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "입학과",
+   "visible": false
+  },
+  {
+   "label": "교육협력관실",
+   "visible": false
+  },
+  {
+   "label": "사무국",
+   "visible": false
+  },
+  {
+   "label": "총무과",
+   "visible": false
+  },
+  {
+   "label": "재무과",
+   "visible": false
+  },
+  {
+   "label": "시설과",
+   "visible": false
+  },
+  {
+   "label": "감사센터",
+   "visible": false
+  },
+  {
+   "label": "미래전략본부",
+   "visible": false
+  },
+  {
+   "label": "미래전략정책실",
+   "visible": false
+  },
+  {
+   "label": "진로취업본부",
+   "visible": false
+  },
+  {
+   "label": "진로취업지원실",
+   "visible": false
+  },
+  {
+   "label": "교육혁신본부",
+   "visible": false
+  },
+  {
+   "label": "교육혁신정책실",
+   "visible": false
+  },
+  {
+   "label": "대학원혁신본부",
+   "visible": false
+  },
+  {
+   "label": "인재양성실",
+   "visible": false
+  },
+  {
+   "label": "정보화본부",
+   "visible": false
+  },
+  {
+   "label": "AI정보화과",
+   "visible": false
+  },
+  {
+   "label": "교학본부",
+   "visible": false
+  },
+  {
+   "label": "교학과",
+   "visible": false
+  },
+  {
+   "label": "기획연구본부",
+   "visible": false
+  },
+  {
+   "label": "기획협력실",
+   "visible": false
+  },
+  {
+   "label": "행정본부",
+   "visible": false
+  },
+  {
+   "label": "행정지원과",
+   "visible": false
+  },
+  {
+   "label": "부속/부설기관",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "광주",
+   "visible": false
+  },
+  {
+   "label": "여수",
+   "visible": false
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": false
+  },
+  {
+   "label": "광주",
+   "visible": false
+  },
+  {
+   "label": "여수",
+   "visible": false
+  },
+  {
+   "label": "동물병원",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "보건진료소",
+   "visible": false
+  },
+  {
+   "label": "평생교육원 (광주,",
+   "visible": false
+  },
+  {
+   "label": "여수",
+   "visible": false
+  },
+  {
+   "label": "농업실습교육원",
+   "visible": false
+  },
+  {
+   "label": "언어교육원",
+   "visible": false
+  },
+  {
+   "label": "생활관",
+   "visible": false
+  },
+  {
+   "label": "광주",
+   "visible": false
+  },
+  {
+   "label": "여수",
+   "visible": false
+  },
+  {
+   "label": "화순",
+   "visible": false
+  },
+  {
+   "label": "신문방송사",
+   "visible": false
+  },
+  {
+   "label": "스포츠센터",
+   "visible": false
+  },
+  {
+   "label": "연구실안전관리센터",
+   "visible": false
+  },
+  {
+   "label": "글로벌교육원",
+   "visible": false
+  },
+  {
+   "label": "교육연수원",
+   "visible": false
+  },
+  {
+   "label": "교직부",
+   "visible": false
+  },
+  {
+   "label": "선박실습센터",
+   "visible": false
+  },
+  {
+   "label": "리걸클리닉센터",
+   "visible": false
+  },
+  {
+   "label": "문화예술교육원",
+   "visible": false
+  },
+  {
+   "label": "부설중학교",
+   "visible": false
+  },
+  {
+   "label": "부설고등학교",
+   "visible": false
+  },
+  {
+   "label": "생명윤리심의위원회",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "학생군사교육단",
+   "visible": false
+  },
+  {
+   "label": "인공지능혁신융합대학사업단",
+   "visible": false
+  },
+  {
+   "label": "광주국제개발협력센터",
+   "visible": false
+  },
+  {
+   "label": "G-램프(LAMP)사업단",
+   "visible": false
+  },
+  {
+   "label": "지역혁신중심 대학지원체계(RISE) 전남 RISE 사업단",
+   "visible": false
+  },
+  {
+   "label": "창업중심대학사업단",
+   "visible": false
+  },
+  {
+   "label": "발전기금재단",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "학생생활상담센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "학군단 (광주",
+   "visible": false
+  },
+  {
+   "label": "여수",
+   "visible": false
+  },
+  {
+   "label": "생활협동조합",
+   "visible": false
+  },
+  {
+   "label": "수련원",
+   "visible": false
+  },
+  {
+   "label": "어린이집",
+   "visible": false
+  },
+  {
+   "label": "기타",
+   "visible": true
+  },
+  {
+   "label": "병원",
+   "visible": false
+  },
+  {
+   "label": "총동창회",
+   "visible": false
+  },
+  {
+   "label": "민주길",
+   "visible": false
+  },
+  {
+   "label": "국어문화원",
+   "visible": false
+  },
+  {
+   "label": "국문요람",
+   "visible": false
+  },
+  {
+   "label": "영문요람",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "행정서비스",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "청렴센터",
+   "visible": true
+  },
+  {
+   "label": "교내홈페이지",
+   "visible": true
+  },
+  {
+   "label": "대학요람",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "정보보호 실천수칙",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": false
+  }
+ ]
+}

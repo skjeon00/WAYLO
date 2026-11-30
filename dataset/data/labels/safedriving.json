@@ -1,0 +1,798 @@
+{
+ "url": "https://www.safedriving.or.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "팝업닫기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "재생",
+   "visible": false
+  },
+  {
+   "label": "이전 공지 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 공지 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "화면크기",
+   "visible": true
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "한국어",
+   "visible": false
+  },
+  {
+   "label": "English(영어)",
+   "visible": false
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "마이페이지",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "메뉴열기",
+   "visible": false
+  },
+  {
+   "label": "교통안전교육",
+   "visible": true
+  },
+  {
+   "label": "운전면허시험",
+   "visible": true
+  },
+  {
+   "label": "운전면허증 발급",
+   "visible": true
+  },
+  {
+   "label": "강사 및 기능검정원",
+   "visible": true
+  },
+  {
+   "label": "교통안전 전문교육",
+   "visible": true
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "화면크기닫기",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "로그인해주세요",
+   "visible": false
+  },
+  {
+   "label": "검색어 지우기",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "교통안전교육",
+   "visible": false
+  },
+  {
+   "label": "운전면허시험",
+   "visible": false
+  },
+  {
+   "label": "운전면허증 발급",
+   "visible": false
+  },
+  {
+   "label": "강사 및 기능검정원",
+   "visible": false
+  },
+  {
+   "label": "교통안전 전문교육",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": false
+  },
+  {
+   "label": "교통안전교육",
+   "visible": true
+  },
+  {
+   "label": "긴급자동차 교통안전교육 긴급자동차 운전자를 위한 교육을 신청할 수 있어요",
+   "visible": true
+  },
+  {
+   "label": "운전면허시험",
+   "visible": true
+  },
+  {
+   "label": "면허시험순서 운전면허시험 순서를 알 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "운전면허 시험 일정 현황 운전면허 시험 일정을 확인할 수있어요",
+   "visible": false
+  },
+  {
+   "label": "운전면허 시험 접수 장내기능, 도로주행 시험을 접수할 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "연습면허 발급 신청 연습면허 발급을 신청할 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "학과시험 문제 은행 학과시험 문제를 다운로드 할 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "운전면허증(모바일) 발급",
+   "visible": true
+  },
+  {
+   "label": "방문시간 예약 접수 시험장 방문 전 예약이 필요하신가요?",
+   "visible": false
+  },
+  {
+   "label": "적성검사/갱신 운전면허 적성검사·갱신 기간인가요?",
+   "visible": false
+  },
+  {
+   "label": "면허증 재발급 운전면허증을 분실하셨나요?",
+   "visible": false
+  },
+  {
+   "label": "국제운전면허증 해외에서 운전하실 건가요?",
+   "visible": false
+  },
+  {
+   "label": "모바일 운전면허증 모바일 운전면허증을 발급하실 건가요?",
+   "visible": false
+  },
+  {
+   "label": "강사 및 기능검정원",
+   "visible": true
+  },
+  {
+   "label": "자격시험 접수 운전전문학원 강사 자격시험에 응시할 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "연수교육 접수 시험합격 후 연수교육을 이수할 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "자격증 재발급 운전전문학원 강사 자격증을 재발급 신청할 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "고객센터",
+   "visible": true
+  },
+  {
+   "label": "관련 서식 내려받기 관련된 서식들을 찾아 다운받을 수 있어요",
+   "visible": false
+  },
+  {
+   "label": "교통안전교육 안내",
+   "visible": true
+  },
+  {
+   "label": "운전면허시험 안내",
+   "visible": true
+  },
+  {
+   "label": "운전면허증 발급안내",
+   "visible": true
+  },
+  {
+   "label": "자격시험 안내",
+   "visible": true
+  },
+  {
+   "label": "교통안전 전문교육 안내",
+   "visible": true
+  },
+  {
+   "label": "새로고침",
+   "visible": true
+  },
+  {
+   "label": "전국 시험장 혼잡도 예측 안내",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "강남면허시험장 공지사항",
+   "visible": true
+  },
+  {
+   "label": "상세 보기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "강남 원활",
+   "visible": true
+  },
+  {
+   "label": "도봉 보통",
+   "visible": true
+  },
+  {
+   "label": "강서 원활",
+   "visible": true
+  },
+  {
+   "label": "서부 원활",
+   "visible": true
+  },
+  {
+   "label": "부산북부 원활",
+   "visible": true
+  },
+  {
+   "label": "부산남부 원활",
+   "visible": true
+  },
+  {
+   "label": "대구 보통",
+   "visible": true
+  },
+  {
+   "label": "인천 원활",
+   "visible": true
+  },
+  {
+   "label": "대전 원활",
+   "visible": true
+  },
+  {
+   "label": "울산",
+   "visible": true
+  },
+  {
+   "label": "용인 보통",
+   "visible": true
+  },
+  {
+   "label": "안산 원활",
+   "visible": true
+  },
+  {
+   "label": "의정부",
+   "visible": true
+  },
+  {
+   "label": "춘천",
+   "visible": true
+  },
+  {
+   "label": "강릉",
+   "visible": true
+  },
+  {
+   "label": "원주",
+   "visible": true
+  },
+  {
+   "label": "태백",
+   "visible": true
+  },
+  {
+   "label": "청주",
+   "visible": true
+  },
+  {
+   "label": "충주",
+   "visible": true
+  },
+  {
+   "label": "예산",
+   "visible": true
+  },
+  {
+   "label": "전북",
+   "visible": true
+  },
+  {
+   "label": "전남 원활",
+   "visible": true
+  },
+  {
+   "label": "광양",
+   "visible": true
+  },
+  {
+   "label": "문경",
+   "visible": true
+  },
+  {
+   "label": "포항",
+   "visible": true
+  },
+  {
+   "label": "마산 원활",
+   "visible": true
+  },
+  {
+   "label": "제주",
+   "visible": true
+  },
+  {
+   "label": "메뉴 검색 관련된 메뉴를 검색할 수 있어요.",
+   "visible": true
+  },
+  {
+   "label": "메뉴 검색 관련된 메뉴를검색할 수 있어요.",
+   "visible": false
+  },
+  {
+   "label": "관련 서식 내려받기 관련된 서식들을 찾아 다운받을 수 있어요.",
+   "visible": true
+  },
+  {
+   "label": "1577-1120",
+   "visible": true
+  },
+  {
+   "label": "원격지원상담",
+   "visible": true
+  },
+  {
+   "label": "챗봇",
+   "visible": true
+  },
+  {
+   "label": "카카오채널",
+   "visible": true
+  },
+  {
+   "label": "위로 이동",
+   "visible": false
+  },
+  {
+   "label": "상담열기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "운전면허시험장",
+   "visible": true
+  },
+  {
+   "label": "강남",
+   "visible": false
+  },
+  {
+   "label": "도봉",
+   "visible": false
+  },
+  {
+   "label": "강서",
+   "visible": false
+  },
+  {
+   "label": "서부",
+   "visible": false
+  },
+  {
+   "label": "부산남부",
+   "visible": false
+  },
+  {
+   "label": "부산북부",
+   "visible": false
+  },
+  {
+   "label": "대구",
+   "visible": false
+  },
+  {
+   "label": "인천",
+   "visible": false
+  },
+  {
+   "label": "용인",
+   "visible": false
+  },
+  {
+   "label": "안산",
+   "visible": false
+  },
+  {
+   "label": "의정부",
+   "visible": false
+  },
+  {
+   "label": "춘천",
+   "visible": false
+  },
+  {
+   "label": "강릉",
+   "visible": false
+  },
+  {
+   "label": "원주",
+   "visible": false
+  },
+  {
+   "label": "태백",
+   "visible": false
+  },
+  {
+   "label": "청주",
+   "visible": false
+  },
+  {
+   "label": "충주",
+   "visible": false
+  },
+  {
+   "label": "예산",
+   "visible": false
+  },
+  {
+   "label": "대전",
+   "visible": false
+  },
+  {
+   "label": "전북",
+   "visible": false
+  },
+  {
+   "label": "전남",
+   "visible": false
+  },
+  {
+   "label": "광양",
+   "visible": false
+  },
+  {
+   "label": "문경",
+   "visible": false
+  },
+  {
+   "label": "포항",
+   "visible": false
+  },
+  {
+   "label": "마산",
+   "visible": false
+  },
+  {
+   "label": "울산",
+   "visible": false
+  },
+  {
+   "label": "제주",
+   "visible": false
+  },
+  {
+   "label": "tbn 교통방송",
+   "visible": true
+  },
+  {
+   "label": "tbn 본부",
+   "visible": false
+  },
+  {
+   "label": "전남광주FM 97.3",
+   "visible": false
+  },
+  {
+   "label": "부산FM 94.9",
+   "visible": false
+  },
+  {
+   "label": "대구FM 103.9",
+   "visible": false
+  },
+  {
+   "label": "대전FM 102.9",
+   "visible": false
+  },
+  {
+   "label": "경인FM 100.5",
+   "visible": false
+  },
+  {
+   "label": "강원FM 105.9",
+   "visible": false
+  },
+  {
+   "label": "전북FM 102.5",
+   "visible": false
+  },
+  {
+   "label": "울산FM 104.1",
+   "visible": false
+  },
+  {
+   "label": "경남FM 95.5",
+   "visible": false
+  },
+  {
+   "label": "경북FM 103.5",
+   "visible": false
+  },
+  {
+   "label": "제주FM 105.5",
+   "visible": false
+  },
+  {
+   "label": "충북FM 103.3",
+   "visible": false
+  },
+  {
+   "label": "시도지부",
+   "visible": true
+  },
+  {
+   "label": "서울",
+   "visible": false
+  },
+  {
+   "label": "전남광주",
+   "visible": false
+  },
+  {
+   "label": "부산",
+   "visible": false
+  },
+  {
+   "label": "대구",
+   "visible": false
+  },
+  {
+   "label": "인천",
+   "visible": false
+  },
+  {
+   "label": "대전·세종·충남",
+   "visible": false
+  },
+  {
+   "label": "울산·경남",
+   "visible": false
+  },
+  {
+   "label": "경기",
+   "visible": false
+  },
+  {
+   "label": "강원",
+   "visible": false
+  },
+  {
+   "label": "충북",
+   "visible": false
+  },
+  {
+   "label": "전북",
+   "visible": false
+  },
+  {
+   "label": "경북",
+   "visible": false
+  },
+  {
+   "label": "제주",
+   "visible": false
+  },
+  {
+   "label": "관련사이트 바로가기",
+   "visible": true
+  },
+  {
+   "label": "사이버경찰청",
+   "visible": false
+  },
+  {
+   "label": "국민신문고",
+   "visible": false
+  },
+  {
+   "label": "국가사이버안보센터",
+   "visible": false
+  },
+  {
+   "label": "도시교통정보센터",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "정부24",
+   "visible": false
+  },
+  {
+   "label": "국민건강보험공단",
+   "visible": false
+  },
+  {
+   "label": "교통사고분석시스템",
+   "visible": false
+  },
+  {
+   "label": "전자도서실",
+   "visible": false
+  },
+  {
+   "label": "교통안전 교육센터",
+   "visible": false
+  },
+  {
+   "label": "새창열림",
+   "visible": true
+  },
+  {
+   "label": "새창열림",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "임직원행동강령",
+   "visible": true
+  },
+  {
+   "label": "홈페이지 도움말",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이메일무단수집거부",
+   "visible": false
+  },
+  {
+   "label": "임직원행동강령",
+   "visible": false
+  },
+  {
+   "label": "홈페이지 도움말",
+   "visible": false
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  }
+ ]
+}

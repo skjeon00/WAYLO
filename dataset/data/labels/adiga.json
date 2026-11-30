@@ -1,0 +1,762 @@
+{
+ "url": "https://www.adiga.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문바로가기",
+   "visible": true
+  },
+  {
+   "label": "퀵메뉴바로가기",
+   "visible": true
+  },
+  {
+   "label": "adiga AI AI",
+   "visible": true
+  },
+  {
+   "label": "전체삭제",
+   "visible": false
+  },
+  {
+   "label": "1충남대학교",
+   "visible": false
+  },
+  {
+   "label": "2간호학과",
+   "visible": false
+  },
+  {
+   "label": "3경북대학교",
+   "visible": false
+  },
+  {
+   "label": "4건국대학교",
+   "visible": false
+  },
+  {
+   "label": "5부산대학교",
+   "visible": false
+  },
+  {
+   "label": "6서울대학교",
+   "visible": false
+  },
+  {
+   "label": "7한양대학교",
+   "visible": false
+  },
+  {
+   "label": "8가천대학교",
+   "visible": false
+  },
+  {
+   "label": "9연세대학교",
+   "visible": false
+  },
+  {
+   "label": "10환경",
+   "visible": false
+  },
+  {
+   "label": "1간호학과",
+   "visible": false
+  },
+  {
+   "label": "2체육교육과",
+   "visible": false
+  },
+  {
+   "label": "3물리치료학과",
+   "visible": false
+  },
+  {
+   "label": "4사회복지학과",
+   "visible": false
+  },
+  {
+   "label": "5응급구조학과",
+   "visible": false
+  },
+  {
+   "label": "6국어국문학과",
+   "visible": false
+  },
+  {
+   "label": "7사학과",
+   "visible": false
+  },
+  {
+   "label": "8경영학과",
+   "visible": false
+  },
+  {
+   "label": "9영어영문학과",
+   "visible": false
+  },
+  {
+   "label": "10화학과",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "거부",
+   "visible": false
+  },
+  {
+   "label": "동의",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴보기",
+   "visible": true
+  },
+  {
+   "label": "지도검색",
+   "visible": true
+  },
+  {
+   "label": "직업정보",
+   "visible": true
+  },
+  {
+   "label": "대학정보",
+   "visible": true
+  },
+  {
+   "label": "학과정보",
+   "visible": true
+  },
+  {
+   "label": "전형정보",
+   "visible": true
+  },
+  {
+   "label": "대학성적분석",
+   "visible": true
+  },
+  {
+   "label": "학생부입력",
+   "visible": true
+  },
+  {
+   "label": "대입상담",
+   "visible": true
+  },
+  {
+   "label": "종합전형상담",
+   "visible": true
+  },
+  {
+   "label": "특별전형서류",
+   "visible": true
+  },
+  {
+   "label": "메뉴편집",
+   "visible": true
+  },
+  {
+   "label": "알림",
+   "visible": true
+  },
+  {
+   "label": "알림 좌측버튼",
+   "visible": false
+  },
+  {
+   "label": "전체",
+   "visible": false
+  },
+  {
+   "label": "전체",
+   "visible": false
+  },
+  {
+   "label": "알림 우측버튼",
+   "visible": false
+  },
+  {
+   "label": "마이페이지",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "성적분석",
+   "visible": true
+  },
+  {
+   "label": "진로정보",
+   "visible": true
+  },
+  {
+   "label": "학생부 성적입력",
+   "visible": true
+  },
+  {
+   "label": "수능/모의 성적입력",
+   "visible": true
+  },
+  {
+   "label": "대학검색",
+   "visible": true
+  },
+  {
+   "label": "학과검색",
+   "visible": true
+  },
+  {
+   "label": "전형검색",
+   "visible": true
+  },
+  {
+   "label": "성적분석 결과확인",
+   "visible": true
+  },
+  {
+   "label": "대학별 내 점수확인",
+   "visible": true
+  },
+  {
+   "label": "온라인대입상담",
+   "visible": true
+  },
+  {
+   "label": "학생부 성적",
+   "visible": false
+  },
+  {
+   "label": "학생부 성적",
+   "visible": false
+  },
+  {
+   "label": "수능/모의고사",
+   "visible": false
+  },
+  {
+   "label": "수능/모의고사",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "키워드 별",
+   "visible": false
+  },
+  {
+   "label": "키워드별",
+   "visible": false
+  },
+  {
+   "label": "키워드별",
+   "visible": false
+  },
+  {
+   "label": "조건별",
+   "visible": false
+  },
+  {
+   "label": "조건별",
+   "visible": false
+  },
+  {
+   "label": "평균연봉",
+   "visible": false
+  },
+  {
+   "label": "선택안함",
+   "visible": false
+  },
+  {
+   "label": "선택안함",
+   "visible": false
+  },
+  {
+   "label": "3,000만원 미만",
+   "visible": false
+  },
+  {
+   "label": "3,000만원 미만",
+   "visible": false
+  },
+  {
+   "label": "3,000~4,000만원 미만",
+   "visible": false
+  },
+  {
+   "label": "3,000~4,000만원 미만",
+   "visible": false
+  },
+  {
+   "label": "4,000~5,000만원 미만",
+   "visible": false
+  },
+  {
+   "label": "4,000~5,000만원 미만",
+   "visible": false
+  },
+  {
+   "label": "5,000만원 이상",
+   "visible": false
+  },
+  {
+   "label": "5,000만원 이상",
+   "visible": false
+  },
+  {
+   "label": "직업전망",
+   "visible": false
+  },
+  {
+   "label": "선택안함",
+   "visible": false
+  },
+  {
+   "label": "선택안함",
+   "visible": false
+  },
+  {
+   "label": "증가",
+   "visible": false
+  },
+  {
+   "label": "증가",
+   "visible": false
+  },
+  {
+   "label": "다소 증가",
+   "visible": false
+  },
+  {
+   "label": "다소 증가",
+   "visible": false
+  },
+  {
+   "label": "유지",
+   "visible": false
+  },
+  {
+   "label": "유지",
+   "visible": false
+  },
+  {
+   "label": "다소 감소",
+   "visible": false
+  },
+  {
+   "label": "다소 감소",
+   "visible": false
+  },
+  {
+   "label": "감소",
+   "visible": false
+  },
+  {
+   "label": "감소",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "아이디찾기",
+   "visible": true
+  },
+  {
+   "label": "비밀번호 찾기",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "대입뉴스",
+   "visible": true
+  },
+  {
+   "label": "대입정보자료실",
+   "visible": true
+  },
+  {
+   "label": "주요입시용어",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "서울시교육청, 내달 중학생·학부모 대상 고교학점제 설명회 2027 공통",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 정시 대학별 점수산출 서비스 오픈 안내",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 정시 성적분석 관련 변환표준점수 안내사항",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "undefined",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단",
+   "visible": true
+  },
+  {
+   "label": "통학로",
+   "visible": true
+  },
+  {
+   "label": "재외교육기관포털",
+   "visible": true
+  },
+  {
+   "label": "한국전문대학교교육협의회",
+   "visible": true
+  },
+  {
+   "label": "KERIS 한국교육학술정보원",
+   "visible": true
+  },
+  {
+   "label": "한국교육과정평가원",
+   "visible": true
+  },
+  {
+   "label": "체육특기자대입포털",
+   "visible": true
+  },
+  {
+   "label": "교육부",
+   "visible": true
+  },
+  {
+   "label": "함께학교",
+   "visible": true
+  },
+  {
+   "label": "대학알리미",
+   "visible": true
+  },
+  {
+   "label": "한국직업능력개발원 커리어넷",
+   "visible": true
+  },
+  {
+   "label": "EBS",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단",
+   "visible": true
+  },
+  {
+   "label": "통학로",
+   "visible": true
+  },
+  {
+   "label": "재외교육기관포털",
+   "visible": true
+  },
+  {
+   "label": "한국전문대학교교육협의회",
+   "visible": true
+  },
+  {
+   "label": "KERIS 한국교육학술정보원",
+   "visible": true
+  },
+  {
+   "label": "한국교육과정평가원",
+   "visible": true
+  },
+  {
+   "label": "체육특기자대입포털",
+   "visible": true
+  },
+  {
+   "label": "교육부",
+   "visible": true
+  },
+  {
+   "label": "함께학교",
+   "visible": true
+  },
+  {
+   "label": "대학알리미",
+   "visible": true
+  },
+  {
+   "label": "한국직업능력개발원 커리어넷",
+   "visible": true
+  },
+  {
+   "label": "EBS",
+   "visible": true
+  },
+  {
+   "label": "한국장학재단",
+   "visible": true
+  },
+  {
+   "label": "통학로",
+   "visible": true
+  },
+  {
+   "label": "성적입력 가이드",
+   "visible": true
+  },
+  {
+   "label": "초보자 가이드",
+   "visible": true
+  },
+  {
+   "label": "표준공통 원서접수 가이드",
+   "visible": true
+  },
+  {
+   "label": "특별전형 서류제출 가이드",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "이메일주소 무단수집 거부",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "제안 및 건의하기",
+   "visible": true
+  },
+  {
+   "label": "관련기관",
+   "visible": true
+  },
+  {
+   "label": "국립국제교육원",
+   "visible": false
+  },
+  {
+   "label": "교육부",
+   "visible": false
+  },
+  {
+   "label": "한국교육개발원",
+   "visible": false
+  },
+  {
+   "label": "한국교육과정평가원",
+   "visible": false
+  },
+  {
+   "label": "한국교육방송공사",
+   "visible": false
+  },
+  {
+   "label": "한국교육학술정보원",
+   "visible": false
+  },
+  {
+   "label": "한국대학교육협의회",
+   "visible": false
+  },
+  {
+   "label": "한국장학재단",
+   "visible": false
+  },
+  {
+   "label": "한국전문대학교육협의회",
+   "visible": false
+  },
+  {
+   "label": "한국직업능력개발원",
+   "visible": false
+  },
+  {
+   "label": "Family Site",
+   "visible": true
+  },
+  {
+   "label": "대학알리미",
+   "visible": false
+  },
+  {
+   "label": "대학기관평가인증",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스아시아",
+   "visible": false
+  },
+  {
+   "label": "고등교육연수원",
+   "visible": false
+  },
+  {
+   "label": "한국교양기초교육원",
+   "visible": false
+  },
+  {
+   "label": "대학교육지",
+   "visible": false
+  },
+  {
+   "label": "체육특기자대입포털",
+   "visible": false
+  },
+  {
+   "label": "함께학교",
+   "visible": false
+  },
+  {
+   "label": "통학로",
+   "visible": false
+  },
+  {
+   "label": "로그아웃",
+   "visible": false
+  },
+  {
+   "label": "연장하기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "Adobe Reader XI Adobe사의 PDF 파일 뷰어 프로그램",
+   "visible": false
+  },
+  {
+   "label": "Hancom 한글 Viewer 한컴오피스 한글 뷰어 프로그램",
+   "visible": false
+  },
+  {
+   "label": "확인",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "원격 지원서비스 바로가기",
+   "visible": false
+  }
+ ]
+}

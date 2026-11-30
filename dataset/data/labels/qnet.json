@@ -1,0 +1,250 @@
+{
+ "url": "https://www.q-net.or.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "컨텐츠 바로가기",
+   "visible": true
+  },
+  {
+   "label": "메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "푸터 바로가기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "Q-Net",
+   "visible": true
+  },
+  {
+   "label": "CQ-Net",
+   "visible": true
+  },
+  {
+   "label": "Q-Net 바로가기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "원서접수 바로가기",
+   "visible": true
+  },
+  {
+   "label": "합격자 발표",
+   "visible": true
+  },
+  {
+   "label": "자격증 신청",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "전문자격 전체보기",
+   "visible": true
+  },
+  {
+   "label": "가맹거래사",
+   "visible": false
+  },
+  {
+   "label": "감정사",
+   "visible": false
+  },
+  {
+   "label": "감정평가사",
+   "visible": false
+  },
+  {
+   "label": "검량사",
+   "visible": false
+  },
+  {
+   "label": "검수사",
+   "visible": false
+  },
+  {
+   "label": "경매사",
+   "visible": false
+  },
+  {
+   "label": "경비지도사",
+   "visible": false
+  },
+  {
+   "label": "경영지도사",
+   "visible": false
+  },
+  {
+   "label": "공인노무사",
+   "visible": false
+  },
+  {
+   "label": "공인중개사",
+   "visible": false
+  },
+  {
+   "label": "관광통역안내사",
+   "visible": false
+  },
+  {
+   "label": "관세사",
+   "visible": false
+  },
+  {
+   "label": "국가유산수리기능자",
+   "visible": false
+  },
+  {
+   "label": "국가유산수리기술자",
+   "visible": false
+  },
+  {
+   "label": "국내여행안내사",
+   "visible": false
+  },
+  {
+   "label": "기술지도사",
+   "visible": false
+  },
+  {
+   "label": "농산물품질관리사",
+   "visible": false
+  },
+  {
+   "label": "물류관리사",
+   "visible": false
+  },
+  {
+   "label": "박물관 및 미술관 준학예사",
+   "visible": false
+  },
+  {
+   "label": "변리사",
+   "visible": false
+  },
+  {
+   "label": "사회복지사 1급",
+   "visible": false
+  },
+  {
+   "label": "산업보건지도사",
+   "visible": false
+  },
+  {
+   "label": "산업안전지도사",
+   "visible": false
+  },
+  {
+   "label": "세무사",
+   "visible": false
+  },
+  {
+   "label": "소방시설관리사",
+   "visible": false
+  },
+  {
+   "label": "소방안전교육사",
+   "visible": false
+  },
+  {
+   "label": "손해평가사",
+   "visible": false
+  },
+  {
+   "label": "수산물품질관리사",
+   "visible": false
+  },
+  {
+   "label": "정수시설운영관리사",
+   "visible": false
+  },
+  {
+   "label": "주택관리사보",
+   "visible": false
+  },
+  {
+   "label": "청소년상담사",
+   "visible": false
+  },
+  {
+   "label": "청소년지도사",
+   "visible": false
+  },
+  {
+   "label": "한국어교육능력검정시험",
+   "visible": false
+  },
+  {
+   "label": "행정사",
+   "visible": false
+  },
+  {
+   "label": "호텔경영사",
+   "visible": false
+  },
+  {
+   "label": "호텔관리사",
+   "visible": false
+  },
+  {
+   "label": "호텔서비스사",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "CQ-Net 바로가기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "원서접수 바로가기",
+   "visible": true
+  },
+  {
+   "label": "합격자 발표",
+   "visible": true
+  },
+  {
+   "label": "자격증 신청",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "원서접수 바로가기",
+   "visible": true
+  },
+  {
+   "label": "합격자 발표",
+   "visible": true
+  },
+  {
+   "label": "자격증 신청",
+   "visible": true
+  },
+  {
+   "label": "1644-8000",
+   "visible": true
+  }
+ ]
+}

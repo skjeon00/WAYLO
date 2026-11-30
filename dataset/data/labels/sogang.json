@@ -1,0 +1,346 @@
+{
+ "url": "https://www.sogang.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "개인정보 유출 공지",
+   "visible": true
+  },
+  {
+   "label": "재학생",
+   "visible": true
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "졸업생",
+   "visible": true
+  },
+  {
+   "label": "방문객",
+   "visible": true
+  },
+  {
+   "label": "예비 서강인",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "Close menu",
+   "visible": false
+  },
+  {
+   "label": "학교 소개",
+   "visible": true
+  },
+  {
+   "label": "입학 안내",
+   "visible": true
+  },
+  {
+   "label": "대학 ∙ 대학원",
+   "visible": true
+  },
+  {
+   "label": "학사 지원",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 생활",
+   "visible": true
+  },
+  {
+   "label": "연구 ∙ 산학",
+   "visible": true
+  },
+  {
+   "label": "서강 Story",
+   "visible": true
+  },
+  {
+   "label": "SAINT",
+   "visible": true
+  },
+  {
+   "label": "S PLUS",
+   "visible": true
+  },
+  {
+   "label": "청년광장",
+   "visible": true
+  },
+  {
+   "label": "로욜라도서관",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "사이트 맵",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": true
+  },
+  {
+   "label": "Saint",
+   "visible": false
+  },
+  {
+   "label": "청년광장",
+   "visible": false
+  },
+  {
+   "label": "사이트 맵",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "KOR",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "대한기계학회 학술상 수상 기계공학과 손기헌 교수",
+   "visible": true
+  },
+  {
+   "label": "11월 2026",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "7",
+   "visible": true
+  },
+  {
+   "label": "8",
+   "visible": true
+  },
+  {
+   "label": "9",
+   "visible": true
+  },
+  {
+   "label": "10",
+   "visible": true
+  },
+  {
+   "label": "11",
+   "visible": true
+  },
+  {
+   "label": "12",
+   "visible": true
+  },
+  {
+   "label": "13",
+   "visible": true
+  },
+  {
+   "label": "14",
+   "visible": true
+  },
+  {
+   "label": "15",
+   "visible": true
+  },
+  {
+   "label": "16",
+   "visible": true
+  },
+  {
+   "label": "17",
+   "visible": true
+  },
+  {
+   "label": "18",
+   "visible": true
+  },
+  {
+   "label": "19",
+   "visible": true
+  },
+  {
+   "label": "20",
+   "visible": true
+  },
+  {
+   "label": "21",
+   "visible": true
+  },
+  {
+   "label": "22",
+   "visible": true
+  },
+  {
+   "label": "23",
+   "visible": true
+  },
+  {
+   "label": "24",
+   "visible": true
+  },
+  {
+   "label": "25",
+   "visible": true
+  },
+  {
+   "label": "26",
+   "visible": true
+  },
+  {
+   "label": "27",
+   "visible": true
+  },
+  {
+   "label": "28",
+   "visible": true
+  },
+  {
+   "label": "29",
+   "visible": true
+  },
+  {
+   "label": "30",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "7",
+   "visible": true
+  },
+  {
+   "label": "8",
+   "visible": true
+  },
+  {
+   "label": "9",
+   "visible": true
+  },
+  {
+   "label": "10",
+   "visible": true
+  },
+  {
+   "label": "11",
+   "visible": true
+  },
+  {
+   "label": "12",
+   "visible": true
+  },
+  {
+   "label": "서강대 캠퍼스 투어 신청하러 가기",
+   "visible": true
+  },
+  {
+   "label": "학부 / 대학원 수강신청 Course Registration",
+   "visible": true
+  },
+  {
+   "label": "대학기구",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "준법지원",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "개인정보보호캠페인",
+   "visible": true
+  },
+  {
+   "label": "청탁금지법 통합검색",
+   "visible": true
+  },
+  {
+   "label": "이용불편신고",
+   "visible": true
+  },
+  {
+   "label": "원격 지원 MAC OS",
+   "visible": true
+  },
+  {
+   "label": "원격 지원 WINDOWS",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  }
+ ]
+}

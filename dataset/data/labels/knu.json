@@ -1,0 +1,2458 @@
+{
+ "url": "https://www.knu.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "교육",
+   "visible": true
+  },
+  {
+   "label": "연구/산학",
+   "visible": true
+  },
+  {
+   "label": "국제화",
+   "visible": true
+  },
+  {
+   "label": "대학생활/취업",
+   "visible": true
+  },
+  {
+   "label": "공지",
+   "visible": true
+  },
+  {
+   "label": "대학홍보",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "CHI",
+   "visible": false
+  },
+  {
+   "label": "경북대소개",
+   "visible": false
+  },
+  {
+   "label": "KNU연혁",
+   "visible": false
+  },
+  {
+   "label": "KNU오늘",
+   "visible": false
+  },
+  {
+   "label": "교육목표",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "인포그래픽",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "총장프로필",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "등교 및 셔틀버스 운행",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "사이버투어",
+   "visible": false
+  },
+  {
+   "label": "견학안내",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "학교상징",
+   "visible": false
+  },
+  {
+   "label": "로고 및 UI",
+   "visible": false
+  },
+  {
+   "label": "서체",
+   "visible": false
+  },
+  {
+   "label": "캐릭터",
+   "visible": false
+  },
+  {
+   "label": "서식류",
+   "visible": false
+  },
+  {
+   "label": "PPT템플릿",
+   "visible": false
+  },
+  {
+   "label": "UI관리지침",
+   "visible": false
+  },
+  {
+   "label": "찾기",
+   "visible": false
+  },
+  {
+   "label": "전화번호안내",
+   "visible": false
+  },
+  {
+   "label": "교내 사이트 안내",
+   "visible": false
+  },
+  {
+   "label": "조직도 및 연락처",
+   "visible": false
+  },
+  {
+   "label": "규정집/예규집",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "수시모집",
+   "visible": false
+  },
+  {
+   "label": "정시모집",
+   "visible": false
+  },
+  {
+   "label": "International Admissions",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "경상대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "IT대학",
+   "visible": false
+  },
+  {
+   "label": "농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "치과대학",
+   "visible": false
+  },
+  {
+   "label": "수의과대학",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "첨단기술융합대학",
+   "visible": false
+  },
+  {
+   "label": "생태환경대학",
+   "visible": false
+  },
+  {
+   "label": "과학기술대학",
+   "visible": false
+  },
+  {
+   "label": "행정학부",
+   "visible": false
+  },
+  {
+   "label": "자율전공학부",
+   "visible": false
+  },
+  {
+   "label": "공과대학/농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "자율미래인재학부",
+   "visible": false
+  },
+  {
+   "label": "AI대학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "자연과학계열",
+   "visible": false
+  },
+  {
+   "label": "공학계열",
+   "visible": false
+  },
+  {
+   "label": "예체능계열",
+   "visible": false
+  },
+  {
+   "label": "의학계열",
+   "visible": false
+  },
+  {
+   "label": "융합계열",
+   "visible": false
+  },
+  {
+   "label": "학과간 협동과정",
+   "visible": false
+  },
+  {
+   "label": "계약학과",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "경영대학원",
+   "visible": false
+  },
+  {
+   "label": "보건대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "스마트농생명식품융합대학원",
+   "visible": false
+  },
+  {
+   "label": "식물방역대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "사회정책대학원",
+   "visible": false
+  },
+  {
+   "label": "수사과학대학원",
+   "visible": false
+  },
+  {
+   "label": "임상간호대학원",
+   "visible": false
+  },
+  {
+   "label": "과학기술대학원",
+   "visible": false
+  },
+  {
+   "label": "창업대학원",
+   "visible": false
+  },
+  {
+   "label": "ABB대학원",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "교육과정편람",
+   "visible": false
+  },
+  {
+   "label": "수업시간/강의계획서",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "시간제등록생",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "교수학습센터",
+   "visible": false
+  },
+  {
+   "label": "학습관리시스템",
+   "visible": false
+  },
+  {
+   "label": "IT교육센터",
+   "visible": false
+  },
+  {
+   "label": "한국어문화원",
+   "visible": false
+  },
+  {
+   "label": "글로벌교육센터",
+   "visible": false
+  },
+  {
+   "label": "International Writing Center",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어교육원",
+   "visible": false
+  },
+  {
+   "label": "정부재정지원사업",
+   "visible": false
+  },
+  {
+   "label": "국립대학육성사업",
+   "visible": false
+  },
+  {
+   "label": "글로컬대학사업",
+   "visible": false
+  },
+  {
+   "label": "연구소소개",
+   "visible": false
+  },
+  {
+   "label": "인문사회과학분야",
+   "visible": false
+  },
+  {
+   "label": "기초과학분야",
+   "visible": false
+  },
+  {
+   "label": "공학분야",
+   "visible": false
+  },
+  {
+   "label": "농업과학분야",
+   "visible": false
+  },
+  {
+   "label": "의과학분야",
+   "visible": false
+  },
+  {
+   "label": "우수연구자소개",
+   "visible": false
+  },
+  {
+   "label": "JCR 5%",
+   "visible": false
+  },
+  {
+   "label": "HCR 상위 1%",
+   "visible": false
+  },
+  {
+   "label": "KNU연구자정보",
+   "visible": false
+  },
+  {
+   "label": "연구업적조회",
+   "visible": false
+  },
+  {
+   "label": "건전학회/학술지조회",
+   "visible": false
+  },
+  {
+   "label": "학술지검색/연구성과분석",
+   "visible": false
+  },
+  {
+   "label": "연구산학처(산학협력단)",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21사업",
+   "visible": false
+  },
+  {
+   "label": "산단 통합연구행정지원시스템",
+   "visible": false
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": false
+  },
+  {
+   "label": "협정체결대학",
+   "visible": false
+  },
+  {
+   "label": "외국인 특별전형(학부)",
+   "visible": false
+  },
+  {
+   "label": "외국인 특별전형(대학원)",
+   "visible": false
+  },
+  {
+   "label": "Scholarship",
+   "visible": false
+  },
+  {
+   "label": "정부초청장학",
+   "visible": false
+  },
+  {
+   "label": "Guidebook",
+   "visible": false
+  },
+  {
+   "label": "진로·취업",
+   "visible": false
+  },
+  {
+   "label": "KNU진로설계모델",
+   "visible": false
+  },
+  {
+   "label": "진로탐색수업",
+   "visible": false
+  },
+  {
+   "label": "진로취업상담",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "창업교육",
+   "visible": false
+  },
+  {
+   "label": "창업교과목",
+   "visible": false
+  },
+  {
+   "label": "창업공지",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "총학생회/총동아리연합회",
+   "visible": false
+  },
+  {
+   "label": "대학언론",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "장학·학자금대출",
+   "visible": false
+  },
+  {
+   "label": "복지·편의시설",
+   "visible": false
+  },
+  {
+   "label": "학생의료공제회",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "교내식당메뉴",
+   "visible": false
+  },
+  {
+   "label": "학생상담센터",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명발급",
+   "visible": false
+  },
+  {
+   "label": "봉사",
+   "visible": false
+  },
+  {
+   "label": "봉사활동",
+   "visible": false
+  },
+  {
+   "label": "자원봉사센터",
+   "visible": false
+  },
+  {
+   "label": "학생예비군",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": false
+  },
+  {
+   "label": "경북대채용",
+   "visible": false
+  },
+  {
+   "label": "교수초빙",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "강사채용",
+   "visible": false
+  },
+  {
+   "label": "교육수요자만족도",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "포토뉴스",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "KNU인물",
+   "visible": false
+  },
+  {
+   "label": "언론으로 본 KNU",
+   "visible": false
+  },
+  {
+   "label": "경북대웹진",
+   "visible": false
+  },
+  {
+   "label": "경북대소식",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "KOR",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "CHI",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "경북대소개",
+   "visible": false
+  },
+  {
+   "label": "KNU연혁",
+   "visible": false
+  },
+  {
+   "label": "KNU오늘",
+   "visible": false
+  },
+  {
+   "label": "교육목표",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "인포그래픽",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "총장프로필",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "등교 및 셔틀버스 운행",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "사이버투어",
+   "visible": false
+  },
+  {
+   "label": "견학안내",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "학교상징",
+   "visible": false
+  },
+  {
+   "label": "로고 및 UI",
+   "visible": false
+  },
+  {
+   "label": "서체",
+   "visible": false
+  },
+  {
+   "label": "캐릭터",
+   "visible": false
+  },
+  {
+   "label": "서식류",
+   "visible": false
+  },
+  {
+   "label": "PPT템플릿",
+   "visible": false
+  },
+  {
+   "label": "UI관리지침",
+   "visible": false
+  },
+  {
+   "label": "찾기",
+   "visible": false
+  },
+  {
+   "label": "전화번호안내",
+   "visible": false
+  },
+  {
+   "label": "교내 사이트 안내",
+   "visible": false
+  },
+  {
+   "label": "조직도 및 연락처",
+   "visible": false
+  },
+  {
+   "label": "규정집/예규집",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "수시모집",
+   "visible": false
+  },
+  {
+   "label": "정시모집",
+   "visible": false
+  },
+  {
+   "label": "International Admissions",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "교육",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "경상대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "IT대학",
+   "visible": false
+  },
+  {
+   "label": "농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "의과대학",
+   "visible": false
+  },
+  {
+   "label": "치과대학",
+   "visible": false
+  },
+  {
+   "label": "수의과대학",
+   "visible": false
+  },
+  {
+   "label": "생활과학대학",
+   "visible": false
+  },
+  {
+   "label": "간호대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "첨단기술융합대학",
+   "visible": false
+  },
+  {
+   "label": "생태환경대학",
+   "visible": false
+  },
+  {
+   "label": "과학기술대학",
+   "visible": false
+  },
+  {
+   "label": "행정학부",
+   "visible": false
+  },
+  {
+   "label": "자율전공학부",
+   "visible": false
+  },
+  {
+   "label": "공과대학/농업생명과학대학",
+   "visible": false
+  },
+  {
+   "label": "자율미래인재학부",
+   "visible": false
+  },
+  {
+   "label": "AI대학",
+   "visible": false
+  },
+  {
+   "label": "일반대학원",
+   "visible": false
+  },
+  {
+   "label": "인문사회계열",
+   "visible": false
+  },
+  {
+   "label": "자연과학계열",
+   "visible": false
+  },
+  {
+   "label": "공학계열",
+   "visible": false
+  },
+  {
+   "label": "예체능계열",
+   "visible": false
+  },
+  {
+   "label": "의학계열",
+   "visible": false
+  },
+  {
+   "label": "융합계열",
+   "visible": false
+  },
+  {
+   "label": "학과간 협동과정",
+   "visible": false
+  },
+  {
+   "label": "계약학과",
+   "visible": false
+  },
+  {
+   "label": "전문대학원",
+   "visible": false
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": false
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": false
+  },
+  {
+   "label": "특수대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "경영대학원",
+   "visible": false
+  },
+  {
+   "label": "보건대학원",
+   "visible": false
+  },
+  {
+   "label": "산업대학원",
+   "visible": false
+  },
+  {
+   "label": "스마트농생명식품융합대학원",
+   "visible": false
+  },
+  {
+   "label": "식물방역대학원",
+   "visible": false
+  },
+  {
+   "label": "국제대학원",
+   "visible": false
+  },
+  {
+   "label": "사회정책대학원",
+   "visible": false
+  },
+  {
+   "label": "수사과학대학원",
+   "visible": false
+  },
+  {
+   "label": "임상간호대학원",
+   "visible": false
+  },
+  {
+   "label": "과학기술대학원",
+   "visible": false
+  },
+  {
+   "label": "창업대학원",
+   "visible": false
+  },
+  {
+   "label": "ABB대학원",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "교육과정편람",
+   "visible": false
+  },
+  {
+   "label": "수업시간/강의계획서",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "시간제등록생",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "도서관",
+   "visible": false
+  },
+  {
+   "label": "교수학습센터",
+   "visible": false
+  },
+  {
+   "label": "학습관리시스템",
+   "visible": false
+  },
+  {
+   "label": "IT교육센터",
+   "visible": false
+  },
+  {
+   "label": "한국어문화원",
+   "visible": false
+  },
+  {
+   "label": "글로벌교육센터",
+   "visible": false
+  },
+  {
+   "label": "International Writing Center",
+   "visible": false
+  },
+  {
+   "label": "소프트웨어교육원",
+   "visible": false
+  },
+  {
+   "label": "정부재정지원사업",
+   "visible": false
+  },
+  {
+   "label": "국립대학육성사업",
+   "visible": false
+  },
+  {
+   "label": "글로컬대학사업",
+   "visible": false
+  },
+  {
+   "label": "연구/산학",
+   "visible": false
+  },
+  {
+   "label": "연구소소개",
+   "visible": false
+  },
+  {
+   "label": "인문사회과학분야",
+   "visible": false
+  },
+  {
+   "label": "기초과학분야",
+   "visible": false
+  },
+  {
+   "label": "공학분야",
+   "visible": false
+  },
+  {
+   "label": "농업과학분야",
+   "visible": false
+  },
+  {
+   "label": "의과학분야",
+   "visible": false
+  },
+  {
+   "label": "우수연구자소개",
+   "visible": false
+  },
+  {
+   "label": "JCR 5%",
+   "visible": false
+  },
+  {
+   "label": "HCR 상위 1%",
+   "visible": false
+  },
+  {
+   "label": "KNU연구자정보",
+   "visible": false
+  },
+  {
+   "label": "연구업적조회",
+   "visible": false
+  },
+  {
+   "label": "건전학회/학술지조회",
+   "visible": false
+  },
+  {
+   "label": "학술지검색/연구성과분석",
+   "visible": false
+  },
+  {
+   "label": "연구산학처(산학협력단)",
+   "visible": false
+  },
+  {
+   "label": "4단계 BK21사업",
+   "visible": false
+  },
+  {
+   "label": "산단 통합연구행정지원시스템",
+   "visible": false
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": false
+  },
+  {
+   "label": "국제화",
+   "visible": false
+  },
+  {
+   "label": "협정체결대학",
+   "visible": false
+  },
+  {
+   "label": "외국인 특별전형(학부)",
+   "visible": false
+  },
+  {
+   "label": "외국인 특별전형(대학원)",
+   "visible": false
+  },
+  {
+   "label": "Scholarship",
+   "visible": false
+  },
+  {
+   "label": "정부초청장학",
+   "visible": false
+  },
+  {
+   "label": "Guidebook",
+   "visible": false
+  },
+  {
+   "label": "대학생활/취업",
+   "visible": false
+  },
+  {
+   "label": "진로·취업",
+   "visible": false
+  },
+  {
+   "label": "KNU진로설계모델",
+   "visible": false
+  },
+  {
+   "label": "진로탐색수업",
+   "visible": false
+  },
+  {
+   "label": "진로취업상담",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "창업교육",
+   "visible": false
+  },
+  {
+   "label": "창업교과목",
+   "visible": false
+  },
+  {
+   "label": "창업공지",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "총학생회/총동아리연합회",
+   "visible": false
+  },
+  {
+   "label": "대학언론",
+   "visible": false
+  },
+  {
+   "label": "학생지원",
+   "visible": false
+  },
+  {
+   "label": "장학·학자금대출",
+   "visible": false
+  },
+  {
+   "label": "복지·편의시설",
+   "visible": false
+  },
+  {
+   "label": "학생의료공제회",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "교내식당메뉴",
+   "visible": false
+  },
+  {
+   "label": "학생상담센터",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명발급",
+   "visible": false
+  },
+  {
+   "label": "봉사",
+   "visible": false
+  },
+  {
+   "label": "봉사활동",
+   "visible": false
+  },
+  {
+   "label": "자원봉사센터",
+   "visible": false
+  },
+  {
+   "label": "학생예비군",
+   "visible": false
+  },
+  {
+   "label": "공지",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": false
+  },
+  {
+   "label": "경북대채용",
+   "visible": false
+  },
+  {
+   "label": "교수초빙",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "강사채용",
+   "visible": false
+  },
+  {
+   "label": "교육수요자만족도",
+   "visible": false
+  },
+  {
+   "label": "대학홍보",
+   "visible": false
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "포토뉴스",
+   "visible": false
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "KNU인물",
+   "visible": false
+  },
+  {
+   "label": "언론으로 본 KNU",
+   "visible": false
+  },
+  {
+   "label": "경북대웹진",
+   "visible": false
+  },
+  {
+   "label": "경북대소식",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어신청",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "학생",
+   "visible": true
+  },
+  {
+   "label": "통합정보시스템",
+   "visible": false
+  },
+  {
+   "label": "통합포털서비스",
+   "visible": false
+  },
+  {
+   "label": "인터넷증명발급",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "학생증발급",
+   "visible": false
+  },
+  {
+   "label": "IT교육센터",
+   "visible": false
+  },
+  {
+   "label": "학습관리시스템",
+   "visible": false
+  },
+  {
+   "label": "수강신청/수업시간",
+   "visible": false
+  },
+  {
+   "label": "수업/성적",
+   "visible": false
+  },
+  {
+   "label": "정보화서비스",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "장학복지제도",
+   "visible": false
+  },
+  {
+   "label": "체육진흥센터",
+   "visible": false
+  },
+  {
+   "label": "취업지원",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "전화번호안내",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "통합포털서비스",
+   "visible": false
+  },
+  {
+   "label": "KORUS",
+   "visible": false
+  },
+  {
+   "label": "웹메일",
+   "visible": false
+  },
+  {
+   "label": "체육진흥센터",
+   "visible": false
+  },
+  {
+   "label": "IT교육센터",
+   "visible": false
+  },
+  {
+   "label": "규정집/예규집",
+   "visible": false
+  },
+  {
+   "label": "교육과정편람",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "전화번호",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "정보화서비스",
+   "visible": false
+  },
+  {
+   "label": "도서관소장검색",
+   "visible": false
+  },
+  {
+   "label": "교내사이트안내",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "예·결산회계",
+   "visible": false
+  },
+  {
+   "label": "청렴행정",
+   "visible": false
+  },
+  {
+   "label": "대학시설공간종합관리시스템",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": true
+  },
+  {
+   "label": "인터넷증명발급",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "전화번호",
+   "visible": false
+  },
+  {
+   "label": "대학입학",
+   "visible": false
+  },
+  {
+   "label": "대학원입학",
+   "visible": false
+  },
+  {
+   "label": "교내사이트안내",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "체육진흥센터",
+   "visible": false
+  },
+  {
+   "label": "예비경대인",
+   "visible": true
+  },
+  {
+   "label": "입학 홈페이지",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "대학현황",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "장학복지제도",
+   "visible": false
+  },
+  {
+   "label": "교환학생",
+   "visible": false
+  },
+  {
+   "label": "해외인턴",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "견학신청",
+   "visible": false
+  },
+  {
+   "label": "교내사이트",
+   "visible": false
+  },
+  {
+   "label": "전화번호",
+   "visible": false
+  },
+  {
+   "label": "체육진흥센터",
+   "visible": false
+  },
+  {
+   "label": "통합정보시스템",
+   "visible": true
+  },
+  {
+   "label": "통합포털",
+   "visible": true
+  },
+  {
+   "label": "KORUS",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "웹메일",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "안녕하세요! 😊 경북대학교 챗봇 「크누봇」입니다",
+   "visible": true
+  },
+  {
+   "label": "KNU, ‘세계 상위 2% 연구자’ 국립대 1위",
+   "visible": true
+  },
+  {
+   "label": "2027 THE 세계대학평가 거점국립대 단독 1위… 세계 501~550위",
+   "visible": true
+  },
+  {
+   "label": "KNU 융합전공 설명회",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년 기념 ‘KNU 연구 페스티벌’ 개최",
+   "visible": true
+  },
+  {
+   "label": "웹진 292호 발간",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 5",
+   "visible": true
+  },
+  {
+   "label": "대학입학",
+   "visible": true
+  },
+  {
+   "label": "대학원입학",
+   "visible": true
+  },
+  {
+   "label": "대학·학과안내",
+   "visible": true
+  },
+  {
+   "label": "대학원안내",
+   "visible": true
+  },
+  {
+   "label": "진로·취업지원",
+   "visible": true
+  },
+  {
+   "label": "장학·복지제도",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "교수회",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 80년을 맞이하다",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "포토뉴스",
+   "visible": true
+  },
+  {
+   "label": "웹진",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "학사공지",
+   "visible": true
+  },
+  {
+   "label": "학사공지",
+   "visible": true
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "언론으로 보는 KNU",
+   "visible": true
+  },
+  {
+   "label": "언론으로 보는 KNU",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년 기념 첨성인 대학원생 논문 경진대회 수상자 발표",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 제4회 KNU 융합전공 설명회 개최 안내",
+   "visible": true
+  },
+  {
+   "label": "대구혁신공동연구센터 운영 규정 제정(안) 공고 및 의견조회",
+   "visible": true
+  },
+  {
+   "label": "교무과 소관 규정 일부개정안 공고 및 의견조회 알림",
+   "visible": true
+  },
+  {
+   "label": "「경북대학교 교양교육과정 운영 지침 일부 개정(안)」 공고",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "KNU 생성형 AI 활용 가이드",
+   "visible": true
+  },
+  {
+   "label": "글로벌플라자 대관 안내 -대관 시설: 대강당, 효석홀, 경하홀, 세미나실",
+   "visible": true
+  },
+  {
+   "label": "KNU 생성형 AI 활용 가이드",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 2",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 3",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 4",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 5",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 6",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 개교 제80주년 기념식 및 비전선포식",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 개교 80주년 | 80년의 도전, 100년의 미래",
+   "visible": true
+  },
+  {
+   "label": "개교 80주년 기념 | 축하 메시지",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 80번째 생일을 축하해!",
+   "visible": true
+  },
+  {
+   "label": "EBS [미리 가본 대학] 슬리피가 체험한 경북대의 진짜 캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "MIT GSW 2026 현장 스케치",
+   "visible": true
+  },
+  {
+   "label": "2026년, 개교 80주년을 맞은 경북대학교 80년의 발자취",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 드론 영상",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 CF",
+   "visible": true
+  },
+  {
+   "label": "경북대학교 홍보영상",
+   "visible": true
+  },
+  {
+   "label": "과하게 chill한 경북대 과잠",
+   "visible": true
+  },
+  {
+   "label": "[경북대X환상연애] EP.3 – \"요즘 네 얘기로 세상이 떠들썩하더라\"",
+   "visible": true
+  },
+  {
+   "label": "[경북대X환상연애] EP.2 – \"우리, 진짜 끝난 줄 알았는데“",
+   "visible": true
+  },
+  {
+   "label": "[경북대X환상연애] EP.1 – \"넌 늘 바쁘고, 난 늘 기다려“",
+   "visible": true
+  },
+  {
+   "label": "[경북대X환상연애] 이별일까, 시작일까?",
+   "visible": true
+  },
+  {
+   "label": "경북대 캠퍼스 최단 시간 뚫기 2편",
+   "visible": true
+  },
+  {
+   "label": "경북대 캠퍼스 최단 시간 뚫기 1편",
+   "visible": true
+  },
+  {
+   "label": "인포그래픽으로 만나는 경북대!",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "간호대학",
+   "visible": true
+  },
+  {
+   "label": "경상대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "과학기술대학",
+   "visible": true
+  },
+  {
+   "label": "농업생명과학대학",
+   "visible": true
+  },
+  {
+   "label": "사범대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "생태환경대학",
+   "visible": true
+  },
+  {
+   "label": "생활과학대학",
+   "visible": true
+  },
+  {
+   "label": "수의과대학",
+   "visible": true
+  },
+  {
+   "label": "약학대학",
+   "visible": true
+  },
+  {
+   "label": "예술대학",
+   "visible": true
+  },
+  {
+   "label": "의과대학",
+   "visible": true
+  },
+  {
+   "label": "인문대학",
+   "visible": true
+  },
+  {
+   "label": "자연과학대학",
+   "visible": true
+  },
+  {
+   "label": "첨단기술융합대학",
+   "visible": true
+  },
+  {
+   "label": "치과대학",
+   "visible": true
+  },
+  {
+   "label": "AI대학",
+   "visible": true
+  },
+  {
+   "label": "IT대학",
+   "visible": true
+  },
+  {
+   "label": "글로벌자율학부",
+   "visible": true
+  },
+  {
+   "label": "자율미래인재학부",
+   "visible": true
+  },
+  {
+   "label": "자율전공학부",
+   "visible": true
+  },
+  {
+   "label": "행정학부",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "데이터사이언스대학원",
+   "visible": true
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "경영대학원",
+   "visible": true
+  },
+  {
+   "label": "과학기술대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "국제대학원",
+   "visible": true
+  },
+  {
+   "label": "보건대학원",
+   "visible": true
+  },
+  {
+   "label": "사회정책대학원",
+   "visible": true
+  },
+  {
+   "label": "산업대학원",
+   "visible": true
+  },
+  {
+   "label": "수사과학대학원",
+   "visible": true
+  },
+  {
+   "label": "스마트농생명식품융합대학원",
+   "visible": true
+  },
+  {
+   "label": "식물방역대학원",
+   "visible": true
+  },
+  {
+   "label": "임상간호대학원",
+   "visible": true
+  },
+  {
+   "label": "창업대학원",
+   "visible": true
+  },
+  {
+   "label": "행정대학원",
+   "visible": true
+  },
+  {
+   "label": "ABB대학원",
+   "visible": true
+  },
+  {
+   "label": "본부/직부속기관",
+   "visible": true
+  },
+  {
+   "label": "공동실험실습관",
+   "visible": true
+  },
+  {
+   "label": "교수학습센터",
+   "visible": true
+  },
+  {
+   "label": "국제처",
+   "visible": true
+  },
+  {
+   "label": "글로벌교육센터",
+   "visible": true
+  },
+  {
+   "label": "글로벌플라자",
+   "visible": true
+  },
+  {
+   "label": "기초교육센터",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "미술관",
+   "visible": true
+  },
+  {
+   "label": "박물관",
+   "visible": true
+  },
+  {
+   "label": "보건진료소",
+   "visible": true
+  },
+  {
+   "label": "생활관",
+   "visible": true
+  },
+  {
+   "label": "수의과대학부속동물병원",
+   "visible": true
+  },
+  {
+   "label": "실험동물자원관리센터",
+   "visible": true
+  },
+  {
+   "label": "안전관리총괄본부",
+   "visible": true
+  },
+  {
+   "label": "연구산학처",
+   "visible": true
+  },
+  {
+   "label": "연구윤리센터",
+   "visible": true
+  },
+  {
+   "label": "인권센터",
+   "visible": true
+  },
+  {
+   "label": "자연사박물관",
+   "visible": true
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": true
+  },
+  {
+   "label": "정보화본부",
+   "visible": true
+  },
+  {
+   "label": "체육진흥센터",
+   "visible": true
+  },
+  {
+   "label": "출판부",
+   "visible": true
+  },
+  {
+   "label": "평생교육원",
+   "visible": true
+  },
+  {
+   "label": "학생처진로취업과",
+   "visible": true
+  },
+  {
+   "label": "학생처학생상담센터",
+   "visible": true
+  },
+  {
+   "label": "IT교육센터",
+   "visible": true
+  },
+  {
+   "label": "주요서비스",
+   "visible": true
+  },
+  {
+   "label": "견학안내",
+   "visible": true
+  },
+  {
+   "label": "교내사이트안내",
+   "visible": true
+  },
+  {
+   "label": "대학시설공간종합관리시스템",
+   "visible": true
+  },
+  {
+   "label": "생성형AI활용안내",
+   "visible": true
+  },
+  {
+   "label": "생활협동조합",
+   "visible": true
+  },
+  {
+   "label": "스튜디오예약시스템",
+   "visible": true
+  },
+  {
+   "label": "예·결산회계",
+   "visible": true
+  },
+  {
+   "label": "인재원예약",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "장학복지",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "학사행정",
+   "visible": true
+  },
+  {
+   "label": "GP대관안내",
+   "visible": true
+  },
+  {
+   "label": "KNU119",
+   "visible": true
+  },
+  {
+   "label": "교수회",
+   "visible": true
+  },
+  {
+   "label": "명예교수회",
+   "visible": true
+  },
+  {
+   "label": "총동창회",
+   "visible": true
+  },
+  {
+   "label": "직원협의회",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "청렴행정",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "교내사이트안내",
+   "visible": true
+  }
+ ]
+}

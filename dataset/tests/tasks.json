@@ -1,0 +1,45 @@
+[
+  { "name": "gachon", "url": "https://www.gachon.ac.kr/kor/index.do", "tasks": [
+    { "target": "증명서 발급", "expect": "증명서출력|증명서발급|제증명" },
+    { "target": "장학금 안내", "expect": "장학안내|장학제도|^장학$" },
+    { "target": "학사 일정 확인", "expect": "학사일정" },
+    { "target": "수강신청", "expect": "수강신청" },
+    { "target": "등록금 납부", "expect": "등록금수납|^등록금$" },
+    { "target": "로그인", "expect": "^로그인$" }
+  ] },
+  { "name": "kosaf", "url": "https://www.kosaf.go.kr/ko/main.do", "tasks": [
+    { "target": "국가장학금 신청", "expect": "장학금신청|국가장학금|원클릭 신청" },
+    { "target": "학자금 대출 신청", "expect": "학자금대출\\s?신청$" },
+    { "target": "증명서 발급", "expect": "증명서\\s?발급" },
+    { "target": "소득구간 조회", "expect": "지원구간" },
+    { "target": "신청 현황 확인", "expect": "신청현황|심사현황|신청정보조회" }
+  ] },
+  { "name": "nhis", "url": "https://www.nhis.or.kr/nhis/index.do", "tasks": [
+    { "target": "자격득실확인서 발급", "expect": "자격득실" },
+    { "target": "보험료 납부 확인서", "expect": "납부확인서" },
+    { "target": "건강검진 대상 확인", "expect": "검진\\s?대상\\s?조회" },
+    { "target": "환급금 신청", "expect": "환급금" },
+    { "target": "보험료 조회", "expect": "보험료" }
+  ] },
+  { "name": "work24", "url": "https://www.work24.go.kr/cm/main.do", "tasks": [
+    { "target": "실업급여 신청", "expect": "실업급여|수급자격" },
+    { "target": "구직 등록", "expect": "구직신청" },
+    { "target": "내일배움카드 신청", "expect": "내일배움카드|발급 신청" },
+    { "target": "경력증명서 발급", "expect": "통합경력증명" },
+    { "target": "육아휴직 급여 신청", "expect": "육아휴직\\s?급여" }
+  ] },
+  { "name": "hometax", "url": "https://www.hometax.go.kr/", "tasks": [
+    { "target": "사업자등록 신청", "expect": "사업자등록 신청" },
+    { "target": "민원증명 발급", "expect": "민원증명|즉시발급" },
+    { "target": "현금영수증 조회", "expect": "현금영수증.*조회|매출내역" },
+    { "target": "전자세금계산서 발급", "expect": "계산서.*발급" },
+    { "target": "납부기한 연장 신청", "expect": "납부기한 연장신청" },
+    { "target": "폐업 신고", "expect": "폐업" }
+  ] },
+  { "name": "gov24", "url": "https://www.gov.kr/portal/main", "tasks": [
+    { "target": "주민등록등본 발급", "expect": "주민등록" }
+  ] },
+  { "name": "nps", "url": "https://www.nps.or.kr/", "tasks": [
+    { "target": "가입내역 조회", "expect": "가입내역" }
+  ] }
+]

@@ -1,0 +1,26 @@
+{
+ "url": "https://www.comwel.or.kr/",
+ "split": "test",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "근로복지공단",
+   "visible": true
+  },
+  {
+   "label": "공단 병원 근로복지공단에서 운영하는 의료기관 사이트입니다. 바로가기",
+   "visible": true
+  },
+  {
+   "label": "1588-0075",
+   "visible": true
+  }
+ ]
+}

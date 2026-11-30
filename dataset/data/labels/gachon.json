@@ -1,0 +1,2298 @@
+{
+ "url": "https://www.gachon.ac.kr/kor/index.do",
+ "frames": 1,
+ "labels": [
+  {
+   "label": "메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "하단 바로가기",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "오늘 하루 보지 않기",
+   "visible": true
+  },
+  {
+   "label": "가천대학교 gachon university",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": false
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "中文",
+   "visible": false
+  },
+  {
+   "label": "OK",
+   "visible": false
+  },
+  {
+   "label": "POPUP",
+   "visible": false
+  },
+  {
+   "label": "포털",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "프로필",
+   "visible": true
+  },
+  {
+   "label": "포토갤러리",
+   "visible": true
+  },
+  {
+   "label": "총장메시지",
+   "visible": true
+  },
+  {
+   "label": "교육이념/비전",
+   "visible": true
+  },
+  {
+   "label": "교육이념",
+   "visible": true
+  },
+  {
+   "label": "비전/핵심가치",
+   "visible": true
+  },
+  {
+   "label": "발전전략/특성화",
+   "visible": true
+  },
+  {
+   "label": "가천ESG",
+   "visible": true
+  },
+  {
+   "label": "가천역사/상징",
+   "visible": true
+  },
+  {
+   "label": "대학연혁",
+   "visible": true
+  },
+  {
+   "label": "대학상징",
+   "visible": true
+  },
+  {
+   "label": "대학마스코트",
+   "visible": true
+  },
+  {
+   "label": "교가",
+   "visible": true
+  },
+  {
+   "label": "학교현황",
+   "visible": true
+  },
+  {
+   "label": "규정집",
+   "visible": true
+  },
+  {
+   "label": "가천통계연보",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가",
+   "visible": true
+  },
+  {
+   "label": "대학주요회의",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "공익신고",
+   "visible": true
+  },
+  {
+   "label": "내부감사",
+   "visible": true
+  },
+  {
+   "label": "업무협약 및 관련내용",
+   "visible": true
+  },
+  {
+   "label": "자매결연대학",
+   "visible": true
+  },
+  {
+   "label": "공유대학",
+   "visible": true
+  },
+  {
+   "label": "주요사업",
+   "visible": true
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": true
+  },
+  {
+   "label": "조기취업형계약학과",
+   "visible": true
+  },
+  {
+   "label": "조기취업형대학원",
+   "visible": true
+  },
+  {
+   "label": "메이커스페이스센터",
+   "visible": true
+  },
+  {
+   "label": "AI중심대학사업단",
+   "visible": true
+  },
+  {
+   "label": "4단계 BK21",
+   "visible": true
+  },
+  {
+   "label": "반도체특성화대학지원사업단",
+   "visible": true
+  },
+  {
+   "label": "이차전지혁신융합대학사업단",
+   "visible": true
+  },
+  {
+   "label": "바이오로직스부트캠프사업단",
+   "visible": true
+  },
+  {
+   "label": "배터리특성화대학원지원사업단",
+   "visible": true
+  },
+  {
+   "label": "대학조직",
+   "visible": true
+  },
+  {
+   "label": "조직도",
+   "visible": true
+  },
+  {
+   "label": "부총장",
+   "visible": true
+  },
+  {
+   "label": "대학본부[글로벌]",
+   "visible": true
+  },
+  {
+   "label": "대학본부[메디컬]",
+   "visible": true
+  },
+  {
+   "label": "부속기관[글로벌]",
+   "visible": true
+  },
+  {
+   "label": "부속기관[메디컬]",
+   "visible": true
+  },
+  {
+   "label": "학교법인",
+   "visible": true
+  },
+  {
+   "label": "이사장인사말",
+   "visible": true
+  },
+  {
+   "label": "재단소개",
+   "visible": true
+  },
+  {
+   "label": "재무제표",
+   "visible": true
+  },
+  {
+   "label": "임원현황",
+   "visible": true
+  },
+  {
+   "label": "가천학원 회의록",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": true
+  },
+  {
+   "label": "VR투어",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "오시는 길",
+   "visible": true
+  },
+  {
+   "label": "시설물 대여[글로벌]",
+   "visible": true
+  },
+  {
+   "label": "시설물 대여[메디컬]",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "학부",
+   "visible": true
+  },
+  {
+   "label": "수시",
+   "visible": true
+  },
+  {
+   "label": "정시",
+   "visible": true
+  },
+  {
+   "label": "편입학",
+   "visible": true
+  },
+  {
+   "label": "재외국민&외국인",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "메디컬캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "외국인입학",
+   "visible": true
+  },
+  {
+   "label": "대학·대학원",
+   "visible": true
+  },
+  {
+   "label": "대학(글로벌)",
+   "visible": true
+  },
+  {
+   "label": "가천리버럴아츠칼리지",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "AI인문대학",
+   "visible": true
+  },
+  {
+   "label": "법과대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "바이오나노대학",
+   "visible": true
+  },
+  {
+   "label": "반도체대학",
+   "visible": true
+  },
+  {
+   "label": "IT융합대학",
+   "visible": true
+  },
+  {
+   "label": "한의과대학",
+   "visible": true
+  },
+  {
+   "label": "예술·체육대학",
+   "visible": true
+  },
+  {
+   "label": "스타트업칼리지",
+   "visible": true
+  },
+  {
+   "label": "국제대학",
+   "visible": true
+  },
+  {
+   "label": "대학(메디컬)",
+   "visible": true
+  },
+  {
+   "label": "의과대학",
+   "visible": true
+  },
+  {
+   "label": "약학대학",
+   "visible": true
+  },
+  {
+   "label": "간호대학",
+   "visible": true
+  },
+  {
+   "label": "의과학대학",
+   "visible": true
+  },
+  {
+   "label": "가천리버럴아츠칼리지(M)",
+   "visible": true
+  },
+  {
+   "label": "대학원(글로벌)",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "경영대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "사회정책대학원",
+   "visible": true
+  },
+  {
+   "label": "특수치료대학원",
+   "visible": true
+  },
+  {
+   "label": "AI반도체설계전문대학원",
+   "visible": true
+  },
+  {
+   "label": "대학원(메디컬)",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "보건대학원",
+   "visible": true
+  },
+  {
+   "label": "간호대학원",
+   "visible": true
+  },
+  {
+   "label": "가천융합의과학원",
+   "visible": true
+  },
+  {
+   "label": "교육원",
+   "visible": true
+  },
+  {
+   "label": "하와이가천글로벌센터",
+   "visible": true
+  },
+  {
+   "label": "강화캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "평생교육원(G)",
+   "visible": true
+  },
+  {
+   "label": "평생교육원(M)",
+   "visible": true
+  },
+  {
+   "label": "원격평생교육원",
+   "visible": true
+  },
+  {
+   "label": "연구·산학",
+   "visible": true
+  },
+  {
+   "label": "연구성과",
+   "visible": true
+  },
+  {
+   "label": "연구소식",
+   "visible": true
+  },
+  {
+   "label": "혁신사업성과",
+   "visible": true
+  },
+  {
+   "label": "연구지원",
+   "visible": true
+  },
+  {
+   "label": "교내연구과제",
+   "visible": true
+  },
+  {
+   "label": "학술활동지원",
+   "visible": true
+  },
+  {
+   "label": "연구지원관리시스템",
+   "visible": true
+  },
+  {
+   "label": "심의생략가능학술지",
+   "visible": true
+  },
+  {
+   "label": "NTIS(R&D공고)",
+   "visible": true
+  },
+  {
+   "label": "융합연구(학과세미나)",
+   "visible": true
+  },
+  {
+   "label": "연구윤리",
+   "visible": true
+  },
+  {
+   "label": "연구윤리",
+   "visible": true
+  },
+  {
+   "label": "생명윤리",
+   "visible": true
+  },
+  {
+   "label": "동물실험윤리",
+   "visible": true
+  },
+  {
+   "label": "생물안전",
+   "visible": true
+  },
+  {
+   "label": "연구윤리소식",
+   "visible": true
+  },
+  {
+   "label": "산학협력",
+   "visible": true
+  },
+  {
+   "label": "산학협력단",
+   "visible": true
+  },
+  {
+   "label": "산학통합관리시스템",
+   "visible": true
+  },
+  {
+   "label": "연구기관",
+   "visible": true
+  },
+  {
+   "label": "공동기기원",
+   "visible": true
+  },
+  {
+   "label": "부설연구기관",
+   "visible": true
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "학사정보",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "강의시간표",
+   "visible": true
+  },
+  {
+   "label": "등록",
+   "visible": true
+  },
+  {
+   "label": "학적변동",
+   "visible": true
+  },
+  {
+   "label": "수강",
+   "visible": true
+  },
+  {
+   "label": "성적/계절학기",
+   "visible": true
+  },
+  {
+   "label": "현장실습",
+   "visible": true
+  },
+  {
+   "label": "학점인정",
+   "visible": true
+  },
+  {
+   "label": "전공/교직",
+   "visible": true
+  },
+  {
+   "label": "졸업",
+   "visible": true
+  },
+  {
+   "label": "출결관리/유고결석",
+   "visible": true
+  },
+  {
+   "label": "각종서식",
+   "visible": true
+  },
+  {
+   "label": "제증명",
+   "visible": true
+  },
+  {
+   "label": "학적부정정/사진변경",
+   "visible": true
+  },
+  {
+   "label": "통합이전대학업무",
+   "visible": true
+  },
+  {
+   "label": "학사FAQ",
+   "visible": true
+  },
+  {
+   "label": "학사Q&A",
+   "visible": true
+  },
+  {
+   "label": "장학안내",
+   "visible": true
+  },
+  {
+   "label": "장학일정",
+   "visible": true
+  },
+  {
+   "label": "장학제도",
+   "visible": true
+  },
+  {
+   "label": "장학공지",
+   "visible": true
+  },
+  {
+   "label": "장학FAQ",
+   "visible": true
+  },
+  {
+   "label": "교육과정",
+   "visible": true
+  },
+  {
+   "label": "요람",
+   "visible": true
+  },
+  {
+   "label": "교양",
+   "visible": true
+  },
+  {
+   "label": "전공",
+   "visible": true
+  },
+  {
+   "label": "융합전공",
+   "visible": true
+  },
+  {
+   "label": "마이크로디그리",
+   "visible": true
+  },
+  {
+   "label": "P-학기제",
+   "visible": true
+  },
+  {
+   "label": "등록금",
+   "visible": true
+  },
+  {
+   "label": "수납일정",
+   "visible": true
+  },
+  {
+   "label": "수납안내",
+   "visible": true
+  },
+  {
+   "label": "고지서출력",
+   "visible": true
+  },
+  {
+   "label": "증명서출력",
+   "visible": true
+  },
+  {
+   "label": "각종서식",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "국제교류프로그램",
+   "visible": true
+  },
+  {
+   "label": "해외연수",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "전체공지",
+   "visible": true
+  },
+  {
+   "label": "학사공지",
+   "visible": true
+  },
+  {
+   "label": "장학공지",
+   "visible": true
+  },
+  {
+   "label": "학생소식",
+   "visible": true
+  },
+  {
+   "label": "취업공지",
+   "visible": true
+  },
+  {
+   "label": "비교과공지",
+   "visible": true
+  },
+  {
+   "label": "기타공지",
+   "visible": true
+  },
+  {
+   "label": "학습지원",
+   "visible": true
+  },
+  {
+   "label": "교수학습지원",
+   "visible": true
+  },
+  {
+   "label": "원격교육지원",
+   "visible": true
+  },
+  {
+   "label": "사이버캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "교육혁신원",
+   "visible": true
+  },
+  {
+   "label": "대학성과관리센터",
+   "visible": true
+  },
+  {
+   "label": "비교과활동",
+   "visible": true
+  },
+  {
+   "label": "ESG센터",
+   "visible": true
+  },
+  {
+   "label": "ArTechne센터",
+   "visible": true
+  },
+  {
+   "label": "의사소통센터",
+   "visible": true
+  },
+  {
+   "label": "비교과Wind시스템",
+   "visible": true
+  },
+  {
+   "label": "나이테(naete)시스템",
+   "visible": true
+  },
+  {
+   "label": "취업지원",
+   "visible": true
+  },
+  {
+   "label": "대학일자리플러스센터",
+   "visible": true
+  },
+  {
+   "label": "현장실습지원센터",
+   "visible": true
+  },
+  {
+   "label": "학생상담",
+   "visible": true
+  },
+  {
+   "label": "가천인권센터",
+   "visible": true
+  },
+  {
+   "label": "학생상담센터",
+   "visible": true
+  },
+  {
+   "label": "상담/심리검사신청",
+   "visible": true
+  },
+  {
+   "label": "학생이용시설",
+   "visible": true
+  },
+  {
+   "label": "도서관",
+   "visible": true
+  },
+  {
+   "label": "학습라운지",
+   "visible": true
+  },
+  {
+   "label": "학생식당",
+   "visible": true
+  },
+  {
+   "label": "체육시설",
+   "visible": true
+  },
+  {
+   "label": "보건진료소",
+   "visible": true
+  },
+  {
+   "label": "학생생활관",
+   "visible": true
+  },
+  {
+   "label": "가천고시관",
+   "visible": true
+  },
+  {
+   "label": "편의(기타)서비스",
+   "visible": true
+  },
+  {
+   "label": "학생증발급",
+   "visible": true
+  },
+  {
+   "label": "모바일신분증",
+   "visible": true
+  },
+  {
+   "label": "디지털명함",
+   "visible": true
+  },
+  {
+   "label": "정기주차",
+   "visible": true
+  },
+  {
+   "label": "분실물센터",
+   "visible": true
+  },
+  {
+   "label": "IT서비스",
+   "visible": true
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": true
+  },
+  {
+   "label": "국제학생지원센터",
+   "visible": true
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "총학생회",
+   "visible": true
+  },
+  {
+   "label": "중앙동아리",
+   "visible": true
+  },
+  {
+   "label": "학생군사교육단(ROTC)",
+   "visible": true
+  },
+  {
+   "label": "학생생활가이드북",
+   "visible": true
+  },
+  {
+   "label": "대외활동안내",
+   "visible": true
+  },
+  {
+   "label": "커뮤니티",
+   "visible": true
+  },
+  {
+   "label": "청탁금지법",
+   "visible": true
+  },
+  {
+   "label": "가천 옴부즈",
+   "visible": true
+  },
+  {
+   "label": "가천소식",
+   "visible": true
+  },
+  {
+   "label": "미디어센터",
+   "visible": true
+  },
+  {
+   "label": "가천10대뉴스",
+   "visible": true
+  },
+  {
+   "label": "가천뉴스",
+   "visible": true
+  },
+  {
+   "label": "홍보요청",
+   "visible": true
+  },
+  {
+   "label": "언론속가천",
+   "visible": true
+  },
+  {
+   "label": "홍보미디어",
+   "visible": true
+  },
+  {
+   "label": "아카이브",
+   "visible": true
+  },
+  {
+   "label": "UI",
+   "visible": true
+  },
+  {
+   "label": "신문방송국",
+   "visible": true
+  },
+  {
+   "label": "채용/구매",
+   "visible": true
+  },
+  {
+   "label": "교원채용",
+   "visible": true
+  },
+  {
+   "label": "직원채용",
+   "visible": true
+  },
+  {
+   "label": "구매입찰",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": true
+  },
+  {
+   "label": "투어소개",
+   "visible": true
+  },
+  {
+   "label": "홍보대사소개",
+   "visible": true
+  },
+  {
+   "label": "VR투어",
+   "visible": true
+  },
+  {
+   "label": "온라인캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "가천특강/다큐",
+   "visible": true
+  },
+  {
+   "label": "지성학",
+   "visible": true
+  },
+  {
+   "label": "지성학 리뷰",
+   "visible": true
+  },
+  {
+   "label": "가천 인생강의",
+   "visible": true
+  },
+  {
+   "label": "G-TED",
+   "visible": true
+  },
+  {
+   "label": "위대한 수업",
+   "visible": true
+  },
+  {
+   "label": "대학혁신",
+   "visible": true
+  },
+  {
+   "label": "사이트안내",
+   "visible": false
+  },
+  {
+   "label": "SITEMAP",
+   "visible": false
+  },
+  {
+   "label": "개인정보공시",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이수학점기준표",
+   "visible": false
+  },
+  {
+   "label": "82~95 학번 (별표1)",
+   "visible": false
+  },
+  {
+   "label": "96학번 (별표2)",
+   "visible": false
+  },
+  {
+   "label": "97학번 (별표3)",
+   "visible": false
+  },
+  {
+   "label": "98학번 (별표4)",
+   "visible": false
+  },
+  {
+   "label": "99학번 (별표5)",
+   "visible": false
+  },
+  {
+   "label": "00학번 (별표6)",
+   "visible": false
+  },
+  {
+   "label": "01학번 (별표7)",
+   "visible": false
+  },
+  {
+   "label": "02학번 (별표8)",
+   "visible": false
+  },
+  {
+   "label": "03학번 (별표9)",
+   "visible": false
+  },
+  {
+   "label": "04학번 (별표10)",
+   "visible": false
+  },
+  {
+   "label": "05학번 (별표11)",
+   "visible": false
+  },
+  {
+   "label": "06학번 (별표12)",
+   "visible": false
+  },
+  {
+   "label": "07학번 (별표13)",
+   "visible": false
+  },
+  {
+   "label": "08학번 (별표14)",
+   "visible": false
+  },
+  {
+   "label": "09학번 (별표15)",
+   "visible": false
+  },
+  {
+   "label": "10학번 (별표16)",
+   "visible": false
+  },
+  {
+   "label": "11학번 (별표17)",
+   "visible": false
+  },
+  {
+   "label": "12학번 (별표18)",
+   "visible": false
+  },
+  {
+   "label": "13학번 (별표19)",
+   "visible": false
+  },
+  {
+   "label": "14학번 (별표20)",
+   "visible": false
+  },
+  {
+   "label": "15학번 (별표21)",
+   "visible": false
+  },
+  {
+   "label": "16학번 (별표22)",
+   "visible": false
+  },
+  {
+   "label": "17학번 (별표23)",
+   "visible": false
+  },
+  {
+   "label": "18학번 (별표24)",
+   "visible": false
+  },
+  {
+   "label": "19학번 (별표25)",
+   "visible": false
+  },
+  {
+   "label": "20학번 (별표26)",
+   "visible": false
+  },
+  {
+   "label": "21학번(별표27)",
+   "visible": false
+  },
+  {
+   "label": "22학번(별표28)",
+   "visible": false
+  },
+  {
+   "label": "2007학번 특례편입생 졸업학점기준(별표 A)",
+   "visible": false
+  },
+  {
+   "label": "2008학번 특례편입생 졸업학점기준(별표 A)",
+   "visible": false
+  },
+  {
+   "label": "2009학번 특례편입생 졸업학점기준(별표 A)",
+   "visible": false
+  },
+  {
+   "label": "2010학번 특례편입생 졸업학점기준(별표 A)",
+   "visible": false
+  },
+  {
+   "label": "2011학번 특례편입생 졸업학점기준(별표 A)",
+   "visible": false
+  },
+  {
+   "label": "23학번 (별표29)",
+   "visible": false
+  },
+  {
+   "label": "24학번 (별표30)",
+   "visible": false
+  },
+  {
+   "label": "25학번 (별표31)",
+   "visible": false
+  },
+  {
+   "label": "26학번 (별표32)",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": true
+  },
+  {
+   "label": "中文",
+   "visible": true
+  },
+  {
+   "label": "OK",
+   "visible": true
+  },
+  {
+   "label": "알람",
+   "visible": true
+  },
+  {
+   "label": "포털",
+   "visible": true
+  },
+  {
+   "label": "검색창 열기",
+   "visible": true
+  },
+  {
+   "label": "검색창 닫기",
+   "visible": false
+  },
+  {
+   "label": "모바일 메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "POPUP0",
+   "visible": false
+  },
+  {
+   "label": "팝업닫기",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "논술",
+   "visible": true
+  },
+  {
+   "label": "논술 기출",
+   "visible": true
+  },
+  {
+   "label": "수시",
+   "visible": true
+  },
+  {
+   "label": "고사장",
+   "visible": true
+  },
+  {
+   "label": "계절학기",
+   "visible": true
+  },
+  {
+   "label": "가천인재상",
+   "visible": true
+  },
+  {
+   "label": "졸업증명서",
+   "visible": true
+  },
+  {
+   "label": "ai",
+   "visible": true
+  },
+  {
+   "label": "편입",
+   "visible": true
+  },
+  {
+   "label": "성적증명서",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "ABOUT GACHON 팝업창 닫기",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "ABOUT GACHON",
+   "visible": true
+  },
+  {
+   "label": "USER SERVICE",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 투어",
+   "visible": true
+  },
+  {
+   "label": "go",
+   "visible": true
+  },
+  {
+   "label": "언론",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "인공지능학과 최재용 교수 연구실(iRASC) 논문, 국제학술대회 논문채택",
+   "visible": true
+  },
+  {
+   "label": "전자공학과 조성보 교수, BioChip Journal 학술상 수상",
+   "visible": true
+  },
+  {
+   "label": "실내건축학전공, 추계학술발표대회 참가 학생 전원 우수발표상 수상",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "가천대 이민섭교수 발전기금 1,000만원 기탁",
+   "visible": true
+  },
+  {
+   "label": "가천대 강희선교수 발전기금 1,000만원 기탁",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "2026. 11. 23 N 한의학과 일반 조교 모집 (타과생 가능)",
+   "visible": true
+  },
+  {
+   "label": "2026. 11. 23 N 학생생활관 부서계약직 채용 공고",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "2026. 11. 17 N 2027-1학기 휴학 및 휴학연장 안내",
+   "visible": false
+  },
+  {
+   "label": "2026. 11. 11 2027-1학기 조기졸업 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026. 11. 09 일반휴학 “자동휴학연장제도” 시행안내",
+   "visible": false
+  },
+  {
+   "label": "2026. 11. 09 2027-1학기 마이크로디그리(MD) 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026. 10. 29 2026학년도 동계 계절학기 수강신청 안내",
+   "visible": false
+  },
+  {
+   "label": "2026. 10. 14 2027-1학기 전공결정 안내",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "2026. 11. 17 N 2027-1학기 국가장학금 1차 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "학생",
+   "visible": true
+  },
+  {
+   "label": "2026. 10. 27 2026년 천원의 아침밥 사업 만족도 설문조사",
+   "visible": false
+  },
+  {
+   "label": "2026. 09. 07 ISIC 국제학생증 인증비 지원행사 안내",
+   "visible": false
+  },
+  {
+   "label": "2026. 08. 11 「2026 복지 아이디어 공모전」 안내",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "취업",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "비교과",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "기타",
+   "visible": true
+  },
+  {
+   "label": "2026. 11. 19 N 2026학년도 4분기 가천고시관 예비관원 모집",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "2026. 11. 23 N 한의학과 일반 조교 모집 (타과생 가능)",
+   "visible": false
+  },
+  {
+   "label": "2026. 11. 23 N 학생생활관 부서계약직 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "2026. 11. 18 N [일반조교] 2026년 화학과 일반조교 모집",
+   "visible": false
+  },
+  {
+   "label": "2026. 11. 17 N 가천대학교 앵커사업단 부서계약직 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "LEARN MORE",
+   "visible": true
+  },
+  {
+   "label": "11 . 23 기말고사(12주) Monday",
+   "visible": true
+  },
+  {
+   "label": "11 . 24 보강기간(12주) Tuesday",
+   "visible": true
+  },
+  {
+   "label": "11 . 25 보강기간(12주) Wednesday",
+   "visible": true
+  },
+  {
+   "label": "11 . 26 성적공시 및 정정(12주) Thursday",
+   "visible": true
+  },
+  {
+   "label": "11 . 27 성적공시 및 정정(12주) Friday",
+   "visible": true
+  },
+  {
+   "label": "교원상시채용",
+   "visible": true
+  },
+  {
+   "label": "직원상시채용",
+   "visible": true
+  },
+  {
+   "label": "대학발전기금",
+   "visible": true
+  },
+  {
+   "label": "가천대에 지원한 예비 27학번 너, 좋아해💙",
+   "visible": true
+  },
+  {
+   "label": "“홍보대사 납시오~“ 모의브랜드 홍보대사 모집중💙",
+   "visible": true
+  },
+  {
+   "label": "따끈따끈 라이브러리의 현장을 영상으로 담았습니다.",
+   "visible": true
+  },
+  {
+   "label": "[북크닉(Booknic) : 따끈따끈 라이브러리]",
+   "visible": true
+  },
+  {
+   "label": "일반대학원 LAB FAIR의 현장을 담았습니다.",
+   "visible": true
+  },
+  {
+   "label": "가천대 자랑 대회 숏폼·영상 공모전!",
+   "visible": true
+  },
+  {
+   "label": "가천대에 지원한 예비 27학번 너, 좋아해💙",
+   "visible": true
+  },
+  {
+   "label": "“홍보대사 납시오~“ 모의브랜드 홍보대사 모집중💙",
+   "visible": true
+  },
+  {
+   "label": "따끈따끈 라이브러리의 현장을 영상으로 담았습니다.",
+   "visible": true
+  },
+  {
+   "label": "[북크닉(Booknic) : 따끈따끈 라이브러리]",
+   "visible": true
+  },
+  {
+   "label": "일반대학원 LAB FAIR의 현장을 담았습니다.",
+   "visible": true
+  },
+  {
+   "label": "가천대 자랑 대회 숏폼·영상 공모전!",
+   "visible": true
+  },
+  {
+   "label": "가천대에 지원한 예비 27학번 너, 좋아해💙",
+   "visible": true
+  },
+  {
+   "label": "대학발전기금",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "개인정보공시",
+   "visible": true
+  },
+  {
+   "label": "구매입찰",
+   "visible": true
+  },
+  {
+   "label": "예산공고",
+   "visible": true
+  },
+  {
+   "label": "결산공고",
+   "visible": true
+  },
+  {
+   "label": "대학자체평가",
+   "visible": true
+  },
+  {
+   "label": "가천옴부즈",
+   "visible": true
+  },
+  {
+   "label": "공익신고",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "운영지원센터",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "go",
+   "visible": true
+  },
+  {
+   "label": "go",
+   "visible": true
+  },
+  {
+   "label": "무한상상 AI BOT",
+   "visible": true
+  },
+  {
+   "label": "USER SERVICE",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 투어",
+   "visible": false
+  },
+  {
+   "label": "MOOHAN MOODANG",
+   "visible": false
+  },
+  {
+   "label": "최상단으로 이동",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "수험생",
+   "visible": false
+  },
+  {
+   "label": "일반인",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "코로나19 자진신고",
+   "visible": false
+  },
+  {
+   "label": "가천포털(학사행정)",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "학습지원(CTL)",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(글로벌캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "강의시간표",
+   "visible": false
+  },
+  {
+   "label": "사이버캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "교직과",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(메디컬캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "수강신청/정정",
+   "visible": false
+  },
+  {
+   "label": "등록금수납",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관(G)",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(G)(국내우편발송)",
+   "visible": false
+  },
+  {
+   "label": "학생생활가이드북",
+   "visible": false
+  },
+  {
+   "label": "취업지원",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관(M)",
+   "visible": false
+  },
+  {
+   "label": "학생상담",
+   "visible": false
+  },
+  {
+   "label": "Artechne센터",
+   "visible": false
+  },
+  {
+   "label": "의사소통센터",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "식단안내",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "성적공시",
+   "visible": false
+  },
+  {
+   "label": "비교과신청(Wind)",
+   "visible": false
+  },
+  {
+   "label": "편의서비스",
+   "visible": false
+  },
+  {
+   "label": "학생생활관",
+   "visible": false
+  },
+  {
+   "label": "가천대신문사",
+   "visible": false
+  },
+  {
+   "label": "P-학기제",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "가천고시관",
+   "visible": false
+  },
+  {
+   "label": "전자출결시스템",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "코로나19 자진신고",
+   "visible": false
+  },
+  {
+   "label": "가천포털(학사행정)",
+   "visible": false
+  },
+  {
+   "label": "학사안내",
+   "visible": false
+  },
+  {
+   "label": "학습지원(CTL)",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(글로벌캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "강의시간표",
+   "visible": false
+  },
+  {
+   "label": "사이버캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "교직과",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(메디컬캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "수강신청/정정",
+   "visible": false
+  },
+  {
+   "label": "등록금수납",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관(G)",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(G)(국내우편발송)",
+   "visible": false
+  },
+  {
+   "label": "학생생활가이드북",
+   "visible": false
+  },
+  {
+   "label": "취업지원",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관(M)",
+   "visible": false
+  },
+  {
+   "label": "학생상담",
+   "visible": false
+  },
+  {
+   "label": "Artechne센터",
+   "visible": false
+  },
+  {
+   "label": "의사소통센터",
+   "visible": false
+  },
+  {
+   "label": "총학생회",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "식단안내",
+   "visible": false
+  },
+  {
+   "label": "동아리",
+   "visible": false
+  },
+  {
+   "label": "성적공시",
+   "visible": false
+  },
+  {
+   "label": "비교과신청(Wind)",
+   "visible": false
+  },
+  {
+   "label": "편의서비스",
+   "visible": false
+  },
+  {
+   "label": "학생생활관",
+   "visible": false
+  },
+  {
+   "label": "가천대신문사",
+   "visible": false
+  },
+  {
+   "label": "P-학기제",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "가천고시관",
+   "visible": false
+  },
+  {
+   "label": "전자출결시스템",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "코로나19 자진신고",
+   "visible": false
+  },
+  {
+   "label": "1",
+   "visible": false
+  },
+  {
+   "label": "2",
+   "visible": false
+  },
+  {
+   "label": "3",
+   "visible": false
+  },
+  {
+   "label": "가천포털(학사행정)",
+   "visible": false
+  },
+  {
+   "label": "사이버캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "연구지원관리시스템",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관(G)",
+   "visible": false
+  },
+  {
+   "label": "클라우드메일",
+   "visible": false
+  },
+  {
+   "label": "전자출결시스템",
+   "visible": false
+  },
+  {
+   "label": "디지털명함",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관(M)",
+   "visible": false
+  },
+  {
+   "label": "학사행정",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(글로벌캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "교수지원(CTL)",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "코로나19 자진신고",
+   "visible": false
+  },
+  {
+   "label": "증명서발급(메디컬캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "Scholar works",
+   "visible": false
+  },
+  {
+   "label": "홍보요청",
+   "visible": false
+  },
+  {
+   "label": "수시",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "학과소개",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "정시",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "편입학",
+   "visible": false
+  },
+  {
+   "label": "입시자료요청",
+   "visible": false
+  },
+  {
+   "label": "학생생활관(기숙사)",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "재외국민/외국인",
+   "visible": false
+  },
+  {
+   "label": "입시결과",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "VR투어",
+   "visible": false
+  },
+  {
+   "label": "가천뉴스",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "한국어교육센터",
+   "visible": false
+  },
+  {
+   "label": "메이커스페이스",
+   "visible": false
+  },
+  {
+   "label": "언론속의가천",
+   "visible": false
+  },
+  {
+   "label": "평생교육원",
+   "visible": false
+  },
+  {
+   "label": "과학영재교육원",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "가천인(人)",
+   "visible": false
+  },
+  {
+   "label": "원격평생교육원",
+   "visible": false
+  },
+  {
+   "label": "구매입찰",
+   "visible": false
+  },
+  {
+   "label": "VR투어",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "국제어학원",
+   "visible": false
+  },
+  {
+   "label": "채용정보",
+   "visible": false
+  },
+  {
+   "label": "오시는 길",
+   "visible": false
+  }
+ ]
+}

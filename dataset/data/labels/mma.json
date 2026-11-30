@@ -1,0 +1,3314 @@
+{
+ "url": "https://www.mma.go.kr/",
+ "split": "test",
+ "labels": [
+  {
+   "label": "콘텐츠로 바로가기",
+   "visible": true
+  },
+  {
+   "label": "대메뉴로 바로가기",
+   "visible": true
+  },
+  {
+   "label": "ENGLISH",
+   "visible": true
+  },
+  {
+   "label": "병무청 - Military Manpower Administration.",
+   "visible": true
+  },
+  {
+   "label": "통합검색",
+   "visible": true
+  },
+  {
+   "label": "전체메뉴",
+   "visible": false
+  },
+  {
+   "label": "병역이행안내",
+   "visible": true
+  },
+  {
+   "label": "개요(총괄)",
+   "visible": false
+  },
+  {
+   "label": "병역이행일정안내",
+   "visible": false
+  },
+  {
+   "label": "병역면탈 예방 및 단속",
+   "visible": false
+  },
+  {
+   "label": "확인신체검사",
+   "visible": false
+  },
+  {
+   "label": "병역기피자 등 병무사범예방.단속",
+   "visible": false
+  },
+  {
+   "label": "병역준비역 편입",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 대상자",
+   "visible": false
+  },
+  {
+   "label": "검사과정 및 지참물",
+   "visible": false
+  },
+  {
+   "label": "과목·질환별 구비서류",
+   "visible": false
+  },
+  {
+   "label": "병역판정신체검사 규칙(국방부령)",
+   "visible": false
+  },
+  {
+   "label": "병역처분기준",
+   "visible": false
+  },
+  {
+   "label": "신체등급 판정기준",
+   "visible": false
+  },
+  {
+   "label": "신체등급판정 심의위원회 등 운영",
+   "visible": false
+  },
+  {
+   "label": "우선병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 일자연기",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사없이 신청에 의한 전시근로역,병역면제",
+   "visible": false
+  },
+  {
+   "label": "질병·심신장애 및 학력에 의한 병역처분 변경원 출원",
+   "visible": false
+  },
+  {
+   "label": "재병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사란?",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사 일자‧장소 변경 및 연기",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사 신청",
+   "visible": false
+  },
+  {
+   "label": "재학생(입영연기,입영원)",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영연기",
+   "visible": false
+  },
+  {
+   "label": "학적 변동자 처리",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영원 출원",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영원 취소 및 변경",
+   "visible": false
+  },
+  {
+   "label": "슈퍼힘찬이",
+   "visible": false
+  },
+  {
+   "label": "슈퍼힘찬이 프로젝트란",
+   "visible": false
+  },
+  {
+   "label": "복무제도",
+   "visible": false
+  },
+  {
+   "label": "현역병,상근예비역",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원",
+   "visible": false
+  },
+  {
+   "label": "예술체육요원",
+   "visible": false
+  },
+  {
+   "label": "전문연구,산업기능요원",
+   "visible": false
+  },
+  {
+   "label": "승선근무예비역",
+   "visible": false
+  },
+  {
+   "label": "특수병과사관후보생,공중 보건의사등",
+   "visible": false
+  },
+  {
+   "label": "대체복무요원",
+   "visible": false
+  },
+  {
+   "label": "병역의무자 여비",
+   "visible": false
+  },
+  {
+   "label": "국외여행,국외체재",
+   "visible": false
+  },
+  {
+   "label": "허가 절차 안내",
+   "visible": false
+  },
+  {
+   "label": "국외이주 목적 외 허가",
+   "visible": false
+  },
+  {
+   "label": "국외이주 허가",
+   "visible": false
+  },
+  {
+   "label": "국외여행허가 취소",
+   "visible": false
+  },
+  {
+   "label": "미귀국자 제재등",
+   "visible": false
+  },
+  {
+   "label": "영주권자등 입영희망 신청 제도",
+   "visible": false
+  },
+  {
+   "label": "복수국적과 병역의무",
+   "visible": false
+  },
+  {
+   "label": "예비군편성 / 병력동원",
+   "visible": false
+  },
+  {
+   "label": "예비군 편성",
+   "visible": false
+  },
+  {
+   "label": "예비군 보류(해소)신청(국방부)",
+   "visible": false
+  },
+  {
+   "label": "병력동원소집",
+   "visible": false
+  },
+  {
+   "label": "병력동원훈련소집",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "병역감면",
+   "visible": false
+  },
+  {
+   "label": "제도 개요",
+   "visible": false
+  },
+  {
+   "label": "생계유지 곤란사유 병역감면",
+   "visible": false
+  },
+  {
+   "label": "수형사유 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "고아사유 등 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "귀화자사유 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "전 공상자 가족의 보충역 편입 및 복무기간",
+   "visible": false
+  },
+  {
+   "label": "성전환자 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "군사분계선 이북지역 이주사유 병역면제",
+   "visible": false
+  },
+  {
+   "label": "병적증명서 등 발급 안내",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리제도",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리제도란",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리 신고(대중문화예술인 및 체육선수)",
+   "visible": false
+  },
+  {
+   "label": "병무청 지정병원",
+   "visible": false
+  },
+  {
+   "label": "찾아가는길",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사장 가는길",
+   "visible": false
+  },
+  {
+   "label": "입영부대 가는길",
+   "visible": false
+  },
+  {
+   "label": "군사교육소집부대 가는길",
+   "visible": false
+  },
+  {
+   "label": "동원 표준훈련장 가는길",
+   "visible": false
+  },
+  {
+   "label": "육군 전문특기병 전형평가장소 가는길",
+   "visible": false
+  },
+  {
+   "label": "사회복무 연수센터 가는길",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원 교육 집결지 가는 길",
+   "visible": false
+  },
+  {
+   "label": "대체복무요원 소집장소 가는 길",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게란?",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게 조회",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "군번찾기 (민원신청)안내",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청)안내",
+   "visible": true
+  },
+  {
+   "label": "군지원(입영신청)안내",
+   "visible": false
+  },
+  {
+   "label": "안내 및 신청(지원)",
+   "visible": false
+  },
+  {
+   "label": "입영일자 본인선택 안내",
+   "visible": false
+  },
+  {
+   "label": "현역/상근 민원신청",
+   "visible": false
+  },
+  {
+   "label": "모집병 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "지원서 작성/수정/취소",
+   "visible": false
+  },
+  {
+   "label": "모집안내서비스",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "이달의 모집계획",
+   "visible": false
+  },
+  {
+   "label": "안내 및 지원절차",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청)담당자/주소",
+   "visible": false
+  },
+  {
+   "label": "서울지방병무청",
+   "visible": false
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경인지방병무청",
+   "visible": false
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "강원지방병무청",
+   "visible": false
+  },
+  {
+   "label": "충북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "전북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "제주지방병무청",
+   "visible": false
+  },
+  {
+   "label": "인천병무지청",
+   "visible": false
+  },
+  {
+   "label": "경기북부병무지청",
+   "visible": false
+  },
+  {
+   "label": "강원영동병무지청",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "각 군 공통FAQ",
+   "visible": false
+  },
+  {
+   "label": "육군FAQ",
+   "visible": false
+  },
+  {
+   "label": "해군FAQ",
+   "visible": false
+  },
+  {
+   "label": "해병대FAQ",
+   "visible": false
+  },
+  {
+   "label": "공군FAQ",
+   "visible": false
+  },
+  {
+   "label": "취업맞춤특기병FAQ",
+   "visible": false
+  },
+  {
+   "label": "장교부사관등 지원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "모집 누리집 안내",
+   "visible": false
+  },
+  {
+   "label": "입영 대상자가 알아야할 사항",
+   "visible": false
+  },
+  {
+   "label": "입영시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "현역병 선발취소 및 입영일자 연기신청",
+   "visible": false
+  },
+  {
+   "label": "입영하기 전 건강관리",
+   "visible": false
+  },
+  {
+   "label": "취업맞춤특기병통합안내",
+   "visible": false
+  },
+  {
+   "label": "국민참여마당(집단지성)",
+   "visible": true
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "정책참여",
+   "visible": false
+  },
+  {
+   "label": "정책토론",
+   "visible": false
+  },
+  {
+   "label": "설문조사",
+   "visible": false
+  },
+  {
+   "label": "전자공청회",
+   "visible": false
+  },
+  {
+   "label": "국민제안마당",
+   "visible": false
+  },
+  {
+   "label": "제안신청",
+   "visible": false
+  },
+  {
+   "label": "공개제안",
+   "visible": false
+  },
+  {
+   "label": "나의제안",
+   "visible": false
+  },
+  {
+   "label": "병무분야 정상화 과제 국민제안",
+   "visible": false
+  },
+  {
+   "label": "안내",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신건의",
+   "visible": false
+  },
+  {
+   "label": "규제개혁 과제정보",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도 소개",
+   "visible": false
+  },
+  {
+   "label": "국민참여 적극행정",
+   "visible": false
+  },
+  {
+   "label": "국민참여 소극행정",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실(전부처)",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실(병무청)",
+   "visible": false
+  },
+  {
+   "label": "적극행정 우수공무원",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "누리집 개선및 신고",
+   "visible": false
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "병무소식",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도·설명자료",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "설명자료",
+   "visible": false
+  },
+  {
+   "label": "포토뉴스",
+   "visible": false
+  },
+  {
+   "label": "주요 국정성과",
+   "visible": false
+  },
+  {
+   "label": "주요 국정성과 목록",
+   "visible": false
+  },
+  {
+   "label": "달라지는 제도",
+   "visible": false
+  },
+  {
+   "label": "지방청 소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "병무청소개",
+   "visible": true
+  },
+  {
+   "label": "병무청 소개",
+   "visible": false
+  },
+  {
+   "label": "병무행정 개요",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "미션·비전 체계",
+   "visible": false
+  },
+  {
+   "label": "정책목표",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "브랜드 소개",
+   "visible": false
+  },
+  {
+   "label": "병무청 공무원의 행동강령",
+   "visible": false
+  },
+  {
+   "label": "청·차장 소개",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "청장약력",
+   "visible": false
+  },
+  {
+   "label": "청장일정",
+   "visible": false
+  },
+  {
+   "label": "차장약력",
+   "visible": false
+  },
+  {
+   "label": "역대 병무청장 소개",
+   "visible": false
+  },
+  {
+   "label": "조직 및 직원안내",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "직원안내",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보관",
+   "visible": false
+  },
+  {
+   "label": "홍보관 메인",
+   "visible": false
+  },
+  {
+   "label": "사진으로 본 병무사",
+   "visible": false
+  },
+  {
+   "label": "병무역사기록전시관",
+   "visible": false
+  },
+  {
+   "label": "청춘예찬(기관사보)",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "병역이야기 공모전",
+   "visible": false
+  },
+  {
+   "label": "병역명문가 명예의 전당",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원 스토리",
+   "visible": false
+  },
+  {
+   "label": "응원메시지 보내기",
+   "visible": false
+  },
+  {
+   "label": "e-book코너",
+   "visible": false
+  },
+  {
+   "label": "민원신청 맛보기",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "층별안내",
+   "visible": false
+  },
+  {
+   "label": "지방청 안내",
+   "visible": false
+  },
+  {
+   "label": "관련누리집",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": false
+  },
+  {
+   "label": "배너모음",
+   "visible": false
+  },
+  {
+   "label": "장병소식,병영생활",
+   "visible": false
+  },
+  {
+   "label": "병무가족사랑방",
+   "visible": false
+  },
+  {
+   "label": "고객센터안내",
+   "visible": false
+  },
+  {
+   "label": "ENGLISH",
+   "visible": false
+  },
+  {
+   "label": "병역이행안내",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청)안내",
+   "visible": false
+  },
+  {
+   "label": "국민참여마당(집단지성)",
+   "visible": false
+  },
+  {
+   "label": "병무소식",
+   "visible": false
+  },
+  {
+   "label": "병무청소개",
+   "visible": false
+  },
+  {
+   "label": "소속기관 바로가기",
+   "visible": false
+  },
+  {
+   "label": "병무민원",
+   "visible": false
+  },
+  {
+   "label": "공개/개방",
+   "visible": false
+  },
+  {
+   "label": "병역진로설계",
+   "visible": false
+  },
+  {
+   "label": "개요(총괄)",
+   "visible": false
+  },
+  {
+   "label": "병역이행일정안내",
+   "visible": false
+  },
+  {
+   "label": "병역면탈 예방 및 단속",
+   "visible": false
+  },
+  {
+   "label": "확인신체검사",
+   "visible": false
+  },
+  {
+   "label": "병역기피자 등 병무사범 예방·단속",
+   "visible": false
+  },
+  {
+   "label": "병역준비역 편입",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 대상자",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사과정 및 지참물",
+   "visible": false
+  },
+  {
+   "label": "검사과정 및 지참물",
+   "visible": false
+  },
+  {
+   "label": "과목·질환별 구비서류",
+   "visible": false
+  },
+  {
+   "label": "병역판정신체검사 규칙(국방부령)",
+   "visible": false
+  },
+  {
+   "label": "병역처분기준",
+   "visible": false
+  },
+  {
+   "label": "신체등급 판정기준",
+   "visible": false
+  },
+  {
+   "label": "신체등급판정 심의위원회 등 운영",
+   "visible": false
+  },
+  {
+   "label": "우선병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 일자연기",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 없이 신청에 의한 전시근로역,병역면제",
+   "visible": false
+  },
+  {
+   "label": "질병·심신장애 및 학력에 의한 병역처분 변경원 출원",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사란?",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사 일자‧장소 변경 및 연기",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사 신청",
+   "visible": false
+  },
+  {
+   "label": "재병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "슈퍼힘찬이",
+   "visible": false
+  },
+  {
+   "label": "슈퍼힘찬이 프로젝트란",
+   "visible": false
+  },
+  {
+   "label": "재학생(입영연기,입영원)",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영연기",
+   "visible": false
+  },
+  {
+   "label": "학적 변동자 처리",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영원 출원",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영원 취소 및 변경",
+   "visible": false
+  },
+  {
+   "label": "복무제도",
+   "visible": false
+  },
+  {
+   "label": "현역병,상근예비역",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원",
+   "visible": false
+  },
+  {
+   "label": "예술체육요원",
+   "visible": false
+  },
+  {
+   "label": "전문연구,산업기능요원",
+   "visible": false
+  },
+  {
+   "label": "승선근무예비역",
+   "visible": false
+  },
+  {
+   "label": "특수병과사관후보생,공중 보건의사등",
+   "visible": false
+  },
+  {
+   "label": "대체복무요원",
+   "visible": false
+  },
+  {
+   "label": "병역의무자 여비",
+   "visible": false
+  },
+  {
+   "label": "국외여행,국외체재",
+   "visible": false
+  },
+  {
+   "label": "허가 절차 안내",
+   "visible": false
+  },
+  {
+   "label": "국외이주 목적 외 허가",
+   "visible": false
+  },
+  {
+   "label": "국외이주 허가",
+   "visible": false
+  },
+  {
+   "label": "국외여행허가 취소",
+   "visible": false
+  },
+  {
+   "label": "미귀국자 제재등",
+   "visible": false
+  },
+  {
+   "label": "영주권자등 입영희망 신청 제도",
+   "visible": false
+  },
+  {
+   "label": "예비군편성 / 병력동원",
+   "visible": false
+  },
+  {
+   "label": "예비군편성",
+   "visible": false
+  },
+  {
+   "label": "예비군 보류(해소)신청(국방부)",
+   "visible": false
+  },
+  {
+   "label": "병력동원소집",
+   "visible": false
+  },
+  {
+   "label": "병력동원훈련소집",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "병역감면",
+   "visible": false
+  },
+  {
+   "label": "제도 개요",
+   "visible": false
+  },
+  {
+   "label": "생계유지 곤란사유 병역감면",
+   "visible": false
+  },
+  {
+   "label": "수형사유 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "고아사유 등 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "귀화자사유 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "전 공상자 가족의 보충역 편입 및 복무기간",
+   "visible": false
+  },
+  {
+   "label": "성전환자 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "군사분계선 이북지역 이주사유 병역면제",
+   "visible": false
+  },
+  {
+   "label": "병적증명서 등 발급안내",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리제도",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리제도란",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리 신고(대중문화예술인 및 체육선수)",
+   "visible": false
+  },
+  {
+   "label": "병무청 지정병원",
+   "visible": false
+  },
+  {
+   "label": "찾아가는길",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사장 가는길",
+   "visible": false
+  },
+  {
+   "label": "입영부대 가는길",
+   "visible": false
+  },
+  {
+   "label": "군사교육소집부대 가는길",
+   "visible": false
+  },
+  {
+   "label": "동원 표준훈련장 가는길",
+   "visible": false
+  },
+  {
+   "label": "육군 전문특기병 전형평가장소 가는길",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원 교육 집결지 가는 길",
+   "visible": false
+  },
+  {
+   "label": "대체복무요원 소집장소 가는길",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게란?",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게조회",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "군번찾기(민원신청) 안내",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청) 안내",
+   "visible": false
+  },
+  {
+   "label": "안내 및 신청(지원)",
+   "visible": false
+  },
+  {
+   "label": "입영일자 본인선택 안내",
+   "visible": false
+  },
+  {
+   "label": "현역/상근 민원신청",
+   "visible": false
+  },
+  {
+   "label": "모집병 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "지원서 작성/수정/취소",
+   "visible": false
+  },
+  {
+   "label": "군지원 서비스(민원/조회)",
+   "visible": false
+  },
+  {
+   "label": "모집안내서비스",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "이달의 모집계획",
+   "visible": false
+  },
+  {
+   "label": "안내 및 지원절차",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청) 담당자/주소",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청) 담당자/주소",
+   "visible": false
+  },
+  {
+   "label": "서울지방병무청",
+   "visible": false
+  },
+  {
+   "label": "부산/울산지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대구/경북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경인지방병무청",
+   "visible": false
+  },
+  {
+   "label": "광주/전남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대전/충남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "강원지방병무청",
+   "visible": false
+  },
+  {
+   "label": "충북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "전북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "제주지방병무청",
+   "visible": false
+  },
+  {
+   "label": "인천병무지청",
+   "visible": false
+  },
+  {
+   "label": "경기북부병무지청",
+   "visible": false
+  },
+  {
+   "label": "강원영동병무지청",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "각 군 공통 FAQ",
+   "visible": false
+  },
+  {
+   "label": "육군FAQ",
+   "visible": false
+  },
+  {
+   "label": "해군FAQ",
+   "visible": false
+  },
+  {
+   "label": "해병대FAQ",
+   "visible": false
+  },
+  {
+   "label": "공군FAQ",
+   "visible": false
+  },
+  {
+   "label": "취업맞춤특기병FAQ",
+   "visible": false
+  },
+  {
+   "label": "장교부사관등 지원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "모집 누리집 안내",
+   "visible": false
+  },
+  {
+   "label": "입영 대상자가 알아야 할 사항",
+   "visible": false
+  },
+  {
+   "label": "입영시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "현역병 선발취소 및 입영일자 연기신청",
+   "visible": false
+  },
+  {
+   "label": "입영하기 전 건강관리",
+   "visible": false
+  },
+  {
+   "label": "취업맞춤특기병 통합안내",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "정책참여",
+   "visible": false
+  },
+  {
+   "label": "정책토론",
+   "visible": false
+  },
+  {
+   "label": "설문조사",
+   "visible": false
+  },
+  {
+   "label": "전자공청회",
+   "visible": false
+  },
+  {
+   "label": "국민제안마당",
+   "visible": false
+  },
+  {
+   "label": "제안신청",
+   "visible": false
+  },
+  {
+   "label": "공개제안",
+   "visible": false
+  },
+  {
+   "label": "나의제안",
+   "visible": false
+  },
+  {
+   "label": "병무분야 정상화 과제 국민제안",
+   "visible": false
+  },
+  {
+   "label": "안내",
+   "visible": false
+  },
+  {
+   "label": "규제혁신건의",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도 소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실(전 부처)",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실(병무청)",
+   "visible": false
+  },
+  {
+   "label": "적극행정 우수공무원",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "누리집 개선 및 신고",
+   "visible": false
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도·설명자료",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "설명자료",
+   "visible": false
+  },
+  {
+   "label": "포토뉴스",
+   "visible": false
+  },
+  {
+   "label": "주요 국정성과",
+   "visible": false
+  },
+  {
+   "label": "대표성과",
+   "visible": false
+  },
+  {
+   "label": "전체성과",
+   "visible": false
+  },
+  {
+   "label": "주요 국정성과 목록",
+   "visible": false
+  },
+  {
+   "label": "달라지는 제도",
+   "visible": false
+  },
+  {
+   "label": "지방청 소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "병무청 소개",
+   "visible": false
+  },
+  {
+   "label": "병무행정 개요",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "미션·비전 체계",
+   "visible": false
+  },
+  {
+   "label": "정책목표",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "브랜드 소개",
+   "visible": false
+  },
+  {
+   "label": "병무청 공무원의 행동강령",
+   "visible": false
+  },
+  {
+   "label": "청·차장 소개",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "청장약력",
+   "visible": false
+  },
+  {
+   "label": "청장일정",
+   "visible": false
+  },
+  {
+   "label": "차장약력",
+   "visible": false
+  },
+  {
+   "label": "역대 병무청장 소개",
+   "visible": false
+  },
+  {
+   "label": "조직 및 직원안내",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "직원안내",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보관",
+   "visible": false
+  },
+  {
+   "label": "홍보관 메인",
+   "visible": false
+  },
+  {
+   "label": "사진으로 본 병무사",
+   "visible": false
+  },
+  {
+   "label": "병무역사기록전시관",
+   "visible": false
+  },
+  {
+   "label": "청춘예찬(기관사보)",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "병역이야기 공모전",
+   "visible": false
+  },
+  {
+   "label": "병역명문가 명예의 전당",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원 스토리",
+   "visible": false
+  },
+  {
+   "label": "응원메시지 보내기",
+   "visible": false
+  },
+  {
+   "label": "e-book코너",
+   "visible": false
+  },
+  {
+   "label": "민원신청 맛보기",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "층별안내",
+   "visible": false
+  },
+  {
+   "label": "지방청 안내",
+   "visible": false
+  },
+  {
+   "label": "관련누리집",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": false
+  },
+  {
+   "label": "배너모음",
+   "visible": false
+  },
+  {
+   "label": "장병소식,병영생활",
+   "visible": false
+  },
+  {
+   "label": "병무가족사랑방",
+   "visible": false
+  },
+  {
+   "label": "고객센터안내",
+   "visible": false
+  },
+  {
+   "label": "서울지방병무청",
+   "visible": false
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경인지방병무청",
+   "visible": false
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "강원지방병무청",
+   "visible": false
+  },
+  {
+   "label": "충북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "전북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "제주지방병무청",
+   "visible": false
+  },
+  {
+   "label": "인천병무지청",
+   "visible": false
+  },
+  {
+   "label": "경기북부병무지청",
+   "visible": false
+  },
+  {
+   "label": "강원영동병무지청",
+   "visible": false
+  },
+  {
+   "label": "사회복무연수센터",
+   "visible": false
+  },
+  {
+   "label": "중앙병역판정검사소",
+   "visible": false
+  },
+  {
+   "label": "병무민원상담소",
+   "visible": false
+  },
+  {
+   "label": "대체역심사위원회",
+   "visible": false
+  },
+  {
+   "label": "병무민원 바로가기",
+   "visible": false
+  },
+  {
+   "label": "공개/개방 바로가기",
+   "visible": false
+  },
+  {
+   "label": "병역진로설계 바로가기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "소속기관 바로가기",
+   "visible": false
+  },
+  {
+   "label": "서울지방병무청",
+   "visible": false
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경인지방병무청",
+   "visible": false
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "강원지방병무청",
+   "visible": false
+  },
+  {
+   "label": "충북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "전북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "제주지방병무청",
+   "visible": false
+  },
+  {
+   "label": "인천병무지청",
+   "visible": false
+  },
+  {
+   "label": "경기북부병무지청",
+   "visible": false
+  },
+  {
+   "label": "강원영동병무지청",
+   "visible": false
+  },
+  {
+   "label": "사회복무연수센터",
+   "visible": false
+  },
+  {
+   "label": "중앙병역판정검사소",
+   "visible": false
+  },
+  {
+   "label": "병무민원상담소",
+   "visible": false
+  },
+  {
+   "label": "대체역심사위원회",
+   "visible": false
+  },
+  {
+   "label": "병역이행안내",
+   "visible": false
+  },
+  {
+   "label": "개요(총괄)",
+   "visible": false
+  },
+  {
+   "label": "병역이행일정안내",
+   "visible": false
+  },
+  {
+   "label": "병역면탈 예방 및 단속",
+   "visible": false
+  },
+  {
+   "label": "확인신체검사",
+   "visible": false
+  },
+  {
+   "label": "병역기피자 등 병무사범 예방·단속",
+   "visible": false
+  },
+  {
+   "label": "병역준비역 편입",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 대상자",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사과정 및 지참물",
+   "visible": false
+  },
+  {
+   "label": "검사과정 및 지참물",
+   "visible": false
+  },
+  {
+   "label": "과목·질환별 구비서류",
+   "visible": false
+  },
+  {
+   "label": "병역판정신체검사 규칙(국방부령)",
+   "visible": false
+  },
+  {
+   "label": "병역처분기준",
+   "visible": false
+  },
+  {
+   "label": "신체등급 판정기준",
+   "visible": false
+  },
+  {
+   "label": "신체등급판정 심의위원회 등 운영",
+   "visible": false
+  },
+  {
+   "label": "우선병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 일자연기",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사 없이 신청에 의한 전시근로역,병역면제",
+   "visible": false
+  },
+  {
+   "label": "질병·심신장애 및 학력에 의한 병역처분 변경원 출원",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사란?",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사 일자‧장소 변경 및 연기",
+   "visible": false
+  },
+  {
+   "label": "입영판정검사 신청",
+   "visible": false
+  },
+  {
+   "label": "재병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "슈퍼힘찬이",
+   "visible": false
+  },
+  {
+   "label": "슈퍼힘찬이 프로젝트란",
+   "visible": false
+  },
+  {
+   "label": "재학생(입영연기,입영원)",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영연기",
+   "visible": false
+  },
+  {
+   "label": "학적 변동자 처리",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영원 출원",
+   "visible": false
+  },
+  {
+   "label": "재학생 입영원 취소 및 변경",
+   "visible": false
+  },
+  {
+   "label": "복무제도",
+   "visible": false
+  },
+  {
+   "label": "현역병,상근예비역",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원",
+   "visible": false
+  },
+  {
+   "label": "예술체육요원",
+   "visible": false
+  },
+  {
+   "label": "전문연구,산업기능요원",
+   "visible": false
+  },
+  {
+   "label": "승선근무예비역",
+   "visible": false
+  },
+  {
+   "label": "특수병과사관후보생,공중 보건의사등",
+   "visible": false
+  },
+  {
+   "label": "대체복무요원",
+   "visible": false
+  },
+  {
+   "label": "병역의무자 여비",
+   "visible": false
+  },
+  {
+   "label": "국외여행,국외체재",
+   "visible": false
+  },
+  {
+   "label": "허가 절차 안내",
+   "visible": false
+  },
+  {
+   "label": "국외이주 목적 외 허가",
+   "visible": false
+  },
+  {
+   "label": "국외이주 허가",
+   "visible": false
+  },
+  {
+   "label": "국외여행허가 취소",
+   "visible": false
+  },
+  {
+   "label": "미귀국자 제재등",
+   "visible": false
+  },
+  {
+   "label": "영주권자등 입영희망 신청 제도",
+   "visible": false
+  },
+  {
+   "label": "예비군편성 / 병력동원",
+   "visible": false
+  },
+  {
+   "label": "예비군편성",
+   "visible": false
+  },
+  {
+   "label": "예비군 보류(해소)신청(국방부)",
+   "visible": false
+  },
+  {
+   "label": "병력동원소집",
+   "visible": false
+  },
+  {
+   "label": "병력동원훈련소집",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "병역감면",
+   "visible": false
+  },
+  {
+   "label": "제도 개요",
+   "visible": false
+  },
+  {
+   "label": "생계유지 곤란사유 병역감면",
+   "visible": false
+  },
+  {
+   "label": "수형사유 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "고아사유 등 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "귀화자사유 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "전 공상자 가족의 보충역 편입 및 복무기간",
+   "visible": false
+  },
+  {
+   "label": "성전환자 전시근로역 편입",
+   "visible": false
+  },
+  {
+   "label": "군사분계선 이북지역 이주사유 병역면제",
+   "visible": false
+  },
+  {
+   "label": "병적증명서 등 발급안내",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리제도",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리제도란",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리 신고(대중문화예술인 및 체육선수)",
+   "visible": false
+  },
+  {
+   "label": "병무청 지정병원",
+   "visible": false
+  },
+  {
+   "label": "찾아가는길",
+   "visible": false
+  },
+  {
+   "label": "병역판정검사장 가는길",
+   "visible": false
+  },
+  {
+   "label": "입영부대 가는길",
+   "visible": false
+  },
+  {
+   "label": "군사교육소집부대 가는길",
+   "visible": false
+  },
+  {
+   "label": "동원 표준훈련장 가는길",
+   "visible": false
+  },
+  {
+   "label": "육군 전문특기병 전형평가장소 가는길",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원 교육 집결지 가는 길",
+   "visible": false
+  },
+  {
+   "label": "대체복무요원 소집장소 가는길",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게란?",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게조회",
+   "visible": false
+  },
+  {
+   "label": "나라사랑 가게 신청 안내",
+   "visible": false
+  },
+  {
+   "label": "군번찾기(민원신청) 안내",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청)안내",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청) 안내",
+   "visible": false
+  },
+  {
+   "label": "안내 및 신청(지원)",
+   "visible": false
+  },
+  {
+   "label": "입영일자 본인선택 안내",
+   "visible": false
+  },
+  {
+   "label": "현역/상근 민원신청",
+   "visible": false
+  },
+  {
+   "label": "모집병 지원 안내",
+   "visible": false
+  },
+  {
+   "label": "지원서 작성/수정/취소",
+   "visible": false
+  },
+  {
+   "label": "군지원 서비스(민원/조회)",
+   "visible": false
+  },
+  {
+   "label": "모집안내서비스",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "이달의 모집계획",
+   "visible": false
+  },
+  {
+   "label": "안내 및 지원절차",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청) 담당자/주소",
+   "visible": false
+  },
+  {
+   "label": "군지원(입영신청) 담당자/주소",
+   "visible": false
+  },
+  {
+   "label": "서울지방병무청",
+   "visible": false
+  },
+  {
+   "label": "부산/울산지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대구/경북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경인지방병무청",
+   "visible": false
+  },
+  {
+   "label": "광주/전남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대전/충남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "강원지방병무청",
+   "visible": false
+  },
+  {
+   "label": "충북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "전북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "제주지방병무청",
+   "visible": false
+  },
+  {
+   "label": "인천병무지청",
+   "visible": false
+  },
+  {
+   "label": "경기북부병무지청",
+   "visible": false
+  },
+  {
+   "label": "강원영동병무지청",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "visible": false
+  },
+  {
+   "label": "각 군 공통 FAQ",
+   "visible": false
+  },
+  {
+   "label": "육군FAQ",
+   "visible": false
+  },
+  {
+   "label": "해군FAQ",
+   "visible": false
+  },
+  {
+   "label": "해병대FAQ",
+   "visible": false
+  },
+  {
+   "label": "공군FAQ",
+   "visible": false
+  },
+  {
+   "label": "취업맞춤특기병FAQ",
+   "visible": false
+  },
+  {
+   "label": "장교부사관등 지원",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "모집 누리집 안내",
+   "visible": false
+  },
+  {
+   "label": "입영 대상자가 알아야 할 사항",
+   "visible": false
+  },
+  {
+   "label": "입영시 유의사항",
+   "visible": false
+  },
+  {
+   "label": "현역병 선발취소 및 입영일자 연기신청",
+   "visible": false
+  },
+  {
+   "label": "입영하기 전 건강관리",
+   "visible": false
+  },
+  {
+   "label": "취업맞춤특기병 통합안내",
+   "visible": false
+  },
+  {
+   "label": "국민참여마당(집단지성)",
+   "visible": false
+  },
+  {
+   "label": "국민생각함",
+   "visible": false
+  },
+  {
+   "label": "정책참여",
+   "visible": false
+  },
+  {
+   "label": "정책토론",
+   "visible": false
+  },
+  {
+   "label": "설문조사",
+   "visible": false
+  },
+  {
+   "label": "전자공청회",
+   "visible": false
+  },
+  {
+   "label": "국민제안마당",
+   "visible": false
+  },
+  {
+   "label": "제안신청",
+   "visible": false
+  },
+  {
+   "label": "공개제안",
+   "visible": false
+  },
+  {
+   "label": "나의제안",
+   "visible": false
+  },
+  {
+   "label": "병무분야 정상화 과제 국민제안",
+   "visible": false
+  },
+  {
+   "label": "안내",
+   "visible": false
+  },
+  {
+   "label": "규제혁신건의",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도 소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실(전 부처)",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실(병무청)",
+   "visible": false
+  },
+  {
+   "label": "적극행정 우수공무원",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "자유게시판",
+   "visible": false
+  },
+  {
+   "label": "누리집 개선 및 신고",
+   "visible": false
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "병무소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도·설명자료",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "설명자료",
+   "visible": false
+  },
+  {
+   "label": "포토뉴스",
+   "visible": false
+  },
+  {
+   "label": "주요 국정성과",
+   "visible": false
+  },
+  {
+   "label": "대표성과",
+   "visible": false
+  },
+  {
+   "label": "전체성과",
+   "visible": false
+  },
+  {
+   "label": "주요 국정성과 목록",
+   "visible": false
+  },
+  {
+   "label": "달라지는 제도",
+   "visible": false
+  },
+  {
+   "label": "지방청 소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "병무청소개",
+   "visible": false
+  },
+  {
+   "label": "병무청 소개",
+   "visible": false
+  },
+  {
+   "label": "병무행정 개요",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "미션·비전 체계",
+   "visible": false
+  },
+  {
+   "label": "정책목표",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "브랜드 소개",
+   "visible": false
+  },
+  {
+   "label": "병무청 공무원의 행동강령",
+   "visible": false
+  },
+  {
+   "label": "청·차장 소개",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "청장약력",
+   "visible": false
+  },
+  {
+   "label": "청장일정",
+   "visible": false
+  },
+  {
+   "label": "차장약력",
+   "visible": false
+  },
+  {
+   "label": "역대 병무청장 소개",
+   "visible": false
+  },
+  {
+   "label": "조직 및 직원안내",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "직원안내",
+   "visible": false
+  },
+  {
+   "label": "사이버홍보관",
+   "visible": false
+  },
+  {
+   "label": "홍보관 메인",
+   "visible": false
+  },
+  {
+   "label": "사진으로 본 병무사",
+   "visible": false
+  },
+  {
+   "label": "병무역사기록전시관",
+   "visible": false
+  },
+  {
+   "label": "청춘예찬(기관사보)",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "병역이야기 공모전",
+   "visible": false
+  },
+  {
+   "label": "병역명문가 명예의 전당",
+   "visible": false
+  },
+  {
+   "label": "사회복무요원 스토리",
+   "visible": false
+  },
+  {
+   "label": "응원메시지 보내기",
+   "visible": false
+  },
+  {
+   "label": "e-book코너",
+   "visible": false
+  },
+  {
+   "label": "민원신청 맛보기",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": false
+  },
+  {
+   "label": "층별안내",
+   "visible": false
+  },
+  {
+   "label": "지방청 안내",
+   "visible": false
+  },
+  {
+   "label": "관련누리집",
+   "visible": false
+  },
+  {
+   "label": "중앙행정기관",
+   "visible": false
+  },
+  {
+   "label": "배너모음",
+   "visible": false
+  },
+  {
+   "label": "장병소식,병영생활",
+   "visible": false
+  },
+  {
+   "label": "병무가족사랑방",
+   "visible": false
+  },
+  {
+   "label": "고객센터안내",
+   "visible": false
+  },
+  {
+   "label": "병무민원 바로가기",
+   "visible": false
+  },
+  {
+   "label": "공개/개방 바로가기",
+   "visible": false
+  },
+  {
+   "label": "병역진로설계",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "병무민원",
+   "visible": true
+  },
+  {
+   "label": "나만의 누리집(민원)",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "민원서식",
+   "visible": true
+  },
+  {
+   "label": "민원처리결과조회",
+   "visible": true
+  },
+  {
+   "label": "채팅로봇 (Ara)",
+   "visible": true
+  },
+  {
+   "label": "1588-9090",
+   "visible": true
+  },
+  {
+   "label": "병역진로설계",
+   "visible": true
+  },
+  {
+   "label": "앱 인증서",
+   "visible": true
+  },
+  {
+   "label": "사진으로본병무사",
+   "visible": true
+  },
+  {
+   "label": "병무역사기록전시관",
+   "visible": true
+  },
+  {
+   "label": "청춘예찬(기관사보)",
+   "visible": true
+  },
+  {
+   "label": "병역이야기 공모전",
+   "visible": true
+  },
+  {
+   "label": "응원메시지 보내기",
+   "visible": true
+  },
+  {
+   "label": "병역사항공개·열람",
+   "visible": true
+  },
+  {
+   "label": "병역면탈 신고 및 제보",
+   "visible": true
+  },
+  {
+   "label": "아라",
+   "visible": false
+  },
+  {
+   "label": "1588-9090",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드로 넘어가기",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드로 넘어가기",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "병역판정검사",
+   "visible": true
+  },
+  {
+   "label": "현역병입영",
+   "visible": true
+  },
+  {
+   "label": "모집병",
+   "visible": true
+  },
+  {
+   "label": "동원예비군",
+   "visible": true
+  },
+  {
+   "label": "병역감면",
+   "visible": true
+  },
+  {
+   "label": "사회복무",
+   "visible": true
+  },
+  {
+   "label": "산업지원",
+   "visible": true
+  },
+  {
+   "label": "대체역",
+   "visible": true
+  },
+  {
+   "label": "국외여행/체재",
+   "visible": true
+  },
+  {
+   "label": "병역명문가",
+   "visible": true
+  },
+  {
+   "label": "병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "현역병입영",
+   "visible": false
+  },
+  {
+   "label": "모집병",
+   "visible": false
+  },
+  {
+   "label": "동원예비군",
+   "visible": false
+  },
+  {
+   "label": "병역감면",
+   "visible": false
+  },
+  {
+   "label": "사회복무",
+   "visible": false
+  },
+  {
+   "label": "산업지원",
+   "visible": false
+  },
+  {
+   "label": "대체역",
+   "visible": false
+  },
+  {
+   "label": "국외여행/체재",
+   "visible": false
+  },
+  {
+   "label": "병역명문가",
+   "visible": false
+  },
+  {
+   "label": "블로그",
+   "visible": false
+  },
+  {
+   "label": "유튜브",
+   "visible": false
+  },
+  {
+   "label": "페이스북",
+   "visible": false
+  },
+  {
+   "label": "인스타그램",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "2027년 사회복무요원 소집일자 및 복무기관 본인선택 접수 안내",
+   "visible": true
+  },
+  {
+   "label": "’26년 11월 30일자 대체복무요원 추가소집 계획 알림",
+   "visible": true
+  },
+  {
+   "label": "특별한 입영문화제, '2026년 청춘예찬 콘서트' 개최 알림",
+   "visible": true
+  },
+  {
+   "label": "병무청 과장급 공모직위 공개모집",
+   "visible": true
+  },
+  {
+   "label": "달라지는 제도",
+   "visible": true
+  },
+  {
+   "label": "2026년 하반기부터 달라지는 병역제도",
+   "visible": false
+  },
+  {
+   "label": "2026년 상반기부터 달라지는 병역제도",
+   "visible": false
+  },
+  {
+   "label": "2024년 하반기부터 달라지는 병역제도",
+   "visible": false
+  },
+  {
+   "label": "2024년 상반기부터 달라지는 병역제도",
+   "visible": false
+  },
+  {
+   "label": "2023년 하반기부터 달라지는 병역제도",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "병무청-세븐일레븐, 사회복무요원 복지증진 업무협약 체결",
+   "visible": false
+  },
+  {
+   "label": "수능시험일(11월19일) 병역판정검사 휴무",
+   "visible": false
+  },
+  {
+   "label": "해외에서도 ‘전역증 재발급’ 손쉽게, 재외공관 서비스 확대",
+   "visible": false
+  },
+  {
+   "label": "정책브리핑",
+   "visible": true
+  },
+  {
+   "label": "주요 국정성과",
+   "visible": true
+  },
+  {
+   "label": "병역판정검사",
+   "visible": false
+  },
+  {
+   "label": "현역병입영",
+   "visible": false
+  },
+  {
+   "label": "모집병",
+   "visible": false
+  },
+  {
+   "label": "동원예비군",
+   "visible": false
+  },
+  {
+   "label": "병역감면",
+   "visible": false
+  },
+  {
+   "label": "사회복무",
+   "visible": false
+  },
+  {
+   "label": "산업지원",
+   "visible": false
+  },
+  {
+   "label": "대체역",
+   "visible": false
+  },
+  {
+   "label": "국외여행",
+   "visible": false
+  },
+  {
+   "label": "병역명문가",
+   "visible": false
+  },
+  {
+   "label": "이달의 모집계획",
+   "visible": false
+  },
+  {
+   "label": "모집안내 및 지원절차",
+   "visible": false
+  },
+  {
+   "label": "병무상담 질문",
+   "visible": false
+  },
+  {
+   "label": "국민신문고",
+   "visible": false
+  },
+  {
+   "label": "신병부대배치조회",
+   "visible": false
+  },
+  {
+   "label": "청춘디딤돌 병역진로설계",
+   "visible": false
+  },
+  {
+   "label": "병역명문가 명예의 전당",
+   "visible": false
+  },
+  {
+   "label": "현역병 입영문화제",
+   "visible": false
+  },
+  {
+   "label": "병역면탈 신고제보",
+   "visible": false
+  },
+  {
+   "label": "찾아가는길",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원서식",
+   "visible": false
+  },
+  {
+   "label": "민원처리결과조회",
+   "visible": false
+  },
+  {
+   "label": "찾아가는 민원서비스",
+   "visible": false
+  },
+  {
+   "label": "사회복무포털",
+   "visible": false
+  },
+  {
+   "label": "병역일터포털",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리",
+   "visible": false
+  },
+  {
+   "label": "병역사항공개(고위공직자 등)",
+   "visible": false
+  },
+  {
+   "label": "청춘디딤돌 병역진로설계",
+   "visible": false
+  },
+  {
+   "label": "입영문화제",
+   "visible": false
+  },
+  {
+   "label": "병무역사기록전시관",
+   "visible": false
+  },
+  {
+   "label": "병역명문가 명예의전당",
+   "visible": false
+  },
+  {
+   "label": "병역이야기 공모전",
+   "visible": false
+  },
+  {
+   "label": "응원메시지 보내기",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "신고 및 제보",
+   "visible": false
+  },
+  {
+   "label": "배너모음",
+   "visible": true
+  },
+  {
+   "label": "콘텐츠로 바로가기",
+   "visible": false
+  },
+  {
+   "label": "대메뉴로 바로가기",
+   "visible": false
+  },
+  {
+   "label": "홍보관",
+   "visible": true
+  },
+  {
+   "label": "업무포털",
+   "visible": true
+  },
+  {
+   "label": "사전정보공표 (공개/개방)",
+   "visible": true
+  },
+  {
+   "label": "관계기관",
+   "visible": true
+  },
+  {
+   "label": "소속기관",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "프로그램 내려받기",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "저작권 정책",
+   "visible": true
+  },
+  {
+   "label": "병무민원 헌장",
+   "visible": true
+  },
+  {
+   "label": "누리집 오류신고",
+   "visible": true
+  },
+  {
+   "label": "병역명문가 명예의전당",
+   "visible": false
+  },
+  {
+   "label": "병무역사기록전시관",
+   "visible": false
+  },
+  {
+   "label": "현역병 입영문화제",
+   "visible": false
+  },
+  {
+   "label": "병역이야기 공모전",
+   "visible": false
+  },
+  {
+   "label": "응원메시지 보내기",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "민원포털",
+   "visible": false
+  },
+  {
+   "label": "공개/개방포털",
+   "visible": false
+  },
+  {
+   "label": "사회복무포털",
+   "visible": false
+  },
+  {
+   "label": "산업지원 병역일터",
+   "visible": false
+  },
+  {
+   "label": "병적별도관리",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "공개/개방포털",
+   "visible": false
+  },
+  {
+   "label": "병역사항공개(고위공직자 등)",
+   "visible": false
+  },
+  {
+   "label": "비공개대상정보 세부기준",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "대한민국 국방부",
+   "visible": false
+  },
+  {
+   "label": "예비군 홈페이지",
+   "visible": false
+  },
+  {
+   "label": "대한민국육군",
+   "visible": false
+  },
+  {
+   "label": "대한민국해군",
+   "visible": false
+  },
+  {
+   "label": "대한민국공군",
+   "visible": false
+  },
+  {
+   "label": "대한민국해병대",
+   "visible": false
+  },
+  {
+   "label": "육군 신병부대배치조회",
+   "visible": false
+  },
+  {
+   "label": "해군 신병부대배치조회",
+   "visible": false
+  },
+  {
+   "label": "공군 신병부대배치조회",
+   "visible": false
+  },
+  {
+   "label": "해병대 신병부대배치조회",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "서울지방병무청",
+   "visible": false
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경인지방병무청",
+   "visible": false
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "강원지방병무청",
+   "visible": false
+  },
+  {
+   "label": "충북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "전북지방병무청",
+   "visible": false
+  },
+  {
+   "label": "경남지방병무청",
+   "visible": false
+  },
+  {
+   "label": "제주지방병무청",
+   "visible": false
+  },
+  {
+   "label": "인천병무지청",
+   "visible": false
+  },
+  {
+   "label": "경기북부병무지청",
+   "visible": false
+  },
+  {
+   "label": "강원영동병무지청",
+   "visible": false
+  },
+  {
+   "label": "사회복무연수센터",
+   "visible": false
+  },
+  {
+   "label": "중앙병역판정검사소",
+   "visible": false
+  },
+  {
+   "label": "병무민원상담소",
+   "visible": false
+  },
+  {
+   "label": "대체역심사위원회",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "대한민국 정책브리핑",
+   "visible": false
+  },
+  {
+   "label": "정책브리핑 뉴스 더보기",
+   "visible": false
+  }
+ ]
+}

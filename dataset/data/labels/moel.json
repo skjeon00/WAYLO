@@ -1,0 +1,2138 @@
+{
+ "url": "https://www.moel.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": false
+  },
+  {
+   "label": "운영중인 공식 누리집보기",
+   "visible": true
+  },
+  {
+   "label": "이재명 정부 123 국정과제 새창 열림",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": true
+  },
+  {
+   "label": "화면크기",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장 크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "메뉴 검색",
+   "visible": false
+  },
+  {
+   "label": "메뉴 검색 결과 닫기",
+   "visible": false
+  },
+  {
+   "label": "통합검색 열기",
+   "visible": true
+  },
+  {
+   "label": "검색어 삭제",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "최근검색어 전체 삭제",
+   "visible": true
+  },
+  {
+   "label": "자동완성 닫기",
+   "visible": false
+  },
+  {
+   "label": "통합검색 닫기",
+   "visible": false
+  },
+  {
+   "label": "민원 열기",
+   "visible": true
+  },
+  {
+   "label": "민원이용안내",
+   "visible": true
+  },
+  {
+   "label": "민원이용안내",
+   "visible": true
+  },
+  {
+   "label": "민원신청방법",
+   "visible": true
+  },
+  {
+   "label": "관할관서찾기",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "서식민원",
+   "visible": false
+  },
+  {
+   "label": "질의민원",
+   "visible": false
+  },
+  {
+   "label": "빠른인터넷상담",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "신고센터",
+   "visible": true
+  },
+  {
+   "label": "신고센터",
+   "visible": false
+  },
+  {
+   "label": "과태료 조회·납부",
+   "visible": true
+  },
+  {
+   "label": "과태료 조회·납부",
+   "visible": false
+  },
+  {
+   "label": "국민참여 열기",
+   "visible": true
+  },
+  {
+   "label": "국민의견",
+   "visible": true
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "정부포상 365일 추천창구",
+   "visible": false
+  },
+  {
+   "label": "정책참여",
+   "visible": false
+  },
+  {
+   "label": "예산제안",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": true
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신성과",
+   "visible": false
+  },
+  {
+   "label": "규제혁신제안",
+   "visible": false
+  },
+  {
+   "label": "규제입증요청",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": true
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도소개",
+   "visible": false
+  },
+  {
+   "label": "추천/신고",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실",
+   "visible": false
+  },
+  {
+   "label": "크리에이터 협업",
+   "visible": true
+  },
+  {
+   "label": "크리에이터 협업",
+   "visible": false
+  },
+  {
+   "label": "뉴스·소식 열기",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도·설명",
+   "visible": true
+  },
+  {
+   "label": "보도·설명",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론보도대응",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": true
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "국정성과",
+   "visible": false
+  },
+  {
+   "label": "홍보동영상",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "월간내일(기관지)",
+   "visible": false
+  },
+  {
+   "label": "정보공개 열기",
+   "visible": true
+  },
+  {
+   "label": "사전정보 공표목록",
+   "visible": true
+  },
+  {
+   "label": "사전정보 공표목록",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": true
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개안내",
+   "visible": false
+  },
+  {
+   "label": "정보목록",
+   "visible": false
+  },
+  {
+   "label": "비공개 대상정보 세부기준",
+   "visible": false
+  },
+  {
+   "label": "업무추진비 공개",
+   "visible": false
+  },
+  {
+   "label": "공무국외출장",
+   "visible": false
+  },
+  {
+   "label": "상품권 구매ㆍ사용내역",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": true
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "정책실명제 안내",
+   "visible": false
+  },
+  {
+   "label": "중점관리 대상사업",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": true
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": true
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": false
+  },
+  {
+   "label": "반부패청렴자료",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법 상담 및 조치",
+   "visible": false
+  },
+  {
+   "label": "감사결과",
+   "visible": false
+  },
+  {
+   "label": "부패행위현황",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": true
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "예산·기금 설명",
+   "visible": false
+  },
+  {
+   "label": "국고보조사업",
+   "visible": false
+  },
+  {
+   "label": "재정정보공개",
+   "visible": false
+  },
+  {
+   "label": "자산운용",
+   "visible": false
+  },
+  {
+   "label": "현행법령",
+   "visible": false
+  },
+  {
+   "label": "최근 제·개정 법령",
+   "visible": false
+  },
+  {
+   "label": "입법·행정예고",
+   "visible": false
+  },
+  {
+   "label": "훈령·예규·고시",
+   "visible": false
+  },
+  {
+   "label": "행정해석(질의회시)",
+   "visible": false
+  },
+  {
+   "label": "체불사업주 명단공개",
+   "visible": true
+  },
+  {
+   "label": "체불사업주 명단공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개 기타",
+   "visible": true
+  },
+  {
+   "label": "정보공개 기타",
+   "visible": false
+  },
+  {
+   "label": "협동조합 경영공시",
+   "visible": false
+  },
+  {
+   "label": "주요발간자료",
+   "visible": false
+  },
+  {
+   "label": "재해조사보고서 공개",
+   "visible": true
+  },
+  {
+   "label": "재해조사보고서 공개",
+   "visible": false
+  },
+  {
+   "label": "정책소개 열기",
+   "visible": true
+  },
+  {
+   "label": "정책안내",
+   "visible": true
+  },
+  {
+   "label": "정책안내",
+   "visible": false
+  },
+  {
+   "label": "정책자료실",
+   "visible": true
+  },
+  {
+   "label": "정책자료실",
+   "visible": false
+  },
+  {
+   "label": "업무보고",
+   "visible": true
+  },
+  {
+   "label": "업무보고",
+   "visible": false
+  },
+  {
+   "label": "통계정보",
+   "visible": true
+  },
+  {
+   "label": "통계정보",
+   "visible": false
+  },
+  {
+   "label": "고용노동통계",
+   "visible": false
+  },
+  {
+   "label": "고용행정통계",
+   "visible": false
+  },
+  {
+   "label": "기관소개 열기",
+   "visible": true
+  },
+  {
+   "label": "고용노동부는",
+   "visible": true
+  },
+  {
+   "label": "고용노동부는",
+   "visible": false
+  },
+  {
+   "label": "주요업무",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "기관문양",
+   "visible": false
+  },
+  {
+   "label": "고용노동행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "열린 장관실",
+   "visible": true
+  },
+  {
+   "label": "열린 장관실",
+   "visible": false
+  },
+  {
+   "label": "차관소개",
+   "visible": true
+  },
+  {
+   "label": "차관소개",
+   "visible": false
+  },
+  {
+   "label": "차관",
+   "visible": false
+  },
+  {
+   "label": "산업안전보건본부장",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": true
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "본부",
+   "visible": false
+  },
+  {
+   "label": "소속기관",
+   "visible": false
+  },
+  {
+   "label": "기관 및 부서 검색",
+   "visible": false
+  },
+  {
+   "label": "산하기관",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "이용안내 열기",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": false
+  },
+  {
+   "label": "배너·앱 모음",
+   "visible": true
+  },
+  {
+   "label": "배너·앱 모음",
+   "visible": false
+  },
+  {
+   "label": "알림판 모음",
+   "visible": false
+  },
+  {
+   "label": "누리집 배너 모음",
+   "visible": false
+  },
+  {
+   "label": "모바일앱 모음",
+   "visible": false
+  },
+  {
+   "label": "운영 정책",
+   "visible": true
+  },
+  {
+   "label": "운영 정책",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "저작권정책",
+   "visible": false
+  },
+  {
+   "label": "영상정보처리기기 운영ㆍ관리 방침",
+   "visible": false
+  },
+  {
+   "label": "품질인증",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": true
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": false
+  },
+  {
+   "label": "부가서비스",
+   "visible": true
+  },
+  {
+   "label": "부가서비스",
+   "visible": false
+  },
+  {
+   "label": "본인확인",
+   "visible": false
+  },
+  {
+   "label": "RSS 서비스",
+   "visible": false
+  },
+  {
+   "label": "누리집 이용안내",
+   "visible": true
+  },
+  {
+   "label": "누리집 이용안내",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "민원이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원신청방법",
+   "visible": false
+  },
+  {
+   "label": "민원이용안내",
+   "visible": false
+  },
+  {
+   "label": "관할관서찾기",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "서식민원",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "질의민원",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "빠른인터넷상담",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "국민제안",
+   "visible": false
+  },
+  {
+   "label": "신고센터",
+   "visible": false
+  },
+  {
+   "label": "과태료 조회·납부",
+   "visible": false
+  },
+  {
+   "label": "국민참여",
+   "visible": false
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "칭찬합시다",
+   "visible": false
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "정부포상 365일 추천창구",
+   "visible": false
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "정책참여",
+   "visible": false
+  },
+  {
+   "label": "국민의견",
+   "visible": false
+  },
+  {
+   "label": "예산제안",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신성과",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제혁신제안",
+   "visible": false
+  },
+  {
+   "label": "규제혁신",
+   "visible": false
+  },
+  {
+   "label": "규제입증요청",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "추천/신고",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실",
+   "visible": false
+  },
+  {
+   "label": "크리에이터 협업",
+   "visible": false
+  },
+  {
+   "label": "뉴스·소식",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "보도·설명",
+   "visible": false
+  },
+  {
+   "label": "보도·설명",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "보도·설명",
+   "visible": false
+  },
+  {
+   "label": "언론보도대응",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "국정성과",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "홍보동영상",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "월간내일(기관지)",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "사전정보 공표목록",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개안내",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보목록",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "비공개 대상정보 세부기준",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "업무추진비 공개",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "공무국외출장",
+   "visible": false
+  },
+  {
+   "label": "행정정보공개",
+   "visible": false
+  },
+  {
+   "label": "상품권 구매ㆍ사용내역",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "정책실명제 안내",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "중점관리 대상사업",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": false
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": false
+  },
+  {
+   "label": "반부패청렴자료",
+   "visible": false
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": false
+  },
+  {
+   "label": "청탁금지법 상담 및 조치",
+   "visible": false
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": false
+  },
+  {
+   "label": "감사결과",
+   "visible": false
+  },
+  {
+   "label": "청렴정책공개",
+   "visible": false
+  },
+  {
+   "label": "부패행위현황",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "예산·기금 설명",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "국고보조사업",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "재정정보공개",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "자산운용",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "현행법령",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "최근 제·개정 법령",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "입법·행정예고",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "훈령·예규·고시",
+   "visible": false
+  },
+  {
+   "label": "예산·법령정보",
+   "visible": false
+  },
+  {
+   "label": "행정해석(질의회시)",
+   "visible": false
+  },
+  {
+   "label": "체불사업주 명단공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개 기타",
+   "visible": false
+  },
+  {
+   "label": "정보공개 기타",
+   "visible": false
+  },
+  {
+   "label": "협동조합 경영공시",
+   "visible": false
+  },
+  {
+   "label": "정보공개 기타",
+   "visible": false
+  },
+  {
+   "label": "주요발간자료",
+   "visible": false
+  },
+  {
+   "label": "재해조사보고서 공개",
+   "visible": false
+  },
+  {
+   "label": "정책소개",
+   "visible": false
+  },
+  {
+   "label": "정책안내",
+   "visible": false
+  },
+  {
+   "label": "정책자료실",
+   "visible": false
+  },
+  {
+   "label": "업무보고",
+   "visible": false
+  },
+  {
+   "label": "통계정보",
+   "visible": false
+  },
+  {
+   "label": "통계정보",
+   "visible": false
+  },
+  {
+   "label": "고용노동통계",
+   "visible": false
+  },
+  {
+   "label": "통계정보",
+   "visible": false
+  },
+  {
+   "label": "고용행정통계",
+   "visible": false
+  },
+  {
+   "label": "기관소개",
+   "visible": false
+  },
+  {
+   "label": "고용노동부는",
+   "visible": false
+  },
+  {
+   "label": "고용노동부는",
+   "visible": false
+  },
+  {
+   "label": "주요업무",
+   "visible": false
+  },
+  {
+   "label": "고용노동부는",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "고용노동부는",
+   "visible": false
+  },
+  {
+   "label": "기관문양",
+   "visible": false
+  },
+  {
+   "label": "고용노동부는",
+   "visible": false
+  },
+  {
+   "label": "고용노동행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "열린 장관실",
+   "visible": false
+  },
+  {
+   "label": "차관소개",
+   "visible": false
+  },
+  {
+   "label": "차관소개",
+   "visible": false
+  },
+  {
+   "label": "차관",
+   "visible": false
+  },
+  {
+   "label": "차관소개",
+   "visible": false
+  },
+  {
+   "label": "산업안전보건본부장",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "본부",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "소속기관",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "기관 및 부서 검색",
+   "visible": false
+  },
+  {
+   "label": "조직안내",
+   "visible": false
+  },
+  {
+   "label": "산하기관",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": false
+  },
+  {
+   "label": "배너·앱 모음",
+   "visible": false
+  },
+  {
+   "label": "배너·앱 모음",
+   "visible": false
+  },
+  {
+   "label": "알림판 모음",
+   "visible": false
+  },
+  {
+   "label": "배너·앱 모음",
+   "visible": false
+  },
+  {
+   "label": "누리집 배너 모음",
+   "visible": false
+  },
+  {
+   "label": "배너·앱 모음",
+   "visible": false
+  },
+  {
+   "label": "모바일앱 모음",
+   "visible": false
+  },
+  {
+   "label": "운영 정책",
+   "visible": false
+  },
+  {
+   "label": "운영 정책",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "운영 정책",
+   "visible": false
+  },
+  {
+   "label": "저작권정책",
+   "visible": false
+  },
+  {
+   "label": "운영 정책",
+   "visible": false
+  },
+  {
+   "label": "영상정보처리기기 운영ㆍ관리 방침",
+   "visible": false
+  },
+  {
+   "label": "운영 정책",
+   "visible": false
+  },
+  {
+   "label": "품질인증",
+   "visible": false
+  },
+  {
+   "label": "자주하는 질문",
+   "visible": false
+  },
+  {
+   "label": "부가서비스",
+   "visible": false
+  },
+  {
+   "label": "부가서비스",
+   "visible": false
+  },
+  {
+   "label": "본인확인",
+   "visible": false
+  },
+  {
+   "label": "부가서비스",
+   "visible": false
+  },
+  {
+   "label": "RSS 서비스",
+   "visible": false
+  },
+  {
+   "label": "누리집 이용안내",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "1/2번 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "2/2번 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 정지",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 재생",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "[기타] 2027년 K-뉴딜아카데미 사업설명회 안내 2026-11-23",
+   "visible": true
+  },
+  {
+   "label": "[공고] 2027년도 국가기술자격 검정시행계획 2026-11-23",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "언론보도대응",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "훈령·예규·고시",
+   "visible": true
+  },
+  {
+   "label": "[훈령] 고용노동부와 그 소속기관 위임전결규정 2026-11-06",
+   "visible": false
+  },
+  {
+   "label": "[훈령] 고용노동부 공무원 정원배정표 2026-11-06",
+   "visible": false
+  },
+  {
+   "label": "[고시] 사업장 위험성평가에 관한 지침 전부개정 2026-11-04",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 정지",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 재생",
+   "visible": false
+  },
+  {
+   "label": "알림판 더보기",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 정지",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 재생",
+   "visible": false
+  },
+  {
+   "label": "국정성과 더보기",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "자동 넘김 정지",
+   "visible": false
+  },
+  {
+   "label": "자동 넘김 재생",
+   "visible": false
+  },
+  {
+   "label": "정책소개 바로가기",
+   "visible": true
+  },
+  {
+   "label": "국민참여 크리에이터 협업",
+   "visible": true
+  },
+  {
+   "label": "WEBZINE 월간내일",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "바로가기",
+   "visible": true
+  },
+  {
+   "label": "최저임금 모의계산기",
+   "visible": true
+  },
+  {
+   "label": "퇴직금계산기",
+   "visible": true
+  },
+  {
+   "label": "임금명세서/출퇴근기록관리",
+   "visible": true
+  },
+  {
+   "label": "근로계약서",
+   "visible": true
+  },
+  {
+   "label": "민원신청 고용노동부 소관 민원에 대한 종합안내",
+   "visible": true
+  },
+  {
+   "label": "고용24 구인·구직 등 고용분야 민원 포털",
+   "visible": true
+  },
+  {
+   "label": "과태료 조회·납부",
+   "visible": true
+  },
+  {
+   "label": "자주하는질문",
+   "visible": true
+  },
+  {
+   "label": "노동포털 임금체불 등 노동분야 민원 포털",
+   "visible": true
+  },
+  {
+   "label": "정책자료실",
+   "visible": true
+  },
+  {
+   "label": "사전정보 공표목록",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "1/3번 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "2/3번 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "3/3번 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 정지",
+   "visible": true
+  },
+  {
+   "label": "자동 넘김 재생",
+   "visible": false
+  },
+  {
+   "label": "소속기관(지청 및 위원회)",
+   "visible": true
+  },
+  {
+   "label": "서울지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "서울강남지청",
+   "visible": false
+  },
+  {
+   "label": "서울동부지청",
+   "visible": false
+  },
+  {
+   "label": "서울서부지청",
+   "visible": false
+  },
+  {
+   "label": "서울남부지청",
+   "visible": false
+  },
+  {
+   "label": "서울북부지청",
+   "visible": false
+  },
+  {
+   "label": "서울관악지청",
+   "visible": false
+  },
+  {
+   "label": "경기지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "의정부지청",
+   "visible": false
+  },
+  {
+   "label": "고양지청",
+   "visible": false
+  },
+  {
+   "label": "성남지청",
+   "visible": false
+  },
+  {
+   "label": "안양지청",
+   "visible": false
+  },
+  {
+   "label": "안산지청",
+   "visible": false
+  },
+  {
+   "label": "평택지청",
+   "visible": false
+  },
+  {
+   "label": "중부지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "인천북부지청",
+   "visible": false
+  },
+  {
+   "label": "부천지청",
+   "visible": false
+  },
+  {
+   "label": "강원지청",
+   "visible": false
+  },
+  {
+   "label": "강릉지청",
+   "visible": false
+  },
+  {
+   "label": "원주지청",
+   "visible": false
+  },
+  {
+   "label": "태백지청",
+   "visible": false
+  },
+  {
+   "label": "영월출장소",
+   "visible": false
+  },
+  {
+   "label": "부산지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "부산동부지청",
+   "visible": false
+  },
+  {
+   "label": "부산북부지청",
+   "visible": false
+  },
+  {
+   "label": "창원지청",
+   "visible": false
+  },
+  {
+   "label": "울산지청",
+   "visible": false
+  },
+  {
+   "label": "울산동부지청",
+   "visible": false
+  },
+  {
+   "label": "양산지청",
+   "visible": false
+  },
+  {
+   "label": "진주지청",
+   "visible": false
+  },
+  {
+   "label": "통영지청",
+   "visible": false
+  },
+  {
+   "label": "대구지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "대구서부지청",
+   "visible": false
+  },
+  {
+   "label": "포항지청",
+   "visible": false
+  },
+  {
+   "label": "구미지청",
+   "visible": false
+  },
+  {
+   "label": "영주지청",
+   "visible": false
+  },
+  {
+   "label": "안동지청",
+   "visible": false
+  },
+  {
+   "label": "광주지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "전주지청",
+   "visible": false
+  },
+  {
+   "label": "익산지청",
+   "visible": false
+  },
+  {
+   "label": "군산지청",
+   "visible": false
+  },
+  {
+   "label": "목포지청",
+   "visible": false
+  },
+  {
+   "label": "여수지청",
+   "visible": false
+  },
+  {
+   "label": "대전지방고용노동청",
+   "visible": false
+  },
+  {
+   "label": "청주지청",
+   "visible": false
+  },
+  {
+   "label": "천안지청",
+   "visible": false
+  },
+  {
+   "label": "충주지청",
+   "visible": false
+  },
+  {
+   "label": "보령지청",
+   "visible": false
+  },
+  {
+   "label": "서산지청",
+   "visible": false
+  },
+  {
+   "label": "중앙노동위원회",
+   "visible": false
+  },
+  {
+   "label": "최저임금위원회",
+   "visible": false
+  },
+  {
+   "label": "산업재해보상보험재심사위원회",
+   "visible": false
+  },
+  {
+   "label": "고용보험심사위원회",
+   "visible": false
+  },
+  {
+   "label": "해당 관련링크 닫기",
+   "visible": false
+  },
+  {
+   "label": "업무별 누리집",
+   "visible": true
+  },
+  {
+   "label": "고용센터",
+   "visible": false
+  },
+  {
+   "label": "고용24",
+   "visible": false
+  },
+  {
+   "label": "노동포털",
+   "visible": false
+  },
+  {
+   "label": "월드잡",
+   "visible": false
+  },
+  {
+   "label": "임금직업포털",
+   "visible": false
+  },
+  {
+   "label": "지역고용정보네트워크",
+   "visible": false
+  },
+  {
+   "label": "커리어넷",
+   "visible": false
+  },
+  {
+   "label": "한국직업방송",
+   "visible": false
+  },
+  {
+   "label": "가사랑",
+   "visible": false
+  },
+  {
+   "label": "일생활균형",
+   "visible": false
+  },
+  {
+   "label": "해당 관련링크 닫기",
+   "visible": false
+  },
+  {
+   "label": "산하기관 및 관련 단체",
+   "visible": true
+  },
+  {
+   "label": "근로복지공단",
+   "visible": false
+  },
+  {
+   "label": "한국산업안전보건공단",
+   "visible": false
+  },
+  {
+   "label": "한국산업인력공단",
+   "visible": false
+  },
+  {
+   "label": "한국장애인고용공단",
+   "visible": false
+  },
+  {
+   "label": "한국고용정보원",
+   "visible": false
+  },
+  {
+   "label": "한국폴리텍대학",
+   "visible": false
+  },
+  {
+   "label": "한국기술교육대학교",
+   "visible": false
+  },
+  {
+   "label": "노사발전재단",
+   "visible": false
+  },
+  {
+   "label": "건설근로자공제회",
+   "visible": false
+  },
+  {
+   "label": "한국사회적기업진흥원",
+   "visible": false
+  },
+  {
+   "label": "한국잡월드",
+   "visible": false
+  },
+  {
+   "label": "한국고용노동교육원",
+   "visible": false
+  },
+  {
+   "label": "경제사회노동위원회",
+   "visible": false
+  },
+  {
+   "label": "해당 관련링크 닫기",
+   "visible": false
+  },
+  {
+   "label": "정부기관",
+   "visible": true
+  },
+  {
+   "label": "대통령실",
+   "visible": false
+  },
+  {
+   "label": "국회",
+   "visible": false
+  },
+  {
+   "label": "대법원",
+   "visible": false
+  },
+  {
+   "label": "감사원",
+   "visible": false
+  },
+  {
+   "label": "국가정보원",
+   "visible": false
+  },
+  {
+   "label": "국가인권위원회",
+   "visible": false
+  },
+  {
+   "label": "방송미디어통신위원회",
+   "visible": false
+  },
+  {
+   "label": "중앙선거관리위원회",
+   "visible": false
+  },
+  {
+   "label": "헌법재판소",
+   "visible": false
+  },
+  {
+   "label": "국무조정실",
+   "visible": false
+  },
+  {
+   "label": "재정경제부",
+   "visible": false
+  },
+  {
+   "label": "과학기술정보통신부",
+   "visible": false
+  },
+  {
+   "label": "교육부",
+   "visible": false
+  },
+  {
+   "label": "외교부",
+   "visible": false
+  },
+  {
+   "label": "통일부",
+   "visible": false
+  },
+  {
+   "label": "법무부",
+   "visible": false
+  },
+  {
+   "label": "국방부",
+   "visible": false
+  },
+  {
+   "label": "행정안전부",
+   "visible": false
+  },
+  {
+   "label": "문화체육관광부",
+   "visible": false
+  },
+  {
+   "label": "농림축산식품부",
+   "visible": false
+  },
+  {
+   "label": "산업통상부",
+   "visible": false
+  },
+  {
+   "label": "보건복지부",
+   "visible": false
+  },
+  {
+   "label": "기후에너지환경부",
+   "visible": false
+  },
+  {
+   "label": "해양수산부",
+   "visible": false
+  },
+  {
+   "label": "성평등가족부",
+   "visible": false
+  },
+  {
+   "label": "국토교통부",
+   "visible": false
+  },
+  {
+   "label": "중소벤처기업부",
+   "visible": false
+  },
+  {
+   "label": "국가보훈부",
+   "visible": false
+  },
+  {
+   "label": "법제처",
+   "visible": false
+  },
+  {
+   "label": "식품의약품안전처",
+   "visible": false
+  },
+  {
+   "label": "공정거래위원회",
+   "visible": false
+  },
+  {
+   "label": "금융위원회",
+   "visible": false
+  },
+  {
+   "label": "해당 관련링크 닫기",
+   "visible": false
+  },
+  {
+   "label": "1350",
+   "visible": true
+  },
+  {
+   "label": "044-202-7999",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "트위터",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "고용노동행정서비스헌장",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "영상정보처리기기 운영·관리 방침",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "상단으로 이동",
+   "visible": true
+  },
+  {
+   "label": "대한민국 정책브리핑",
+   "visible": true
+  },
+  {
+   "label": "정책브리핑 뉴스 더보기",
+   "visible": true
+  }
+ ]
+}

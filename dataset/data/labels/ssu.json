@@ -1,0 +1,2106 @@
+{
+ "url": "https://ssu.ac.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "2026학년도 2학기 졸업 종합 안내",
+   "visible": true
+  },
+  {
+   "label": "2026-2학기 다전공 신청 안내",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 겨울계절제 수업 일정 안내",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 1학기 복학, 휴학, 유급 신청 안내",
+   "visible": true
+  },
+  {
+   "label": "숭실대 AI 활용 윤리 가이드라인(교육분야)",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 2학기 주요 학사제도 안내",
+   "visible": true
+  },
+  {
+   "label": "교직원 사칭 사기 범죄 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "시설 및 장비 예약시스템 안내",
+   "visible": true
+  },
+  {
+   "label": "학생활동이력 통합관리시스템 슈패스(SSU-PATH) 서비스",
+   "visible": true
+  },
+  {
+   "label": "마스코트 '슝슝이'를 소개합니다",
+   "visible": true
+  },
+  {
+   "label": "숭실대학교 구성원을 위한 ChatGPT 사용 안내",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "숭실대학교",
+   "visible": true
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "입학전형안내",
+   "visible": true
+  },
+  {
+   "label": "수시",
+   "visible": true
+  },
+  {
+   "label": "정시",
+   "visible": true
+  },
+  {
+   "label": "편입학",
+   "visible": true
+  },
+  {
+   "label": "재외국민",
+   "visible": true
+  },
+  {
+   "label": "시간제",
+   "visible": true
+  },
+  {
+   "label": "International Students",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "예비숭실인",
+   "visible": true
+  },
+  {
+   "label": "고교대학연계 프로그램",
+   "visible": true
+  },
+  {
+   "label": "입시안내",
+   "visible": true
+  },
+  {
+   "label": "전공안내",
+   "visible": true
+  },
+  {
+   "label": "교육·연구",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "인문대학",
+   "visible": true
+  },
+  {
+   "label": "자연과학대학",
+   "visible": true
+  },
+  {
+   "label": "법과대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "경제통상대학",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "empty",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "IT대학",
+   "visible": true
+  },
+  {
+   "label": "AI대학",
+   "visible": true
+  },
+  {
+   "label": "차세대반도체학과",
+   "visible": true
+  },
+  {
+   "label": "베어드학부대학",
+   "visible": true
+  },
+  {
+   "label": "자유전공학부",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "숭실학술원",
+   "visible": true
+  },
+  {
+   "label": "한국기독교문화연구원",
+   "visible": true
+  },
+  {
+   "label": "숭실평화통일연구원",
+   "visible": true
+  },
+  {
+   "label": "AI융합연구원",
+   "visible": true
+  },
+  {
+   "label": "기독교통일지도자센터",
+   "visible": true
+  },
+  {
+   "label": "부설연구소",
+   "visible": true
+  },
+  {
+   "label": "연구활동",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "학사정보",
+   "visible": true
+  },
+  {
+   "label": "등록",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "학적",
+   "visible": true
+  },
+  {
+   "label": "학점이수",
+   "visible": true
+  },
+  {
+   "label": "성적",
+   "visible": true
+  },
+  {
+   "label": "졸업",
+   "visible": true
+  },
+  {
+   "label": "주요 학사제도 안내",
+   "visible": true
+  },
+  {
+   "label": "gird",
+   "visible": false
+  },
+  {
+   "label": "교육·교과과정",
+   "visible": true
+  },
+  {
+   "label": "교과과정",
+   "visible": true
+  },
+  {
+   "label": "비교과교육과정",
+   "visible": true
+  },
+  {
+   "label": "전과/복수전공/부전공",
+   "visible": true
+  },
+  {
+   "label": "융합전공",
+   "visible": true
+  },
+  {
+   "label": "자격(교직/평생교육사)",
+   "visible": true
+  },
+  {
+   "label": "전공(학과)역량 로드맵",
+   "visible": true
+  },
+  {
+   "label": "교육개선(CQI)",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": true
+  },
+  {
+   "label": "인증제",
+   "visible": true
+  },
+  {
+   "label": "공학교육인증",
+   "visible": true
+  },
+  {
+   "label": "봉사활동인증",
+   "visible": true
+  },
+  {
+   "label": "건축학교육인증",
+   "visible": true
+  },
+  {
+   "label": "특성화",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "학생교류지원",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "숭실대학교LMS",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "교내생활지원",
+   "visible": true
+  },
+  {
+   "label": "편의시설",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 보험",
+   "visible": true
+  },
+  {
+   "label": "ID 카드",
+   "visible": true
+  },
+  {
+   "label": "IT지원 서비스",
+   "visible": true
+  },
+  {
+   "label": "병무 안내",
+   "visible": true
+  },
+  {
+   "label": "시설 및 장비 예약",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "학생경력관리",
+   "visible": true
+  },
+  {
+   "label": "SSU-PATH 통합시스템",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "창업지원단",
+   "visible": true
+  },
+  {
+   "label": "봉사활동지원",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": true
+  },
+  {
+   "label": "각종양식",
+   "visible": true
+  },
+  {
+   "label": "학교소개",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "한 눈에 보는 SSU",
+   "visible": true
+  },
+  {
+   "label": "교육이념",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "프로필",
+   "visible": true
+  },
+  {
+   "label": "연설문",
+   "visible": true
+  },
+  {
+   "label": "총장동정",
+   "visible": true
+  },
+  {
+   "label": "안전보건 목표 및 경영방침",
+   "visible": true
+  },
+  {
+   "label": "역대총장",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "학교현황",
+   "visible": true
+  },
+  {
+   "label": "학교법인",
+   "visible": true
+  },
+  {
+   "label": "일반현황",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "법령상위원회",
+   "visible": true
+  },
+  {
+   "label": "자체평가",
+   "visible": true
+  },
+  {
+   "label": "재정정보",
+   "visible": true
+  },
+  {
+   "label": "국제교류협정대학",
+   "visible": true
+  },
+  {
+   "label": "개인정보 보호현황",
+   "visible": true
+  },
+  {
+   "label": "요람",
+   "visible": true
+  },
+  {
+   "label": "규정",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "학교연혁",
+   "visible": true
+  },
+  {
+   "label": "주요 발자취 한눈에 보기",
+   "visible": true
+  },
+  {
+   "label": "연혁",
+   "visible": true
+  },
+  {
+   "label": "역사",
+   "visible": true
+  },
+  {
+   "label": "숭실 史",
+   "visible": true
+  },
+  {
+   "label": "평양숭실",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "대학발전계획",
+   "visible": true
+  },
+  {
+   "label": "역대 발전계획",
+   "visible": true
+  },
+  {
+   "label": "비전과 목표",
+   "visible": true
+  },
+  {
+   "label": "교육만족도",
+   "visible": true
+  },
+  {
+   "label": "주요성과",
+   "visible": true
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "학교상징",
+   "visible": true
+  },
+  {
+   "label": "상징",
+   "visible": true
+  },
+  {
+   "label": "교가",
+   "visible": true
+  },
+  {
+   "label": "UI",
+   "visible": true
+  },
+  {
+   "label": "마스코트",
+   "visible": true
+  },
+  {
+   "label": "기구표/전화번호",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "교통편 안내",
+   "visible": true
+  },
+  {
+   "label": "주차 안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "홍보센터",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "총장동정",
+   "visible": true
+  },
+  {
+   "label": "뉴스센터",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "주요뉴스",
+   "visible": true
+  },
+  {
+   "label": "연구성과",
+   "visible": true
+  },
+  {
+   "label": "단신뉴스",
+   "visible": true
+  },
+  {
+   "label": "언론 속 숭실",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "숭실의 시간",
+   "visible": true
+  },
+  {
+   "label": "숭실人Live",
+   "visible": true
+  },
+  {
+   "label": "숭실피플",
+   "visible": true
+  },
+  {
+   "label": "숭실in미디어",
+   "visible": true
+  },
+  {
+   "label": "숭실패피",
+   "visible": true
+  },
+  {
+   "label": "숭실스토리텔러",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "홍보물",
+   "visible": true
+  },
+  {
+   "label": "뉴스레터",
+   "visible": true
+  },
+  {
+   "label": "홍보동영상",
+   "visible": true
+  },
+  {
+   "label": "홍보e북",
+   "visible": true
+  },
+  {
+   "label": "매체광고",
+   "visible": true
+  },
+  {
+   "label": "숭실캘린더",
+   "visible": true
+  },
+  {
+   "label": "배경화면",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스갤러리",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "grid",
+   "visible": false
+  },
+  {
+   "label": "숭실 SNS",
+   "visible": true
+  },
+  {
+   "label": "학생기자단 프레슈",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 맵",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "등록금 납부 조회",
+   "visible": true
+  },
+  {
+   "label": "SSU-PATH 통합시스템",
+   "visible": true
+  },
+  {
+   "label": "숭실대학교LMS",
+   "visible": true
+  },
+  {
+   "label": "u-SAINT",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": true
+  },
+  {
+   "label": "한눈에 보는 SSU",
+   "visible": false
+  },
+  {
+   "label": "SSUSouvenir",
+   "visible": false
+  },
+  {
+   "label": "SSUChatbot",
+   "visible": false
+  },
+  {
+   "label": "FACTchat",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": false
+  },
+  {
+   "label": "입학전형안내",
+   "visible": false
+  },
+  {
+   "label": "예비숭실인",
+   "visible": false
+  },
+  {
+   "label": "교육 · 연구",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "인문대학",
+   "visible": false
+  },
+  {
+   "label": "자연과학대학",
+   "visible": false
+  },
+  {
+   "label": "법과대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "경제통상대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "IT대학",
+   "visible": false
+  },
+  {
+   "label": "AI대학",
+   "visible": false
+  },
+  {
+   "label": "차세대반도체학과",
+   "visible": false
+  },
+  {
+   "label": "베어드학부대학",
+   "visible": false
+  },
+  {
+   "label": "자유전공학부",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": false
+  },
+  {
+   "label": "숭실학술원",
+   "visible": false
+  },
+  {
+   "label": "한국기독교문화연구원",
+   "visible": false
+  },
+  {
+   "label": "숭실평화통일연구원",
+   "visible": false
+  },
+  {
+   "label": "AI융합연구원",
+   "visible": false
+  },
+  {
+   "label": "기독교통일지도자센터",
+   "visible": false
+  },
+  {
+   "label": "부설연구소",
+   "visible": false
+  },
+  {
+   "label": "연구활동",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "국제교류",
+   "visible": false
+  },
+  {
+   "label": "학사",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학사정보",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": false
+  },
+  {
+   "label": "학적",
+   "visible": false
+  },
+  {
+   "label": "학점이수",
+   "visible": false
+  },
+  {
+   "label": "성적",
+   "visible": false
+  },
+  {
+   "label": "졸업",
+   "visible": false
+  },
+  {
+   "label": "주요학사제도안내",
+   "visible": false
+  },
+  {
+   "label": "교육·교과과정",
+   "visible": false
+  },
+  {
+   "label": "교과과정",
+   "visible": false
+  },
+  {
+   "label": "비교과교육과정",
+   "visible": false
+  },
+  {
+   "label": "전과/복수전공/부전공",
+   "visible": false
+  },
+  {
+   "label": "융합전공_",
+   "visible": false
+  },
+  {
+   "label": "자격(교직/평생교육사)",
+   "visible": false
+  },
+  {
+   "label": "전공(학과)역량 로드맵",
+   "visible": false
+  },
+  {
+   "label": "교육개선(CQI)",
+   "visible": false
+  },
+  {
+   "label": "교육지원",
+   "visible": false
+  },
+  {
+   "label": "인증제",
+   "visible": false
+  },
+  {
+   "label": "공학교육인증",
+   "visible": false
+  },
+  {
+   "label": "봉사활동인증",
+   "visible": false
+  },
+  {
+   "label": "건축학교육인증",
+   "visible": false
+  },
+  {
+   "label": "특성화",
+   "visible": false
+  },
+  {
+   "label": "학생교류지원",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "숭실대학교LMS",
+   "visible": false
+  },
+  {
+   "label": "대학생활",
+   "visible": false
+  },
+  {
+   "label": "교내생활지원",
+   "visible": false
+  },
+  {
+   "label": "편의시설",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 보험",
+   "visible": false
+  },
+  {
+   "label": "ID 카드",
+   "visible": false
+  },
+  {
+   "label": "IT지원서비스",
+   "visible": false
+  },
+  {
+   "label": "병무 안내",
+   "visible": false
+  },
+  {
+   "label": "시설 및 장비 예약",
+   "visible": false
+  },
+  {
+   "label": "학생활동",
+   "visible": false
+  },
+  {
+   "label": "학생경력관리",
+   "visible": false
+  },
+  {
+   "label": "창업지원단",
+   "visible": false
+  },
+  {
+   "label": "봉사활동지원",
+   "visible": false
+  },
+  {
+   "label": "FAQ",
+   "visible": false
+  },
+  {
+   "label": "각종양식",
+   "visible": false
+  },
+  {
+   "label": "학교소개",
+   "visible": false
+  },
+  {
+   "label": "한 눈에 보는 SSU",
+   "visible": false
+  },
+  {
+   "label": "교육이념",
+   "visible": false
+  },
+  {
+   "label": "총장실",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "프로필",
+   "visible": false
+  },
+  {
+   "label": "연설문",
+   "visible": false
+  },
+  {
+   "label": "총장동정",
+   "visible": false
+  },
+  {
+   "label": "안전보건 목표 및 경영방침",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "학교현황",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "일반현황",
+   "visible": false
+  },
+  {
+   "label": "대학정보공시",
+   "visible": false
+  },
+  {
+   "label": "법령상위원회",
+   "visible": false
+  },
+  {
+   "label": "자체평가",
+   "visible": false
+  },
+  {
+   "label": "재정정보",
+   "visible": false
+  },
+  {
+   "label": "국제교류협정대학",
+   "visible": false
+  },
+  {
+   "label": "개인정보 보호현황",
+   "visible": false
+  },
+  {
+   "label": "요람",
+   "visible": false
+  },
+  {
+   "label": "규정",
+   "visible": false
+  },
+  {
+   "label": "학교연혁",
+   "visible": false
+  },
+  {
+   "label": "주요 발자취 한눈에 보기",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "역사",
+   "visible": false
+  },
+  {
+   "label": "숭실 史",
+   "visible": false
+  },
+  {
+   "label": "평양숭실",
+   "visible": false
+  },
+  {
+   "label": "대학발전계획",
+   "visible": false
+  },
+  {
+   "label": "역대 발전계획",
+   "visible": false
+  },
+  {
+   "label": "비전과 목표",
+   "visible": false
+  },
+  {
+   "label": "교육만족도",
+   "visible": false
+  },
+  {
+   "label": "주요성과",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": false
+  },
+  {
+   "label": "학교상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "교가",
+   "visible": false
+  },
+  {
+   "label": "UI",
+   "visible": false
+  },
+  {
+   "label": "마스코트",
+   "visible": false
+  },
+  {
+   "label": "기구표/전화번호",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "교통편 안내",
+   "visible": false
+  },
+  {
+   "label": "주차 안내",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "empty",
+   "visible": false
+  },
+  {
+   "label": "홍보센터",
+   "visible": false
+  },
+  {
+   "label": "u-SAINT",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "메인",
+   "visible": false
+  },
+  {
+   "label": "주요뉴스",
+   "visible": false
+  },
+  {
+   "label": "AI TOPIA",
+   "visible": false
+  },
+  {
+   "label": "주요성과",
+   "visible": false
+  },
+  {
+   "label": "숭실4.0",
+   "visible": false
+  },
+  {
+   "label": "숭실피플",
+   "visible": false
+  },
+  {
+   "label": "숭실 SNS/paNN",
+   "visible": false
+  },
+  {
+   "label": "공지사항/학사일정",
+   "visible": false
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "재학생",
+   "visible": false
+  },
+  {
+   "label": "예비숭실인",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "Foreigner",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스배경화면",
+   "visible": false
+  },
+  {
+   "label": "한눈에 보는 SSU",
+   "visible": true
+  },
+  {
+   "label": "SSU Souvenir",
+   "visible": true
+  },
+  {
+   "label": "SSU Chatbot",
+   "visible": true
+  },
+  {
+   "label": "FACT chat",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "한눈에 보는SSU",
+   "visible": false
+  },
+  {
+   "label": "SSUSouvenir",
+   "visible": false
+  },
+  {
+   "label": "SSUChatbot",
+   "visible": false
+  },
+  {
+   "label": "FACTchat",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": false
+  },
+  {
+   "label": "예비숭실인",
+   "visible": false
+  },
+  {
+   "label": "동문",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "Foreigner",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스배경화면",
+   "visible": false
+  },
+  {
+   "label": "기부하기",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 맵",
+   "visible": false
+  },
+  {
+   "label": "증명서 발급",
+   "visible": false
+  },
+  {
+   "label": "등록금 납부 조회",
+   "visible": false
+  },
+  {
+   "label": "SSU-PATH 통합시스템",
+   "visible": false
+  },
+  {
+   "label": "숭실대학교LMS",
+   "visible": false
+  },
+  {
+   "label": "페이스북",
+   "visible": false
+  },
+  {
+   "label": "인스타그램",
+   "visible": false
+  },
+  {
+   "label": "유튜브",
+   "visible": false
+  },
+  {
+   "label": "블로그",
+   "visible": false
+  },
+  {
+   "label": "뉴스센터",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "외국인유학생",
+   "visible": true
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "비교과·행사",
+   "visible": true
+  },
+  {
+   "label": "교원채용",
+   "visible": true
+  },
+  {
+   "label": "교직",
+   "visible": true
+  },
+  {
+   "label": "봉사",
+   "visible": true
+  },
+  {
+   "label": "기타",
+   "visible": true
+  },
+  {
+   "label": "코로나19소식",
+   "visible": false
+  },
+  {
+   "label": "★ 2027학년도 1학기 국가근로장학금 한국장학재단 1차 신청 안내",
+   "visible": true
+  },
+  {
+   "label": "[모집]SSU 데이터톤 2026(~12/15)",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "11월",
+   "visible": true
+  },
+  {
+   "label": "12월",
+   "visible": true
+  },
+  {
+   "label": "1월",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "자세히보기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "Department of Economics 경제학과 영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "Department of Physics 물리학과 영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "Department of Economics 경제학과 영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "Department of Physics 물리학과 영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "Department of Economics 경제학과 영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "Department of Physics 물리학과 영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "영상보러가기",
+   "visible": true
+  },
+  {
+   "label": "뉴스센터",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": true
+  },
+  {
+   "label": "최대선 교수 연구팀",
+   "visible": true
+  },
+  {
+   "label": "AI안전성연구센터",
+   "visible": true
+  },
+  {
+   "label": "화학공학과 안윤호 교수팀",
+   "visible": true
+  },
+  {
+   "label": "기계공학부 박성훈 교수 연구팀",
+   "visible": true
+  },
+  {
+   "label": "기계공학부 홍지우 교수",
+   "visible": true
+  },
+  {
+   "label": "AI안전성연구센터",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "숭실피플",
+   "visible": false
+  },
+  {
+   "label": "학교법인 숭실대학교 숭실대학교, 글로벌 명문대학으로의 도약 오정현 이사장",
+   "visible": true
+  },
+  {
+   "label": "정보보호학과 해커들의 올림픽 DEFCON에서 우승을 거머쥐다 김희찬 학생",
+   "visible": true
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "숭실피플 만나보기",
+   "visible": false
+  },
+  {
+   "label": "뉴스레터",
+   "visible": false
+  },
+  {
+   "label": "ebook",
+   "visible": false
+  },
+  {
+   "label": "국문 브로슈어",
+   "visible": true
+  },
+  {
+   "label": "숭실메신저 78호",
+   "visible": true
+  },
+  {
+   "label": "인터넷증명발급",
+   "visible": true
+  },
+  {
+   "label": "상담센터",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": true
+  },
+  {
+   "label": "교수학습혁신센터",
+   "visible": true
+  },
+  {
+   "label": "진로취업센터",
+   "visible": true
+  },
+  {
+   "label": "SSU-PATH 통합시스템",
+   "visible": true
+  },
+  {
+   "label": "대학교육혁신원",
+   "visible": true
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": true
+  },
+  {
+   "label": "인권센터",
+   "visible": true
+  },
+  {
+   "label": "기념품샵",
+   "visible": true
+  },
+  {
+   "label": "Next slide",
+   "visible": false
+  },
+  {
+   "label": "Previous slide",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "입학전형안내",
+   "visible": true
+  },
+  {
+   "label": "예비숭실인",
+   "visible": true
+  },
+  {
+   "label": "교육 · 연구",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌미래교육원",
+   "visible": true
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "산학협력단",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "학사정보",
+   "visible": true
+  },
+  {
+   "label": "교육·교과과정",
+   "visible": true
+  },
+  {
+   "label": "교육지원",
+   "visible": true
+  },
+  {
+   "label": "인증제",
+   "visible": true
+  },
+  {
+   "label": "특성화",
+   "visible": true
+  },
+  {
+   "label": "학생교류지원",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "숭실대학교LMS",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "교내생활지원",
+   "visible": true
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "학생경력관리",
+   "visible": true
+  },
+  {
+   "label": "창업지원단",
+   "visible": true
+  },
+  {
+   "label": "봉사활동지원",
+   "visible": true
+  },
+  {
+   "label": "FAQ",
+   "visible": true
+  },
+  {
+   "label": "각종양식",
+   "visible": true
+  },
+  {
+   "label": "학교소개",
+   "visible": true
+  },
+  {
+   "label": "한 눈에 보는 SSU",
+   "visible": true
+  },
+  {
+   "label": "교육이념",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "학교현황",
+   "visible": true
+  },
+  {
+   "label": "학교연혁",
+   "visible": true
+  },
+  {
+   "label": "역사",
+   "visible": true
+  },
+  {
+   "label": "대학발전계획",
+   "visible": true
+  },
+  {
+   "label": "대학혁신지원사업",
+   "visible": true
+  },
+  {
+   "label": "학교상징",
+   "visible": true
+  },
+  {
+   "label": "기구표/전화번호",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "empty",
+   "visible": false
+  },
+  {
+   "label": "홍보센터",
+   "visible": true
+  },
+  {
+   "label": "u-SAINT",
+   "visible": true
+  },
+  {
+   "label": "숭실대학교",
+   "visible": true
+  },
+  {
+   "label": "채용안내",
+   "visible": true
+  },
+  {
+   "label": "전자구매",
+   "visible": true
+  },
+  {
+   "label": "규정",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "예·결산",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "영상정보처리기기 운영관리방침",
+   "visible": true
+  },
+  {
+   "label": "사이버감사실(부당행위 신고센터)",
+   "visible": true
+  }
+ ]
+}

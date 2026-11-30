@@ -1,0 +1,3118 @@
+{
+ "url": "https://www.mohw.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문으로 바로가기",
+   "visible": false
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "어린이",
+   "visible": true
+  },
+  {
+   "label": "국가상징",
+   "visible": true
+  },
+  {
+   "label": "화면크기",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": true
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "통합검색창 열기",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "검색버튼",
+   "visible": true
+  },
+  {
+   "label": "통합검색창 닫기",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "정보공개제도안내",
+   "visible": true
+  },
+  {
+   "label": "정보공개 청구",
+   "visible": true
+  },
+  {
+   "label": "정보목록",
+   "visible": true
+  },
+  {
+   "label": "비공개 대상정보 세부기준",
+   "visible": true
+  },
+  {
+   "label": "업무위탁",
+   "visible": true
+  },
+  {
+   "label": "사전정보공표",
+   "visible": true
+  },
+  {
+   "label": "사전정보공표",
+   "visible": true
+  },
+  {
+   "label": "자주찾는 사전정보",
+   "visible": true
+  },
+  {
+   "label": "정책실명제",
+   "visible": true
+  },
+  {
+   "label": "정책실명제",
+   "visible": true
+  },
+  {
+   "label": "국민신청실명제",
+   "visible": true
+  },
+  {
+   "label": "공공누리",
+   "visible": true
+  },
+  {
+   "label": "공공누리제도안내",
+   "visible": true
+  },
+  {
+   "label": "공공누리유형안내",
+   "visible": true
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": true
+  },
+  {
+   "label": "보건복지 공공데이터",
+   "visible": true
+  },
+  {
+   "label": "메타데이터 제공서비스",
+   "visible": true
+  },
+  {
+   "label": "공공데이터 제공신청",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "정보보호",
+   "visible": true
+  },
+  {
+   "label": "개인정보관리현황",
+   "visible": true
+  },
+  {
+   "label": "보건복지 모바일앱 종합안내",
+   "visible": true
+  },
+  {
+   "label": "민원",
+   "visible": true
+  },
+  {
+   "label": "민원",
+   "visible": true
+  },
+  {
+   "label": "민원이용안내",
+   "visible": true
+  },
+  {
+   "label": "민원이용안내",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "나의민원확인",
+   "visible": true
+  },
+  {
+   "label": "유사민원검색",
+   "visible": true
+  },
+  {
+   "label": "보건의료인 면허(자격) 민원",
+   "visible": true
+  },
+  {
+   "label": "건강보험분쟁조정위원회",
+   "visible": true
+  },
+  {
+   "label": "부정비리·공익신고센터",
+   "visible": true
+  },
+  {
+   "label": "부정비리·공익신고센터",
+   "visible": true
+  },
+  {
+   "label": "공익신고",
+   "visible": true
+  },
+  {
+   "label": "부당청구 장기요양기관 신고",
+   "visible": true
+  },
+  {
+   "label": "의약품 유통 부정 비리 신고",
+   "visible": true
+  },
+  {
+   "label": "공직자부조리신고",
+   "visible": true
+  },
+  {
+   "label": "부정청탁 및 금품 등 수수 신고",
+   "visible": true
+  },
+  {
+   "label": "신고",
+   "visible": true
+  },
+  {
+   "label": "신고내용확인(19.11.21 이전)",
+   "visible": true
+  },
+  {
+   "label": "신고내용확인(19.11.21 이후)",
+   "visible": true
+  },
+  {
+   "label": "예산낭비신고",
+   "visible": true
+  },
+  {
+   "label": "안전신문고",
+   "visible": true
+  },
+  {
+   "label": "110화상/수화/채팅상담",
+   "visible": true
+  },
+  {
+   "label": "민원행정서비스헌장",
+   "visible": true
+  },
+  {
+   "label": "온라인지로",
+   "visible": true
+  },
+  {
+   "label": "국민연금재심사위원회",
+   "visible": true
+  },
+  {
+   "label": "참여",
+   "visible": true
+  },
+  {
+   "label": "참여",
+   "visible": true
+  },
+  {
+   "label": "국민참여이벤트",
+   "visible": true
+  },
+  {
+   "label": "제안신청",
+   "visible": true
+  },
+  {
+   "label": "제안신청",
+   "visible": true
+  },
+  {
+   "label": "나의제안확인",
+   "visible": true
+  },
+  {
+   "label": "공개제안",
+   "visible": true
+  },
+  {
+   "label": "보건복지 분야 정상화 국민제안",
+   "visible": true
+  },
+  {
+   "label": "적극행정",
+   "visible": true
+  },
+  {
+   "label": "제도소개",
+   "visible": true
+  },
+  {
+   "label": "적극행정 자료실",
+   "visible": true
+  },
+  {
+   "label": "적극행정 국민추천",
+   "visible": true
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": true
+  },
+  {
+   "label": "규제개혁",
+   "visible": true
+  },
+  {
+   "label": "규제개혁건의",
+   "visible": true
+  },
+  {
+   "label": "규제정보포털",
+   "visible": true
+  },
+  {
+   "label": "규제혁신과제",
+   "visible": true
+  },
+  {
+   "label": "규제입증요청",
+   "visible": true
+  },
+  {
+   "label": "설문/토론/공청회",
+   "visible": true
+  },
+  {
+   "label": "설문조사",
+   "visible": true
+  },
+  {
+   "label": "정책토론",
+   "visible": true
+  },
+  {
+   "label": "전자공청회",
+   "visible": true
+  },
+  {
+   "label": "장관과의 대화",
+   "visible": true
+  },
+  {
+   "label": "글작성",
+   "visible": true
+  },
+  {
+   "label": "답글확인",
+   "visible": true
+  },
+  {
+   "label": "모범공직자추천",
+   "visible": true
+  },
+  {
+   "label": "글작성",
+   "visible": true
+  },
+  {
+   "label": "답글확인",
+   "visible": true
+  },
+  {
+   "label": "정부포상공개검증",
+   "visible": true
+  },
+  {
+   "label": "나눔문화",
+   "visible": true
+  },
+  {
+   "label": "대한민국 나눔국민대상",
+   "visible": true
+  },
+  {
+   "label": "대한민국 나눔국민대상 국민공모",
+   "visible": true
+  },
+  {
+   "label": "홍보영상",
+   "visible": true
+  },
+  {
+   "label": "전공의 보호·신고센터",
+   "visible": true
+  },
+  {
+   "label": "정보",
+   "visible": true
+  },
+  {
+   "label": "정보",
+   "visible": true
+  },
+  {
+   "label": "주요계획",
+   "visible": true
+  },
+  {
+   "label": "사업",
+   "visible": true
+  },
+  {
+   "label": "예결산",
+   "visible": true
+  },
+  {
+   "label": "계약",
+   "visible": true
+  },
+  {
+   "label": "감사",
+   "visible": true
+  },
+  {
+   "label": "감사결과",
+   "visible": true
+  },
+  {
+   "label": "청렴부패방지",
+   "visible": true
+  },
+  {
+   "label": "통계",
+   "visible": true
+  },
+  {
+   "label": "승인통계",
+   "visible": true
+  },
+  {
+   "label": "e-나라지표",
+   "visible": true
+  },
+  {
+   "label": "관련주요사이트",
+   "visible": true
+  },
+  {
+   "label": "복지행정지원",
+   "visible": true
+  },
+  {
+   "label": "지역사회보장계획",
+   "visible": true
+  },
+  {
+   "label": "공공복지전달체계",
+   "visible": true
+  },
+  {
+   "label": "법령",
+   "visible": true
+  },
+  {
+   "label": "법률/시행령/시행규칙",
+   "visible": true
+  },
+  {
+   "label": "훈령/예규/고시/지침",
+   "visible": true
+  },
+  {
+   "label": "입법/행정예고 전자공청회",
+   "visible": true
+  },
+  {
+   "label": "홍보자료",
+   "visible": true
+  },
+  {
+   "label": "카드뉴스",
+   "visible": true
+  },
+  {
+   "label": "간행물",
+   "visible": true
+  },
+  {
+   "label": "영상",
+   "visible": true
+  },
+  {
+   "label": "영상으로 보는 소식",
+   "visible": true
+  },
+  {
+   "label": "기관장 X",
+   "visible": true
+  },
+  {
+   "label": "연구/조사/발간자료",
+   "visible": true
+  },
+  {
+   "label": "현황",
+   "visible": true
+  },
+  {
+   "label": "법인/시설/단체",
+   "visible": true
+  },
+  {
+   "label": "업무추진비",
+   "visible": true
+  },
+  {
+   "label": "인구교육",
+   "visible": true
+  },
+  {
+   "label": "소개",
+   "visible": true
+  },
+  {
+   "label": "인구교육알림",
+   "visible": true
+  },
+  {
+   "label": "인구교육자료",
+   "visible": true
+  },
+  {
+   "label": "알림",
+   "visible": true
+  },
+  {
+   "label": "알림",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "입찰안내",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "보도설명",
+   "visible": true
+  },
+  {
+   "label": "포토뉴스",
+   "visible": true
+  },
+  {
+   "label": "요양기관 현지조사",
+   "visible": true
+  },
+  {
+   "label": "요양기관현지조사안내",
+   "visible": true
+  },
+  {
+   "label": "현지조사사전예고",
+   "visible": true
+  },
+  {
+   "label": "명단공표",
+   "visible": true
+  },
+  {
+   "label": "건강보험 거짓청구 요양기관 명단공표",
+   "visible": true
+  },
+  {
+   "label": "보조금부정수급자 명단공표",
+   "visible": true
+  },
+  {
+   "label": "불법 개설 의료기관 실태조사 결과 공표",
+   "visible": true
+  },
+  {
+   "label": "불법 개설 약국 실태조사 결과 공표",
+   "visible": true
+  },
+  {
+   "label": "협동조합경영공시",
+   "visible": true
+  },
+  {
+   "label": "협동조합경영공시",
+   "visible": true
+  },
+  {
+   "label": "경영공시 조회",
+   "visible": true
+  },
+  {
+   "label": "팝업존",
+   "visible": true
+  },
+  {
+   "label": "배너모음",
+   "visible": true
+  },
+  {
+   "label": "소개",
+   "visible": true
+  },
+  {
+   "label": "소개",
+   "visible": true
+  },
+  {
+   "label": "연혁",
+   "visible": true
+  },
+  {
+   "label": "정부상징",
+   "visible": true
+  },
+  {
+   "label": "정부상징",
+   "visible": true
+  },
+  {
+   "label": "색상/시그니처",
+   "visible": true
+  },
+  {
+   "label": "그래픽모티프",
+   "visible": true
+  },
+  {
+   "label": "활용",
+   "visible": true
+  },
+  {
+   "label": "조직",
+   "visible": true
+  },
+  {
+   "label": "조직도",
+   "visible": true
+  },
+  {
+   "label": "소속기관",
+   "visible": true
+  },
+  {
+   "label": "산하 공공기관",
+   "visible": true
+  },
+  {
+   "label": "부서안내",
+   "visible": true
+  },
+  {
+   "label": "장관소개",
+   "visible": true
+  },
+  {
+   "label": "인사말",
+   "visible": true
+  },
+  {
+   "label": "장관약력",
+   "visible": true
+  },
+  {
+   "label": "장관일정",
+   "visible": true
+  },
+  {
+   "label": "현장앨범",
+   "visible": true
+  },
+  {
+   "label": "현장방문",
+   "visible": true
+  },
+  {
+   "label": "역대장관",
+   "visible": true
+  },
+  {
+   "label": "제1차관소개",
+   "visible": true
+  },
+  {
+   "label": "차관약력",
+   "visible": true
+  },
+  {
+   "label": "차관일정",
+   "visible": true
+  },
+  {
+   "label": "현장앨범",
+   "visible": true
+  },
+  {
+   "label": "역대차관",
+   "visible": true
+  },
+  {
+   "label": "제2차관소개",
+   "visible": true
+  },
+  {
+   "label": "차관약력",
+   "visible": true
+  },
+  {
+   "label": "차관일정",
+   "visible": true
+  },
+  {
+   "label": "현장앨범",
+   "visible": true
+  },
+  {
+   "label": "역대차관",
+   "visible": true
+  },
+  {
+   "label": "오시는길",
+   "visible": true
+  },
+  {
+   "label": "후원명칭 사용승인 현황",
+   "visible": true
+  },
+  {
+   "label": "정책",
+   "visible": true
+  },
+  {
+   "label": "정책",
+   "visible": true
+  },
+  {
+   "label": "업무계획",
+   "visible": true
+  },
+  {
+   "label": "국정성과 목록",
+   "visible": true
+  },
+  {
+   "label": "국민 삶을 바꾼 정책 10",
+   "visible": true
+  },
+  {
+   "label": "비급여 적정 관리체계 추진",
+   "visible": true
+  },
+  {
+   "label": "국민연금 제도 개선",
+   "visible": true
+  },
+  {
+   "label": "아동수당 확대",
+   "visible": true
+  },
+  {
+   "label": "자살예방 정책 추진",
+   "visible": true
+  },
+  {
+   "label": "지역필수공공의료 기반 강화",
+   "visible": true
+  },
+  {
+   "label": "지역필수공공의료 인력강화",
+   "visible": true
+  },
+  {
+   "label": "응급의료체계 개선 추진",
+   "visible": true
+  },
+  {
+   "label": "그냥드림 사업 추진",
+   "visible": true
+  },
+  {
+   "label": "국민기초생활보장제도 개선",
+   "visible": true
+  },
+  {
+   "label": "지역사회 통합돌봄 추진",
+   "visible": true
+  },
+  {
+   "label": "의료개혁",
+   "visible": true
+  },
+  {
+   "label": "추진배경 및 방향",
+   "visible": true
+  },
+  {
+   "label": "의료개혁 4대 과제",
+   "visible": true
+  },
+  {
+   "label": "의사인력 확대 방안 및 일일브리핑",
+   "visible": true
+  },
+  {
+   "label": "제2차 국민건강보험 종합 계획",
+   "visible": true
+  },
+  {
+   "label": "Q&A",
+   "visible": true
+  },
+  {
+   "label": "팩트체크 및 입장",
+   "visible": true
+  },
+  {
+   "label": "정책소통자료",
+   "visible": true
+  },
+  {
+   "label": "보건의료",
+   "visible": true
+  },
+  {
+   "label": "보건의료정책",
+   "visible": true
+  },
+  {
+   "label": "의료자원정책",
+   "visible": true
+  },
+  {
+   "label": "의료기관정책",
+   "visible": true
+  },
+  {
+   "label": "약무정책",
+   "visible": true
+  },
+  {
+   "label": "의사인력 수급추계위원회",
+   "visible": true
+  },
+  {
+   "label": "혈액장기정책",
+   "visible": true
+  },
+  {
+   "label": "공공의료",
+   "visible": true
+  },
+  {
+   "label": "공공의료",
+   "visible": true
+  },
+  {
+   "label": "응급의료",
+   "visible": true
+  },
+  {
+   "label": "생명윤리정책",
+   "visible": true
+  },
+  {
+   "label": "한의약",
+   "visible": true
+  },
+  {
+   "label": "한의약정책",
+   "visible": true
+  },
+  {
+   "label": "한의약산업",
+   "visible": true
+  },
+  {
+   "label": "건강보험",
+   "visible": true
+  },
+  {
+   "label": "보험정책",
+   "visible": true
+  },
+  {
+   "label": "보험급여",
+   "visible": true
+  },
+  {
+   "label": "보험약제",
+   "visible": true
+  },
+  {
+   "label": "보험평가",
+   "visible": true
+  },
+  {
+   "label": "건강",
+   "visible": true
+  },
+  {
+   "label": "건강정책",
+   "visible": true
+  },
+  {
+   "label": "질병정책",
+   "visible": true
+  },
+  {
+   "label": "건강증진",
+   "visible": true
+  },
+  {
+   "label": "구강건강",
+   "visible": true
+  },
+  {
+   "label": "정신건강정책",
+   "visible": true
+  },
+  {
+   "label": "보건산업",
+   "visible": true
+  },
+  {
+   "label": "보건산업정책",
+   "visible": true
+  },
+  {
+   "label": "보건의료기술개발",
+   "visible": true
+  },
+  {
+   "label": "복지",
+   "visible": true
+  },
+  {
+   "label": "기초생활보장",
+   "visible": true
+  },
+  {
+   "label": "자활정책",
+   "visible": true
+  },
+  {
+   "label": "기초의료보장",
+   "visible": true
+  },
+  {
+   "label": "지역복지",
+   "visible": true
+  },
+  {
+   "label": "사회서비스",
+   "visible": true
+  },
+  {
+   "label": "사회서비스 정책",
+   "visible": true
+  },
+  {
+   "label": "사회서비스 사업",
+   "visible": true
+  },
+  {
+   "label": "장애인",
+   "visible": true
+  },
+  {
+   "label": "장애인정책",
+   "visible": true
+  },
+  {
+   "label": "장애인권익지원",
+   "visible": true
+  },
+  {
+   "label": "장애인자립기반",
+   "visible": true
+  },
+  {
+   "label": "장애인서비스",
+   "visible": true
+  },
+  {
+   "label": "장애인건강",
+   "visible": true
+  },
+  {
+   "label": "알림마당",
+   "visible": true
+  },
+  {
+   "label": "인구아동",
+   "visible": true
+  },
+  {
+   "label": "인구정책",
+   "visible": true
+  },
+  {
+   "label": "출산정책",
+   "visible": true
+  },
+  {
+   "label": "아동정책",
+   "visible": true
+  },
+  {
+   "label": "아동보호자립",
+   "visible": true
+  },
+  {
+   "label": "아동학대",
+   "visible": true
+  },
+  {
+   "label": "노인",
+   "visible": true
+  },
+  {
+   "label": "노인정책",
+   "visible": true
+  },
+  {
+   "label": "노인지원",
+   "visible": true
+  },
+  {
+   "label": "요양보험제도",
+   "visible": true
+  },
+  {
+   "label": "요양보험운영",
+   "visible": true
+  },
+  {
+   "label": "통합돌봄",
+   "visible": true
+  },
+  {
+   "label": "연금",
+   "visible": true
+  },
+  {
+   "label": "국민연금정책",
+   "visible": true
+  },
+  {
+   "label": "국민연금재정계산",
+   "visible": true
+  },
+  {
+   "label": "국민연금재정",
+   "visible": true
+  },
+  {
+   "label": "기초연금",
+   "visible": true
+  },
+  {
+   "label": "자료실",
+   "visible": true
+  },
+  {
+   "label": "연금개혁 Q&A",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "홈페이지이용안내",
+   "visible": true
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "이전 처리방침",
+   "visible": true
+  },
+  {
+   "label": "고정형 영상정보처리기기 운영방침",
+   "visible": true
+  },
+  {
+   "label": "고정형 영상정보처리기기 운영방침",
+   "visible": true
+  },
+  {
+   "label": "이전 처리방침",
+   "visible": true
+  },
+  {
+   "label": "뷰어다운로드",
+   "visible": true
+  },
+  {
+   "label": "정보구독",
+   "visible": true
+  },
+  {
+   "label": "장애인이용안내",
+   "visible": true
+  },
+  {
+   "label": "홈페이지 기능오류신고",
+   "visible": true
+  },
+  {
+   "label": "전체보기",
+   "visible": true
+  },
+  {
+   "label": "ㄱ~ㅎ 색인",
+   "visible": true
+  },
+  {
+   "label": "어린이",
+   "visible": false
+  },
+  {
+   "label": "국가상징",
+   "visible": false
+  },
+  {
+   "label": "화면크기",
+   "visible": false
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": false
+  },
+  {
+   "label": "English",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "정보공개제도안내",
+   "visible": false
+  },
+  {
+   "label": "정보공개 청구",
+   "visible": false
+  },
+  {
+   "label": "정보목록",
+   "visible": false
+  },
+  {
+   "label": "비공개 대상정보 세부기준",
+   "visible": false
+  },
+  {
+   "label": "업무위탁",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "사전정보공표",
+   "visible": false
+  },
+  {
+   "label": "자주찾는 사전정보",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "정책실명제",
+   "visible": false
+  },
+  {
+   "label": "국민신청실명제",
+   "visible": false
+  },
+  {
+   "label": "공공누리",
+   "visible": false
+  },
+  {
+   "label": "공공누리제도안내",
+   "visible": false
+  },
+  {
+   "label": "공공누리유형안내",
+   "visible": false
+  },
+  {
+   "label": "공공데이터개방",
+   "visible": false
+  },
+  {
+   "label": "보건복지 공공데이터",
+   "visible": false
+  },
+  {
+   "label": "메타데이터 제공서비스",
+   "visible": false
+  },
+  {
+   "label": "공공데이터 제공신청",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "정보보호",
+   "visible": false
+  },
+  {
+   "label": "개인정보관리현황",
+   "visible": false
+  },
+  {
+   "label": "보건복지 모바일앱 종합안내",
+   "visible": false
+  },
+  {
+   "label": "민원",
+   "visible": false
+  },
+  {
+   "label": "민원이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원이용안내",
+   "visible": false
+  },
+  {
+   "label": "민원신청",
+   "visible": false
+  },
+  {
+   "label": "나의민원확인",
+   "visible": false
+  },
+  {
+   "label": "유사민원검색",
+   "visible": false
+  },
+  {
+   "label": "보건의료인 면허(자격) 민원",
+   "visible": false
+  },
+  {
+   "label": "건강보험분쟁조정위원회",
+   "visible": false
+  },
+  {
+   "label": "부정비리·공익신고센터",
+   "visible": false
+  },
+  {
+   "label": "부정비리·공익신고센터",
+   "visible": false
+  },
+  {
+   "label": "공익신고",
+   "visible": false
+  },
+  {
+   "label": "부당청구 장기요양기관 신고",
+   "visible": false
+  },
+  {
+   "label": "의약품 유통 부정 비리 신고",
+   "visible": false
+  },
+  {
+   "label": "공직자부조리신고",
+   "visible": false
+  },
+  {
+   "label": "부정청탁 및 금품 등 수수 신고",
+   "visible": false
+  },
+  {
+   "label": "신고",
+   "visible": false
+  },
+  {
+   "label": "신고내용확인(19.11.21 이전)",
+   "visible": false
+  },
+  {
+   "label": "신고내용확인(19.11.21 이후)",
+   "visible": false
+  },
+  {
+   "label": "예산낭비신고",
+   "visible": false
+  },
+  {
+   "label": "안전신문고",
+   "visible": false
+  },
+  {
+   "label": "110화상/수화/채팅상담",
+   "visible": false
+  },
+  {
+   "label": "민원행정서비스헌장",
+   "visible": false
+  },
+  {
+   "label": "온라인지로",
+   "visible": false
+  },
+  {
+   "label": "국민연금재심사위원회",
+   "visible": false
+  },
+  {
+   "label": "참여",
+   "visible": false
+  },
+  {
+   "label": "국민참여이벤트",
+   "visible": false
+  },
+  {
+   "label": "제안신청",
+   "visible": false
+  },
+  {
+   "label": "제안신청",
+   "visible": false
+  },
+  {
+   "label": "나의제안확인",
+   "visible": false
+  },
+  {
+   "label": "공개제안",
+   "visible": false
+  },
+  {
+   "label": "보건복지 분야 정상화 국민제안",
+   "visible": false
+  },
+  {
+   "label": "적극행정",
+   "visible": false
+  },
+  {
+   "label": "제도소개",
+   "visible": false
+  },
+  {
+   "label": "적극행정 자료실",
+   "visible": false
+  },
+  {
+   "label": "적극행정 국민추천",
+   "visible": false
+  },
+  {
+   "label": "소극행정 신고",
+   "visible": false
+  },
+  {
+   "label": "규제개혁",
+   "visible": false
+  },
+  {
+   "label": "규제개혁건의",
+   "visible": false
+  },
+  {
+   "label": "규제정보포털",
+   "visible": false
+  },
+  {
+   "label": "규제혁신과제",
+   "visible": false
+  },
+  {
+   "label": "규제입증요청",
+   "visible": false
+  },
+  {
+   "label": "설문/토론/공청회",
+   "visible": false
+  },
+  {
+   "label": "설문조사",
+   "visible": false
+  },
+  {
+   "label": "정책토론",
+   "visible": false
+  },
+  {
+   "label": "전자공청회",
+   "visible": false
+  },
+  {
+   "label": "장관과의 대화",
+   "visible": false
+  },
+  {
+   "label": "글작성",
+   "visible": false
+  },
+  {
+   "label": "답글확인",
+   "visible": false
+  },
+  {
+   "label": "모범공직자추천",
+   "visible": false
+  },
+  {
+   "label": "글작성",
+   "visible": false
+  },
+  {
+   "label": "답글확인",
+   "visible": false
+  },
+  {
+   "label": "정부포상공개검증",
+   "visible": false
+  },
+  {
+   "label": "나눔문화",
+   "visible": false
+  },
+  {
+   "label": "대한민국 나눔국민대상",
+   "visible": false
+  },
+  {
+   "label": "대한민국 나눔국민대상 국민공모",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "전공의 보호·신고센터",
+   "visible": false
+  },
+  {
+   "label": "정보",
+   "visible": false
+  },
+  {
+   "label": "주요계획",
+   "visible": false
+  },
+  {
+   "label": "사업",
+   "visible": false
+  },
+  {
+   "label": "예결산",
+   "visible": false
+  },
+  {
+   "label": "계약",
+   "visible": false
+  },
+  {
+   "label": "감사",
+   "visible": false
+  },
+  {
+   "label": "감사결과",
+   "visible": false
+  },
+  {
+   "label": "청렴부패방지",
+   "visible": false
+  },
+  {
+   "label": "통계",
+   "visible": false
+  },
+  {
+   "label": "승인통계",
+   "visible": false
+  },
+  {
+   "label": "e-나라지표",
+   "visible": false
+  },
+  {
+   "label": "관련주요사이트",
+   "visible": false
+  },
+  {
+   "label": "복지행정지원",
+   "visible": false
+  },
+  {
+   "label": "지역사회보장계획",
+   "visible": false
+  },
+  {
+   "label": "공공복지전달체계",
+   "visible": false
+  },
+  {
+   "label": "법령",
+   "visible": false
+  },
+  {
+   "label": "법률/시행령/시행규칙",
+   "visible": false
+  },
+  {
+   "label": "훈령/예규/고시/지침",
+   "visible": false
+  },
+  {
+   "label": "입법/행정예고 전자공청회",
+   "visible": false
+  },
+  {
+   "label": "홍보자료",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": false
+  },
+  {
+   "label": "간행물",
+   "visible": false
+  },
+  {
+   "label": "영상",
+   "visible": false
+  },
+  {
+   "label": "영상으로 보는 소식",
+   "visible": false
+  },
+  {
+   "label": "기관장 X",
+   "visible": false
+  },
+  {
+   "label": "연구/조사/발간자료",
+   "visible": false
+  },
+  {
+   "label": "현황",
+   "visible": false
+  },
+  {
+   "label": "법인/시설/단체",
+   "visible": false
+  },
+  {
+   "label": "업무추진비",
+   "visible": false
+  },
+  {
+   "label": "인구교육",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "인구교육알림",
+   "visible": false
+  },
+  {
+   "label": "인구교육자료",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "입찰안내",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "보도설명",
+   "visible": false
+  },
+  {
+   "label": "포토뉴스",
+   "visible": false
+  },
+  {
+   "label": "요양기관 현지조사",
+   "visible": false
+  },
+  {
+   "label": "요양기관현지조사안내",
+   "visible": false
+  },
+  {
+   "label": "현지조사사전예고",
+   "visible": false
+  },
+  {
+   "label": "명단공표",
+   "visible": false
+  },
+  {
+   "label": "건강보험 거짓청구 요양기관 명단공표",
+   "visible": false
+  },
+  {
+   "label": "보조금부정수급자 명단공표",
+   "visible": false
+  },
+  {
+   "label": "불법 개설 의료기관 실태조사 결과 공표",
+   "visible": false
+  },
+  {
+   "label": "불법 개설 약국 실태조사 결과 공표",
+   "visible": false
+  },
+  {
+   "label": "협동조합경영공시",
+   "visible": false
+  },
+  {
+   "label": "협동조합경영공시",
+   "visible": false
+  },
+  {
+   "label": "경영공시 조회",
+   "visible": false
+  },
+  {
+   "label": "팝업존",
+   "visible": false
+  },
+  {
+   "label": "배너모음",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "정부상징",
+   "visible": false
+  },
+  {
+   "label": "정부상징",
+   "visible": false
+  },
+  {
+   "label": "색상/시그니처",
+   "visible": false
+  },
+  {
+   "label": "그래픽모티프",
+   "visible": false
+  },
+  {
+   "label": "활용",
+   "visible": false
+  },
+  {
+   "label": "조직",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "소속기관",
+   "visible": false
+  },
+  {
+   "label": "산하 공공기관",
+   "visible": false
+  },
+  {
+   "label": "부서안내",
+   "visible": false
+  },
+  {
+   "label": "장관소개",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "장관약력",
+   "visible": false
+  },
+  {
+   "label": "장관일정",
+   "visible": false
+  },
+  {
+   "label": "현장앨범",
+   "visible": false
+  },
+  {
+   "label": "현장방문",
+   "visible": false
+  },
+  {
+   "label": "역대장관",
+   "visible": false
+  },
+  {
+   "label": "제1차관소개",
+   "visible": false
+  },
+  {
+   "label": "차관약력",
+   "visible": false
+  },
+  {
+   "label": "차관일정",
+   "visible": false
+  },
+  {
+   "label": "현장앨범",
+   "visible": false
+  },
+  {
+   "label": "역대차관",
+   "visible": false
+  },
+  {
+   "label": "제2차관소개",
+   "visible": false
+  },
+  {
+   "label": "차관약력",
+   "visible": false
+  },
+  {
+   "label": "차관일정",
+   "visible": false
+  },
+  {
+   "label": "현장앨범",
+   "visible": false
+  },
+  {
+   "label": "역대차관",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "후원명칭 사용승인 현황",
+   "visible": false
+  },
+  {
+   "label": "정책",
+   "visible": false
+  },
+  {
+   "label": "업무계획",
+   "visible": false
+  },
+  {
+   "label": "국정성과 목록",
+   "visible": false
+  },
+  {
+   "label": "국민 삶을 바꾼 정책 10",
+   "visible": false
+  },
+  {
+   "label": "비급여 적정 관리체계 추진",
+   "visible": false
+  },
+  {
+   "label": "국민연금 제도 개선",
+   "visible": false
+  },
+  {
+   "label": "아동수당 확대",
+   "visible": false
+  },
+  {
+   "label": "자살예방 정책 추진",
+   "visible": false
+  },
+  {
+   "label": "지역필수공공의료 기반 강화",
+   "visible": false
+  },
+  {
+   "label": "지역필수공공의료 인력강화",
+   "visible": false
+  },
+  {
+   "label": "응급의료체계 개선 추진",
+   "visible": false
+  },
+  {
+   "label": "그냥드림 사업 추진",
+   "visible": false
+  },
+  {
+   "label": "국민기초생활보장제도 개선",
+   "visible": false
+  },
+  {
+   "label": "지역사회 통합돌봄 추진",
+   "visible": false
+  },
+  {
+   "label": "의료개혁",
+   "visible": false
+  },
+  {
+   "label": "추진배경 및 방향",
+   "visible": false
+  },
+  {
+   "label": "의료개혁 4대 과제",
+   "visible": false
+  },
+  {
+   "label": "의사인력 확대 방안 및 일일브리핑",
+   "visible": false
+  },
+  {
+   "label": "제2차 국민건강보험 종합 계획",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "팩트체크 및 입장",
+   "visible": false
+  },
+  {
+   "label": "정책소통자료",
+   "visible": false
+  },
+  {
+   "label": "보건의료",
+   "visible": false
+  },
+  {
+   "label": "보건의료정책",
+   "visible": false
+  },
+  {
+   "label": "의료자원정책",
+   "visible": false
+  },
+  {
+   "label": "의료기관정책",
+   "visible": false
+  },
+  {
+   "label": "약무정책",
+   "visible": false
+  },
+  {
+   "label": "의사인력 수급추계위원회",
+   "visible": false
+  },
+  {
+   "label": "혈액장기정책",
+   "visible": false
+  },
+  {
+   "label": "공공의료",
+   "visible": false
+  },
+  {
+   "label": "공공의료",
+   "visible": false
+  },
+  {
+   "label": "응급의료",
+   "visible": false
+  },
+  {
+   "label": "생명윤리정책",
+   "visible": false
+  },
+  {
+   "label": "한의약",
+   "visible": false
+  },
+  {
+   "label": "한의약정책",
+   "visible": false
+  },
+  {
+   "label": "한의약산업",
+   "visible": false
+  },
+  {
+   "label": "건강보험",
+   "visible": false
+  },
+  {
+   "label": "보험정책",
+   "visible": false
+  },
+  {
+   "label": "보험급여",
+   "visible": false
+  },
+  {
+   "label": "보험약제",
+   "visible": false
+  },
+  {
+   "label": "보험평가",
+   "visible": false
+  },
+  {
+   "label": "건강",
+   "visible": false
+  },
+  {
+   "label": "건강정책",
+   "visible": false
+  },
+  {
+   "label": "질병정책",
+   "visible": false
+  },
+  {
+   "label": "건강증진",
+   "visible": false
+  },
+  {
+   "label": "구강건강",
+   "visible": false
+  },
+  {
+   "label": "정신건강정책",
+   "visible": false
+  },
+  {
+   "label": "보건산업",
+   "visible": false
+  },
+  {
+   "label": "보건산업정책",
+   "visible": false
+  },
+  {
+   "label": "보건의료기술개발",
+   "visible": false
+  },
+  {
+   "label": "복지",
+   "visible": false
+  },
+  {
+   "label": "기초생활보장",
+   "visible": false
+  },
+  {
+   "label": "자활정책",
+   "visible": false
+  },
+  {
+   "label": "기초의료보장",
+   "visible": false
+  },
+  {
+   "label": "지역복지",
+   "visible": false
+  },
+  {
+   "label": "사회서비스",
+   "visible": false
+  },
+  {
+   "label": "사회서비스 정책",
+   "visible": false
+  },
+  {
+   "label": "사회서비스 사업",
+   "visible": false
+  },
+  {
+   "label": "장애인",
+   "visible": false
+  },
+  {
+   "label": "장애인정책",
+   "visible": false
+  },
+  {
+   "label": "장애인권익지원",
+   "visible": false
+  },
+  {
+   "label": "장애인자립기반",
+   "visible": false
+  },
+  {
+   "label": "장애인서비스",
+   "visible": false
+  },
+  {
+   "label": "장애인건강",
+   "visible": false
+  },
+  {
+   "label": "알림마당",
+   "visible": false
+  },
+  {
+   "label": "인구아동",
+   "visible": false
+  },
+  {
+   "label": "인구정책",
+   "visible": false
+  },
+  {
+   "label": "출산정책",
+   "visible": false
+  },
+  {
+   "label": "아동정책",
+   "visible": false
+  },
+  {
+   "label": "아동보호자립",
+   "visible": false
+  },
+  {
+   "label": "아동학대",
+   "visible": false
+  },
+  {
+   "label": "노인",
+   "visible": false
+  },
+  {
+   "label": "노인정책",
+   "visible": false
+  },
+  {
+   "label": "노인지원",
+   "visible": false
+  },
+  {
+   "label": "요양보험제도",
+   "visible": false
+  },
+  {
+   "label": "요양보험운영",
+   "visible": false
+  },
+  {
+   "label": "통합돌봄",
+   "visible": false
+  },
+  {
+   "label": "연금",
+   "visible": false
+  },
+  {
+   "label": "국민연금정책",
+   "visible": false
+  },
+  {
+   "label": "국민연금재정계산",
+   "visible": false
+  },
+  {
+   "label": "국민연금재정",
+   "visible": false
+  },
+  {
+   "label": "기초연금",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "연금개혁 Q&A",
+   "visible": false
+  },
+  {
+   "label": "이용안내",
+   "visible": false
+  },
+  {
+   "label": "홈페이지이용안내",
+   "visible": false
+  },
+  {
+   "label": "자주 묻는 질문",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "보건복지부 개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "이전 처리방침",
+   "visible": false
+  },
+  {
+   "label": "고정형 영상정보처리기기 운영방침",
+   "visible": false
+  },
+  {
+   "label": "고정형 영상정보처리기기 운영방침",
+   "visible": false
+  },
+  {
+   "label": "이전 처리방침",
+   "visible": false
+  },
+  {
+   "label": "뷰어다운로드",
+   "visible": false
+  },
+  {
+   "label": "정보구독",
+   "visible": false
+  },
+  {
+   "label": "장애인이용안내",
+   "visible": false
+  },
+  {
+   "label": "홈페이지 기능오류신고",
+   "visible": false
+  },
+  {
+   "label": "전체보기",
+   "visible": false
+  },
+  {
+   "label": "ㄱ~ㅎ 색인",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "발달장애인의 형사·사법절차 권리 보장 강화한다",
+   "visible": true
+  },
+  {
+   "label": "세포기반 인공혈액부터 드론 수송까지... 수혈의학 미래 발전 방향 모색",
+   "visible": true
+  },
+  {
+   "label": "대체인력 사고도 보장한다 발달장애인지원사업 종합공제 확대",
+   "visible": true
+  },
+  {
+   "label": "보도자료 더보기",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "사회보장위원회 사무국 소속 전문위원(기간제) 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "법률전문위원(변호사) 모집 공고",
+   "visible": false
+  },
+  {
+   "label": "전남대학교병원 병원장 공개모집 공고",
+   "visible": false
+  },
+  {
+   "label": "2027년도 예비양부모 조사 및 사후관리 사업 수행기관 재공모",
+   "visible": false
+  },
+  {
+   "label": "보건복지부 국장급 공모직위(사회보장위원회사무국장) 공개모집(연장공고)",
+   "visible": false
+  },
+  {
+   "label": "공지사항 더보기",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 발달장애인 인식개선‘수기 공모전’개최 안내",
+   "visible": false
+  },
+  {
+   "label": "올바른 응급실 이용문화 안내를 위한 포스터 배포 안내",
+   "visible": false
+  },
+  {
+   "label": "「제5회 응급의료 주간」 올바른 응급실 이용문화 숏폼 공모전 안내",
+   "visible": false
+  },
+  {
+   "label": "2026년 국민연금 대국민 영상 광고제 선정작 발표 안내",
+   "visible": false
+  },
+  {
+   "label": "희귀질환 치료제 접근성 향상을 위한 신속등재 추진방향 공청회",
+   "visible": false
+  },
+  {
+   "label": "행사 더보기",
+   "visible": false
+  },
+  {
+   "label": "입찰",
+   "visible": true
+  },
+  {
+   "label": "전자바우처 통합카드사업자 모집 공고",
+   "visible": false
+  },
+  {
+   "label": "[사전규격공개] 전자바우처 통합카드사업",
+   "visible": false
+  },
+  {
+   "label": "2024년 장애인거주시설 인권실태조사 수행기관 공모",
+   "visible": false
+  },
+  {
+   "label": "사례관리정책지원센터 위탁 공모",
+   "visible": false
+  },
+  {
+   "label": "한국 응급환자 중증도 분류 교육 수행기관 공모",
+   "visible": false
+  },
+  {
+   "label": "입찰 더보기",
+   "visible": false
+  },
+  {
+   "label": "법령",
+   "visible": true
+  },
+  {
+   "label": "「요양비의 보험급여 기준 및 방법」 고시 일부개정",
+   "visible": false
+  },
+  {
+   "label": "「보건복지부 소관 국유재산 관리에 관한 훈령」 제정",
+   "visible": false
+  },
+  {
+   "label": "「의료기술재평가사업 운영지침」개정",
+   "visible": false
+  },
+  {
+   "label": "「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정",
+   "visible": false
+  },
+  {
+   "label": "[제2026-235호] 혁신형 제약기업 인증현황 고시 일부개정",
+   "visible": false
+  },
+  {
+   "label": "「요양급여의 적용기준 및 방법에 관한 세부사항」 일부개정고시",
+   "visible": false
+  },
+  {
+   "label": "법령 더보기",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "팝업존 더보기",
+   "visible": true
+  },
+  {
+   "label": "국민 삶을 바꾼 정책 10",
+   "visible": true
+  },
+  {
+   "label": "국민삶을바꾼정책10",
+   "visible": false
+  },
+  {
+   "label": "국민연금제도 개선 (평생소득 안전망, 국민연금)",
+   "visible": true
+  },
+  {
+   "label": "그냥드림 (배고픔엔 증명서가 필요 없습니다.)",
+   "visible": true
+  },
+  {
+   "label": "국민 삶을 바꾼 정책 10 더보기",
+   "visible": true
+  },
+  {
+   "label": "지역필수공공의료 인력강화 정책자료 바로가기",
+   "visible": true
+  },
+  {
+   "label": "영상뉴스",
+   "visible": true
+  },
+  {
+   "label": "누군가의 울타리가 되어주는 사람들",
+   "visible": false
+  },
+  {
+   "label": "[콕!클립] 14편 건강보험 | 병원비 때문에 시작된 남매..",
+   "visible": false
+  },
+  {
+   "label": "영상으로 보는 소식 더보기",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스",
+   "visible": true
+  },
+  {
+   "label": "함께 지키는 긍정양육, 아동학대 없는 세상을 향한 약..",
+   "visible": false
+  },
+  {
+   "label": "학대와 마음의 신호를 잇는 사회적 사다리[서기자의 정..",
+   "visible": false
+  },
+  {
+   "label": "카드뉴스 더보기",
+   "visible": false
+  },
+  {
+   "label": "기관장 X",
+   "visible": true
+  },
+  {
+   "label": "제주도 지역 특성을 반영한 의료혁신을 추진하겠습니다",
+   "visible": false
+  },
+  {
+   "label": "제주를 비롯한 각 지역의 여건을 반영하여 일차의료를..",
+   "visible": false
+  },
+  {
+   "label": "기관장 X 더보기",
+   "visible": false
+  },
+  {
+   "label": "법령자료",
+   "visible": true
+  },
+  {
+   "label": "법인/시설/단체 목록",
+   "visible": true
+  },
+  {
+   "label": "연구/조사/발간자료",
+   "visible": true
+  },
+  {
+   "label": "조직도",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "나의 민원확인",
+   "visible": true
+  },
+  {
+   "label": "공공데이터 개방",
+   "visible": true
+  },
+  {
+   "label": "부서안내",
+   "visible": true
+  },
+  {
+   "label": "신고/신청",
+   "visible": true
+  },
+  {
+   "label": "보건복지 상담센터 129",
+   "visible": true
+  },
+  {
+   "label": "24시간 챗봇상담",
+   "visible": true
+  },
+  {
+   "label": "부정비리 신고센터",
+   "visible": true
+  },
+  {
+   "label": "보건의료인 면허(자격)",
+   "visible": true
+  },
+  {
+   "label": "진료정보침해사건 신고",
+   "visible": true
+  },
+  {
+   "label": "민원신청",
+   "visible": true
+  },
+  {
+   "label": "비급여진료비 확인",
+   "visible": true
+  },
+  {
+   "label": "건강보험행정심판",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "찾아보기",
+   "visible": true
+  },
+  {
+   "label": "복지시설",
+   "visible": true
+  },
+  {
+   "label": "보건소 금연클리닉",
+   "visible": true
+  },
+  {
+   "label": "병원·약국",
+   "visible": true
+  },
+  {
+   "label": "휴일지킴이 약국",
+   "visible": true
+  },
+  {
+   "label": "응급실",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드로 이동하기",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드로 이동하기",
+   "visible": false
+  },
+  {
+   "label": "관련서비스",
+   "visible": true
+  },
+  {
+   "label": "코로나19 모든 정보는 이곳에서",
+   "visible": true
+  },
+  {
+   "label": "발달장애인의 병원 이용 안내",
+   "visible": true
+  },
+  {
+   "label": "한시생계지원 온라인 신청상태 조회",
+   "visible": true
+  },
+  {
+   "label": "사는 곳에 기반을 둔 지역사회통합돌봄",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드로 이동하기",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드로 이동하기",
+   "visible": false
+  },
+  {
+   "label": "제5차 국민연금 재정계산 바로가기",
+   "visible": true
+  },
+  {
+   "label": "블로그",
+   "visible": true
+  },
+  {
+   "label": "인스타그램",
+   "visible": true
+  },
+  {
+   "label": "페이스북",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "x",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드로 이동하기",
+   "visible": true
+  },
+  {
+   "label": "정지",
+   "visible": true
+  },
+  {
+   "label": "시작",
+   "visible": false
+  },
+  {
+   "label": "배너모음 더보기",
+   "visible": true
+  },
+  {
+   "label": "2050탄소중립녹색성장위원회",
+   "visible": true
+  },
+  {
+   "label": "한국보건복지인재원",
+   "visible": true
+  },
+  {
+   "label": "소비자24",
+   "visible": true
+  },
+  {
+   "label": "복지로",
+   "visible": true
+  },
+  {
+   "label": "한국사회보장정보원",
+   "visible": true
+  },
+  {
+   "label": "공공저작물 자유이용허락",
+   "visible": true
+  },
+  {
+   "label": "한 눈으로 보는 정부서비스 「정부24」",
+   "visible": true
+  },
+  {
+   "label": "문서24",
+   "visible": true
+  },
+  {
+   "label": "찾기 쉬운 생활법령정보",
+   "visible": true
+  },
+  {
+   "label": "자살예방상담전화 109",
+   "visible": true
+  },
+  {
+   "label": "e-나라지표",
+   "visible": true
+  },
+  {
+   "label": "사업별 홈페이지 목록 열기",
+   "visible": true
+  },
+  {
+   "label": "기초연금",
+   "visible": false
+  },
+  {
+   "label": "노인장기요양보험",
+   "visible": false
+  },
+  {
+   "label": "사회서비스전자바우처",
+   "visible": false
+  },
+  {
+   "label": "e하늘 장사종합정보",
+   "visible": false
+  },
+  {
+   "label": "보건복지상담센터",
+   "visible": false
+  },
+  {
+   "label": "보건복지부 자료실",
+   "visible": false
+  },
+  {
+   "label": "공공보건포털",
+   "visible": false
+  },
+  {
+   "label": "보건산업통계 홈페이지",
+   "visible": false
+  },
+  {
+   "label": "국가건강정보포털",
+   "visible": false
+  },
+  {
+   "label": "보건복지부 인·허가 민원신청",
+   "visible": false
+  },
+  {
+   "label": "장애인사회활동지원",
+   "visible": false
+  },
+  {
+   "label": "임신육아종합포털 아이사랑",
+   "visible": false
+  },
+  {
+   "label": "복지로",
+   "visible": false
+  },
+  {
+   "label": "사회보장위원회",
+   "visible": false
+  },
+  {
+   "label": "의사자추모관",
+   "visible": false
+  },
+  {
+   "label": "전자의무기록시스템(EMR) 인증",
+   "visible": false
+  },
+  {
+   "label": "보건복지부 지역사회 통합돌봄",
+   "visible": false
+  },
+  {
+   "label": "의료혁신 자료실",
+   "visible": false
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "외청 및 소속기관 홈페이지 목록 열기",
+   "visible": true
+  },
+  {
+   "label": "질병관리청",
+   "visible": false
+  },
+  {
+   "label": "국립정신건강센터",
+   "visible": false
+  },
+  {
+   "label": "국립나주병원",
+   "visible": false
+  },
+  {
+   "label": "국립부곡병원",
+   "visible": false
+  },
+  {
+   "label": "국립춘천병원",
+   "visible": false
+  },
+  {
+   "label": "국립공주병원",
+   "visible": false
+  },
+  {
+   "label": "국립소록도병원",
+   "visible": false
+  },
+  {
+   "label": "국립재활원",
+   "visible": false
+  },
+  {
+   "label": "국립장기조직혈액관리원",
+   "visible": false
+  },
+  {
+   "label": "오송생명과학단지지원센터",
+   "visible": false
+  },
+  {
+   "label": "국립망향의동산관리원",
+   "visible": false
+  },
+  {
+   "label": "건강보험분쟁조정위원회사무국",
+   "visible": false
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "관련기관 홈페이지 목록 열기",
+   "visible": true
+  },
+  {
+   "label": "국민연금공단",
+   "visible": false
+  },
+  {
+   "label": "건강보험심사평가원",
+   "visible": false
+  },
+  {
+   "label": "국민건강보험공단",
+   "visible": false
+  },
+  {
+   "label": "한국사회보장정보원",
+   "visible": false
+  },
+  {
+   "label": "국가생명윤리정책원",
+   "visible": false
+  },
+  {
+   "label": "국립암센터",
+   "visible": false
+  },
+  {
+   "label": "국립중앙의료원",
+   "visible": false
+  },
+  {
+   "label": "대구경북첨단의료산업진흥재단",
+   "visible": false
+  },
+  {
+   "label": "대한적십자사",
+   "visible": false
+  },
+  {
+   "label": "아동권리보장원",
+   "visible": false
+  },
+  {
+   "label": "오송첨단의료산업진흥재단",
+   "visible": false
+  },
+  {
+   "label": "의료기관평가인증원",
+   "visible": false
+  },
+  {
+   "label": "한국건강증진개발원",
+   "visible": false
+  },
+  {
+   "label": "한국공공조직은행",
+   "visible": false
+  },
+  {
+   "label": "한국국제보건의료재단",
+   "visible": false
+  },
+  {
+   "label": "한국노인인력개발원",
+   "visible": false
+  },
+  {
+   "label": "한국보건복지인재원",
+   "visible": false
+  },
+  {
+   "label": "한국보건산업진흥원",
+   "visible": false
+  },
+  {
+   "label": "한국보건의료연구원",
+   "visible": false
+  },
+  {
+   "label": "한국보건의료인국가시험원",
+   "visible": false
+  },
+  {
+   "label": "한국보건의료정보원",
+   "visible": false
+  },
+  {
+   "label": "한국사회복지협의회",
+   "visible": false
+  },
+  {
+   "label": "한국생명존중희망재단",
+   "visible": false
+  },
+  {
+   "label": "한국의료분쟁조정중재원",
+   "visible": false
+  },
+  {
+   "label": "한국자활복지개발원",
+   "visible": false
+  },
+  {
+   "label": "한국장기조직기증원",
+   "visible": false
+  },
+  {
+   "label": "한국장애인개발원",
+   "visible": false
+  },
+  {
+   "label": "한국한의약진흥원",
+   "visible": false
+  },
+  {
+   "label": "(재)한국장례문화진흥원",
+   "visible": false
+  },
+  {
+   "label": "중앙사회서비스원",
+   "visible": false
+  },
+  {
+   "label": "한국보건사회연구원",
+   "visible": false
+  },
+  {
+   "label": "OECD대한민국정책포털",
+   "visible": false
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "관련국외기관 홈페이지 목록 열기",
+   "visible": true
+  },
+  {
+   "label": "세계보건기구 WHO",
+   "visible": false
+  },
+  {
+   "label": "국제아동구호기금 UNICEF",
+   "visible": false
+  },
+  {
+   "label": "미국 보건복지부",
+   "visible": false
+  },
+  {
+   "label": "미국 식품의약국",
+   "visible": false
+  },
+  {
+   "label": "미국 약물남용 및 정신건강청",
+   "visible": false
+  },
+  {
+   "label": "미국 의학도서관",
+   "visible": false
+  },
+  {
+   "label": "약물중독 예방단체",
+   "visible": false
+  },
+  {
+   "label": "미국 암협회",
+   "visible": false
+  },
+  {
+   "label": "어린이암센터",
+   "visible": false
+  },
+  {
+   "label": "미국 인구연구소",
+   "visible": false
+  },
+  {
+   "label": "캐나다 약물남용 센터",
+   "visible": false
+  },
+  {
+   "label": "일본 후생노동성",
+   "visible": false
+  },
+  {
+   "label": "호주 보건복지부",
+   "visible": false
+  },
+  {
+   "label": "대만 보건부",
+   "visible": false
+  },
+  {
+   "label": "레이어 닫기",
+   "visible": false
+  },
+  {
+   "label": "보건복지상담센터 국번없이 129(무료)",
+   "visible": true
+  },
+  {
+   "label": "(상담센터 ARS 구성도)",
+   "visible": true
+  },
+  {
+   "label": "044-202-2118",
+   "visible": true
+  },
+  {
+   "label": "오시는길",
+   "visible": true
+  },
+  {
+   "label": "ㄱ~ㅎ색인",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 페이스북",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 x",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 유튜브",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 네이버블로그",
+   "visible": true
+  },
+  {
+   "label": "보건복지부 인스타그램",
+   "visible": true
+  },
+  {
+   "label": "이용안내",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "저작권정책",
+   "visible": true
+  },
+  {
+   "label": "정보구독",
+   "visible": true
+  },
+  {
+   "label": "웹 접근성 품질인증",
+   "visible": true
+  },
+  {
+   "label": "대한민국 정책브리핑",
+   "visible": true
+  },
+  {
+   "label": "정책브리핑 뉴스 더보기",
+   "visible": true
+  }
+ ]
+}

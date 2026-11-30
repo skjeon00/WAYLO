@@ -1,0 +1,2918 @@
+{
+ "url": "https://www.dongguk.edu/main",
+ "split": "train",
+ "labels": [
+  {
+   "label": "X",
+   "visible": false
+  },
+  {
+   "label": "네",
+   "visible": false
+  },
+  {
+   "label": "아니오",
+   "visible": false
+  },
+  {
+   "label": "디지털 역사관 홈페이지 바로가기",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 보지 않기 X",
+   "visible": true
+  },
+  {
+   "label": "Previous",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 상반기 현장실습 참여학생 모집 안내",
+   "visible": true
+  },
+  {
+   "label": "교직원 사칭 범죄 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "온라인 심리검사 프로그램 참여 안내",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 학생대표 정기선거 안내",
+   "visible": true
+  },
+  {
+   "label": "2026 동국대학교 홈페이지 홈페이지 만족도 조사 안내",
+   "visible": true
+  },
+  {
+   "label": "동국대학교 교내 복지매장 만족도 조사",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 상반기 현장실습 참여학생 모집 안내",
+   "visible": true
+  },
+  {
+   "label": "교직원 사칭 범죄 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "온라인 심리검사 프로그램 참여 안내",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 학생대표 정기선거 안내",
+   "visible": true
+  },
+  {
+   "label": "2026 동국대학교 홈페이지 홈페이지 만족도 조사 안내",
+   "visible": true
+  },
+  {
+   "label": "동국대학교 교내 복지매장 만족도 조사",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 상반기 현장실습 참여학생 모집 안내",
+   "visible": true
+  },
+  {
+   "label": "교직원 사칭 범죄 주의 안내",
+   "visible": true
+  },
+  {
+   "label": "온라인 심리검사 프로그램 참여 안내",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "오늘 하루 보지 않기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": false
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "푸터 바로가기",
+   "visible": false
+  },
+  {
+   "label": "동국대학교",
+   "visible": true
+  },
+  {
+   "label": "WISE캠퍼스",
+   "visible": true
+  },
+  {
+   "label": "의료원",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "불교동아리 소식",
+   "visible": true
+  },
+  {
+   "label": "공양기도문",
+   "visible": true
+  },
+  {
+   "label": "불교동아리 소식",
+   "visible": true
+  },
+  {
+   "label": "공양기도문",
+   "visible": true
+  },
+  {
+   "label": "POPUP",
+   "visible": true
+  },
+  {
+   "label": "KOR",
+   "visible": true
+  },
+  {
+   "label": "kor",
+   "visible": false
+  },
+  {
+   "label": "eng",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": false
+  },
+  {
+   "label": "# 학사일정",
+   "visible": false
+  },
+  {
+   "label": "# 장학금",
+   "visible": false
+  },
+  {
+   "label": "# 도서관",
+   "visible": false
+  },
+  {
+   "label": "# 증명서",
+   "visible": false
+  },
+  {
+   "label": "# 등록금",
+   "visible": false
+  },
+  {
+   "label": "# 수강신청",
+   "visible": false
+  },
+  {
+   "label": "# 기숙사",
+   "visible": false
+  },
+  {
+   "label": "# 졸업",
+   "visible": false
+  },
+  {
+   "label": "# 학과소개",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "메뉴",
+   "visible": false
+  },
+  {
+   "label": "#",
+   "visible": false
+  },
+  {
+   "label": "재학생",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "강의계획서",
+   "visible": false
+  },
+  {
+   "label": "e-class",
+   "visible": false
+  },
+  {
+   "label": "드림패스",
+   "visible": false
+  },
+  {
+   "label": "MPP 학습",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "해외우편",
+   "visible": false
+  },
+  {
+   "label": "취업센터",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "장학제도 가이드북",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "대관신청",
+   "visible": false
+  },
+  {
+   "label": "공학인증",
+   "visible": false
+  },
+  {
+   "label": "교수학습혁신센터",
+   "visible": false
+  },
+  {
+   "label": "nDRIMS",
+   "visible": false
+  },
+  {
+   "label": "정보서비스",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "e-class",
+   "visible": false
+  },
+  {
+   "label": "Portal",
+   "visible": false
+  },
+  {
+   "label": "nDRIMS",
+   "visible": false
+  },
+  {
+   "label": "Groupware",
+   "visible": false
+  },
+  {
+   "label": "교수학습혁신센터",
+   "visible": false
+  },
+  {
+   "label": "대관신청",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "교직원 경조사",
+   "visible": false
+  },
+  {
+   "label": "웹메일",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "졸업생",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "학내뉴스",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "e-class",
+   "visible": false
+  },
+  {
+   "label": "MPP 학습",
+   "visible": false
+  },
+  {
+   "label": "nDRIMS",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "해외우편",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "학부모",
+   "visible": false
+  },
+  {
+   "label": "DEIS(학부모포탈)",
+   "visible": false
+  },
+  {
+   "label": "해외교류(교환학생)",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "장학금",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "시험 및 성적",
+   "visible": false
+  },
+  {
+   "label": "휴학/복학",
+   "visible": false
+  },
+  {
+   "label": "전과/전공결정",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "학내뉴스",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "대학안내",
+   "visible": true
+  },
+  {
+   "label": "열린총장실",
+   "visible": false
+  },
+  {
+   "label": "총장인사말",
+   "visible": false
+  },
+  {
+   "label": "총장프로필",
+   "visible": false
+  },
+  {
+   "label": "현장스케치",
+   "visible": false
+  },
+  {
+   "label": "Message",
+   "visible": false
+  },
+  {
+   "label": "역대총장",
+   "visible": false
+  },
+  {
+   "label": "역사/이념",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "건학이념",
+   "visible": false
+  },
+  {
+   "label": "교훈",
+   "visible": false
+  },
+  {
+   "label": "교육목적 및 인재상",
+   "visible": false
+  },
+  {
+   "label": "120주년 기념사업",
+   "visible": false
+  },
+  {
+   "label": "디지털 역사관",
+   "visible": false
+  },
+  {
+   "label": "학교현황",
+   "visible": false
+  },
+  {
+   "label": "발전계획",
+   "visible": false
+  },
+  {
+   "label": "대학기구",
+   "visible": false
+  },
+  {
+   "label": "교직원/전화번호 찾기",
+   "visible": false
+  },
+  {
+   "label": "예결산공고",
+   "visible": false
+  },
+  {
+   "label": "기부금 명세서",
+   "visible": false
+  },
+  {
+   "label": "정보공시",
+   "visible": false
+  },
+  {
+   "label": "대학규정",
+   "visible": false
+  },
+  {
+   "label": "대학자체평가",
+   "visible": false
+  },
+  {
+   "label": "총장 업무추진비사용내역",
+   "visible": false
+  },
+  {
+   "label": "등록금심의위원회",
+   "visible": false
+  },
+  {
+   "label": "대학평의원회",
+   "visible": false
+  },
+  {
+   "label": "ESG위원회",
+   "visible": false
+  },
+  {
+   "label": "성평등계획(GEP)",
+   "visible": false
+  },
+  {
+   "label": "적립금 적립 및 사용현황",
+   "visible": false
+  },
+  {
+   "label": "동국상징",
+   "visible": false
+  },
+  {
+   "label": "상징",
+   "visible": false
+  },
+  {
+   "label": "UI다운로드",
+   "visible": false
+  },
+  {
+   "label": "교가/응원가",
+   "visible": false
+  },
+  {
+   "label": "동국체(폰트 다운로드)",
+   "visible": false
+  },
+  {
+   "label": "건학 120주년 기념사업 엠블럼",
+   "visible": false
+  },
+  {
+   "label": "학교법인",
+   "visible": false
+  },
+  {
+   "label": "법인 홈페이지 바로가기",
+   "visible": false
+  },
+  {
+   "label": "역대이사장",
+   "visible": false
+  },
+  {
+   "label": "임원",
+   "visible": false
+  },
+  {
+   "label": "이사장인사말",
+   "visible": false
+  },
+  {
+   "label": "이사장 전법스케치",
+   "visible": false
+  },
+  {
+   "label": "법인기구표",
+   "visible": false
+  },
+  {
+   "label": "법인조직",
+   "visible": false
+  },
+  {
+   "label": "안전·보건 경영방침 및 목표",
+   "visible": false
+  },
+  {
+   "label": "산하교육기관",
+   "visible": false
+  },
+  {
+   "label": "이사회 회의록",
+   "visible": false
+  },
+  {
+   "label": "법인 소식",
+   "visible": false
+  },
+  {
+   "label": "이사장 업무추진비사용내역",
+   "visible": false
+  },
+  {
+   "label": "적립금 적립 및 사용현황",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스안내",
+   "visible": false
+  },
+  {
+   "label": "서울캠퍼스 오시는 길",
+   "visible": false
+  },
+  {
+   "label": "바이오메디캠퍼스 오시는 길",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 명소",
+   "visible": false
+  },
+  {
+   "label": "교내홈페이지 검색",
+   "visible": false
+  },
+  {
+   "label": "학생홍보대사 동감",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 투어 신청",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "일반공지",
+   "visible": false
+  },
+  {
+   "label": "학사공지",
+   "visible": false
+  },
+  {
+   "label": "입시공지",
+   "visible": false
+  },
+  {
+   "label": "장학공지",
+   "visible": false
+  },
+  {
+   "label": "입찰공지",
+   "visible": false
+  },
+  {
+   "label": "연구공지",
+   "visible": false
+  },
+  {
+   "label": "국제교류공지",
+   "visible": false
+  },
+  {
+   "label": "유학생공지",
+   "visible": false
+  },
+  {
+   "label": "학술공지",
+   "visible": false
+  },
+  {
+   "label": "안전공지",
+   "visible": false
+  },
+  {
+   "label": "행사공지",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "교원채용",
+   "visible": false
+  },
+  {
+   "label": "직원채용",
+   "visible": false
+  },
+  {
+   "label": "기타채용",
+   "visible": false
+  },
+  {
+   "label": "홍보 자료실",
+   "visible": false
+  },
+  {
+   "label": "수시/정시 포스터",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "동국 갤러리",
+   "visible": false
+  },
+  {
+   "label": "건학위원회",
+   "visible": false
+  },
+  {
+   "label": "고문인사말",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "조직",
+   "visible": false
+  },
+  {
+   "label": "지역미래불자육성장학",
+   "visible": false
+  },
+  {
+   "label": "건학위소식",
+   "visible": false
+  },
+  {
+   "label": "공양기도문",
+   "visible": false
+  },
+  {
+   "label": "불교동아리 소식",
+   "visible": false
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "학부입학",
+   "visible": false
+  },
+  {
+   "label": "입학처 바로가기",
+   "visible": false
+  },
+  {
+   "label": "수시모집",
+   "visible": false
+  },
+  {
+   "label": "정시모집",
+   "visible": false
+  },
+  {
+   "label": "재외국민",
+   "visible": false
+  },
+  {
+   "label": "편입학",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학안내",
+   "visible": false
+  },
+  {
+   "label": "미래융합대학 입학안내",
+   "visible": false
+  },
+  {
+   "label": "입학도우미·상담실",
+   "visible": false
+  },
+  {
+   "label": "동국소개",
+   "visible": false
+  },
+  {
+   "label": "대학원입학",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "영상대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원(MBA)",
+   "visible": false
+  },
+  {
+   "label": "불교대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "언론정보대학원",
+   "visible": false
+  },
+  {
+   "label": "문화예술대학원",
+   "visible": false
+  },
+  {
+   "label": "국제정보보호대학원",
+   "visible": false
+  },
+  {
+   "label": "법무대학원",
+   "visible": false
+  },
+  {
+   "label": "경찰사법대학원",
+   "visible": false
+  },
+  {
+   "label": "교육서비스과학대학원",
+   "visible": false
+  },
+  {
+   "label": "글로벌인문융합대학원",
+   "visible": false
+  },
+  {
+   "label": "미래융합대학원",
+   "visible": false
+  },
+  {
+   "label": "외국인 입학안내",
+   "visible": false
+  },
+  {
+   "label": "미래융합교육원입학",
+   "visible": false
+  },
+  {
+   "label": "미래융합교육원 소개",
+   "visible": false
+  },
+  {
+   "label": "학점은행 교육과정(학사학위)",
+   "visible": false
+  },
+  {
+   "label": "평생교육 과정",
+   "visible": false
+  },
+  {
+   "label": "원격평생교육(위드캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "학점은행 원서접수",
+   "visible": false
+  },
+  {
+   "label": "평생교육 원서접수",
+   "visible": false
+  },
+  {
+   "label": "평생교육 홍보관",
+   "visible": false
+  },
+  {
+   "label": "대학/대학원",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": false
+  },
+  {
+   "label": "불교대학",
+   "visible": false
+  },
+  {
+   "label": "문과대학",
+   "visible": false
+  },
+  {
+   "label": "이과대학",
+   "visible": false
+  },
+  {
+   "label": "법과대학",
+   "visible": false
+  },
+  {
+   "label": "사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "경찰사법대학",
+   "visible": false
+  },
+  {
+   "label": "경영대학",
+   "visible": false
+  },
+  {
+   "label": "바이오시스템대학",
+   "visible": false
+  },
+  {
+   "label": "공과대학",
+   "visible": false
+  },
+  {
+   "label": "첨단융합대학",
+   "visible": false
+  },
+  {
+   "label": "사범대학",
+   "visible": false
+  },
+  {
+   "label": "예술대학",
+   "visible": false
+  },
+  {
+   "label": "약학대학",
+   "visible": false
+  },
+  {
+   "label": "미래융합대학",
+   "visible": false
+  },
+  {
+   "label": "열린전공학부",
+   "visible": false
+  },
+  {
+   "label": "다르마칼리지",
+   "visible": false
+  },
+  {
+   "label": "마중대학/마중학과",
+   "visible": false
+  },
+  {
+   "label": "나노디그리",
+   "visible": false
+  },
+  {
+   "label": "마이크로디그리",
+   "visible": false
+  },
+  {
+   "label": "다전공",
+   "visible": false
+  },
+  {
+   "label": "모듈-트랙 교육과정",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "대학원",
+   "visible": false
+  },
+  {
+   "label": "영상대학원",
+   "visible": false
+  },
+  {
+   "label": "경영전문대학원(MBA)",
+   "visible": false
+  },
+  {
+   "label": "불교대학원",
+   "visible": false
+  },
+  {
+   "label": "행정대학원",
+   "visible": false
+  },
+  {
+   "label": "교육대학원",
+   "visible": false
+  },
+  {
+   "label": "언론정보대학원",
+   "visible": false
+  },
+  {
+   "label": "문화예술대학원",
+   "visible": false
+  },
+  {
+   "label": "국제정보보호대학원",
+   "visible": false
+  },
+  {
+   "label": "법무대학원",
+   "visible": false
+  },
+  {
+   "label": "경찰사법대학원",
+   "visible": false
+  },
+  {
+   "label": "교육서비스과학대학원",
+   "visible": false
+  },
+  {
+   "label": "글로벌인문융합대학원",
+   "visible": false
+  },
+  {
+   "label": "미래융합대학원",
+   "visible": false
+  },
+  {
+   "label": "부속교육기관",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원",
+   "visible": false
+  },
+  {
+   "label": "과학영재교육원",
+   "visible": false
+  },
+  {
+   "label": "만해마을수련원",
+   "visible": false
+  },
+  {
+   "label": "SW교육원",
+   "visible": false
+  },
+  {
+   "label": "취업/창업/역량/봉사",
+   "visible": true
+  },
+  {
+   "label": "취업팀",
+   "visible": false
+  },
+  {
+   "label": "취업팀 소개",
+   "visible": false
+  },
+  {
+   "label": "취업프로그램(시스템 로그인)",
+   "visible": false
+  },
+  {
+   "label": "현장실습지원센터/IPP사업단",
+   "visible": false
+  },
+  {
+   "label": "현장실습(계절/학기)",
+   "visible": false
+  },
+  {
+   "label": "일학습병행",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "부서소개",
+   "visible": false
+  },
+  {
+   "label": "학생역량개발팀",
+   "visible": false
+  },
+  {
+   "label": "학생역량개발팀 소개",
+   "visible": false
+  },
+  {
+   "label": "역량개발체계",
+   "visible": false
+  },
+  {
+   "label": "Dream PATH",
+   "visible": false
+  },
+  {
+   "label": "동국108리더스",
+   "visible": false
+  },
+  {
+   "label": "비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "창업기술본부",
+   "visible": false
+  },
+  {
+   "label": "창업기술본부 소개",
+   "visible": false
+  },
+  {
+   "label": "창업보육",
+   "visible": false
+  },
+  {
+   "label": "창업기술본부 공지사항",
+   "visible": false
+  },
+  {
+   "label": "창업기술본부 소식",
+   "visible": false
+  },
+  {
+   "label": "메이커스페이스",
+   "visible": false
+  },
+  {
+   "label": "카운슬링센터",
+   "visible": false
+  },
+  {
+   "label": "카운슬링센터소개",
+   "visible": false
+  },
+  {
+   "label": "심리상담",
+   "visible": false
+  },
+  {
+   "label": "심리검사",
+   "visible": false
+  },
+  {
+   "label": "자가진단",
+   "visible": false
+  },
+  {
+   "label": "참사람사회공헌센터",
+   "visible": false
+  },
+  {
+   "label": "사회공헌센터 소개",
+   "visible": false
+  },
+  {
+   "label": "사회봉사교과목(학점봉사)",
+   "visible": false
+  },
+  {
+   "label": "해외봉사",
+   "visible": false
+  },
+  {
+   "label": "국내봉사",
+   "visible": false
+  },
+  {
+   "label": "사회공헌센터 공지사항",
+   "visible": false
+  },
+  {
+   "label": "창업교육센터",
+   "visible": false
+  },
+  {
+   "label": "창업교육센터 소개",
+   "visible": false
+  },
+  {
+   "label": "창업교과",
+   "visible": false
+  },
+  {
+   "label": "창업비교과",
+   "visible": false
+  },
+  {
+   "label": "DER(온라인 창업교육)",
+   "visible": false
+  },
+  {
+   "label": "창업휴학제",
+   "visible": false
+  },
+  {
+   "label": "창업대체학점인정제",
+   "visible": false
+  },
+  {
+   "label": "창업동아리",
+   "visible": false
+  },
+  {
+   "label": "창업교육센터 공지사항",
+   "visible": false
+  },
+  {
+   "label": "BMC 학생지원팀",
+   "visible": false
+  },
+  {
+   "label": "BMC 학생지원팀 소개",
+   "visible": false
+  },
+  {
+   "label": "Dream PATH(시스템 로그인)",
+   "visible": false
+  },
+  {
+   "label": "BMC 비교과프로그램",
+   "visible": false
+  },
+  {
+   "label": "BMC 학생행사",
+   "visible": false
+  },
+  {
+   "label": "학사/생활/장학",
+   "visible": true
+  },
+  {
+   "label": "학사센터",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "학칙/규칙",
+   "visible": false
+  },
+  {
+   "label": "교육과정",
+   "visible": false
+  },
+  {
+   "label": "융합교육 안내",
+   "visible": false
+  },
+  {
+   "label": "교육윤리헌장",
+   "visible": false
+  },
+  {
+   "label": "등록금",
+   "visible": false
+  },
+  {
+   "label": "시간표 및 강의계획서",
+   "visible": false
+  },
+  {
+   "label": "강의평가 및 공개제도",
+   "visible": false
+  },
+  {
+   "label": "학사제도",
+   "visible": false
+  },
+  {
+   "label": "국내학점교류",
+   "visible": false
+  },
+  {
+   "label": "교육인증",
+   "visible": false
+  },
+  {
+   "label": "공학교육인증제",
+   "visible": false
+  },
+  {
+   "label": "학사양식함",
+   "visible": false
+  },
+  {
+   "label": "세계로가는 동국",
+   "visible": false
+  },
+  {
+   "label": "전공가이드북",
+   "visible": false
+  },
+  {
+   "label": "공개교육자료(OER)",
+   "visible": false
+  },
+  {
+   "label": "생활센터",
+   "visible": false
+  },
+  {
+   "label": "신입생 대학생활 안내",
+   "visible": false
+  },
+  {
+   "label": "학생자치기구",
+   "visible": false
+  },
+  {
+   "label": "병사/예비군/학군단",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "건강증진센터",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴(생협)",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴(남산학사)",
+   "visible": false
+  },
+  {
+   "label": "오늘의 메뉴(D-Flex)",
+   "visible": false
+  },
+  {
+   "label": "생협 및 교내 복지매장",
+   "visible": false
+  },
+  {
+   "label": "정보서비스(디지털정보처)",
+   "visible": false
+  },
+  {
+   "label": "시설민원접수",
+   "visible": false
+  },
+  {
+   "label": "주차안내",
+   "visible": false
+  },
+  {
+   "label": "장학센터",
+   "visible": false
+  },
+  {
+   "label": "장학제도 안내",
+   "visible": false
+  },
+  {
+   "label": "근로장학제도 안내",
+   "visible": false
+  },
+  {
+   "label": "근로장학공고게시판",
+   "visible": false
+  },
+  {
+   "label": "자료실",
+   "visible": false
+  },
+  {
+   "label": "신편입생 안내",
+   "visible": false
+  },
+  {
+   "label": "신편입생 원스탑 안내",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "연구/산학",
+   "visible": true
+  },
+  {
+   "label": "연구성과",
+   "visible": false
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "ScholarWorks",
+   "visible": false
+  },
+  {
+   "label": "PURE",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "인사말",
+   "visible": false
+  },
+  {
+   "label": "설립목적",
+   "visible": false
+  },
+  {
+   "label": "연혁",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "규정(정관)",
+   "visible": false
+  },
+  {
+   "label": "오시는길",
+   "visible": false
+  },
+  {
+   "label": "연구기관",
+   "visible": false
+  },
+  {
+   "label": "건학연구기관",
+   "visible": false
+  },
+  {
+   "label": "전략연구기관",
+   "visible": false
+  },
+  {
+   "label": "일반연구기관",
+   "visible": false
+  },
+  {
+   "label": "대형국책사업단",
+   "visible": false
+  },
+  {
+   "label": "국가지원연구센터",
+   "visible": false
+  },
+  {
+   "label": "BK21 FOUR 사업단",
+   "visible": false
+  },
+  {
+   "label": "첨단산업 인재양성 부트캠프 사업단",
+   "visible": false
+  },
+  {
+   "label": "앵커사업단",
+   "visible": false
+  },
+  {
+   "label": "서울앵커사업단",
+   "visible": false
+  },
+  {
+   "label": "경기앵커사업단",
+   "visible": false
+  },
+  {
+   "label": "연구정보",
+   "visible": false
+  },
+  {
+   "label": "연구지원제도",
+   "visible": false
+  },
+  {
+   "label": "국제·교류",
+   "visible": true
+  },
+  {
+   "label": "국제처",
+   "visible": false
+  },
+  {
+   "label": "국제처 소개",
+   "visible": false
+  },
+  {
+   "label": "글로벌교류팀",
+   "visible": false
+  },
+  {
+   "label": "글로벌학생팀",
+   "visible": false
+  },
+  {
+   "label": "포토갤러리",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원 소개",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원 한국어 정규과정",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원 한국어 단기과정",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원 공지사항",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원 갤러리",
+   "visible": false
+  },
+  {
+   "label": "국제교류공지",
+   "visible": false
+  },
+  {
+   "label": "유학생공지",
+   "visible": false
+  },
+  {
+   "label": "CS광장/시설대관",
+   "visible": true
+  },
+  {
+   "label": "학생서비스센터",
+   "visible": false
+  },
+  {
+   "label": "학생서비스센터 소개",
+   "visible": false
+  },
+  {
+   "label": "CS공지",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "학생증발급",
+   "visible": false
+  },
+  {
+   "label": "분실물습득",
+   "visible": false
+  },
+  {
+   "label": "분실물신고",
+   "visible": false
+  },
+  {
+   "label": "우산대여",
+   "visible": false
+  },
+  {
+   "label": "FAX송수신",
+   "visible": false
+  },
+  {
+   "label": "스캔",
+   "visible": false
+  },
+  {
+   "label": "휴대폰충전",
+   "visible": false
+  },
+  {
+   "label": "CS톡",
+   "visible": false
+  },
+  {
+   "label": "커뮤니티",
+   "visible": false
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "소통·공감",
+   "visible": false
+  },
+  {
+   "label": "알림사항",
+   "visible": false
+  },
+  {
+   "label": "벼룩시장",
+   "visible": false
+  },
+  {
+   "label": "하숙/자취",
+   "visible": false
+  },
+  {
+   "label": "교직원 경조사",
+   "visible": false
+  },
+  {
+   "label": "시설대관",
+   "visible": false
+  },
+  {
+   "label": "신문고",
+   "visible": false
+  },
+  {
+   "label": "동국소식",
+   "visible": true
+  },
+  {
+   "label": "뉴스",
+   "visible": false
+  },
+  {
+   "label": "학교소식",
+   "visible": false
+  },
+  {
+   "label": "학술·연구",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "동문소식",
+   "visible": false
+  },
+  {
+   "label": "입시소식",
+   "visible": false
+  },
+  {
+   "label": "학교행사",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "언론에 비친 동국",
+   "visible": false
+  },
+  {
+   "label": "Webzine",
+   "visible": false
+  },
+  {
+   "label": "주간동국소식",
+   "visible": false
+  },
+  {
+   "label": "커리어웹진 JOB談",
+   "visible": false
+  },
+  {
+   "label": "동국혁신 News Letter",
+   "visible": false
+  },
+  {
+   "label": "참사람사회공헌센터 웹진",
+   "visible": false
+  },
+  {
+   "label": "CAN(Campus Administration News)",
+   "visible": false
+  },
+  {
+   "label": "동국법학보",
+   "visible": false
+  },
+  {
+   "label": "학내언론사",
+   "visible": false
+  },
+  {
+   "label": "동대신문",
+   "visible": false
+  },
+  {
+   "label": "교육방송국",
+   "visible": false
+  },
+  {
+   "label": "영자신문사",
+   "visible": false
+  },
+  {
+   "label": "동국대학원신문",
+   "visible": false
+  },
+  {
+   "label": "SNS",
+   "visible": false
+  },
+  {
+   "label": "유튜브",
+   "visible": false
+  },
+  {
+   "label": "인스타그램",
+   "visible": false
+  },
+  {
+   "label": "블로그",
+   "visible": false
+  },
+  {
+   "label": "홍보 제안",
+   "visible": false
+  },
+  {
+   "label": "동국 홍보 제안",
+   "visible": false
+  },
+  {
+   "label": "NDRIMS",
+   "visible": true
+  },
+  {
+   "label": "DREAM PATH",
+   "visible": true
+  },
+  {
+   "label": "GROUPWARE",
+   "visible": true
+  },
+  {
+   "label": "PORTAL",
+   "visible": true
+  },
+  {
+   "label": "GMAIL/M365",
+   "visible": true
+  },
+  {
+   "label": "WEBMAIL",
+   "visible": true
+  },
+  {
+   "label": "SITEMAP",
+   "visible": true
+  },
+  {
+   "label": "재학생",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "강의계획서",
+   "visible": false
+  },
+  {
+   "label": "e-Class",
+   "visible": false
+  },
+  {
+   "label": "드림패스",
+   "visible": false
+  },
+  {
+   "label": "MPP 학습",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "해외우편",
+   "visible": false
+  },
+  {
+   "label": "취업팀",
+   "visible": false
+  },
+  {
+   "label": "현장실습",
+   "visible": false
+  },
+  {
+   "label": "장학제도 가이드북",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "대관신청",
+   "visible": false
+  },
+  {
+   "label": "공학인증",
+   "visible": false
+  },
+  {
+   "label": "교수학습혁신센터",
+   "visible": false
+  },
+  {
+   "label": "nDRIMS",
+   "visible": false
+  },
+  {
+   "label": "정보서비스",
+   "visible": false
+  },
+  {
+   "label": "소통·공감",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "e-Class",
+   "visible": false
+  },
+  {
+   "label": "PORTAL",
+   "visible": false
+  },
+  {
+   "label": "nDRIMS",
+   "visible": false
+  },
+  {
+   "label": "GROUPWARE",
+   "visible": false
+  },
+  {
+   "label": "교수학습혁신센터",
+   "visible": false
+  },
+  {
+   "label": "대관신청",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "교직원 경조사",
+   "visible": false
+  },
+  {
+   "label": "웹메일",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "졸업생",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "학내 뉴스",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "e-Class",
+   "visible": false
+  },
+  {
+   "label": "MPP 학습",
+   "visible": false
+  },
+  {
+   "label": "nDRIMS",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": false
+  },
+  {
+   "label": "해외우편",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "학부모",
+   "visible": true
+  },
+  {
+   "label": "DEIS(학부모포탈)",
+   "visible": false
+  },
+  {
+   "label": "해외교류(교환학생)",
+   "visible": false
+  },
+  {
+   "label": "학사일정",
+   "visible": false
+  },
+  {
+   "label": "장학금",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "시험 및 성적",
+   "visible": false
+  },
+  {
+   "label": "휴학/복학",
+   "visible": false
+  },
+  {
+   "label": "전과/전공결정",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "학내뉴스",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "연구 성과",
+   "visible": true
+  },
+  {
+   "label": "연구소식",
+   "visible": false
+  },
+  {
+   "label": "ScholarWorks",
+   "visible": false
+  },
+  {
+   "label": "PURE",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "온라인 민원",
+   "visible": true
+  },
+  {
+   "label": "Q&A",
+   "visible": false
+  },
+  {
+   "label": "시설민원접수",
+   "visible": false
+  },
+  {
+   "label": "신문고",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "증명서발급",
+   "visible": true
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "교원채용",
+   "visible": false
+  },
+  {
+   "label": "직원채용",
+   "visible": false
+  },
+  {
+   "label": "기타채용",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스 투어 신청",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는길",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "메인배너1",
+   "visible": true
+  },
+  {
+   "label": "기부",
+   "visible": true
+  },
+  {
+   "label": "교육",
+   "visible": true
+  },
+  {
+   "label": "2026 대학혁신지원사업 평가 S등급 3년 연속 최우수 등급 획득",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "동국대 북한학연구소 위성정보와 공간분석으로 북한 재해·재난 취약공간 연구",
+   "visible": false
+  },
+  {
+   "label": "Previous",
+   "visible": true
+  },
+  {
+   "label": "'2026 자비나눔 쌀 전달 봉사활동'…소외이웃에 쌀 480kg 전달",
+   "visible": true
+  },
+  {
+   "label": "일본학연구소, HK3.0사업단 출범식…5개 권역 한인 디아스포라 연구",
+   "visible": true
+  },
+  {
+   "label": "생명과학과 이민호 교수,부총리 겸 과학기술정보통신부 장관 표창",
+   "visible": true
+  },
+  {
+   "label": "교수불자 200명과 '불자교수회 수계법회' 봉행… 교원 대상 첫 수계법회",
+   "visible": true
+  },
+  {
+   "label": "2026 융합포럼 성료… 바이오·약학·의학·공학 분야 연구역량 결집",
+   "visible": true
+  },
+  {
+   "label": "제4회 동국인 한마음 페스티벌 성료…가을 남산 함께 즐기는 문화 축제",
+   "visible": true
+  },
+  {
+   "label": "'2026 자비나눔 쌀 전달 봉사활동'…소외이웃에 쌀 480kg 전달",
+   "visible": true
+  },
+  {
+   "label": "일본학연구소, HK3.0사업단 출범식…5개 권역 한인 디아스포라 연구",
+   "visible": true
+  },
+  {
+   "label": "생명과학과 이민호 교수,부총리 겸 과학기술정보통신부 장관 표창",
+   "visible": true
+  },
+  {
+   "label": "교수불자 200명과 '불자교수회 수계법회' 봉행… 교원 대상 첫 수계법회",
+   "visible": true
+  },
+  {
+   "label": "2026 융합포럼 성료… 바이오·약학·의학·공학 분야 연구역량 결집",
+   "visible": true
+  },
+  {
+   "label": "제4회 동국인 한마음 페스티벌 성료…가을 남산 함께 즐기는 문화 축제",
+   "visible": true
+  },
+  {
+   "label": "Next",
+   "visible": true
+  },
+  {
+   "label": "일반",
+   "visible": true
+  },
+  {
+   "label": "일반공지 더보기",
+   "visible": true
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "2026학년도 겨울 계절학기 강서대학교 수학 안내 2026.11.18.",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 겨울 계절학기 명지대학교 수학 안내 2026.11.17.",
+   "visible": false
+  },
+  {
+   "label": "12월 1차 모의토익 응시 및 성적확인 방법 안내 2026.11.16.",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 겨울 계절학기 홍익대학교 수학 안내 2026.11.12.",
+   "visible": false
+  },
+  {
+   "label": "2026학년도 2학기 탐색학점제 시행 안내 2026.11.12.",
+   "visible": false
+  },
+  {
+   "label": "학사공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "[홍보] 2027학년도 강남장학회 장학생 선발 안내 2026.11.13.",
+   "visible": false
+  },
+  {
+   "label": "현곡 정우스님 지역미래불자육성장학 장학생 선발 안내 2026.11.04.",
+   "visible": false
+  },
+  {
+   "label": "장학공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "입학공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "연구",
+   "visible": true
+  },
+  {
+   "label": "연구공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "교류",
+   "visible": true
+  },
+  {
+   "label": "2027학년도 1학기 오도행장학 장학생 선발 안내 2026.10.30.",
+   "visible": false
+  },
+  {
+   "label": "2026 동계 일본 세츠난대학 단기연수 참가자 선발 2026.10.22.",
+   "visible": false
+  },
+  {
+   "label": "교류공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "유학생",
+   "visible": true
+  },
+  {
+   "label": "제18회 동국대학교 나란다축제 유학생 신청 안내 2026.11.20.",
+   "visible": false
+  },
+  {
+   "label": "TOPIK 4급 이상 성적표 제출 안내 2026.11.16.",
+   "visible": false
+  },
+  {
+   "label": "2026 서울 외국인 취업채용박람회 2026.11.13.",
+   "visible": false
+  },
+  {
+   "label": "유학생공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "학술",
+   "visible": true
+  },
+  {
+   "label": "2026년 수도권교양교육협의회 학술세미나 안내! 2026.09.28.",
+   "visible": false
+  },
+  {
+   "label": "남산학연구소 2026남산포럼 학술발표 안내 2026.09.28.",
+   "visible": false
+  },
+  {
+   "label": "학술공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "행사",
+   "visible": true
+  },
+  {
+   "label": "행사공지 더보기",
+   "visible": false
+  },
+  {
+   "label": "알림",
+   "visible": true
+  },
+  {
+   "label": "서울대학교 교수들이 만든 안과 더원서울안과 2026.11.20.",
+   "visible": false
+  },
+  {
+   "label": "2026 고삐 풀린 광고제 <발효> 2026.11.09.",
+   "visible": false
+  },
+  {
+   "label": "서울미래인재재단 대표 캐릭터 공모전 안내 2026.11.05.",
+   "visible": false
+  },
+  {
+   "label": "알림사항 더보기",
+   "visible": false
+  },
+  {
+   "label": "봉사",
+   "visible": true
+  },
+  {
+   "label": "11월 17일(화) 헌혈버스 시행 안내 2026.11.16.",
+   "visible": false
+  },
+  {
+   "label": "2026 가을학기 사회봉사교과목 참여학생 후기모음 2026.11.02.",
+   "visible": false
+  },
+  {
+   "label": "2026 가을학기 사회봉사교과목 평가회 안내 2026.10.22.",
+   "visible": false
+  },
+  {
+   "label": "선정고등학교 진로적성멘토링 봉사학생 모집 2026.10.20.",
+   "visible": false
+  },
+  {
+   "label": "봉사 더보기",
+   "visible": false
+  },
+  {
+   "label": "취업",
+   "visible": true
+  },
+  {
+   "label": "전과(전공변경) 신청",
+   "visible": true
+  },
+  {
+   "label": "학사일정 더보기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "드림패스",
+   "visible": true
+  },
+  {
+   "label": "증명서발급",
+   "visible": true
+  },
+  {
+   "label": "교직원찾기",
+   "visible": true
+  },
+  {
+   "label": "동국개방형학습플랫폼",
+   "visible": true
+  },
+  {
+   "label": "e-class",
+   "visible": true
+  },
+  {
+   "label": "채용공고",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  },
+  {
+   "label": "홍보영상",
+   "visible": true
+  },
+  {
+   "label": "유튜브",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": false
+  },
+  {
+   "label": "다음",
+   "visible": false
+  },
+  {
+   "label": "인스타",
+   "visible": true
+  },
+  {
+   "label": "동국대학교 챗봇 서비스 열기",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": false
+  },
+  {
+   "label": "TOP",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "개인정보 목적외 이용·제공대장",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "입찰공고",
+   "visible": true
+  },
+  {
+   "label": "관련기관",
+   "visible": true
+  },
+  {
+   "label": "DUICA",
+   "visible": false
+  },
+  {
+   "label": "현장실습지원센터/IPP사업단",
+   "visible": false
+  },
+  {
+   "label": "IT융합교육센터",
+   "visible": false
+  },
+  {
+   "label": "SW교육원",
+   "visible": false
+  },
+  {
+   "label": "건강증진센터",
+   "visible": false
+  },
+  {
+   "label": "경기앵커사업단",
+   "visible": false
+  },
+  {
+   "label": "고양학사",
+   "visible": false
+  },
+  {
+   "label": "공용기기원",
+   "visible": false
+  },
+  {
+   "label": "공학교육혁신센터",
+   "visible": false
+  },
+  {
+   "label": "과학영재교육원",
+   "visible": false
+  },
+  {
+   "label": "교수학습혁신센터",
+   "visible": false
+  },
+  {
+   "label": "남산학사",
+   "visible": false
+  },
+  {
+   "label": "다르마칼리지",
+   "visible": false
+  },
+  {
+   "label": "대학미디어센터",
+   "visible": false
+  },
+  {
+   "label": "대학혁신지원사업단",
+   "visible": false
+  },
+  {
+   "label": "동국역경원",
+   "visible": false
+  },
+  {
+   "label": "만해마을캠퍼스 교육원",
+   "visible": false
+  },
+  {
+   "label": "미래융합교육원",
+   "visible": false
+  },
+  {
+   "label": "바이오메디캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "반도체 인재양성 부트캠프 사업단",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "생활협동조합",
+   "visible": false
+  },
+  {
+   "label": "서울앵커사업단",
+   "visible": false
+  },
+  {
+   "label": "원격미래융합교육원(위드캠퍼스)",
+   "visible": false
+  },
+  {
+   "label": "의료원",
+   "visible": false
+  },
+  {
+   "label": "이차전지 인재양성 부트캠프 사업단",
+   "visible": false
+  },
+  {
+   "label": "이해랑예술극장",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "입학처",
+   "visible": false
+  },
+  {
+   "label": "자율사물(AT)사업단",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "정각원",
+   "visible": false
+  },
+  {
+   "label": "중앙도서관",
+   "visible": false
+  },
+  {
+   "label": "참사람사회공헌센터",
+   "visible": false
+  },
+  {
+   "label": "창업기술원",
+   "visible": false
+  },
+  {
+   "label": "총동창회",
+   "visible": false
+  },
+  {
+   "label": "출판문화원",
+   "visible": false
+  },
+  {
+   "label": "취업팀",
+   "visible": false
+  },
+  {
+   "label": "카운슬링센터",
+   "visible": false
+  },
+  {
+   "label": "한국어교육원",
+   "visible": false
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "불교대학",
+   "visible": true
+  },
+  {
+   "label": "문과대학",
+   "visible": true
+  },
+  {
+   "label": "이과대학",
+   "visible": true
+  },
+  {
+   "label": "법과대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "경찰사법대학",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "바이오시스템대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "첨단융합대학",
+   "visible": true
+  },
+  {
+   "label": "사범대학",
+   "visible": true
+  },
+  {
+   "label": "예술대학",
+   "visible": true
+  },
+  {
+   "label": "약학대학",
+   "visible": true
+  },
+  {
+   "label": "미래융합대학",
+   "visible": true
+  },
+  {
+   "label": "열린전공학부",
+   "visible": true
+  },
+  {
+   "label": "다르마칼리지",
+   "visible": true
+  },
+  {
+   "label": "마중대학/마중학과",
+   "visible": true
+  },
+  {
+   "label": "나노디그리",
+   "visible": true
+  },
+  {
+   "label": "마이크로디그리",
+   "visible": true
+  },
+  {
+   "label": "다전공",
+   "visible": true
+  },
+  {
+   "label": "모듈-트랙 교육과정",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "영상대학원",
+   "visible": true
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": true
+  },
+  {
+   "label": "불교대학원",
+   "visible": true
+  },
+  {
+   "label": "행정대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "언론정보대학원",
+   "visible": true
+  },
+  {
+   "label": "문화예술대학원",
+   "visible": true
+  },
+  {
+   "label": "국제정보보호대학원",
+   "visible": true
+  },
+  {
+   "label": "법무대학원",
+   "visible": true
+  },
+  {
+   "label": "경찰사법대학원",
+   "visible": true
+  },
+  {
+   "label": "교육서비스과학대학원",
+   "visible": true
+  },
+  {
+   "label": "글로벌인문융합대학원",
+   "visible": true
+  },
+  {
+   "label": "미래융합대학원",
+   "visible": true
+  },
+  {
+   "label": "부속교육기관",
+   "visible": true
+  },
+  {
+   "label": "한국어교육원",
+   "visible": true
+  },
+  {
+   "label": "과학영재교육원",
+   "visible": true
+  },
+  {
+   "label": "만해마을캠퍼스 교육원",
+   "visible": true
+  },
+  {
+   "label": "미래융합교육원",
+   "visible": true
+  },
+  {
+   "label": "원격미래융합교육원(위드캠퍼스)",
+   "visible": true
+  },
+  {
+   "label": "부속기관",
+   "visible": true
+  },
+  {
+   "label": "박물관",
+   "visible": true
+  },
+  {
+   "label": "대학미디어센터",
+   "visible": true
+  },
+  {
+   "label": "남산학사",
+   "visible": true
+  },
+  {
+   "label": "고양학사",
+   "visible": true
+  },
+  {
+   "label": "행정부서",
+   "visible": true
+  },
+  {
+   "label": "입학처",
+   "visible": true
+  },
+  {
+   "label": "중앙도서관",
+   "visible": true
+  },
+  {
+   "label": "취업팀",
+   "visible": true
+  },
+  {
+   "label": "현장실습지원센터",
+   "visible": true
+  },
+  {
+   "label": "참사람사회공헌센터",
+   "visible": true
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": true
+  },
+  {
+   "label": "건강증진센터",
+   "visible": true
+  },
+  {
+   "label": "인권센터",
+   "visible": true
+  },
+  {
+   "label": "카운슬링센터",
+   "visible": true
+  },
+  {
+   "label": "한국어교육원",
+   "visible": true
+  },
+  {
+   "label": "SW교육원",
+   "visible": true
+  },
+  {
+   "label": "새 창 열림",
+   "visible": false
+  }
+ ]
+}

@@ -1,0 +1,2642 @@
+{
+ "url": "https://www.konkuk.ac.kr/konkuk/index.do",
+ "split": "train",
+ "labels": [
+  {
+   "label": "본문 바로가기",
+   "visible": true
+  },
+  {
+   "label": "메뉴 바로가기",
+   "visible": true
+  },
+  {
+   "label": "하단 바로가기",
+   "visible": true
+  },
+  {
+   "label": "GLOCAL 캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "KU Service",
+   "visible": false
+  },
+  {
+   "label": "MyPage",
+   "visible": false
+  },
+  {
+   "label": "KU Portal",
+   "visible": false
+  },
+  {
+   "label": "KU 행정정보시스템",
+   "visible": false
+  },
+  {
+   "label": "KU 학사정보시스템",
+   "visible": false
+  },
+  {
+   "label": "KU Mail",
+   "visible": false
+  },
+  {
+   "label": "이캠퍼스(eCampus)",
+   "visible": false
+  },
+  {
+   "label": "WE人傳(위인전)",
+   "visible": false
+  },
+  {
+   "label": "상허기념도서관",
+   "visible": false
+  },
+  {
+   "label": "홈페이지 운영지원센터",
+   "visible": false
+  },
+  {
+   "label": "Language",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "CHN",
+   "visible": false
+  },
+  {
+   "label": "메뉴닫기",
+   "visible": false
+  },
+  {
+   "label": "POPUP ZONE",
+   "visible": false
+  },
+  {
+   "label": "USER SERVICE",
+   "visible": false
+  },
+  {
+   "label": "대학소개",
+   "visible": true
+  },
+  {
+   "label": "학교법인",
+   "visible": true
+  },
+  {
+   "label": "총장실",
+   "visible": true
+  },
+  {
+   "label": "총장 인사말",
+   "visible": true
+  },
+  {
+   "label": "총장약력",
+   "visible": true
+  },
+  {
+   "label": "역대총장",
+   "visible": true
+  },
+  {
+   "label": "역사와 교육이념",
+   "visible": true
+  },
+  {
+   "label": "역사",
+   "visible": true
+  },
+  {
+   "label": "연표",
+   "visible": true
+  },
+  {
+   "label": "교육이념 및 교육목표",
+   "visible": true
+  },
+  {
+   "label": "발전계획",
+   "visible": true
+  },
+  {
+   "label": "발전계획 체계도",
+   "visible": true
+  },
+  {
+   "label": "성과관리 프로세스",
+   "visible": true
+  },
+  {
+   "label": "특성화 전략",
+   "visible": true
+  },
+  {
+   "label": "발전계획의 역사와 계승",
+   "visible": true
+  },
+  {
+   "label": "발전계획 전용 엠블럼",
+   "visible": true
+  },
+  {
+   "label": "학교상징물",
+   "visible": true
+  },
+  {
+   "label": "교시",
+   "visible": true
+  },
+  {
+   "label": "교화",
+   "visible": true
+  },
+  {
+   "label": "교목",
+   "visible": true
+  },
+  {
+   "label": "교가",
+   "visible": true
+  },
+  {
+   "label": "UI메뉴얼",
+   "visible": true
+  },
+  {
+   "label": "학교캐릭터",
+   "visible": true
+  },
+  {
+   "label": "현황 및 규정",
+   "visible": true
+  },
+  {
+   "label": "규정집",
+   "visible": true
+  },
+  {
+   "label": "학칙 개정 사전공고",
+   "visible": true
+  },
+  {
+   "label": "대학평의원회",
+   "visible": true
+  },
+  {
+   "label": "요람",
+   "visible": true
+  },
+  {
+   "label": "통계연보",
+   "visible": true
+  },
+  {
+   "label": "예산결산공고",
+   "visible": true
+  },
+  {
+   "label": "적립금 운용현황",
+   "visible": true
+  },
+  {
+   "label": "자체평가공시",
+   "visible": true
+  },
+  {
+   "label": "업무추진비",
+   "visible": true
+  },
+  {
+   "label": "KONKUK SDGs",
+   "visible": true
+  },
+  {
+   "label": "지속가능경영",
+   "visible": true
+  },
+  {
+   "label": "조직/기관",
+   "visible": true
+  },
+  {
+   "label": "조직도(기구표)",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 안내",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 맵",
+   "visible": true
+  },
+  {
+   "label": "전화번호 안내",
+   "visible": true
+  },
+  {
+   "label": "견학 안내",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "주차 안내",
+   "visible": true
+  },
+  {
+   "label": "입학안내",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "수시",
+   "visible": true
+  },
+  {
+   "label": "정시",
+   "visible": true
+  },
+  {
+   "label": "편입학",
+   "visible": true
+  },
+  {
+   "label": "재외국민",
+   "visible": true
+  },
+  {
+   "label": "외국인",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "경영전문대학원",
+   "visible": true
+  },
+  {
+   "label": "산업대학원",
+   "visible": true
+  },
+  {
+   "label": "정보통신대학원",
+   "visible": true
+  },
+  {
+   "label": "대학원(외국인)",
+   "visible": true
+  },
+  {
+   "label": "건축전문대학원",
+   "visible": true
+  },
+  {
+   "label": "행정대학원",
+   "visible": true
+  },
+  {
+   "label": "농축대학원",
+   "visible": true
+  },
+  {
+   "label": "예술디자인대학원",
+   "visible": true
+  },
+  {
+   "label": "수의방역대학원",
+   "visible": true
+  },
+  {
+   "label": "법학전문대학원",
+   "visible": true
+  },
+  {
+   "label": "교육대학원",
+   "visible": true
+  },
+  {
+   "label": "언론홍보대학원",
+   "visible": true
+  },
+  {
+   "label": "부동산대학원",
+   "visible": true
+  },
+  {
+   "label": "언어교육원",
+   "visible": true
+  },
+  {
+   "label": "한국어 정규과정",
+   "visible": true
+  },
+  {
+   "label": "한국어 단기과정",
+   "visible": true
+  },
+  {
+   "label": "외국어과정",
+   "visible": true
+  },
+  {
+   "label": "미래지식교육원",
+   "visible": true
+  },
+  {
+   "label": "학점은행제",
+   "visible": true
+  },
+  {
+   "label": "전문교육과정",
+   "visible": true
+  },
+  {
+   "label": "대학/대학원",
+   "visible": true
+  },
+  {
+   "label": "대학",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "문과대학",
+   "visible": true
+  },
+  {
+   "label": "이과대학",
+   "visible": true
+  },
+  {
+   "label": "건축대학",
+   "visible": true
+  },
+  {
+   "label": "공과대학",
+   "visible": true
+  },
+  {
+   "label": "사회과학대학",
+   "visible": true
+  },
+  {
+   "label": "경영대학",
+   "visible": true
+  },
+  {
+   "label": "부동산과학원",
+   "visible": true
+  },
+  {
+   "label": "융합과학기술원",
+   "visible": true
+  },
+  {
+   "label": "생명과학대학",
+   "visible": true
+  },
+  {
+   "label": "수의과대학",
+   "visible": true
+  },
+  {
+   "label": "예술디자인대학",
+   "visible": true
+  },
+  {
+   "label": "사범대학",
+   "visible": true
+  },
+  {
+   "label": "상허교양대학 / KU자유전공학부",
+   "visible": true
+  },
+  {
+   "label": "국제대학",
+   "visible": true
+  },
+  {
+   "label": "KU융합과학기술원",
+   "visible": true
+  },
+  {
+   "label": "상허생명과학대학",
+   "visible": true
+  },
+  {
+   "label": "대학원",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "일반대학원",
+   "visible": true
+  },
+  {
+   "label": "전문대학원",
+   "visible": true
+  },
+  {
+   "label": "특수대학원",
+   "visible": true
+  },
+  {
+   "label": "학사안내",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "학사캘린더(상세일정)",
+   "visible": true
+  },
+  {
+   "label": "학년도 주요 일정",
+   "visible": true
+  },
+  {
+   "label": "하계 방학 일정",
+   "visible": true
+  },
+  {
+   "label": "동계 방학 일정",
+   "visible": true
+  },
+  {
+   "label": "교육과정",
+   "visible": true
+  },
+  {
+   "label": "교육과정이수",
+   "visible": true
+  },
+  {
+   "label": "전공 선택·이수제도",
+   "visible": true
+  },
+  {
+   "label": "특화 교육과정",
+   "visible": true
+  },
+  {
+   "label": "수업",
+   "visible": true
+  },
+  {
+   "label": "종합강의시간표",
+   "visible": true
+  },
+  {
+   "label": "수강신청",
+   "visible": true
+  },
+  {
+   "label": "출결석",
+   "visible": true
+  },
+  {
+   "label": "시험",
+   "visible": true
+  },
+  {
+   "label": "성적",
+   "visible": true
+  },
+  {
+   "label": "강의평가",
+   "visible": true
+  },
+  {
+   "label": "계절학기",
+   "visible": true
+  },
+  {
+   "label": "학점인정",
+   "visible": true
+  },
+  {
+   "label": "학점교류",
+   "visible": true
+  },
+  {
+   "label": "자기설계학기제",
+   "visible": true
+  },
+  {
+   "label": "서울권역e러닝",
+   "visible": true
+  },
+  {
+   "label": "군e러닝",
+   "visible": true
+  },
+  {
+   "label": "K-MOOC",
+   "visible": true
+  },
+  {
+   "label": "편입생학점인정",
+   "visible": true
+  },
+  {
+   "label": "학적",
+   "visible": true
+  },
+  {
+   "label": "등록",
+   "visible": true
+  },
+  {
+   "label": "휴학",
+   "visible": true
+  },
+  {
+   "label": "복학",
+   "visible": true
+  },
+  {
+   "label": "전과",
+   "visible": true
+  },
+  {
+   "label": "소속변경",
+   "visible": true
+  },
+  {
+   "label": "전공진입/전공배정",
+   "visible": true
+  },
+  {
+   "label": "수료",
+   "visible": true
+  },
+  {
+   "label": "제적",
+   "visible": true
+  },
+  {
+   "label": "재입학",
+   "visible": true
+  },
+  {
+   "label": "졸업",
+   "visible": true
+  },
+  {
+   "label": "재학생통계",
+   "visible": true
+  },
+  {
+   "label": "교직",
+   "visible": true
+  },
+  {
+   "label": "교직과정",
+   "visible": true
+  },
+  {
+   "label": "증명서발급",
+   "visible": true
+  },
+  {
+   "label": "학부생·대학원생",
+   "visible": true
+  },
+  {
+   "label": "교강사·직원·기타",
+   "visible": true
+  },
+  {
+   "label": "등록금 고지서",
+   "visible": true
+  },
+  {
+   "label": "등록금 납부확인서",
+   "visible": true
+  },
+  {
+   "label": "교육비 납입증명서",
+   "visible": true
+  },
+  {
+   "label": "장학금 수혜증명서",
+   "visible": true
+  },
+  {
+   "label": "증명서 진위여부 확인하기",
+   "visible": true
+  },
+  {
+   "label": "건국대학교 가이드북",
+   "visible": true
+  },
+  {
+   "label": "신입생용(2026학번)",
+   "visible": true
+  },
+  {
+   "label": "재학생용(~2025학번)",
+   "visible": true
+  },
+  {
+   "label": "For New Students(ENG)",
+   "visible": true
+  },
+  {
+   "label": "국제교류",
+   "visible": true
+  },
+  {
+   "label": "진로/취업/창업",
+   "visible": true
+  },
+  {
+   "label": "진로/취업",
+   "visible": true
+  },
+  {
+   "label": "현장실습",
+   "visible": true
+  },
+  {
+   "label": "창업",
+   "visible": true
+  },
+  {
+   "label": "2026 KU진로취업창업 가이드북",
+   "visible": true
+  },
+  {
+   "label": "대학생활",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": true
+  },
+  {
+   "label": "장학기본",
+   "visible": true
+  },
+  {
+   "label": "장학종류",
+   "visible": true
+  },
+  {
+   "label": "장학공지",
+   "visible": true
+  },
+  {
+   "label": "학자금 대출",
+   "visible": true
+  },
+  {
+   "label": "고시 및 시험지원",
+   "visible": true
+  },
+  {
+   "label": "병무",
+   "visible": true
+  },
+  {
+   "label": "학생병무",
+   "visible": true
+  },
+  {
+   "label": "예비군",
+   "visible": true
+  },
+  {
+   "label": "학군단",
+   "visible": true
+  },
+  {
+   "label": "해외탐방",
+   "visible": true
+  },
+  {
+   "label": "뉴프런티어",
+   "visible": true
+  },
+  {
+   "label": "DR.정 해외탐방",
+   "visible": true
+  },
+  {
+   "label": "해외교육기행",
+   "visible": true
+  },
+  {
+   "label": "학생활동",
+   "visible": true
+  },
+  {
+   "label": "학생회",
+   "visible": true
+  },
+  {
+   "label": "동아리",
+   "visible": true
+  },
+  {
+   "label": "축제",
+   "visible": true
+  },
+  {
+   "label": "학생증",
+   "visible": true
+  },
+  {
+   "label": "상담 서비스",
+   "visible": true
+  },
+  {
+   "label": "복지/편의시설",
+   "visible": true
+  },
+  {
+   "label": "공간/비품 대여",
+   "visible": true
+  },
+  {
+   "label": "쿨하우스",
+   "visible": true
+  },
+  {
+   "label": "식당안내",
+   "visible": true
+  },
+  {
+   "label": "교내편의시설",
+   "visible": true
+  },
+  {
+   "label": "시설대관",
+   "visible": true
+  },
+  {
+   "label": "보건실",
+   "visible": true
+  },
+  {
+   "label": "학교양식",
+   "visible": true
+  },
+  {
+   "label": "IT서비스",
+   "visible": true
+  },
+  {
+   "label": "무선인터넷",
+   "visible": true
+  },
+  {
+   "label": "IT서비스",
+   "visible": true
+  },
+  {
+   "label": "행정신문고",
+   "visible": true
+  },
+  {
+   "label": "대학경영혁신 아이디어 제안",
+   "visible": true
+  },
+  {
+   "label": "제도 안내",
+   "visible": true
+  },
+  {
+   "label": "혁신 아이디어 제안",
+   "visible": true
+  },
+  {
+   "label": "KU Clean Plaza",
+   "visible": true
+  },
+  {
+   "label": "연구/산학",
+   "visible": true
+  },
+  {
+   "label": "연구처",
+   "visible": true
+  },
+  {
+   "label": "지원사업",
+   "visible": true
+  },
+  {
+   "label": "학술연구기관",
+   "visible": true
+  },
+  {
+   "label": "학술연구교수",
+   "visible": true
+  },
+  {
+   "label": "연구원 임용",
+   "visible": true
+  },
+  {
+   "label": "연구실적분석(Scival)",
+   "visible": true
+  },
+  {
+   "label": "규정 및 양식",
+   "visible": true
+  },
+  {
+   "label": "성평등계획",
+   "visible": true
+  },
+  {
+   "label": "산학협력단",
+   "visible": true
+  },
+  {
+   "label": "국가R&D통합공고",
+   "visible": true
+  },
+  {
+   "label": "기타외부연구과제공고",
+   "visible": true
+  },
+  {
+   "label": "연구자 정보(PURE)",
+   "visible": true
+  },
+  {
+   "label": "KU NEWS",
+   "visible": true
+  },
+  {
+   "label": "건국대 소식",
+   "visible": true
+  },
+  {
+   "label": "NEWS",
+   "visible": true
+  },
+  {
+   "label": "People",
+   "visible": true
+  },
+  {
+   "label": "Research",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "홍보간행물",
+   "visible": true
+  },
+  {
+   "label": "학교소식지",
+   "visible": true
+  },
+  {
+   "label": "뉴스레터",
+   "visible": true
+  },
+  {
+   "label": "기타",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": false
+  },
+  {
+   "label": "사이트맵",
+   "visible": false
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": false
+  },
+  {
+   "label": "개인정보제공내역공지",
+   "visible": false
+  },
+  {
+   "label": "개인정보 처리업무 위탁현황",
+   "visible": false
+  },
+  {
+   "label": "정보공개",
+   "visible": false
+  },
+  {
+   "label": "이메일주소무단수집거부",
+   "visible": false
+  },
+  {
+   "label": "영상정보처리기기 운영·관리 방침",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": false
+  },
+  {
+   "label": "교수채용 공고",
+   "visible": false
+  },
+  {
+   "label": "2027년 3월 1일자 교수채용",
+   "visible": false
+  },
+  {
+   "label": "2026년 9월 1일자 교수채용",
+   "visible": false
+  },
+  {
+   "label": "강사/비전임 채용 공고",
+   "visible": false
+  },
+  {
+   "label": "2026년 9월 1일자 강사 2차",
+   "visible": false
+  },
+  {
+   "label": "2026년 9월 1일자 비전임교원 2차",
+   "visible": false
+  },
+  {
+   "label": "2026년 9월 1일자 강사 1차",
+   "visible": false
+  },
+  {
+   "label": "2026년 9월 1일자 비전임교원 1차",
+   "visible": false
+  },
+  {
+   "label": "2026년 3월 1일자 강사 2차",
+   "visible": false
+  },
+  {
+   "label": "2026년 3월 1일자 비전임교원 2차",
+   "visible": false
+  },
+  {
+   "label": "2026년 3월 1일자 강사 1차",
+   "visible": false
+  },
+  {
+   "label": "2026년 3월 1일자 비전임교원 1차",
+   "visible": false
+  },
+  {
+   "label": "2025년 9월 1일자 강사 2차",
+   "visible": false
+  },
+  {
+   "label": "2025년 9월 1일자 비전임교원 2차",
+   "visible": false
+  },
+  {
+   "label": "2025년 9월 1일자 강사 1차",
+   "visible": false
+  },
+  {
+   "label": "2025년 9월 1일자 비전임교원 1차",
+   "visible": false
+  },
+  {
+   "label": "2025년 3월 1일자 강사 2차",
+   "visible": false
+  },
+  {
+   "label": "2025년 3월 1일자 비전임교원 2차",
+   "visible": false
+  },
+  {
+   "label": "2025년 3월 1일자 강사 1차",
+   "visible": false
+  },
+  {
+   "label": "2025년 3월 1일자 비전임교원 1차",
+   "visible": false
+  },
+  {
+   "label": "GLOCAL 캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "KU Service",
+   "visible": true
+  },
+  {
+   "label": "MyPage",
+   "visible": true
+  },
+  {
+   "label": "KU Portal",
+   "visible": true
+  },
+  {
+   "label": "KU 행정정보시스템",
+   "visible": true
+  },
+  {
+   "label": "KU 학사정보시스템",
+   "visible": true
+  },
+  {
+   "label": "KU Mail",
+   "visible": true
+  },
+  {
+   "label": "이캠퍼스(eCampus)",
+   "visible": true
+  },
+  {
+   "label": "WE人傳(위인전)",
+   "visible": true
+  },
+  {
+   "label": "상허기념도서관",
+   "visible": true
+  },
+  {
+   "label": "홈페이지 운영지원센터",
+   "visible": true
+  },
+  {
+   "label": "Language",
+   "visible": false
+  },
+  {
+   "label": "ENG",
+   "visible": false
+  },
+  {
+   "label": "CHN",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "사이트맵",
+   "visible": true
+  },
+  {
+   "label": "메뉴열기",
+   "visible": false
+  },
+  {
+   "label": "검색하기",
+   "visible": true
+  },
+  {
+   "label": "학사일정",
+   "visible": true
+  },
+  {
+   "label": "수강신청",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급",
+   "visible": true
+  },
+  {
+   "label": "원격지원",
+   "visible": true
+  },
+  {
+   "label": "장학금",
+   "visible": true
+  },
+  {
+   "label": "검색닫기",
+   "visible": true
+  },
+  {
+   "label": "비디오 편집 보이기",
+   "visible": false
+  },
+  {
+   "label": "more view",
+   "visible": true
+  },
+  {
+   "label": "more view",
+   "visible": true
+  },
+  {
+   "label": "more view",
+   "visible": true
+  },
+  {
+   "label": "more view",
+   "visible": true
+  },
+  {
+   "label": "more view",
+   "visible": true
+  },
+  {
+   "label": "1",
+   "visible": true
+  },
+  {
+   "label": "2",
+   "visible": true
+  },
+  {
+   "label": "3",
+   "visible": true
+  },
+  {
+   "label": "4",
+   "visible": true
+  },
+  {
+   "label": "5",
+   "visible": true
+  },
+  {
+   "label": "6",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "TOEIC 정기시험 응시료(10%) 할인접수 안내",
+   "visible": true
+  },
+  {
+   "label": "비디오 닫기",
+   "visible": false
+  },
+  {
+   "label": "비디오 정지",
+   "visible": false
+  },
+  {
+   "label": "비디오 재생",
+   "visible": false
+  },
+  {
+   "label": "오늘 하루 열지않기",
+   "visible": false
+  },
+  {
+   "label": "News",
+   "visible": true
+  },
+  {
+   "label": "People",
+   "visible": true
+  },
+  {
+   "label": "‘유학생의 밤-ONE LAKE’ 첫 개최…국경 넘어 하나 된 건국인",
+   "visible": true
+  },
+  {
+   "label": "더보기READ MORE",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "건국대 김재윤 법학전문대학원장, 홍진기법률연구상 ‘올해의 법률저서’ 수상",
+   "visible": true
+  },
+  {
+   "label": "건국대 미래지식교육원-강남구, ‘AI 부동산 전문가 양성’ 나선",
+   "visible": true
+  },
+  {
+   "label": "건국대 수의과대학·동물병원, 경기도와 보호동물 의료지원 협력",
+   "visible": true
+  },
+  {
+   "label": "건국대 김재윤 법학전문대학원장, 홍진기법률연구상 ‘올해의 법률저서’ 수상",
+   "visible": true
+  },
+  {
+   "label": "건국대 미래지식교육원-강남구, ‘AI 부동산 전문가 양성’ 나선",
+   "visible": true
+  },
+  {
+   "label": "건국대 수의과대학·동물병원, 경기도와 보호동물 의료지원 협력",
+   "visible": true
+  },
+  {
+   "label": "건국대 김재윤 법학전문대학원장, 홍진기법률연구상 ‘올해의 법률저서’ 수상",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 재생",
+   "visible": false
+  },
+  {
+   "label": "College of Liberal Arts 문과대학",
+   "visible": false
+  },
+  {
+   "label": "College of Social Science 사회과학대학",
+   "visible": false
+  },
+  {
+   "label": "College of Veterinary Medicine 수의과대학",
+   "visible": false
+  },
+  {
+   "label": "College of Sciences 이과대학",
+   "visible": false
+  },
+  {
+   "label": "College of Business Administration 경영대학",
+   "visible": false
+  },
+  {
+   "label": "College of Art & Design 예술디자인대학",
+   "visible": false
+  },
+  {
+   "label": "College of Architecture 건축대학",
+   "visible": false
+  },
+  {
+   "label": "College of KIT KU융합과학기술원",
+   "visible": false
+  },
+  {
+   "label": "College of Education 사범대학",
+   "visible": false
+  },
+  {
+   "label": "College of International 국제대학",
+   "visible": false
+  },
+  {
+   "label": "College of Engineering 공과대학",
+   "visible": false
+  },
+  {
+   "label": "College of SANG-HUH Refinement 상허교양대학",
+   "visible": false
+  },
+  {
+   "label": "Youtube",
+   "visible": true
+  },
+  {
+   "label": "Instagram",
+   "visible": true
+  },
+  {
+   "label": "Blog",
+   "visible": true
+  },
+  {
+   "label": "[유튜브] 건국의 자부심, 학생홍보대사 '건우건희'를 소개합니다",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [KU.prof]이현출 교수가 말하는 인구의 정치학",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [입시KU:티비] 정시모집요강 읽어주는 건대",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 똑똑! 이웃집학과 - 경영학과/기술경영학과 편",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 쿠의 가을맞이 책꾸러미 대-공개!",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 그 시절, 건국 - 사진으로 보는 우리 대학의 시간",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [고독한 학식가] 상허기념도서관 편🍽️",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 건국대학교 일우헌 오픈캠퍼스",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025 건국대학교 후기 학위수여식_로저 콘버그 박사 축사",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025 건국대학교 후기 학위수여식_원종필 총장 식사",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 건국대학교 2025 직무 박람회 현장 스케치💼",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025 건국대학교 후기 학위수여식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [입시KU:티비] 입학사정관이 전하는 학종 면접 꿀TIP🍯",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대학교의 새로운 UI를 소개합니다",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [입시KU:티비] 학과가 궁금한 건대 2편, 생명과학편",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [입시KU:티비] 학과가 궁금한 건대 1편, 공학편",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 열람실의 숨은 조력자, 도서관자치위원회",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대 × 미시간주립대 글로벌 협력 본격 시동",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대 × 미시간주립대 MOU 체결 티저🎬 | 미리보기",
+   "visible": false
+  },
+  {
+   "label": "[블로그][건국대] KU자유전공학부 여름방학의 시작은 구슬이음캠프다!",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대 학생들은 어떤 책을 읽을까? 책책책, 책을 읽읍시다!",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 2025학년도 전기 베스트티처 시상식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 학원 창립 94주년 유자은 이사장 기념사",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 개교 79주년 원종필 총장 기념사",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025 학교법인 건국대학교 학원창립 94주년 기념식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025 건국대학교 개교 79주년 행사",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 상허기념도서관 이용방법? 나만 믿고 따라오라 KU!",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대 창업 일타강사! 창업 경진 대회 수상자 인터뷰🏢",
+   "visible": false
+  },
+  {
+   "label": "[블로그][건국대] 건대인들을 위한 공강 시간 활용법이라KU!",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 제22대 원종필 총장 취임식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 2025학년도 건국대학교 신입생 입학식",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 건국대학교 축구부, 제61회 춘계대학축구연맹전 우승",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [JPN] 建国大学広報映像 (Official)",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [CHN] 2025 建国大学宣传片(Official)",
+   "visible": false
+  },
+  {
+   "label": "[건국대] 목소리로 그리는 세상, 정의택 동문 (교육공학 08) 인터뷰",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025 건국대학교 전기 학위수여식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025학년도 건국대학교 신입생 입학식 (live ver)",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 신임 총장에게 바라는 건국인들의 메세지",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대학교] 2025 신입생 입학식ㅣTeaser",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 건국인 콘텐츠 모아보기!",
+   "visible": false
+  },
+  {
+   "label": "[블로그] [건국대] 새롭게 달라진, 2025년을 위한 교육과정 가이드북",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [2025] 올클 기원!! 쿠리에이터와 알아보는 수강신청🍀",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [동매달] 동아리가 매번 달라지는 자 ep1 [플루마]",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 2025 건국대학교 신년하례회",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 24학년도 후기 베스트티처 시상식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대학교 2025 Season's greetings",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] Season of 2024, KONKUK💚",
+   "visible": false
+  },
+  {
+   "label": "[인스타]✏건국대학교의 기말고사📚",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 첫눈 내린 건국대 ❄🤍 : 황소상 눈사람",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 21일 성신의 토론대회 결승전이 개최되었습니다!",
+   "visible": false
+  },
+  {
+   "label": "📢 2024년도 건국대학교 숏폼 콘텐츠 공모전📢",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🏃‍♂️ 건국인과 함께하는 러닝클래스!",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 지나는 가을의 끝자락을 잡아 흑백으로 담아보았습니다 📷",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 건국대, 환상적인 캠퍼스 전경",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 따뜻한 손길로 담근 사랑의 김장 봉사",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🍁건국대학교의 가을🍁",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 창문 너머, 건국대의 순간 🪟✨",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 똑똑!🚪이웃집 학과🏠 – 매체연기학과/영상학과 편",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 문과대학 과잠 알아보기 ☁️ㅣ과잠 LOOKBOOK - 문과대학",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 2024 KUSF 대학농구 결승진출🏀가자 우승까지~! 🏀",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 📸2024 건국대학교 성신의예술제 현장스케치",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 💡 2024 아이디어경진대회",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 건국인들의 화합과 열정을 엿볼 수 있었던 건국체전💪✨",
+   "visible": false
+  },
+  {
+   "label": "[블로그] 대학생이라면 피할 수 없다는 조.별.과.제!",
+   "visible": false
+  },
+  {
+   "label": "[우튜브] 단과대별 공부법이 궁금하다고❔ 알아봐요 단과대별 공부법!📗",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🐶HAPPY TIME 프로그램🐶",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대학교] 내가 만드는 나만의 학기!! 드림학기제",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건대갈건대] 2024학년도 건국대학교 홍보영상",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 건국대학교 마스코트 쿠 그리기 🎨",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🍂COZY ZONE🧺",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🎪KU 스타트업 페스티벌 스케치",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 건국인이라면 누리자! - KU학생상담센터 이용방법",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 2024 건국대학교 건축학부 제 52회 졸업 전시회",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 만 원으로 하루살기 in 건대💸",
+   "visible": false
+  },
+  {
+   "label": "법학전문도서관, 어디까지 알고 있쿠?",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 제21대 전영재 총장 이임식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [건국대] 2024년 후기 학위수여식",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 당신의 연강을 책임지는 📍건국대 내비게이션📍",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🎈새학기 맞이주간 스케치🎡",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2024년 건국대학교 공식 홍보 영상",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 가을이 찾아온 캠퍼스🌤️🛣️",
+   "visible": false
+  },
+  {
+   "label": "✒건국대학교 공식 학생리포터 '투데이건국' 13기 모집✒",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025학년도 KU모의논술 해설특강 (자연계)",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025학년도 KU모의논술 해설특강 (KU자유전공학부)",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025학년도 KU모의논술 해설특강 (인문사회계Ⅱ)",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2025학년도 KU모의논술 해설특강 (인문사회계Ⅰ)",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 국가 난제 해결 심화교양 교과목 소개 Part3 김시월 교수",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 국제도우미? I-Buddy?👫 어떻게 하는 건대🤔❓",
+   "visible": false
+  },
+  {
+   "label": "[블로그] 철학과 교수에게 행복에 대해 묻다, 철학과 김도식 교수 인터뷰",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 여름 햇살이 반짝이는 건국대학교 캠퍼스 ☀",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 📢 학생회관 1층에 커다란 쿠 등장!",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2024 건국대학교 개교 78주년 행사",
+   "visible": false
+  },
+  {
+   "label": "[블로그] 2024년 상반기 오픈하우스 <모여봐요 동아리의 숲>",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 개성 넘치는 건국대의 건물",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 2024 학교법인 건국대학교 학원창립 93주년 기념식 개최",
+   "visible": false
+  },
+  {
+   "label": "[인스타] Color in Konkuk _ 그린편",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 제 23회 상허대상 시상식",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 'PLAYKUROUND 건국대 안의 놀이터'",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 시간을 넘어, 겹쳐 바라본 과거와 오늘의 건국대학교 ⏳🏫",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] 학교에서 일을 할 수 있다고? 교내근로에 대해 알아보자",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 봄에 새롭게 자라난 새싹 사이로 보이는 캠퍼스 모습 🌱",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🌸건국대 캠퍼스에는 설레이는 봄 기운이 도는중🌸",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 🌸COZY ZONE에서 봄을 즐겨보자KU🌸",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 만개한 봄꽃처럼 하는 일이 활짝 피길 바랍니다🌱🌼",
+   "visible": false
+  },
+  {
+   "label": "눈이 내린 캠퍼스, 건국대학교의 숨은 눈사람을 찾아서!",
+   "visible": false
+  },
+  {
+   "label": "눈이 부시도록 푸른 청춘의 날을 보내기를 그런 청춘을 건국은 응원합니다.",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 2024 KUSF 대학농구 결승진출 🏀가자 우승까지~! 🏀",
+   "visible": false
+  },
+  {
+   "label": "[인스타] 2024 작가와의 만남 김영하 ‘왜 책을 읽는가’ 현장스케치",
+   "visible": false
+  },
+  {
+   "label": "[유튜브] [입시KU:티비] 정시모집요강 읽어주는 건대",
+   "visible": false
+  },
+  {
+   "label": "기부안내 바로가기",
+   "visible": true
+  },
+  {
+   "label": "구독하기",
+   "visible": true
+  },
+  {
+   "label": "일반",
+   "visible": true
+  },
+  {
+   "label": "[이달의 기부자 26년 10월] 2026.11.05",
+   "visible": true
+  },
+  {
+   "label": "인터넷교육서비스 관련 소비자피해 예방 홍보 2026.10.26",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "장학",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "취창업",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "국제",
+   "visible": true
+  },
+  {
+   "label": "建国大学中国校友会成立大会邀请函 2026.10.29",
+   "visible": false
+  },
+  {
+   "label": "건국대학교 중국인 동문회 출범식 안내 2026.10.29",
+   "visible": false
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "학생",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "학사",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "채용",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "산학",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "입학",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": false
+  },
+  {
+   "label": "Read more",
+   "visible": true
+  },
+  {
+   "label": "K U 안 내",
+   "visible": true
+  },
+  {
+   "label": "총장 인사말",
+   "visible": false
+  },
+  {
+   "label": "교육이념 및 교육목표",
+   "visible": false
+  },
+  {
+   "label": "발전계획",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "주요서비스",
+   "visible": false
+  },
+  {
+   "label": "행정신문고",
+   "visible": true
+  },
+  {
+   "label": "연구실안전관리시스템",
+   "visible": true
+  },
+  {
+   "label": "산학협력단 연구행정시스템",
+   "visible": true
+  },
+  {
+   "label": "대학교육혁신원",
+   "visible": true
+  },
+  {
+   "label": "사회봉사센터",
+   "visible": true
+  },
+  {
+   "label": "증명서 발급 신청",
+   "visible": true
+  },
+  {
+   "label": "인터넷 증명발급센터",
+   "visible": true
+  },
+  {
+   "label": "사건사고 업무처리 체계도",
+   "visible": true
+  },
+  {
+   "label": "부 서 안 내",
+   "visible": true
+  },
+  {
+   "label": "- 혁신지원사업센터",
+   "visible": false
+  },
+  {
+   "label": "- 입학팀",
+   "visible": false
+  },
+  {
+   "label": "- 장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "- 총무·구매팀",
+   "visible": false
+  },
+  {
+   "label": "- 재무팀",
+   "visible": false
+  },
+  {
+   "label": "• 정보통신처",
+   "visible": false
+  },
+  {
+   "label": "- 융합혁신교육센터",
+   "visible": false
+  },
+  {
+   "label": "- 교수학습센터",
+   "visible": false
+  },
+  {
+   "label": "- WE人교육센터",
+   "visible": false
+  },
+  {
+   "label": "• 대학일자리플러스 사업운영센터",
+   "visible": false
+  },
+  {
+   "label": "• 산학협력단",
+   "visible": false
+  },
+  {
+   "label": "• 상허기념도서관",
+   "visible": false
+  },
+  {
+   "label": "• 국제처",
+   "visible": false
+  },
+  {
+   "label": "• 대외협력처",
+   "visible": false
+  },
+  {
+   "label": "학 교 기 관",
+   "visible": true
+  },
+  {
+   "label": "심리상담센터",
+   "visible": false
+  },
+  {
+   "label": "인권센터",
+   "visible": false
+  },
+  {
+   "label": "장애학생지원센터",
+   "visible": false
+  },
+  {
+   "label": "현장실습지원센터",
+   "visible": false
+  },
+  {
+   "label": "일우헌",
+   "visible": false
+  },
+  {
+   "label": "상허기념도서관",
+   "visible": false
+  },
+  {
+   "label": "박물관",
+   "visible": false
+  },
+  {
+   "label": "KU:L HOUSE",
+   "visible": false
+  },
+  {
+   "label": "미래지식교육원",
+   "visible": false
+  },
+  {
+   "label": "동물병원",
+   "visible": false
+  },
+  {
+   "label": "메이커스페이스센터",
+   "visible": false
+  },
+  {
+   "label": "생물안전위원회",
+   "visible": false
+  },
+  {
+   "label": "BIO공동기기원",
+   "visible": false
+  },
+  {
+   "label": "Tech공동기기원",
+   "visible": false
+  },
+  {
+   "label": "학군단",
+   "visible": false
+  },
+  {
+   "label": "기관생명윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "동물실험윤리위원회",
+   "visible": false
+  },
+  {
+   "label": "출판부",
+   "visible": false
+  },
+  {
+   "label": "ESG지원단",
+   "visible": false
+  },
+  {
+   "label": "KU미디어",
+   "visible": false
+  },
+  {
+   "label": "교수학습센터",
+   "visible": false
+  },
+  {
+   "label": "사 업 조 직",
+   "visible": true
+  },
+  {
+   "label": "ANCHOR 사업단",
+   "visible": false
+  },
+  {
+   "label": "창업지원본부",
+   "visible": false
+  },
+  {
+   "label": "공학교육혁신사업단",
+   "visible": false
+  },
+  {
+   "label": "산학협력단",
+   "visible": false
+  },
+  {
+   "label": "혁신사업단(혁신지원사업센터)",
+   "visible": false
+  },
+  {
+   "label": "실감미디어 혁신융합대학사업단",
+   "visible": false
+  },
+  {
+   "label": "항공드론 혁신융합대학사업단",
+   "visible": false
+  },
+  {
+   "label": "에코업 혁신융합대학사업단",
+   "visible": false
+  },
+  {
+   "label": "연 구 소",
+   "visible": true
+  },
+  {
+   "label": "- 의생명과학연구원",
+   "visible": false
+  },
+  {
+   "label": "- 인문학연구원",
+   "visible": false
+  },
+  {
+   "label": "- KU국제개발협력원",
+   "visible": false
+  },
+  {
+   "label": "- 부동산도시연구원",
+   "visible": false
+  },
+  {
+   "label": "- 첨단재생과학연구원",
+   "visible": false
+  },
+  {
+   "label": "- 건강고령사회연구원",
+   "visible": false
+  },
+  {
+   "label": "- 사회과학연구소",
+   "visible": false
+  },
+  {
+   "label": "- 교육연구소",
+   "visible": false
+  },
+  {
+   "label": "- 생명환경연구소",
+   "visible": false
+  },
+  {
+   "label": "- 수의과학연구소",
+   "visible": false
+  },
+  {
+   "label": "- 기초과학연구소",
+   "visible": false
+  },
+  {
+   "label": "- 몸문화연구소",
+   "visible": false
+  },
+  {
+   "label": "- KU중국연구원",
+   "visible": false
+  },
+  {
+   "label": "- PAP연구소",
+   "visible": false
+  },
+  {
+   "label": "- 기후연구소",
+   "visible": false
+  },
+  {
+   "label": "- 아시아·디아스포라연구소",
+   "visible": false
+  },
+  {
+   "label": "- 글로컬문화전략연구소",
+   "visible": false
+  },
+  {
+   "label": "- 유연디스플레이연속공정연구소",
+   "visible": false
+  },
+  {
+   "label": "- 행정문제연구소",
+   "visible": false
+  },
+  {
+   "label": "- 북한축산연구소",
+   "visible": false
+  },
+  {
+   "label": "- 아시아콘텐츠연구소",
+   "visible": false
+  },
+  {
+   "label": "- 교육공동체연구소",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스 투어 신청",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "개인정보제공내역공지",
+   "visible": true
+  },
+  {
+   "label": "영상정보처리기기 운영·관리 방침",
+   "visible": true
+  },
+  {
+   "label": "정보공개",
+   "visible": true
+  },
+  {
+   "label": "예결산공고",
+   "visible": true
+  },
+  {
+   "label": "대학정보공시",
+   "visible": true
+  },
+  {
+   "label": "이메일주소무단수집거부",
+   "visible": true
+  },
+  {
+   "label": "CONTACT US",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "새창",
+   "visible": true
+  },
+  {
+   "label": "이동",
+   "visible": true
+  },
+  {
+   "label": "건국 100년 동참하기",
+   "visible": true
+  },
+  {
+   "label": "POPUP ZONE",
+   "visible": true
+  },
+  {
+   "label": "예비 건국인",
+   "visible": true
+  },
+  {
+   "label": "건국인",
+   "visible": true
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "일반인",
+   "visible": true
+  },
+  {
+   "label": "기부하기",
+   "visible": true
+  },
+  {
+   "label": "NOTICE",
+   "visible": true
+  },
+  {
+   "label": "KU AI",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "USER SERVICE",
+   "visible": false
+  },
+  {
+   "label": "예비 건국인",
+   "visible": true
+  },
+  {
+   "label": "건국인",
+   "visible": true
+  },
+  {
+   "label": "교직원",
+   "visible": true
+  },
+  {
+   "label": "일반인",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": true
+  },
+  {
+   "label": "입학정보",
+   "visible": true
+  },
+  {
+   "label": "대학원안내",
+   "visible": true
+  },
+  {
+   "label": "장학제도안내",
+   "visible": true
+  },
+  {
+   "label": "쿨하우스",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스투어",
+   "visible": true
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": true
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": true
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "이캠퍼스(eCampus)",
+   "visible": false
+  },
+  {
+   "label": "장학제도",
+   "visible": false
+  },
+  {
+   "label": "상허기념도서관",
+   "visible": false
+  },
+  {
+   "label": "등록",
+   "visible": false
+  },
+  {
+   "label": "수강신청",
+   "visible": false
+  },
+  {
+   "label": "쿨하우스",
+   "visible": false
+  },
+  {
+   "label": "IT서비스",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "교수학습센터",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "전화번호 안내/검색",
+   "visible": false
+  },
+  {
+   "label": "KU Portal",
+   "visible": false
+  },
+  {
+   "label": "KU 학사정보시스템",
+   "visible": false
+  },
+  {
+   "label": "KU AI",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "KU Portal",
+   "visible": false
+  },
+  {
+   "label": "KU 행정정보시스템",
+   "visible": false
+  },
+  {
+   "label": "KU 학사정보시스템",
+   "visible": false
+  },
+  {
+   "label": "KU Mail",
+   "visible": false
+  },
+  {
+   "label": "상허기념도서관",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "규정집",
+   "visible": false
+  },
+  {
+   "label": "조직도",
+   "visible": false
+  },
+  {
+   "label": "전화번호 안내/검색",
+   "visible": false
+  },
+  {
+   "label": "학교양식",
+   "visible": false
+  },
+  {
+   "label": "산학협력단 연구행정시스템",
+   "visible": false
+  },
+  {
+   "label": "연구실안전관리시스템",
+   "visible": false
+  },
+  {
+   "label": "홈페이지 운영지원센터",
+   "visible": false
+  },
+  {
+   "label": "교수학습센터",
+   "visible": false
+  },
+  {
+   "label": "커뮤니케이션본부",
+   "visible": false
+  },
+  {
+   "label": "KU AI",
+   "visible": false
+  },
+  {
+   "label": "발전기금",
+   "visible": false
+  },
+  {
+   "label": "KU NEWS",
+   "visible": false
+  },
+  {
+   "label": "교직원 채용",
+   "visible": false
+  },
+  {
+   "label": "미래지식교육원",
+   "visible": false
+  },
+  {
+   "label": "캠퍼스맵",
+   "visible": false
+  },
+  {
+   "label": "찾아오시는 길",
+   "visible": false
+  },
+  {
+   "label": "입찰공고",
+   "visible": false
+  },
+  {
+   "label": "유저서비스 닫기",
+   "visible": true
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": false
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "함께하기(새창)",
+   "visible": false
+  },
+  {
+   "label": "day",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "공지 바로가기(새창)",
+   "visible": false
+  },
+  {
+   "label": "day",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "사전 참석 등록 바로가기(새창)",
+   "visible": false
+  },
+  {
+   "label": "day",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  }
+ ]
+}

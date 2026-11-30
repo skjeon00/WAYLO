@@ -1,0 +1,882 @@
+{
+ "url": "https://www.youthcenter.go.kr/",
+ "split": "train",
+ "labels": [
+  {
+   "label": "이전 팝업 이동",
+   "visible": false
+  },
+  {
+   "label": "다음 팝업 이동",
+   "visible": false
+  },
+  {
+   "label": "팝업 시작",
+   "visible": false
+  },
+  {
+   "label": "팝업 정지",
+   "visible": true
+  },
+  {
+   "label": "Go to slide 1",
+   "visible": false
+  },
+  {
+   "label": "오늘 하루 열지 않음",
+   "visible": true
+  },
+  {
+   "label": "닫기",
+   "visible": true
+  },
+  {
+   "label": "본문 바로가기",
+   "visible": false
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "visible": false
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 열기",
+   "visible": false
+  },
+  {
+   "label": "삭제",
+   "visible": false
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "화면크기",
+   "visible": true
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "청년정책 열기",
+   "visible": true
+  },
+  {
+   "label": "청년정책 개요",
+   "visible": true
+  },
+  {
+   "label": "청년정책 개요",
+   "visible": false
+  },
+  {
+   "label": "청년정책 통합검색",
+   "visible": true
+  },
+  {
+   "label": "청년정책 통합검색",
+   "visible": false
+  },
+  {
+   "label": "청년정책 바로가기",
+   "visible": true
+  },
+  {
+   "label": "청년정책 바로가기",
+   "visible": false
+  },
+  {
+   "label": "국·내외 일경험",
+   "visible": true
+  },
+  {
+   "label": "국·내외 일경험",
+   "visible": false
+  },
+  {
+   "label": "청년정책 기본계획",
+   "visible": true
+  },
+  {
+   "label": "청년정책 기본계획",
+   "visible": false
+  },
+  {
+   "label": "청년정책 시행계획",
+   "visible": true
+  },
+  {
+   "label": "청년정책 시행계획",
+   "visible": false
+  },
+  {
+   "label": "청년 법령",
+   "visible": true
+  },
+  {
+   "label": "청년 법령",
+   "visible": false
+  },
+  {
+   "label": "청년 연구자료",
+   "visible": true
+  },
+  {
+   "label": "청년 연구자료",
+   "visible": false
+  },
+  {
+   "label": "청년소식 열기",
+   "visible": true
+  },
+  {
+   "label": "청년꿀팁",
+   "visible": true
+  },
+  {
+   "label": "청년꿀팁",
+   "visible": false
+  },
+  {
+   "label": "청년인터뷰",
+   "visible": true
+  },
+  {
+   "label": "청년인터뷰",
+   "visible": false
+  },
+  {
+   "label": "청년참여 프로그램",
+   "visible": true
+  },
+  {
+   "label": "청년참여 프로그램",
+   "visible": false
+  },
+  {
+   "label": "청년정책채널",
+   "visible": true
+  },
+  {
+   "label": "청년정책채널",
+   "visible": false
+  },
+  {
+   "label": "이벤트",
+   "visible": true
+  },
+  {
+   "label": "이벤트",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "청년상담실 열기",
+   "visible": true
+  },
+  {
+   "label": "청년상담실 소개",
+   "visible": true
+  },
+  {
+   "label": "청년상담실 소개",
+   "visible": false
+  },
+  {
+   "label": "심층상담",
+   "visible": true
+  },
+  {
+   "label": "심층상담",
+   "visible": false
+  },
+  {
+   "label": "찾아가는상담",
+   "visible": true
+  },
+  {
+   "label": "찾아가는상담",
+   "visible": false
+  },
+  {
+   "label": "청년센터·DB 열기",
+   "visible": true
+  },
+  {
+   "label": "청년센터",
+   "visible": true
+  },
+  {
+   "label": "청년센터",
+   "visible": false
+  },
+  {
+   "label": "전국 청년 플랫폼",
+   "visible": true
+  },
+  {
+   "label": "전국 청년 플랫폼",
+   "visible": false
+  },
+  {
+   "label": "청년인재DB",
+   "visible": true
+  },
+  {
+   "label": "청년인재DB",
+   "visible": false
+  },
+  {
+   "label": "청년신문고·투표 열기",
+   "visible": true
+  },
+  {
+   "label": "청년신문고",
+   "visible": true
+  },
+  {
+   "label": "청년신문고",
+   "visible": false
+  },
+  {
+   "label": "온라인 투표",
+   "visible": true
+  },
+  {
+   "label": "온라인 투표",
+   "visible": false
+  },
+  {
+   "label": "청년주거 제안 열기",
+   "visible": true
+  },
+  {
+   "label": "청년주거제안",
+   "visible": true
+  },
+  {
+   "label": "청년주거제안",
+   "visible": false
+  },
+  {
+   "label": "청년정책조정위원회 열기",
+   "visible": true
+  },
+  {
+   "label": "위원회 소개",
+   "visible": true
+  },
+  {
+   "label": "위원회 소개",
+   "visible": false
+  },
+  {
+   "label": "위원회 구성",
+   "visible": true
+  },
+  {
+   "label": "위원회 구성",
+   "visible": false
+  },
+  {
+   "label": "위원회 개최현황",
+   "visible": true
+  },
+  {
+   "label": "위원회 개최현황",
+   "visible": false
+  },
+  {
+   "label": "위원회 사무국",
+   "visible": true
+  },
+  {
+   "label": "위원회 사무국",
+   "visible": false
+  },
+  {
+   "label": "소개 열기",
+   "visible": true
+  },
+  {
+   "label": "온통청년 소개 열기",
+   "visible": true
+  },
+  {
+   "label": "온통청년 소개",
+   "visible": false
+  },
+  {
+   "label": "온통청년은?",
+   "visible": false
+  },
+  {
+   "label": "업무별 담당자 안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "화면크기",
+   "visible": false
+  },
+  {
+   "label": "작게",
+   "visible": false
+  },
+  {
+   "label": "보통",
+   "visible": false
+  },
+  {
+   "label": "조금 크게",
+   "visible": false
+  },
+  {
+   "label": "크게",
+   "visible": false
+  },
+  {
+   "label": "가장크게",
+   "visible": false
+  },
+  {
+   "label": "초기화",
+   "visible": false
+  },
+  {
+   "label": "로그인을 해주세요.",
+   "visible": false
+  },
+  {
+   "label": "청년정책",
+   "visible": false
+  },
+  {
+   "label": "청년정책 개요",
+   "visible": false
+  },
+  {
+   "label": "청년정책 통합검색",
+   "visible": false
+  },
+  {
+   "label": "청년정책 바로가기",
+   "visible": false
+  },
+  {
+   "label": "국·내외 일경험",
+   "visible": false
+  },
+  {
+   "label": "청년정책 기본계획",
+   "visible": false
+  },
+  {
+   "label": "청년정책 시행계획",
+   "visible": false
+  },
+  {
+   "label": "청년 법령",
+   "visible": false
+  },
+  {
+   "label": "청년 연구자료",
+   "visible": false
+  },
+  {
+   "label": "청년소식",
+   "visible": false
+  },
+  {
+   "label": "청년꿀팁",
+   "visible": false
+  },
+  {
+   "label": "청년인터뷰",
+   "visible": false
+  },
+  {
+   "label": "청년참여 프로그램",
+   "visible": false
+  },
+  {
+   "label": "청년정책채널",
+   "visible": false
+  },
+  {
+   "label": "이벤트",
+   "visible": false
+  },
+  {
+   "label": "보도자료",
+   "visible": false
+  },
+  {
+   "label": "청년상담실",
+   "visible": false
+  },
+  {
+   "label": "청년상담실 소개",
+   "visible": false
+  },
+  {
+   "label": "심층상담",
+   "visible": false
+  },
+  {
+   "label": "찾아가는상담",
+   "visible": false
+  },
+  {
+   "label": "청년센터·DB",
+   "visible": false
+  },
+  {
+   "label": "청년센터",
+   "visible": false
+  },
+  {
+   "label": "전국 청년 플랫폼",
+   "visible": false
+  },
+  {
+   "label": "청년인재DB",
+   "visible": false
+  },
+  {
+   "label": "청년신문고·투표",
+   "visible": false
+  },
+  {
+   "label": "청년신문고",
+   "visible": false
+  },
+  {
+   "label": "온라인 투표",
+   "visible": false
+  },
+  {
+   "label": "청년주거 제안",
+   "visible": false
+  },
+  {
+   "label": "청년주거제안",
+   "visible": false
+  },
+  {
+   "label": "청년정책조정위원회",
+   "visible": false
+  },
+  {
+   "label": "위원회 소개",
+   "visible": false
+  },
+  {
+   "label": "위원회 구성",
+   "visible": false
+  },
+  {
+   "label": "위원회 개최현황",
+   "visible": false
+  },
+  {
+   "label": "위원회 사무국",
+   "visible": false
+  },
+  {
+   "label": "소개",
+   "visible": false
+  },
+  {
+   "label": "온통청년 소개",
+   "visible": false
+  },
+  {
+   "label": "온통청년 소개",
+   "visible": false
+  },
+  {
+   "label": "온통청년은?",
+   "visible": false
+  },
+  {
+   "label": "업무별 담당자 안내",
+   "visible": false
+  },
+  {
+   "label": "공지사항",
+   "visible": false
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "visible": false
+  },
+  {
+   "label": "청년정책",
+   "visible": false
+  },
+  {
+   "label": "청년소식",
+   "visible": false
+  },
+  {
+   "label": "청년신문고",
+   "visible": false
+  },
+  {
+   "label": "청년인재DB",
+   "visible": false
+  },
+  {
+   "label": "청년주거제안",
+   "visible": false
+  },
+  {
+   "label": "상담실",
+   "visible": false
+  },
+  {
+   "label": "청년센터·전국플랫폼",
+   "visible": false
+  },
+  {
+   "label": "청년정책 조정위원회",
+   "visible": false
+  },
+  {
+   "label": "온통청년 소개",
+   "visible": false
+  },
+  {
+   "label": "이전 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "다음 슬라이드",
+   "visible": true
+  },
+  {
+   "label": "자동재생 정지",
+   "visible": true
+  },
+  {
+   "label": "스크랩한 정책",
+   "visible": true
+  },
+  {
+   "label": "내게 맞는 정책",
+   "visible": true
+  },
+  {
+   "label": "로그인",
+   "visible": true
+  },
+  {
+   "label": "아이디 찾기",
+   "visible": true
+  },
+  {
+   "label": "비밀번호 찾기",
+   "visible": true
+  },
+  {
+   "label": "회원가입",
+   "visible": true
+  },
+  {
+   "label": "검색",
+   "visible": true
+  },
+  {
+   "label": "취업·창업 지원받기 일자리",
+   "visible": true
+  },
+  {
+   "label": "주거비 부담 덜기 주거",
+   "visible": true
+  },
+  {
+   "label": "전문 역량 키우기 교육·직업·훈련",
+   "visible": true
+  },
+  {
+   "label": "생활·자산 키우기 금융·복지·문화",
+   "visible": true
+  },
+  {
+   "label": "청년 권리 지키기 참여·기반",
+   "visible": true
+  },
+  {
+   "label": "공지사항",
+   "visible": true
+  },
+  {
+   "label": "보도자료",
+   "visible": true
+  },
+  {
+   "label": "[완료] 챗봇 서비스 일시 이용 불가 안내",
+   "visible": true
+  },
+  {
+   "label": "[공지] 시스템 암호화 작업에 따른 홈페이지 접속 지연 안내",
+   "visible": true
+  },
+  {
+   "label": "[공지] 청년주거제안 메뉴 오픈 및 이용 안내",
+   "visible": true
+  },
+  {
+   "label": "더보기 공지사항 더보기",
+   "visible": true
+  },
+  {
+   "label": "더보기보도자료 더보기",
+   "visible": false
+  },
+  {
+   "label": "청년일자리도약장려금",
+   "visible": true
+  },
+  {
+   "label": "청년주택드림청약통장",
+   "visible": true
+  },
+  {
+   "label": "K-패스(K패스)",
+   "visible": true
+  },
+  {
+   "label": "[고용노동부]2026년 청년일자리도약장려금",
+   "visible": true
+  },
+  {
+   "label": "심리상담 바우처 사업(구 전국민 마음투자 지원사업)",
+   "visible": true
+  },
+  {
+   "label": "더보기 실시간 정책 더보기",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "교육･직업훈련",
+   "visible": true
+  },
+  {
+   "label": "주거",
+   "visible": true
+  },
+  {
+   "label": "금융･복지･문화",
+   "visible": true
+  },
+  {
+   "label": "일자리",
+   "visible": true
+  },
+  {
+   "label": "참여･기반",
+   "visible": true
+  },
+  {
+   "label": "공유하기",
+   "visible": true
+  },
+  {
+   "label": "스크랩",
+   "visible": true
+  },
+  {
+   "label": "공유하기",
+   "visible": true
+  },
+  {
+   "label": "스크랩",
+   "visible": true
+  },
+  {
+   "label": "공유하기",
+   "visible": true
+  },
+  {
+   "label": "스크랩",
+   "visible": true
+  },
+  {
+   "label": "공유하기",
+   "visible": true
+  },
+  {
+   "label": "스크랩",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "전체",
+   "visible": true
+  },
+  {
+   "label": "청년꿀팁",
+   "visible": true
+  },
+  {
+   "label": "청년인터뷰",
+   "visible": true
+  },
+  {
+   "label": "청년참여 프로그램",
+   "visible": true
+  },
+  {
+   "label": "청년정책채널",
+   "visible": true
+  },
+  {
+   "label": "청년꿀팁 월세 지원 궁금할 때 이 순서대로 찾아보세요",
+   "visible": true
+  },
+  {
+   "label": "청년인터뷰 [2026] 청년 국가기술자격 응시료 지원사업",
+   "visible": true
+  },
+  {
+   "label": "청년정책채널 내게 필요한 청년정책 찾기, 온통청년에서 시작!",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "온통청년 사용하고 내가 이룬 것들",
+   "visible": true
+  },
+  {
+   "label": "취업부터 독립까지, 청년의 다음 스테이지 START!",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "퓨가 1분 만에 확인해준다 퓨!",
+   "visible": true
+  },
+  {
+   "label": "MBTI별 온통청년 활용하는 유형",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "상담사 퓨봇 챗봇 대화를 통한 빠른 상담",
+   "visible": true
+  },
+  {
+   "label": "심층 상담 분야별 전문가 온라인 상담",
+   "visible": true
+  },
+  {
+   "label": "찾아가는 상담 단체 및 1:1 맞춤형 방문 상담",
+   "visible": true
+  },
+  {
+   "label": "더보기",
+   "visible": true
+  },
+  {
+   "label": "이전",
+   "visible": true
+  },
+  {
+   "label": "다음",
+   "visible": true
+  },
+  {
+   "label": "슬라이드 정지",
+   "visible": true
+  },
+  {
+   "label": "이용약관",
+   "visible": true
+  },
+  {
+   "label": "개인정보처리방침",
+   "visible": true
+  },
+  {
+   "label": "누리집 안내지도",
+   "visible": true
+  },
+  {
+   "label": "오픈(OPEN) API 소개",
+   "visible": true
+  },
+  {
+   "label": "TOP",
+   "visible": true
+  },
+  {
+   "label": "AI 챗봇 열기(새창 열림)",
+   "visible": true
+  },
+  {
+   "label": "챗봇 닫기",
+   "visible": false
+  }
+ ]
+}
