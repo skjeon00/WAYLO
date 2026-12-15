@@ -1,0 +1,9 @@
+{
+ "train": [
+  "academyinfo",
+  "historyexam"
+ ],
+ "val": [
+  "passport"
+ ]
+}
