@@ -1,0 +1,5 @@
+torch==2.15.0
+numpy==1.26.4
+sentence-transformers==5.5.1
+transformers==5.9.0
+openpyxl==3.0.10
