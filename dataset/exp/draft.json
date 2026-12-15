@@ -1,0 +1,6023 @@
+[
+ {
+  "id": "kosaf-01",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "국가장학금 신청",
+  "step": "장학금 신청서를 작성하는 화면으로 이동한다",
+  "answer": "장학금 → 장학금신청 → 신청서작성",
+  "answer_label": "신청서작성",
+  "answer_parents": [
+   "장학금",
+   "장학금신청"
+  ],
+  "visible": false,
+  "way": [
+   "장학금신청",
+   "장학금"
+  ],
+  "near": [
+   "장학금 → 소득연계형 국가장학금 → 국가장학금 알리미",
+   "장학금 → 소득연계형 국가장학금 → 다자녀 국가장학금",
+   "장학금 → 주거안정장학금 → 지급요청서 작성"
+  ],
+  "far": [
+   "장학금 → 장학금신청 → 신청가이드",
+   "장학금 → 장학금신청 → 종합조회"
+  ],
+  "why": [],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-02",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "국가장학금 선정 결과 확인",
+  "step": "장학금 선정 결과를 조회한다",
+  "answer": "장학금 → 장학금신청 → 선정결과",
+  "answer_label": "선정결과",
+  "answer_parents": [
+   "장학금",
+   "장학금신청"
+  ],
+  "visible": false,
+  "way": [
+   "장학금신청",
+   "장학금"
+  ],
+  "near": [
+   "장학금 → 소득연계형 국가장학금 → 국가장학금 알리미",
+   "장학금 → 소득연계형 국가장학금 → 다자녀 국가장학금",
+   "장학금 → 장학금신청 → 국가장학금 진행현황"
+  ],
+  "far": [
+   "장학금 → 장학금신청 → 신청가이드",
+   "장학금 → 장학금신청 → 신청서작성"
+  ],
+  "why": [],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-03",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "국가장학금 서류 제출",
+  "step": "제출한 서류가 처리되었는지 확인한다",
+  "answer": "장학금 → 장학금신청 → 서류제출현황",
+  "answer_label": "서류제출현황",
+  "answer_parents": [
+   "장학금",
+   "장학금신청"
+  ],
+  "visible": false,
+  "way": [
+   "장학금신청",
+   "장학금"
+  ],
+  "near": [
+   "학자금대출 → 학자금대출 신청 → 서류제출현황",
+   "장학금 → 소득연계형 국가장학금 → 국가장학금 알리미",
+   "장학금 → 소득연계형 국가장학금 → 다자녀 국가장학금"
+  ],
+  "far": [
+   "장학금 → 장학금신청 → 신청가이드",
+   "장학금 → 장학금신청 → 신청서작성"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-04",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "학자금 지원구간 확인",
+  "step": "내 학자금 지원구간(소득분위)을 조회한다",
+  "answer": "장학금 → 학자금 지원구간 → 학자금 지원구간 정보 조회",
+  "answer_label": "학자금 지원구간 정보 조회",
+  "answer_parents": [
+   "장학금",
+   "학자금 지원구간"
+  ],
+  "visible": false,
+  "way": [
+   "학자금 지원구간",
+   "장학금"
+  ],
+  "near": [
+   "학자금대출 → 학자금 지원구간 → 학자금 지원구간 정보 조회",
+   "장학금 → 학자금 지원구간 → 학자금 지원구간 경곗값 확인",
+   "학자금대출 → 학자금 지원구간 → 학자금 지원구간 경곗값 확인"
+  ],
+  "far": [
+   "장학금 → 학자금 지원구간 → 한눈에 보는 학자금 지원구간",
+   "장학금 → 학자금 지원구간 → 소득인정액 모의계산"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-05",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "가구원 정보제공 동의",
+  "step": "부모님이 가구원 동의를 진행한다",
+  "answer": "장학금 → 학자금 지원구간 → (가구원용)가구원 정보제공 동의현황 및 동의하기",
+  "answer_label": "(가구원용)가구원 정보제공 동의현황 및 동의하기",
+  "answer_parents": [
+   "장학금",
+   "학자금 지원구간"
+  ],
+  "visible": false,
+  "way": [
+   "학자금 지원구간",
+   "장학금"
+  ],
+  "near": [
+   "학자금대출 → 학자금 지원구간 → (가구원용)가구원 정보제공 동의현황 및 동의하기",
+   "가구원 정보제공 동의 하기",
+   "장학금 → 학자금 지원구간 → (학생용)가구원 정보제공 동의현황"
+  ],
+  "far": [
+   "장학금 → 학자금 지원구간 → 한눈에 보는 학자금 지원구간",
+   "장학금 → 학자금 지원구간 → 학자금 지원구간 경곗값 확인"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-06",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "가구원 정보제공 동의",
+  "step": "학생이 가구원 동의가 끝났는지 확인한다",
+  "answer": "장학금 → 학자금 지원구간 → (학생용)가구원 정보제공 동의현황",
+  "answer_label": "(학생용)가구원 정보제공 동의현황",
+  "answer_parents": [
+   "장학금",
+   "학자금 지원구간"
+  ],
+  "visible": false,
+  "way": [
+   "학자금 지원구간",
+   "장학금"
+  ],
+  "near": [
+   "학자금대출 → 학자금 지원구간 → (학생용)가구원 정보제공 동의현황",
+   "가구원 정보제공 동의 하기",
+   "장학금 → 학자금 지원구간 → (가구원용)가구원 정보제공 동의현황 및 동의하기"
+  ],
+  "far": [
+   "장학금 → 학자금 지원구간 → 한눈에 보는 학자금 지원구간",
+   "장학금 → 학자금 지원구간 → 학자금 지원구간 경곗값 확인"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-07",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "장학금 신청 증명서 발급",
+  "step": "장학금을 신청했다는 증명서를 뗀다",
+  "answer": "장학금 → 증명서발급 → 신청증명서발급",
+  "answer_label": "신청증명서발급",
+  "answer_parents": [
+   "장학금",
+   "증명서발급"
+  ],
+  "visible": false,
+  "way": [
+   "증명서 발급",
+   "증명서발급",
+   "장학금"
+  ],
+  "near": [
+   "학자금대출 → 증명서발급 → 증명서발급 이력",
+   "장학금 → 장학금신청",
+   "증명서 발급(학자금대출)"
+  ],
+  "far": [
+   "장학금 → 증명서발급 → 장학증서발급",
+   "장학금 → 증명서발급 → 학자금 지원구간 통지서 발급"
+  ],
+  "why": [],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-08",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "학자금대출 상환",
+  "step": "학자금대출을 갚는 화면으로 이동한다",
+  "answer": "학자금대출 → 학자금뱅킹 → 학자금대출상환",
+  "answer_label": "학자금대출상환",
+  "answer_parents": [
+   "학자금대출",
+   "학자금뱅킹"
+  ],
+  "visible": false,
+  "way": [
+   "학자금뱅킹",
+   "학자금대출"
+  ],
+  "near": [
+   "학자금대출 → 학자금대출 제도 안내 → 학자금대출 상환안내",
+   "학자금대출 → 학자금뱅킹 → 학자금대출 상환지원",
+   "학자금대출 → 학자금대출 제도 안내 → 학자금대출안내"
+  ],
+  "far": [
+   "학자금대출 → 학자금뱅킹 → 학자금대출 사후관리",
+   "장학금 → 학자금 지원구간 → (학생용)가구원 정보제공 동의현황"
+  ],
+  "why": [],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-09",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "국가근로장학금 신청",
+  "step": "국가근로장학금 메뉴로 들어간다",
+  "answer": "장학금 → 국가근로 및 취업연계 장학금 → 국가근로장학금",
+  "answer_label": "국가근로장학금",
+  "answer_parents": [
+   "장학금",
+   "국가근로 및 취업연계 장학금"
+  ],
+  "visible": false,
+  "way": [
+   "국가근로 및 취업연계 장학금",
+   "장학금"
+  ],
+  "near": [
+   "장학금 → 장학금신청",
+   "장학금 → 국가우수 장학금",
+   "장학금 → 소득연계형 국가장학금 → 국가장학금 알리미"
+  ],
+  "far": [
+   "장학금 → 국가근로 및 취업연계 장학금 → 중소기업 취업연계 장학금(희망사다리 I유형)",
+   "장학금 → 국가근로 및 취업연계 장학금 → 고졸 후학습자 장학금(희망사다리 II유형)"
+  ],
+  "why": [],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-10",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "연합기숙사 입주 신청",
+  "step": "기숙사 입주를 신청한다",
+  "answer": "기숙사 → 마이페이지 → 입주신청",
+  "answer_label": "입주신청",
+  "answer_parents": [
+   "기숙사",
+   "마이페이지"
+  ],
+  "visible": false,
+  "way": [
+   "마이페이지",
+   "기숙사"
+  ],
+  "near": [
+   "기숙사 → 창업기숙사 → 입주신청",
+   "기숙사 → 커뮤니티 → 국내 연합기숙사 통합 안내",
+   "장학금 → 주거안정장학금 → 신청현황"
+  ],
+  "far": [
+   "기숙사 → 마이페이지 → 신청정보조회",
+   "기숙사 → 마이페이지 → 수납/고지서 발급"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-11",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "멘토링 신청",
+  "step": "사회리더 대학생 멘토링을 신청한다",
+  "answer": "인재육성 → 사회리더 대학생 멘토링 → 멘토링 신청하기",
+  "answer_label": "멘토링 신청하기",
+  "answer_parents": [
+   "인재육성",
+   "사회리더 대학생 멘토링"
+  ],
+  "visible": false,
+  "way": [
+   "사회리더 대학생 멘토링",
+   "인재육성"
+  ],
+  "near": [
+   "멘토링신청",
+   "인재육성 → 사회리더 대학생 멘토링 → 사회리더 대학생 멘토링 안내",
+   "인재육성 → 대한민국 인재상 → 신청하기"
+  ],
+  "far": [
+   "인재육성 → 사회리더 대학생 멘토링 → 멘토소개",
+   "인재육성 → 사회리더 대학생 멘토링 → 활동엿보기"
+  ],
+  "why": [],
+  "candidates": 570
+ },
+ {
+  "id": "kosaf-12",
+  "site": "kosaf",
+  "name": "한국장학재단",
+  "url": "https://www.kosaf.go.kr/ko/main.do?currentMain=1",
+  "collected": "2026-12-07",
+  "task": "휴학 신청",
+  "step": "휴학 신청 메뉴를 누른다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "장학금 → 주거안정장학금 → 신청현황",
+   "장학금 → 장학금신청 → 신청현황",
+   "인재육성 → 대한민국 인재상 → 신청하기"
+  ],
+  "far": [
+   "학자금대출 → 학자금대출 실행 → 학자금대출실행(신청현황)",
+   "장학금 → 국가우수 장학금 → 박사우수장학금(이공계)"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 570
+ },
+ {
+  "id": "cb-01",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "학점은행 학습자 등록",
+  "step": "학습자등록을 신청한다",
+  "answer": "주메뉴 → 학점인정 신청 → 학습자등록",
+  "answer_label": "학습자등록",
+  "answer_parents": [
+   "주메뉴",
+   "학점인정 신청"
+  ],
+  "visible": false,
+  "way": [
+   "학점인정 신청",
+   "학점인정신청"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 학습자 관련",
+   "주메뉴 → 학점인정 신청 → 학습자등록 및 학점인정취소 신청",
+   "주메뉴 → 학점은행제 소개 → 학점은행제란"
+  ],
+  "far": [
+   "주메뉴 → 학점인정 신청 → 신청안내",
+   "주메뉴 → 학점인정 신청 → 제출서류 안내"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-02",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "학점은행 학위 신청",
+  "step": "학위를 신청한다",
+  "answer": "주메뉴 → 학위 신청 → 학위신청 및 취소",
+  "answer_label": "학위신청 및 취소",
+  "answer_parents": [
+   "주메뉴",
+   "학위 신청"
+  ],
+  "visible": false,
+  "way": [
+   "학위 신청"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 학위신청 및 신청 취소",
+   "주메뉴 → 학위 신청 → 학위신청 안내",
+   "학점은행 메인페이지 → 학위신청 확인"
+  ],
+  "far": [
+   "주메뉴 → 학위 신청 → 학위수여 요건",
+   "학점은행 메인페이지 → 학습자 관련 → 2026.09.21 → 2026년 4분기 학습자등록·학점인정신청 접수계획"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-03",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "학점은행 증명서 발급",
+  "step": "성적증명서를 온라인으로 발급받는다",
+  "answer": "주메뉴 → 증명서 신청 → 온라인 증명서 발급",
+  "answer_label": "온라인 증명서 발급",
+  "answer_parents": [
+   "주메뉴",
+   "증명서 신청"
+  ],
+  "visible": false,
+  "way": [
+   "증명서 신청"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 온라인 증명서 발급",
+   "학점은행 메인페이지 → 교육비 납입증명서 발급",
+   "주메뉴 → 학점은행제 소개 → 학점은행제란"
+  ],
+  "far": [
+   "주메뉴 → 증명서 신청 → 증명서 종류",
+   "주메뉴 → 증명서 신청 → 증명서 원본대조"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 153
+ },
+ {
+  "id": "cb-04",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "학점인정 취소",
+  "step": "이미 인정받은 학점을 취소 신청한다",
+  "answer": "주메뉴 → 학점인정 신청 → 학습자등록 및 학점인정취소 신청",
+  "answer_label": "학습자등록 및 학점인정취소 신청",
+  "answer_parents": [
+   "주메뉴",
+   "학점인정 신청"
+  ],
+  "visible": false,
+  "way": [
+   "학점인정 신청",
+   "학점인정신청"
+  ],
+  "near": [
+   "주메뉴 → 학점은행제 소개 → 학점인정 대상",
+   "주메뉴 → 학습지원 → 학점인정 표준DB",
+   "주메뉴 → 학점인정 신청 → 학습자등록"
+  ],
+  "far": [
+   "주메뉴 → 학점인정 신청 → 신청안내",
+   "주메뉴 → 학점인정 신청 → 제출서류 안내"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-05",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "전공 변경",
+  "step": "희망 전공을 바꾼다",
+  "answer": "주메뉴 → 학점인정 신청 → 학위 및 전공변경 신청",
+  "answer_label": "학위 및 전공변경 신청",
+  "answer_parents": [
+   "주메뉴",
+   "학점인정 신청"
+  ],
+  "visible": false,
+  "way": [
+   "학점인정 신청",
+   "학점인정신청"
+  ],
+  "near": [
+   "주메뉴 → 학위 신청",
+   "주메뉴 → 학점인정 신청 → 전공교양호환과목학습구분 변경신청",
+   "Quick Menu → 전공 검색"
+  ],
+  "far": [
+   "주메뉴 → 학점인정 신청 → 신청안내",
+   "주메뉴 → 학점인정 신청 → 제출서류 안내"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-06",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "접수 현황 확인",
+  "step": "내가 접수한 내용을 확인한다",
+  "answer": "마이페이지 → 나의 접수현황",
+  "answer_label": "나의 접수현황",
+  "answer_parents": [
+   "마이페이지"
+  ],
+  "visible": false,
+  "way": [
+   "마이페이지"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 확인"
+  ],
+  "far": [
+   "마이페이지 → 개인정보 수정",
+   "마이페이지 → 학적사실 확인 신청"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-07",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "표준교육과정 확인",
+  "step": "내 전공의 표준교육과정을 찾아본다",
+  "answer": "주메뉴 → 표준교육과정 → 표준교육과정 조회",
+  "answer_label": "표준교육과정 조회",
+  "answer_parents": [
+   "주메뉴",
+   "표준교육과정"
+  ],
+  "visible": false,
+  "way": [
+   "표준교육과정"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 고시·규정 개정 → 2025.11.13 → [고시] 제30차 표준교육과정 및 제32차 교수요목",
+   "학점은행 메인페이지 → 고시·규정 개정 → 2024.05.24 → [고시] 제29차 표준교육과정 및 제31차 교수요목",
+   "주메뉴 → 표준교육과정 → 교육훈련기관 조회"
+  ],
+  "far": [
+   "주메뉴 → 표준교육과정 → 개설 예정과목",
+   "주메뉴 → 표준교육과정 → 일시중단 학습과정"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-08",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "학위증 수령",
+  "step": "학위증을 우편으로 받도록 신청한다",
+  "answer": "주메뉴 → 증명서 신청 → 학위증 우편신청",
+  "answer_label": "학위증 우편신청",
+  "answer_parents": [
+   "주메뉴",
+   "증명서 신청"
+  ],
+  "visible": false,
+  "way": [
+   "증명서 신청"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 학위증 우편신청",
+   "주메뉴 → 학위 신청",
+   "주메뉴 → 학점인정 신청 → 학위연계 신청"
+  ],
+  "far": [
+   "주메뉴 → 증명서 신청 → 온라인 증명서 발급",
+   "주메뉴 → 증명서 신청 → 증명서 종류"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 153
+ },
+ {
+  "id": "cb-09",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "학습 설계 상담",
+  "step": "온라인으로 학습설계를 받는다",
+  "answer": "주메뉴 → 학습지원 → 온라인 학습설계",
+  "answer_label": "온라인 학습설계",
+  "answer_parents": [
+   "주메뉴",
+   "학습지원"
+  ],
+  "visible": false,
+  "way": [
+   "학습지원"
+  ],
+  "near": [
+   "학점은행 메인페이지 → 학습설계 상담",
+   "학점은행 메인페이지 → 온라인 상담",
+   "주메뉴 → 학습지원 → 온라인 일반상담"
+  ],
+  "far": [
+   "주메뉴 → 학습지원 → 전화상담",
+   "주메뉴 → 학습지원 → 학점인정 표준DB"
+  ],
+  "why": [],
+  "candidates": 153
+ },
+ {
+  "id": "cb-10",
+  "site": "cb",
+  "name": "학점은행",
+  "url": "https://www.cb.or.kr/creditbank/base/nMain.do",
+  "collected": "2026-12-01",
+  "task": "수강신청",
+  "step": "이번 학기 수강신청을 한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "주메뉴 → 학점인정 신청 → 신청안내",
+   "주메뉴 → 학점인정 신청 → 재심신청",
+   "주메뉴 → 학위 신청"
+  ],
+  "far": [
+   "주메뉴 → 학점은행제 소개 → 관련법규정",
+   "주메뉴 → 알림마당"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 153
+ },
+ {
+  "id": "historyexam-01",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "한국사능력검정시험 접수",
+  "step": "원서를 접수한다",
+  "answer": "원서 접수 → 원서 접수 신청",
+  "answer_label": "원서 접수 신청",
+  "answer_parents": [
+   "원서 접수"
+  ],
+  "visible": false,
+  "way": [
+   "원서 접수"
+  ],
+  "near": [
+   "국사편찬위원회 한국사능력검정시험",
+   "한국사능력검정시험 정보 상담 서비스",
+   "원서 접수 → 원서 접수 확인"
+  ],
+  "far": [
+   "원서 접수 → 수험표 출력",
+   "시험 안내 → 시험 소개"
+  ],
+  "why": [],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-02",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "한국사능력검정시험 접수 확인",
+  "step": "접수가 되었는지 확인한다",
+  "answer": "원서 접수 → 원서 접수 확인",
+  "answer_label": "원서 접수 확인",
+  "answer_parents": [
+   "원서 접수"
+  ],
+  "visible": true,
+  "way": [
+   "원서 접수"
+  ],
+  "near": [
+   "국사편찬위원회 한국사능력검정시험",
+   "원서 접수 → 원서 접수 신청",
+   "한국사능력검정시험 정보 상담 서비스"
+  ],
+  "far": [
+   "원서 접수 → 수험표 출력",
+   "시험결과 조회"
+  ],
+  "why": [],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-03",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "수험표 출력",
+  "step": "수험표를 뽑는다",
+  "answer": "원서 접수 → 수험표 출력",
+  "answer_label": "수험표 출력",
+  "answer_parents": [
+   "원서 접수"
+  ],
+  "visible": true,
+  "way": [
+   "원서 접수"
+  ],
+  "near": [],
+  "far": [
+   "원서 접수 → 원서 접수 신청",
+   "원서 접수 → 원서 접수 확인"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-04",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "문항 이의 신청",
+  "step": "문제에 이의를 제기한다",
+  "answer": "문제 관리 → 문항 이의 신청",
+  "answer_label": "문항 이의 신청",
+  "answer_parents": [
+   "문제 관리"
+  ],
+  "visible": true,
+  "way": [
+   "문제 관리"
+  ],
+  "near": [],
+  "far": [
+   "문제 관리 → 시험 자료실",
+   "문제 관리 → 정답 보기"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-05",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "시험 결과 확인",
+  "step": "내 시험 점수와 합격 여부를 본다",
+  "answer": "나의 시험 정보 → 나의 응시 결과",
+  "answer_label": "나의 응시 결과",
+  "answer_parents": [
+   "나의 시험 정보"
+  ],
+  "visible": false,
+  "way": [
+   "나의 시험 정보"
+  ],
+  "near": [
+   "시험결과 조회"
+  ],
+  "far": [
+   "나의 시험 정보 → 나의 접수 정보",
+   "나의 시험 정보 → 발급 내역 조회"
+  ],
+  "why": [],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-06",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "정답 확인",
+  "step": "시험 정답을 확인한다",
+  "answer": "문제 관리 → 정답 보기",
+  "answer_label": "정답 보기",
+  "answer_parents": [
+   "문제 관리"
+  ],
+  "visible": false,
+  "way": [
+   "문제 관리"
+  ],
+  "near": [
+   "더보기",
+   "나의 시험 정보"
+  ],
+  "far": [
+   "문제 관리 → 시험 자료실",
+   "문제 관리 → 문항 이의 신청"
+  ],
+  "why": [],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-07",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "시험장 확인",
+  "step": "어느 시험장이 있는지 본다",
+  "answer": "시험 안내 → 시험장 현황",
+  "answer_label": "시험장 현황",
+  "answer_parents": [
+   "시험 안내"
+  ],
+  "visible": true,
+  "way": [
+   "시험 안내"
+  ],
+  "near": [
+   "시험 안내 → 시험 소개"
+  ],
+  "far": [
+   "시험 안내 → 응시 안내",
+   "시험 안내 → 응시 규정"
+  ],
+  "why": [],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-08",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "개명 신청",
+  "step": "바뀐 이름으로 정보를 고친다",
+  "answer": "나의 시험 정보 → 개명신청 및 내역",
+  "answer_label": "개명신청 및 내역",
+  "answer_parents": [
+   "나의 시험 정보"
+  ],
+  "visible": false,
+  "way": [
+   "나의 시험 정보"
+  ],
+  "near": [],
+  "far": [
+   "나의 시험 정보 → 나의 접수 정보",
+   "나의 시험 정보 → 나의 응시 결과"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 50
+ },
+ {
+  "id": "historyexam-09",
+  "site": "historyexam",
+  "name": "한국사능력검정시험",
+  "url": "https://www.historyexam.go.kr/main/mainPage.do?netfunnel_key=F15CC977D8402C9007EF32DDCECE7F7B172655ADF37ADF4E9ED60E9D47EA7644464D3B71E3CEF087FFAA3742942130ABEEC34653D13EFD4B47B23E578FFDE160204159E0BB53659F953BD3F19FD4EE614B16061CE3A7838A42C123D251D01EAC7AF013CC6EF6F705A0512AB9C60CDDD8312C302C30",
+  "collected": "2026-12-01",
+  "task": "접수 취소 및 환불",
+  "step": "접수를 취소하고 환불받는다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "알림마당"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 50
+ },
+ {
+  "id": "hometax-01",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "사업자등록",
+  "step": "개인 사업자등록을 신청한다",
+  "answer": "증명･등록･신청･사업장현황 → 사업자등록 신청·정정·휴폐업 → 개인 사업자등록 신청",
+  "answer_label": "개인 사업자등록 신청",
+  "answer_parents": [
+   "증명･등록･신청･사업장현황",
+   "사업자등록 신청·정정·휴폐업"
+  ],
+  "visible": false,
+  "way": [
+   "사업자등록 신청·정정·휴폐업",
+   "증명･등록･신청･사업장현황"
+  ],
+  "near": [
+   "증명･등록･신청･사업장현황 → 사업자등록 신청·정정·휴폐업 → 법인 사업자등록 신청",
+   "사업자등록증명",
+   "증명･등록･신청･사업장현황 → 사업자등록 신청·정정·휴폐업 → 개인 사업자등록 정정 신고"
+  ],
+  "far": [
+   "증명･등록･신청･사업장현황 → 사업자등록 신청·정정·휴폐업 → 주택임대업 간편 사업자등록 신청",
+   "증명･등록･신청･사업장현황 → 사업자등록 신청·정정·휴폐업 → 통신판매업 간편 사업자등록 신청"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-02",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "부가가치세 신고",
+  "step": "일반과세자 부가가치세를 신고한다",
+  "answer": "세금신고 → 부가가치세 신고 → 부가가치세 과세신고(일반·간이·대리납부)",
+  "answer_label": "부가가치세 과세신고(일반·간이·대리납부)",
+  "answer_parents": [
+   "세금신고",
+   "부가가치세 신고"
+  ],
+  "visible": false,
+  "way": [
+   "부가가치세 신고",
+   "세금신고"
+  ],
+  "near": [
+   "세무대리·납세관리 → 세무대리 공통 조회 → 부가가치세 신고도움 서비스",
+   "세무대리·납세관리 → 세무대리 공통 조회 → 부가가치세 신고자료 통합조회",
+   "부가가치세기한후 신고"
+  ],
+  "far": [
+   "세금신고 → 부가가치세 신고 → 대리납부 신고",
+   "세금신고 → 부가가치세 신고 → 카드사 대리납부 신고"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-03",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "연말정산 준비",
+  "step": "근로자가 연말정산 결과를 미리 계산해 본다",
+  "answer": "장려금·연말정산·기부금 → 편리한 연말정산 → (근로자용) 연말정산 미리보기",
+  "answer_label": "(근로자용) 연말정산 미리보기",
+  "answer_parents": [
+   "장려금·연말정산·기부금",
+   "편리한 연말정산"
+  ],
+  "visible": false,
+  "way": [
+   "편리한 연말정산",
+   "장려금·연말정산·기부금"
+  ],
+  "near": [
+   "장려금·연말정산·기부금 → 연말정산간소화",
+   "장려금·연말정산·기부금 → 연말정산간소화 → 연말정산 일괄제공",
+   "연말정산 일괄제공 동의/조회/취소(근로자용)"
+  ],
+  "far": [
+   "장려금·연말정산·기부금 → 편리한 연말정산 → (모의계산) 연말정산 자동계산",
+   "장려금·연말정산·기부금 → 편리한 연말정산 → 2015년"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-04",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "전자세금계산서 발급",
+  "step": "전자세금계산서를 발급한다",
+  "answer": "계산서·영수증·카드 → 전자(세금)계산서 발급",
+  "answer_label": "전자(세금)계산서 발급",
+  "answer_parents": [
+   "계산서·영수증·카드"
+  ],
+  "visible": false,
+  "way": [
+   "계산서·영수증·카드"
+  ],
+  "near": [
+   "전자(세금)계산서발급 목록조회",
+   "계산서·영수증·카드 → 전자(세금)계산서 발급 → 전자(세금)계산서 건별발급",
+   "계산서·영수증·카드 → 전자(세금)계산서 발급 → 전자(세금)계산서 수정발급"
+  ],
+  "far": [
+   "계산서·영수증·카드 → 전자(세금)계산서 조회",
+   "계산서·영수증·카드 → 전자(세금)계산서 겸용서식/시스템/MAS 사업자"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-05",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "전자세금계산서 조회",
+  "step": "받은 전자세금계산서를 조회한다",
+  "answer": "계산서·영수증·카드 → 전자(세금)계산서 조회",
+  "answer_label": "전자(세금)계산서 조회",
+  "answer_parents": [
+   "계산서·영수증·카드"
+  ],
+  "visible": false,
+  "way": [
+   "계산서·영수증·카드"
+  ],
+  "near": [
+   "세무대리·납세관리 → 세무대리 공통 조회 → 전자(세금)계산서 조회",
+   "계산서·영수증·카드 → 전자(세금)계산서 발급",
+   "세무대리·납세관리 → 세무대리 공통 조회 → 전자(세금)계산서 합계표 조회"
+  ],
+  "far": [
+   "계산서·영수증·카드 → 전자(세금)계산서 겸용서식/시스템/MAS 사업자",
+   "계산서·영수증·카드 → 전자(세금)계산서 표준검증"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-06",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "체납 확인",
+  "step": "밀린 세금이 있는지 확인한다",
+  "answer": "납부·고지·환급 → 고지 → 체납내역",
+  "answer_label": "체납내역",
+  "answer_parents": [
+   "납부·고지·환급",
+   "고지"
+  ],
+  "visible": false,
+  "way": [
+   "고지",
+   "납부·고지·환급"
+  ],
+  "near": [
+   "세무대리·납세관리 → 기장대리 → 체납내역 조회",
+   "납부·고지·환급 → 고지 → 고지내역"
+  ],
+  "far": [
+   "납부·고지·환급 → 고지 → 반송된 우편고지서 내역 조회",
+   "납부·고지·환급 → 고지 → 전자고지(송달) 신청 및 해지"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-07",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "세무서 방문 예약",
+  "step": "세무서 방문을 예약한다",
+  "answer": "상담·불복·제보 → 상담하기 → 세무서 방문예약",
+  "answer_label": "세무서 방문예약",
+  "answer_parents": [
+   "상담·불복·제보",
+   "상담하기"
+  ],
+  "visible": false,
+  "way": [
+   "상담하기",
+   "상담·불복·제보"
+  ],
+  "near": [
+   "증명･등록･신청･사업장현황 → 민원증명 → 세무서 방문 민원",
+   "증명･등록･신청･사업장현황 → 세무서 방문 민원 관련",
+   "퀵메뉴 → 세무서식"
+  ],
+  "far": [
+   "상담·불복·제보 → 상담하기 → 나의 상담내역 조회",
+   "상담·불복·제보 → 상담하기 → 상담사례 스크랩내역 조회"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-08",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "근로장려금 신청",
+  "step": "근로·자녀장려금 메뉴로 들어간다",
+  "answer": "장려금·연말정산·기부금 → 근로·자녀장려금",
+  "answer_label": "근로·자녀장려금",
+  "answer_parents": [
+   "장려금·연말정산·기부금"
+  ],
+  "visible": false,
+  "way": [
+   "장려금·연말정산·기부금"
+  ],
+  "near": [
+   "상담·불복·제보 → 탈세 및 각종 위반행위 제보(신고) → 근로·자녀장려금 부정수급 신고",
+   "세무대리·납세관리 → 세무대리 공통 조회 → 근로·자녀장려금 정기 신청하기",
+   "장려금·연말정산·기부금 → 근로·자녀장려금 관련 자료 제출"
+  ],
+  "far": [
+   "장려금·연말정산·기부금 → 연말정산간소화",
+   "장려금·연말정산·기부금 → 편리한 연말정산"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-09",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "소득금액증명 발급",
+  "step": "민원증명 메뉴로 들어간다",
+  "answer": "증명･등록･신청･사업장현황 → 민원증명",
+  "answer_label": "민원증명",
+  "answer_parents": [
+   "증명･등록･신청･사업장현황"
+  ],
+  "visible": false,
+  "way": [
+   "증명･등록･신청･사업장현황"
+  ],
+  "near": [
+   "소득금액증명",
+   "증명･등록･신청･사업장현황 → 민원증명 → 기타 민원 증명",
+   "증명･등록･신청･사업장현황 → 민원증명 → 민원증명 원본 확인(수요처 조회)"
+  ],
+  "far": [
+   "증명･등록･신청･사업장현황 → 세무서 방문 민원 관련",
+   "증명･등록･신청･사업장현황 → 사업자등록 신청·정정·휴폐업"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-10",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "종합부동산세 신고",
+  "step": "종합부동산세를 정기신고한다",
+  "answer": "세금신고 → 종합부동산세 신고 → 정기신고",
+  "answer_label": "정기신고",
+  "answer_parents": [
+   "세금신고",
+   "종합부동산세 신고"
+  ],
+  "visible": false,
+  "way": [
+   "종합부동산세 신고",
+   "세금신고"
+  ],
+  "near": [
+   "종합부동산세 정기신고",
+   "증명･등록･신청･사업장현황 → 소비제세 관련 신청·신고 → 용기신고",
+   "증명･등록･신청･사업장현황 → 재산제세 관련 신청·신고 → 종합부동산세 합산배제"
+  ],
+  "far": [
+   "세금신고 → 종합부동산세 신고 → 과세물건 및 세액 상세내역 조회",
+   "세금신고 → 종합부동산세 신고 → 종합부동산세 간이세액계산"
+  ],
+  "why": [],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-11",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "상속세 신고",
+  "step": "상속세를 신고한다",
+  "answer": "세금신고 → 상속세 신고 → 일반신고",
+  "answer_label": "일반신고",
+  "answer_parents": [
+   "세금신고",
+   "상속세 신고"
+  ],
+  "visible": false,
+  "way": [
+   "상속세 신고",
+   "세금신고"
+  ],
+  "near": [
+   "세금신고 → 원천세 신고 → 일반신고",
+   "세금신고 → 주세 신고",
+   "세금신고 → 주세 신고 → 일반주세 신고"
+  ],
+  "far": [
+   "세금신고 → 상속세 신고 → 신고도움 자료 조회",
+   "세금신고 → 상속세 신고 → 상속재산 및 사전증여재산 조회"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-12",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "탈세 제보",
+  "step": "탈세를 제보한다",
+  "answer": "상담·불복·제보 → 탈세 및 각종 위반행위 제보(신고) → 탈세제보(조세탈루 부당환급 제보)",
+  "answer_label": "탈세제보(조세탈루 부당환급 제보)",
+  "answer_parents": [
+   "상담·불복·제보",
+   "탈세 및 각종 위반행위 제보(신고)"
+  ],
+  "visible": false,
+  "way": [
+   "탈세 및 각종 위반행위 제보(신고)",
+   "상담·불복·제보"
+  ],
+  "near": [],
+  "far": [
+   "상담·불복·제보 → 탈세 및 각종 위반행위 제보(신고) → 탈세 및 각종 위반행위 안내",
+   "상담·불복·제보 → 탈세 및 각종 위반행위 제보(신고) → 부동산 탈세 신고센터"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 847
+ },
+ {
+  "id": "hometax-13",
+  "site": "hometax",
+  "name": "홈택스",
+  "url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&menuCd=index3",
+  "collected": "2026-12-07",
+  "task": "자동차세 납부",
+  "step": "자동차세를 낸다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "납부·고지·환급 → 납부",
+   "국세납부(납부할세액 조회납부)"
+  ],
+  "far": [
+   "세금신고 → 상속세 신고 → (모의계산) 상속세 자동계산",
+   "계산서·영수증·카드 → 전자(세금)계산서 발급 → 전자(세금)계산서 반복발급"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 847
+ },
+ {
+  "id": "khug-01",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "전세보증금반환보증 가입",
+  "step": "보증에 가입할 수 있는지 확인한다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 개인보증 → 전세반환보증 → 보증신청가능여부확인",
+  "answer_label": "보증신청가능여부확인",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "개인보증",
+   "전세반환보증"
+  ],
+  "visible": false,
+  "way": [
+   "전세반환보증",
+   "개인보증"
+  ],
+  "near": [
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 전세보증금반환보증",
+   "보증상품 안내 → 전세보증금반환보증",
+   "HUG 주요서비스 → 전세보증금반환보증 보증가입 안내"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 개인보증 → 전세반환보증 → 특례반환보증(임차인형)",
+   "HUG 주택도시보증공사 컬러로고 → 개인보증 → 전세반환보증 → 특례반환보증(임대인형)"
+  ],
+  "why": [],
+  "candidates": 303
+ },
+ {
+  "id": "khug-02",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "보증료 영수증 발급",
+  "step": "보증료 영수증을 출력한다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 제증명발급(인터넷보증) → 보증료영수증 출력",
+  "answer_label": "보증료영수증 출력",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "전세피해/보증업무지원",
+   "제증명발급(인터넷보증)"
+  ],
+  "visible": false,
+  "way": [
+   "제증명발급(인터넷보증)",
+   "전세피해/보증업무지원"
+  ],
+  "near": [],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 제증명발급(인터넷보증) → 금융거래확인원",
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 제증명발급(인터넷보증) → 주주증명(원)"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 303
+ },
+ {
+  "id": "khug-03",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "금융거래확인원 발급",
+  "step": "금융거래확인원을 뗀다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 제증명발급(인터넷보증) → 금융거래확인원",
+  "answer_label": "금융거래확인원",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "전세피해/보증업무지원",
+   "제증명발급(인터넷보증)"
+  ],
+  "visible": false,
+  "way": [
+   "제증명발급(인터넷보증)",
+   "전세피해/보증업무지원"
+  ],
+  "near": [],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 제증명발급(인터넷보증) → 주주증명(원)",
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 제증명발급(인터넷보증) → 보증료영수증 출력"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 303
+ },
+ {
+  "id": "khug-04",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "하자보증 이행 청구",
+  "step": "하자보증 이행을 청구할 수 있는지 자가진단한다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 보증이행 → 하자보증 → 보증이행 청구요건 자가진단",
+  "answer_label": "보증이행 청구요건 자가진단",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "보증이행",
+   "하자보증"
+  ],
+  "visible": false,
+  "way": [
+   "하자보증",
+   "보증이행"
+  ],
+  "near": [
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 전세보증금반환보증 → 보증이행 청구요건 자가진단",
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 임대보증금보증(사용검사 후) → 보증이행 청구요건 자가진단",
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 분양보증 → 보증이행안내"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 하자보증 → 보증이행안내",
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 하자보증 → 공동주택 관리정보"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 303
+ },
+ {
+  "id": "khug-05",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "공매 물건 찾기",
+  "step": "공매로 나온 물건을 본다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 고객지원센터 → 공매정보(HUG마켓) → 공매물건정보",
+  "answer_label": "공매물건정보",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "고객지원센터",
+   "공매정보(HUG마켓)"
+  ],
+  "visible": false,
+  "way": [
+   "공매정보(HUG마켓)",
+   "고객지원센터"
+  ],
+  "near": [
+   "HUG 주택도시보증공사 컬러로고 → 고객지원센터 → 공매정보(HUG마켓) → 경매 물건정보"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 고객지원센터 → 공매정보(HUG마켓) → HUG마켓",
+   "HUG 주택도시보증공사 컬러로고 → 고객지원센터 → 공매정보(HUG마켓) → 한눈에 보는 HUG공매"
+  ],
+  "why": [],
+  "candidates": 303
+ },
+ {
+  "id": "khug-06",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "지사 방문",
+  "step": "가까운 지사를 찾는다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 공사소개 → 주택도시보증공사소개 → 본사/지사/센터찾기",
+  "answer_label": "본사/지사/센터찾기",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "공사소개",
+   "주택도시보증공사소개"
+  ],
+  "visible": false,
+  "way": [
+   "주택도시보증공사소개",
+   "공사소개"
+  ],
+  "near": [
+   "HUG 주요서비스 → 본사/지사/센터 찾기",
+   "콜센터 이용안내 → 본사/지사/센터 찾기",
+   "HUG 주택도시보증공사 컬러로고 → 고객지원센터 → 공지사항"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 공사소개 → 주택도시보증공사소개 → 공사개요",
+   "HUG 주택도시보증공사 컬러로고 → 공사소개 → 주택도시보증공사소개 → 연혁"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 303
+ },
+ {
+  "id": "khug-07",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "채무조정 신청",
+  "step": "개인 채무조정 제도를 확인한다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 채권관리 → 개인금융채무자 채무조정",
+  "answer_label": "개인금융채무자 채무조정",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "전세피해/보증업무지원",
+   "채권관리"
+  ],
+  "visible": false,
+  "way": [
+   "채권관리",
+   "전세피해/보증업무지원"
+  ],
+  "near": [
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 채권관리 → 개인금융채무자 추심착수 예고통지 안내",
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 채권관리 → 개인금융채무자 추심위탁 예정통지 안내",
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 채권관리 → 채무자 재기지원"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 채권관리 → 환급사업장 및 미분양물건 매각",
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원 → 채권관리 → 채무자 권리헌장"
+  ],
+  "why": [],
+  "candidates": 303
+ },
+ {
+  "id": "khug-08",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "주택분양보증 신청",
+  "step": "주택분양보증 안내로 들어간다",
+  "answer": "HUG 주택도시보증공사 컬러로고 → 기업보증 → 분양보증 → 주택분양보증",
+  "answer_label": "주택분양보증",
+  "answer_parents": [
+   "HUG 주택도시보증공사 컬러로고",
+   "기업보증",
+   "분양보증"
+  ],
+  "visible": false,
+  "way": [
+   "분양보증",
+   "기업보증"
+  ],
+  "near": [
+   "HUG 주택도시보증공사 컬러로고 → 기업보증 → 분양보증 → 주상복합주택분양보증",
+   "HUG 주택도시보증공사 컬러로고 → 기업보증 → 분양보증 → 오피스텔분양보증",
+   "HUG 주택도시보증공사 컬러로고 → 개인보증 → 전세반환보증 → 보증신청가능여부확인"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 기업보증 → 분양보증 → 미분양관리지역 공고",
+   "채용공고 → 2026-10-12 → 2026년 주택도시보증공사 계약직 채용공고"
+  ],
+  "why": [],
+  "candidates": 303
+ },
+ {
+  "id": "khug-09",
+  "site": "khug",
+  "name": "주택도시보증공사",
+  "url": "https://www.khug.or.kr/index_hug_in.jsp",
+  "collected": "2026-12-07",
+  "task": "전세자금 대출 신청",
+  "step": "전세자금 대출을 신청한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "HUG 주택도시보증공사 컬러로고 → 기업보증 → 주택사업금융보증 → 기금건설자금대출보증",
+   "HUG 주택도시보증공사 컬러로고 → 개인보증 → 기타 개인보증 → 주택단지정비사업자금대출보증",
+   "HUG 주택도시보증공사 컬러로고 → 개인보증 → 기타 개인보증 → 소규모주택 정비사업자금／정비사업자금대출보증"
+  ],
+  "far": [
+   "HUG 주택도시보증공사 컬러로고 → 전세피해/보증업무지원",
+   "HUG 주택도시보증공사 컬러로고 → 보증이행 → 전세보증금반환보증 → 보증이행안내"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 303
+ },
+ {
+  "id": "kinfa-01",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "햇살론유스 신청",
+  "step": "햇살론유스 상품을 선택한다",
+  "answer": "생활안정자금 → 햇살론유스",
+  "answer_label": "햇살론유스",
+  "answer_parents": [
+   "생활안정자금"
+  ],
+  "visible": false,
+  "way": [
+   "생활안정자금"
+  ],
+  "near": [
+   "자주 찾는 메뉴 → 햇살론 유스",
+   "생활안정자금 → 햇살론일반",
+   "생활안정자금 → 햇살론카드"
+  ],
+  "far": [
+   "생활안정자금 → 청년 미래이음 대출",
+   "생활안정자금 → 금융취약계층 생계자금"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-02",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "청년도약계좌 가입",
+  "step": "청년도약계좌 안내로 들어간다",
+  "answer": "자산형성 → 청년도약계좌",
+  "answer_label": "청년도약계좌",
+  "answer_parents": [
+   "자산형성"
+  ],
+  "visible": false,
+  "way": [
+   "자산형성"
+  ],
+  "near": [],
+  "far": [
+   "자산형성 → 청년미래적금",
+   "자산형성 → 청년희망적금"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-03",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "청년미래적금 가입",
+  "step": "청년미래적금을 선택한다",
+  "answer": "자산형성 → 청년미래적금",
+  "answer_label": "청년미래적금",
+  "answer_parents": [
+   "자산형성"
+  ],
+  "visible": false,
+  "way": [
+   "자산형성"
+  ],
+  "near": [
+   "생활안정자금 → 청년 미래이음 대출",
+   "자산형성 → 청년희망적금",
+   "2026-10-06 → 2026년 10~11월 청년미래적금 가입신청 및 계좌개설 일정 안내"
+  ],
+  "far": [
+   "자산형성 → 청년도약계좌",
+   "자산형성 → 미소드림적금"
+  ],
+  "why": [],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-04",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "서민금융 상담",
+  "step": "가까운 서민금융통합지원센터를 찾는다",
+  "answer": "서민금융통합지원센터 → 전국센터찾기",
+  "answer_label": "전국센터찾기",
+  "answer_parents": [
+   "서민금융통합지원센터"
+  ],
+  "visible": false,
+  "way": [
+   "서민금융통합지원센터"
+  ],
+  "near": [
+   "자주 찾는 메뉴 → 전국 센터 찾기",
+   "칭찬합니다 → 서민금융 상담 우수사례",
+   "서민금융 잇다"
+  ],
+  "far": [
+   "서민금융통합지원센터 → 센터 소개",
+   "서민금융통합지원센터 → 전국미소지점찾기"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-05",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "불법 대부광고 신고",
+  "step": "불법 대부광고 전화번호를 신고한다",
+  "answer": "신고합니다 → 불법대부광고·추심·대부 등 전화번호 신고",
+  "answer_label": "불법대부광고·추심·대부 등 전화번호 신고",
+  "answer_parents": [
+   "신고합니다"
+  ],
+  "visible": false,
+  "way": [
+   "신고합니다"
+  ],
+  "near": [
+   "불법대부행위 등 전화 신고",
+   "2026-10-27 → 2026년 하반기 불법대부광고 전화번호 신고 이벤트 우수 신고자 발표"
+  ],
+  "far": [
+   "신고합니다 → 상임감사 HOT-LINE",
+   "신고합니다 → 전화번호 이용중지 이의신청"
+  ],
+  "why": [],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-06",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "자영업 컨설팅 신청",
+  "step": "자영업자 대상 컨설팅을 고른다",
+  "answer": "컨설팅 → 자영업 컨설팅",
+  "answer_label": "자영업 컨설팅",
+  "answer_parents": [
+   "컨설팅"
+  ],
+  "visible": false,
+  "way": [
+   "컨설팅"
+  ],
+  "near": [
+   "컨설팅 전문 컨설턴트의 재무상담 및 경영진단 → 자영업 컨설팅",
+   "컨설팅 → 신용·부채관리 컨설팅",
+   "컨설팅 전문 컨설턴트의 재무상담 및 경영진단 → 신용·부채관리 컨설팅"
+  ],
+  "far": [
+   "컨설팅 → 청년 모두를 위한 재무상담",
+   "서민금융 한눈에 → 자산형성상품 한눈에"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-07",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "미소금융 운영자금 대출",
+  "step": "미소금융 운영자금을 선택한다",
+  "answer": "창업·운영자금 → 미소금융 운영자금",
+  "answer_label": "미소금융 운영자금",
+  "answer_parents": [
+   "창업·운영자금"
+  ],
+  "visible": false,
+  "way": [
+   "창업·운영자금"
+  ],
+  "near": [
+   "미소금융 사업수행기관 → 미소금융 지역법인",
+   "미소금융 사업수행기관",
+   "미소금융 사업수행기관 → 미소금융 기업 및 은행 재단"
+  ],
+  "far": [
+   "창업·운영자금 → 소상공인 특례 햇살론카드",
+   "창업·운영자금 → 햇살론119"
+  ],
+  "why": [],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-08",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "채무조정 알아보기",
+  "step": "채무조정제도 안내를 읽는다",
+  "answer": "개인채무자보호법 → 채무조정제도 안내",
+  "answer_label": "채무조정제도 안내",
+  "answer_parents": [
+   "개인채무자보호법"
+  ],
+  "visible": false,
+  "way": [
+   "개인채무자보호법"
+  ],
+  "near": [
+   "복합지원 고용·복지·채무조정 한번에 알아보기"
+  ],
+  "far": [
+   "개인채무자보호법 → 채권추심 및 채무자권리 안내",
+   "한 눈에 보는 서민금융 → 서민금융 전체보기"
+  ],
+  "why": [],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-09",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "금융교육 수강",
+  "step": "금융교육 안내를 본다",
+  "answer": "금융교육 → 금융교육 안내",
+  "answer_label": "금융교육 안내",
+  "answer_parents": [
+   "금융교육"
+  ],
+  "visible": false,
+  "way": [
+   "금융교육"
+  ],
+  "near": [
+   "금융교육 건강한 금융생활을 위한 첫 걸음 → 금융교육 안내",
+   "금융교육포털",
+   "서민금융종합플랫폼 → 서민금융 잇다 안내"
+  ],
+  "far": [
+   "미소금융 사업수행기관",
+   "창업·운영자금 → 전통시장 소액대출"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-10",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "대출상품 비교",
+  "step": "대출상품을 한눈에 비교한다",
+  "answer": "서민금융 한눈에 → 대출상품 한눈에",
+  "answer_label": "대출상품 한눈에",
+  "answer_parents": [
+   "서민금융 한눈에"
+  ],
+  "visible": false,
+  "way": [
+   "서민금융 한눈에"
+  ],
+  "near": [
+   "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에 → 대출상품 한눈에",
+   "서민금융 한눈에 → 자산형성상품 한눈에",
+   "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에 → 자산형성상품 한눈에"
+  ],
+  "far": [
+   "서민금융 한눈에 → 사회연대금융 한눈에",
+   "서민금융 한눈에 → 복합지원 한눈에"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "kinfa-11",
+  "site": "kinfa",
+  "name": "서민금융진흥원",
+  "url": "https://www.kinfa.or.kr/main.do",
+  "collected": "2026-12-01",
+  "task": "주택청약 신청",
+  "step": "주택청약을 신청한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "서민금융 한눈에 → 대출상품 한눈에",
+   "사회연대금융 → 사회연대금융이란"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 241
+ },
+ {
+  "id": "korail-01",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "기차표 예매",
+  "step": "승차권을 예매한다",
+  "answer": "코레일 로고 → 승차권 → 예매 → 승차권 예매",
+  "answer_label": "승차권 예매",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "예매"
+  ],
+  "visible": true,
+  "way": [
+   "예매",
+   "승차권"
+  ],
+  "near": [
+   "코레일 로고 → 승차권 → 예매 → 단체승차권",
+   "코레일 로고 → 승차권 → 예매 → 정기승차권",
+   "코레일 로고 → 승차권 → 반환 → 승차권 반환"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 예매 → 할인 상품",
+   "코레일 로고 → 승차권 → 예매 → 예약승차권 조회 · 취소"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-02",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "기차표 예약 취소",
+  "step": "예약한 승차권을 취소한다",
+  "answer": "코레일 로고 → 승차권 → 예매 → 예약승차권 조회 · 취소",
+  "answer_label": "예약승차권 조회 · 취소",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "예매"
+  ],
+  "visible": true,
+  "way": [
+   "예매",
+   "승차권"
+  ],
+  "near": [
+   "마이페이지 → 승차권 정보 → 예약승차권 조회/취소",
+   "코레일 로고 → 승차권 → 예매 → 승차권 예매",
+   "코레일 로고 → 승차권 → 예매 → 단체승차권"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 예매 → 할인 상품",
+   "코레일 로고 → 승차권 → 예매 → 정기승차권"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 251
+ },
+ {
+  "id": "korail-03",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "기차표 환불",
+  "step": "결제한 승차권을 반환한다",
+  "answer": "코레일 로고 → 승차권 → 반환 → 승차권 반환",
+  "answer_label": "승차권 반환",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "반환"
+  ],
+  "visible": false,
+  "way": [
+   "반환",
+   "승차권"
+  ],
+  "near": [
+   "코레일 로고 → 승차권 → 예매 → 승차권 예매",
+   "코레일 로고 → 승차권 → 예매 → 단체승차권",
+   "코레일 로고 → 승차권 → 예매 → 정기승차권"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 반환 → 역구입 승차권 환불 신청",
+   "코레일 로고 → 승차권 → 반환 → 전화반환접수 안내"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-04",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "정기권 구매",
+  "step": "정기승차권을 산다",
+  "answer": "코레일 로고 → 승차권 → 예매 → 정기승차권",
+  "answer_label": "정기승차권",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "예매"
+  ],
+  "visible": false,
+  "way": [
+   "예매",
+   "승차권"
+  ],
+  "near": [
+   "코레일 로고 → 승차권 → 이용안내 → 정기승차권 구매/환불/분실",
+   "코레일 로고 → 승차권 → 예매 → 승차권 예매",
+   "코레일 로고 → 승차권 → 예매 → 단체승차권"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 예매 → 할인 상품",
+   "코레일 로고 → 승차권 → 예매 → 예약승차권 조회 · 취소"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-05",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "열차 지연 배상",
+  "step": "열차 지연 배상을 신청한다",
+  "answer": "마이페이지 → 열차운행중지 및 지연배상 → 열차지연배상신청",
+  "answer_label": "열차지연배상신청",
+  "answer_parents": [
+   "마이페이지",
+   "열차운행중지 및 지연배상"
+  ],
+  "visible": false,
+  "way": [
+   "열차운행중지 및 지연배상",
+   "마이페이지"
+  ],
+  "near": [
+   "코레일 로고 → 승차권 → 이용안내 → 열차지연/운행중지",
+   "마이페이지 → 열차운행중지 및 지연배상 → 열차운행중지배상 신청"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 이용안내 → 부가운임 기준",
+   "승차권 → 예매 → 승차권 예매"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-06",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "지연증명서 발급",
+  "step": "전철 지연증명서를 발급받는다",
+  "answer": "코레일 로고 → 고객서비스 → 전철이용안내/지연증명 → 간편지연증명서 발급",
+  "answer_label": "간편지연증명서 발급",
+  "answer_parents": [
+   "코레일 로고",
+   "고객서비스",
+   "전철이용안내/지연증명"
+  ],
+  "visible": false,
+  "way": [
+   "전철이용안내/지연증명",
+   "고객서비스"
+  ],
+  "near": [],
+  "far": [
+   "코레일 로고 → 고객서비스 → 전철이용안내/지연증명 → 전철이용안내",
+   "코레일 로고 → 철도역·열차 → 철도역 안내 → 회의실"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 251
+ },
+ {
+  "id": "korail-07",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "유실물 찾기",
+  "step": "열차에 두고 내린 물건을 찾는다",
+  "answer": "코레일 로고 → 고객서비스 → 유실물 찾기",
+  "answer_label": "유실물 찾기",
+  "answer_parents": [
+   "코레일 로고",
+   "고객서비스"
+  ],
+  "visible": false,
+  "way": [
+   "고객서비스"
+  ],
+  "near": [
+   "종합이용 가이드 → 유실물",
+   "코레일 로고 → 고객서비스 → 유실물 찾기 → 유실물신고안내"
+  ],
+  "far": [
+   "코레일 로고 → 고객서비스 → 공지사항",
+   "코레일 로고 → 고객서비스 → 고객센터"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-08",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "철도회원 가입",
+  "step": "철도회원으로 가입한다",
+  "answer": "코레일 로고 → 철도회원 → 철도회원 가입신청",
+  "answer_label": "철도회원 가입신청",
+  "answer_parents": [
+   "코레일 로고",
+   "철도회원"
+  ],
+  "visible": false,
+  "way": [
+   "철도회원"
+  ],
+  "near": [
+   "코레일 로고 → 철도회원 → 소개 → 철도회원 소개",
+   "코레일 로고 → 철도회원 → 소개 → 철도회원 제휴소개"
+  ],
+  "far": [
+   "코레일 로고 → 철도회원 → 소개",
+   "코레일 로고 → 철도회원 → KTX 마일리지＆회원쿠폰"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-09",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "영수증 출력",
+  "step": "회원이 이용내역과 영수증을 조회한다",
+  "answer": "코레일 로고 → 승차권 → 예매 → 이용내역/영수증 조회",
+  "answer_label": "이용내역/영수증 조회",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "예매"
+  ],
+  "visible": false,
+  "way": [
+   "예매",
+   "승차권"
+  ],
+  "near": [
+   "코레일 로고 → 승차권 → 비회원서비스 → 이용내역/영수증 조회",
+   "마이페이지 → 승차권 정보 → 이용내역/영수증 조회",
+   "코레일 로고 → 승차권 → 비회원서비스 → 외부플랫폼 영수증 출력"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 예매 → 승차권 예매",
+   "코레일 로고 → 승차권 → 예매 → 할인 상품"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 251
+ },
+ {
+  "id": "korail-10",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "비회원 승차권 확인",
+  "step": "비회원으로 예매한 승차권을 확인한다",
+  "answer": "코레일 로고 → 승차권 → 비회원서비스 → 승차권 확인",
+  "answer_label": "승차권 확인",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "비회원서비스"
+  ],
+  "visible": true,
+  "way": [
+   "비회원서비스",
+   "승차권"
+  ],
+  "near": [
+   "코레일 로고 → 승차권 → 승차권 확인",
+   "마이페이지 → 승차권 정보 → 승차권 확인",
+   "코레일 로고 → 승차권 → 예매 → 승차권 예매"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 비회원서비스 → 이용내역/영수증 조회",
+   "코레일 로고 → 승차권 → 비회원서비스 → 지연료 계좌반환"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 251
+ },
+ {
+  "id": "korail-11",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "역에서 산 표 환불",
+  "step": "역 창구에서 산 승차권의 환불을 신청한다",
+  "answer": "코레일 로고 → 승차권 → 반환 → 역구입 승차권 환불 신청",
+  "answer_label": "역구입 승차권 환불 신청",
+  "answer_parents": [
+   "코레일 로고",
+   "승차권",
+   "반환"
+  ],
+  "visible": false,
+  "way": [
+   "반환",
+   "승차권"
+  ],
+  "near": [
+   "승차권 환불 위약금",
+   "코레일 로고 → 승차권 → 반환 → 현금결제 승차권 계좌이체 환불 신청",
+   "마이페이지 → 승차권 정보 → 승차권 구입이력"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 반환 → 승차권 반환",
+   "코레일 로고 → 승차권 → 반환 → 전화반환접수 안내"
+  ],
+  "why": [],
+  "candidates": 251
+ },
+ {
+  "id": "korail-12",
+  "site": "korail",
+  "name": "코레일",
+  "url": "https://www.korail.com/ticket/main",
+  "collected": "2026-12-07",
+  "task": "고속버스 예매",
+  "step": "고속버스 표를 예매한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "코레일 로고 → 승차권 → 광명역 공항버스 예매",
+   "코레일 로고 → 승차권 → 예매"
+  ],
+  "far": [
+   "코레일 로고 → 승차권 → 예매 → 할인 상품",
+   "코레일 로고 → 고객서비스 → 철도범죄신고 → 암표·매크로제보"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 251
+ },
+ {
+  "id": "kstartup-01",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "창업지원사업 신청",
+  "step": "지금 모집 중인 사업공고를 본다",
+  "answer": "KSTARTUP → 사업공고 → 모집중",
+  "answer_label": "모집중",
+  "answer_parents": [
+   "KSTARTUP",
+   "사업공고"
+  ],
+  "visible": false,
+  "way": [
+   "사업공고",
+   "KSTARTUP"
+  ],
+  "near": [
+   "공지사항 → 사업신청관리",
+   "KSTARTUP → 사업소개 → 2026년 창업지원사업 통합공고",
+   "KSTARTUP → 사업공고 → 모집마감"
+  ],
+  "far": [
+   "KSTARTUP → 알림마당 → 창업정보 → 창업길라잡이",
+   "KSTARTUP → 알림마당 → 창업정보 → 우수기업정보"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-02",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "창업지원사업 통합공고 확인",
+  "step": "올해 통합공고를 연다",
+  "answer": "KSTARTUP → 사업소개 → 2026년 창업지원사업 통합공고",
+  "answer_label": "2026년 창업지원사업 통합공고",
+  "answer_parents": [
+   "KSTARTUP",
+   "사업소개"
+  ],
+  "visible": false,
+  "way": [
+   "사업 소개",
+   "사업소개",
+   "KSTARTUP"
+  ],
+  "near": [
+   "KSTARTUP → 사업공고",
+   "창업단계와 관심분야를 선택하여 손쉽게 창업지원사업을 찾으세요."
+  ],
+  "far": [
+   "KSTARTUP → 사업소개 → 사업화",
+   "KSTARTUP → 사업소개 → 기술개발(R&D)"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-03",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "창업 상담",
+  "step": "온라인으로 상담을 신청한다",
+  "answer": "KSTARTUP → 고객센터 → 상담하기",
+  "answer_label": "상담하기",
+  "answer_parents": [
+   "KSTARTUP",
+   "고객센터"
+  ],
+  "visible": false,
+  "way": [
+   "고객센터",
+   "KSTARTUP"
+  ],
+  "near": [
+   "KSTARTUP → 알림마당 → 창업정보 → 창업소식",
+   "KSTARTUP → 알림마당 → 창업정보",
+   "KSTARTUP → 검색하기"
+  ],
+  "far": [
+   "KSTARTUP → 고객센터 → FAQ",
+   "KSTARTUP → 고객센터 → 온라인 매뉴얼"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-04",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "사업 신청 내역 관리",
+  "step": "신청한 사업을 관리하는 화면으로 간다",
+  "answer": "공지사항 → 사업신청관리",
+  "answer_label": "사업신청관리",
+  "answer_parents": [
+   "공지사항"
+  ],
+  "visible": true,
+  "way": [
+   "공지사항"
+  ],
+  "near": [
+   "KSTARTUP → 사업소개 → 사업화"
+  ],
+  "far": [
+   "공지사항 → 2026년 글로벌기업 협업프로그램(시범) 창업기업 선정 결과 안내",
+   "공지사항 → 2027년도 초기창업·창업도약패키지 신규 주관기관 서류평가 결과 안내"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-05",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "신청 시스템 사용법 확인",
+  "step": "창업사업 시스템 매뉴얼을 본다",
+  "answer": "KSTARTUP → 고객센터 → 온라인 매뉴얼 → 창업사업 시스템 매뉴얼",
+  "answer_label": "창업사업 시스템 매뉴얼",
+  "answer_parents": [
+   "KSTARTUP",
+   "고객센터",
+   "온라인 매뉴얼"
+  ],
+  "visible": false,
+  "way": [
+   "온라인 매뉴얼",
+   "고객센터",
+   "KSTARTUP"
+  ],
+  "near": [
+   "공지사항 → 창업기업확인시스템",
+   "창업기업 확인시스템 창업기업 확인시스템",
+   "KSTARTUP → 고객센터 → 온라인 매뉴얼 → 일반 매뉴얼"
+  ],
+  "far": [
+   "KSTARTUP → 알림마당 → 창업정보 → 창업통계ㆍ연구자료",
+   "KSTARTUP → 사업공고 → 모집마감"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-06",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "창업 융자 알아보기",
+  "step": "융자 지원사업을 본다",
+  "answer": "KSTARTUP → 사업소개 → 융자",
+  "answer_label": "융자",
+  "answer_parents": [
+   "KSTARTUP",
+   "사업소개"
+  ],
+  "visible": false,
+  "way": [
+   "사업 소개",
+   "사업소개",
+   "KSTARTUP"
+  ],
+  "near": [
+   "KSTARTUP → 사업소개 → 2026년 창업지원사업 통합공고"
+  ],
+  "far": [
+   "KSTARTUP → 사업소개 → 사업화",
+   "KSTARTUP → 사업소개 → 기술개발(R&D)"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-07",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "창업 규제 신고",
+  "step": "창업 규제를 신문고에 올린다",
+  "answer": "KSTARTUP → 고객센터 → 신고센터 → 창업규제신문고",
+  "answer_label": "창업규제신문고",
+  "answer_parents": [
+   "KSTARTUP",
+   "고객센터",
+   "신고센터"
+  ],
+  "visible": false,
+  "way": [
+   "신고센터",
+   "고객센터",
+   "KSTARTUP"
+  ],
+  "near": [],
+  "far": [
+   "KSTARTUP → 고객센터 → 신고센터 → 벤처투자 부당행위 신고",
+   "KSTARTUP → 사업소개 → 융자"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-08",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "지난 공고 확인",
+  "step": "마감된 공고를 찾아본다",
+  "answer": "KSTARTUP → 사업공고 → 모집마감",
+  "answer_label": "모집마감",
+  "answer_parents": [
+   "KSTARTUP",
+   "사업공고"
+  ],
+  "visible": false,
+  "way": [
+   "사업공고",
+   "KSTARTUP"
+  ],
+  "near": [
+   "KSTARTUP → 사업공고 → 모집중"
+  ],
+  "far": [
+   "KSTARTUP → 알림마당 → 창업정보 → 창업성공사례",
+   "고객센터 → 상담하기"
+  ],
+  "why": [],
+  "candidates": 152
+ },
+ {
+  "id": "kstartup-09",
+  "site": "kstartup",
+  "name": "K-Startup",
+  "url": "https://www.k-startup.go.kr/web",
+  "collected": "2026-12-07",
+  "task": "사업자등록증 발급",
+  "step": "사업자등록증을 발급받는다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "KSTARTUP → 알림마당 → 창업정보 → 창업소식",
+   "KSTARTUP → 고객센터 → 신고센터"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 152
+ },
+ {
+  "id": "lh-01",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "임대주택 청약",
+  "step": "임대주택 청약을 신청한다",
+  "answer": "LH청약플러스 → 청약 → 임대주택 → 청약신청",
+  "answer_label": "청약신청",
+  "answer_parents": [
+   "LH청약플러스",
+   "청약",
+   "임대주택"
+  ],
+  "visible": false,
+  "way": [
+   "임대주택",
+   "청약"
+  ],
+  "near": [
+   "LH청약플러스 → 청약 → 분양주택 → 청약신청",
+   "LH청약플러스 → 청약 → 토지 → 청약신청",
+   "LH청약플러스 → 청약 → 상가 → 청약신청"
+  ],
+  "far": [
+   "LH청약플러스 → 청약 → 임대주택 → 공고문",
+   "LH청약플러스 → 청약 → 임대주택 → 임대가이드"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "lh-02",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "분양주택 청약",
+  "step": "분양주택 청약을 신청한다",
+  "answer": "LH청약플러스 → 청약 → 분양주택 → 청약신청",
+  "answer_label": "청약신청",
+  "answer_parents": [
+   "LH청약플러스",
+   "청약",
+   "분양주택"
+  ],
+  "visible": false,
+  "way": [
+   "분양주택",
+   "청약"
+  ],
+  "near": [
+   "LH청약플러스 → 청약 → 임대주택 → 청약신청",
+   "LH청약플러스 → 청약 → 토지 → 청약신청",
+   "LH청약플러스 → 청약 → 상가 → 청약신청"
+  ],
+  "far": [
+   "LH청약플러스 → 청약 → 분양주택 → 공고문",
+   "LH청약플러스 → 청약 → 분양주택 → 분양가이드"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "lh-03",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "임대주택 공고 확인",
+  "step": "임대주택 모집 공고문을 본다",
+  "answer": "LH청약플러스 → 청약 → 임대주택 → 공고문",
+  "answer_label": "공고문",
+  "answer_parents": [
+   "LH청약플러스",
+   "청약",
+   "임대주택"
+  ],
+  "visible": false,
+  "way": [
+   "임대주택",
+   "청약"
+  ],
+  "near": [
+   "LH청약플러스 → 청약 → 분양주택 → 공고문",
+   "LH청약플러스 → 청약 → 토지 → 공고문",
+   "LH청약플러스 → 청약 → 상가 → 공고문"
+  ],
+  "far": [
+   "LH청약플러스 → 청약 → 임대주택 → 임대가이드",
+   "LH청약플러스 → 청약 → 임대주택 → 청약연습하기"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "lh-04",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "청약 당첨 확인",
+  "step": "당첨 결과를 조회한다",
+  "answer": "LH청약플러스 → 청약 → 청약결과 확인 → 당첨/낙찰 결과조회",
+  "answer_label": "당첨/낙찰 결과조회",
+  "answer_parents": [
+   "LH청약플러스",
+   "청약",
+   "청약결과 확인"
+  ],
+  "visible": false,
+  "way": [
+   "청약결과 확인",
+   "청약"
+  ],
+  "near": [
+   "LH청약플러스 → 청약 → 청약결과 확인 → 당첨/낙찰자 명단",
+   "LH청약플러스 → 청약 → 분양주택 → 청약자격확인",
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 당첨 조회"
+  ],
+  "far": [
+   "LH청약플러스 → 청약 → 청약결과 확인 → 청약신청 내역조회",
+   "LH청약플러스 → 청약 → 청약결과 확인 → 서류제출대상자 명단"
+  ],
+  "why": [],
+  "candidates": 295
+ },
+ {
+  "id": "lh-05",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "청약 신청 내역 확인",
+  "step": "내가 넣은 청약 내역을 본다",
+  "answer": "LH청약플러스 → 청약 → 청약결과 확인 → 청약신청 내역조회",
+  "answer_label": "청약신청 내역조회",
+  "answer_parents": [
+   "LH청약플러스",
+   "청약",
+   "청약결과 확인"
+  ],
+  "visible": false,
+  "way": [
+   "청약결과 확인",
+   "청약"
+  ],
+  "near": [
+   "LH청약플러스 → 사전청약 → 인터넷 청약 → 청약신청내역",
+   "LH청약플러스 → 고객서비스 → 나의 정보 → 청약신청내역 및 결과조회",
+   "LH청약플러스 → 청약 → 임대주택 → 청약신청"
+  ],
+  "far": [
+   "LH청약플러스 → 청약 → 청약결과 확인 → 당첨/낙찰 결과조회",
+   "LH청약플러스 → 청약 → 청약결과 확인 → 서류제출대상자 명단"
+  ],
+  "why": [],
+  "candidates": 295
+ },
+ {
+  "id": "lh-06",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "임대주택 해약",
+  "step": "살고 있는 임대주택의 해약을 신청한다",
+  "answer": "LH청약플러스 → 고객서비스 → 온라인 신청 → 임대주택 해약신청",
+  "answer_label": "임대주택 해약신청",
+  "answer_parents": [
+   "LH청약플러스",
+   "고객서비스",
+   "온라인 신청"
+  ],
+  "visible": false,
+  "way": [
+   "온라인 신청",
+   "고객서비스"
+  ],
+  "near": [
+   "LH청약플러스 → 부동산맵 → 공급계획 → 임대주택",
+   "LH청약플러스 → 부동산맵 → 선착순(수의)계약 → 임대주택",
+   "LH청약플러스 → 청약 → 임대주택"
+  ],
+  "far": [
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 온라인서류제출",
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 대출추천서 신청"
+  ],
+  "why": [],
+  "candidates": 295
+ },
+ {
+  "id": "lh-07",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "임대료 자동이체",
+  "step": "임대료 자동이체를 신청한다",
+  "answer": "LH청약플러스 → 고객서비스 → 온라인 신청 → 임대료 자동이체 신청/해지",
+  "answer_label": "임대료 자동이체 신청/해지",
+  "answer_parents": [
+   "LH청약플러스",
+   "고객서비스",
+   "온라인 신청"
+  ],
+  "visible": false,
+  "way": [
+   "온라인 신청",
+   "고객서비스"
+  ],
+  "near": [],
+  "far": [
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 온라인서류제출",
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 대출추천서 신청"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "lh-08",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "계약 관련 증명서 발급",
+  "step": "증명서를 발급받는다",
+  "answer": "LH청약플러스 → 고객서비스 → 증명서 관리 → 증명서 발급",
+  "answer_label": "증명서 발급",
+  "answer_parents": [
+   "LH청약플러스",
+   "고객서비스",
+   "증명서 관리"
+  ],
+  "visible": true,
+  "way": [
+   "증명서 관리",
+   "고객서비스"
+  ],
+  "near": [
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 증명서 발급",
+   "LH청약플러스 → 고객서비스 → 증명서 관리 → 증명서 발급내역조회",
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 증명서 진위확인"
+  ],
+  "far": [
+   "LH청약플러스 → 고객서비스 → 증명서 관리 → 증명서 진위확인",
+   "LH청약플러스 → 청약 → 분양주택 → 분양가이드"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "lh-09",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "사전청약 당첨 포기",
+  "step": "사전청약 당첨을 포기한다",
+  "answer": "LH청약플러스 → 사전청약 → 당첨자 서비스 → 당첨 포기 신청",
+  "answer_label": "당첨 포기 신청",
+  "answer_parents": [
+   "LH청약플러스",
+   "사전청약",
+   "당첨자 서비스"
+  ],
+  "visible": false,
+  "way": [
+   "당첨자 서비스",
+   "사전청약"
+  ],
+  "near": [
+   "접수 → 사전청약0건",
+   "당첨/낙찰자 발표 → 사전청약0건",
+   "LH청약플러스 → 청약 → 임대주택 → 사전청약 당첨자 주택형 배정 결과 조회"
+  ],
+  "far": [
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 당첨 조회",
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 당첨자 연락처 변경"
+  ],
+  "why": [],
+  "candidates": 295
+ },
+ {
+  "id": "lh-10",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "서류 제출",
+  "step": "서류를 온라인으로 제출한다",
+  "answer": "LH청약플러스 → 고객서비스 → 온라인 신청 → 온라인서류제출",
+  "answer_label": "온라인서류제출",
+  "answer_parents": [
+   "LH청약플러스",
+   "고객서비스",
+   "온라인 신청"
+  ],
+  "visible": false,
+  "way": [
+   "온라인 신청",
+   "고객서비스"
+  ],
+  "near": [
+   "LH청약플러스 → 청약 → 청약결과 확인 → 서류제출대상자 명단"
+  ],
+  "far": [
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 대출추천서 신청",
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 전환보증금 신청"
+  ],
+  "why": [],
+  "candidates": 295
+ },
+ {
+  "id": "lh-11",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "청약 연습",
+  "step": "임대주택 청약을 미리 연습해 본다",
+  "answer": "LH청약플러스 → 청약 → 임대주택 → 청약연습하기",
+  "answer_label": "청약연습하기",
+  "answer_parents": [
+   "LH청약플러스",
+   "청약",
+   "임대주택"
+  ],
+  "visible": false,
+  "way": [
+   "임대주택",
+   "청약"
+  ],
+  "near": [
+   "LH청약플러스 → 청약 → 분양주택 → 청약연습하기",
+   "LH청약플러스 → 청약 → 토지 → 청약연습하기",
+   "LH청약플러스 → 청약 → 상가 → 청약연습하기"
+  ],
+  "far": [
+   "LH청약플러스 → 청약 → 임대주택 → 공고문",
+   "LH청약플러스 → 청약 → 임대주택 → 임대가이드"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "lh-12",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "예비입주자 순위 확인",
+  "step": "내 예비입주자 순위를 본다",
+  "answer": "LH청약플러스 → 고객서비스 → 나의 정보 → 예비입주자 순위",
+  "answer_label": "예비입주자 순위",
+  "answer_parents": [
+   "LH청약플러스",
+   "고객서비스",
+   "나의 정보"
+  ],
+  "visible": false,
+  "way": [
+   "나의 정보",
+   "고객서비스"
+  ],
+  "near": [
+   "예비입주자 순위 조회",
+   "LH청약플러스 → 고객서비스 → 온라인 신청 → 예비입주자 동호수 추첨신청",
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 증명서 진위확인"
+  ],
+  "far": [
+   "LH청약플러스 → 고객서비스 → 나의 정보 → 마이페이지",
+   "LH청약플러스 → 고객서비스 → 나의 정보 → 관심공고 알리미"
+  ],
+  "why": [],
+  "candidates": 295
+ },
+ {
+  "id": "lh-13",
+  "site": "lh",
+  "name": "LH청약플러스",
+  "url": "https://apply.lh.or.kr/lhapply/main.do",
+  "collected": "2026-12-01",
+  "task": "전입신고",
+  "step": "전입신고를 한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "LH청약플러스 → 청약 → 분양주택 → 사전청약 당첨자 주택형 배정 결과 조회",
+   "LH청약플러스 → 사전청약 → 당첨자 서비스 → 당첨 포기 신청"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 295
+ },
+ {
+  "id": "mma-01",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "재학생 입영연기",
+  "step": "재학생 입영연기 안내로 들어간다",
+  "answer": "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영연기",
+  "answer_label": "재학생 입영연기",
+  "answer_parents": [
+   "병역이행안내",
+   "재학생(입영연기,입영원)"
+  ],
+  "visible": false,
+  "way": [
+   "재학생(입영연기,입영원)",
+   "병역이행안내"
+  ],
+  "near": [
+   "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영원 출원",
+   "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영원 취소 및 변경"
+  ],
+  "far": [
+   "병역이행안내 → 재학생(입영연기,입영원) → 학적 변동자 처리",
+   "병역이행안내 → 입영판정검사 → 입영판정검사란?"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-02",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "재학생 입영 신청",
+  "step": "재학 중에 입영을 신청(입영원 출원)한다",
+  "answer": "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영원 출원",
+  "answer_label": "재학생 입영원 출원",
+  "answer_parents": [
+   "병역이행안내",
+   "재학생(입영연기,입영원)"
+  ],
+  "visible": false,
+  "way": [
+   "재학생(입영연기,입영원)",
+   "병역이행안내"
+  ],
+  "near": [
+   "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영연기",
+   "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영원 취소 및 변경",
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내"
+  ],
+  "far": [
+   "병역이행안내 → 재학생(입영연기,입영원) → 학적 변동자 처리",
+   "군지원(입영신청)안내 → 현역/상근 민원신청"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-03",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "입영 신청 취소",
+  "step": "낸 입영원을 취소한다",
+  "answer": "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영원 취소 및 변경",
+  "answer_label": "재학생 입영원 취소 및 변경",
+  "answer_parents": [
+   "병역이행안내",
+   "재학생(입영연기,입영원)"
+  ],
+  "visible": false,
+  "way": [
+   "재학생(입영연기,입영원)",
+   "병역이행안내"
+  ],
+  "near": [
+   "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영원 출원",
+   "병역이행안내 → 재학생(입영연기,입영원) → 재학생 입영연기",
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내"
+  ],
+  "far": [
+   "병역이행안내 → 재학생(입영연기,입영원) → 학적 변동자 처리",
+   "병역이행안내 → 병역판정검사 → 질병·심신장애 및 학력에 의한 병역처분 변경원 출원"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-04",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "모집병 지원",
+  "step": "지원서를 작성한다",
+  "answer": "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 지원서 작성/수정/취소",
+  "answer_label": "지원서 작성/수정/취소",
+  "answer_parents": [
+   "군지원(입영신청)안내",
+   "군지원(입영신청) 안내"
+  ],
+  "visible": false,
+  "way": [
+   "군지원(입영신청) 안내",
+   "군지원(입영신청)안내"
+  ],
+  "near": [
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 모집병 지원 안내",
+   "모집병",
+   "산업지원"
+  ],
+  "far": [
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 안내 및 신청(지원)",
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 입영일자 본인선택 안내"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-05",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "입영일자 선택",
+  "step": "입영일자를 본인이 고르는 방법을 본다",
+  "answer": "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 입영일자 본인선택 안내",
+  "answer_label": "입영일자 본인선택 안내",
+  "answer_parents": [
+   "군지원(입영신청)안내",
+   "군지원(입영신청) 안내"
+  ],
+  "visible": false,
+  "way": [
+   "군지원(입영신청) 안내",
+   "군지원(입영신청)안내"
+  ],
+  "near": [
+   "공지사항 → 2026-12-03 → 『2027년 대체복무요원 소집일자 본인선택」 안내",
+   "군지원(입영신청)안내 → 입영 대상자가 알아야할 사항 → 현역병 선발취소 및 입영일자 연기신청"
+  ],
+  "far": [
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 안내 및 신청(지원)",
+   "군지원(입영신청)안내 → 군지원(입영신청) 안내 → 현역/상근 민원신청"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-06",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "병역판정검사 준비",
+  "step": "검사 날 가져갈 것을 확인한다",
+  "answer": "병역이행안내 → 병역판정검사 → 검사과정 및 지참물",
+  "answer_label": "검사과정 및 지참물",
+  "answer_parents": [
+   "병역이행안내",
+   "병역판정검사"
+  ],
+  "visible": false,
+  "way": [
+   "병역판정검사",
+   "병역이행안내"
+  ],
+  "near": [
+   "병역이행안내 → 병역판정검사 → 병역판정검사과정 및 지참물",
+   "병역이행안내 → 재병역판정검사",
+   "병역이행안내 → 병역판정검사 → 우선병역판정검사"
+  ],
+  "far": [
+   "병역이행안내 → 병역판정검사 → 병역판정검사 대상자",
+   "병역이행안내 → 병역판정검사 → 과목·질환별 구비서류"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-07",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "병역판정검사장 찾기",
+  "step": "검사장 가는 길을 확인한다",
+  "answer": "병역이행안내 → 찾아가는길 → 병역판정검사장 가는길",
+  "answer_label": "병역판정검사장 가는길",
+  "answer_parents": [
+   "병역이행안내",
+   "찾아가는길"
+  ],
+  "visible": false,
+  "way": [
+   "찾아가는길",
+   "병역이행안내"
+  ],
+  "near": [
+   "병역이행안내 → 병역판정검사",
+   "병역이행안내 → 재병역판정검사",
+   "병역이행안내 → 병역판정검사 → 우선병역판정검사"
+  ],
+  "far": [
+   "병역이행안내 → 찾아가는길 → 입영부대 가는길",
+   "병역이행안내 → 찾아가는길 → 군사교육소집부대 가는길"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-08",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "생계곤란 병역감면",
+  "step": "생계유지 곤란 사유 감면을 알아본다",
+  "answer": "병역이행안내 → 병역감면 → 생계유지 곤란사유 병역감면",
+  "answer_label": "생계유지 곤란사유 병역감면",
+  "answer_parents": [
+   "병역이행안내",
+   "병역감면"
+  ],
+  "visible": false,
+  "way": [
+   "병역감면",
+   "병역이행안내"
+  ],
+  "near": [],
+  "far": [
+   "병역이행안내 → 병역감면 → 제도 개요",
+   "병역이행안내 → 병역감면 → 수형사유 전시근로역 편입"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 310
+ },
+ {
+  "id": "mma-09",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "사회복무요원 복무 안내",
+  "step": "사회복무요원 제도를 본다",
+  "answer": "병역이행안내 → 복무제도 → 사회복무요원",
+  "answer_label": "사회복무요원",
+  "answer_parents": [
+   "병역이행안내",
+   "복무제도"
+  ],
+  "visible": false,
+  "way": [
+   "복무제도",
+   "병역이행안내"
+  ],
+  "near": [
+   "병무청소개 → 사이버홍보관 → 사회복무요원 스토리",
+   "사회복무",
+   "병역이행안내 → 복무제도 → 대체복무요원"
+  ],
+  "far": [
+   "병역이행안내 → 복무제도 → 현역병,상근예비역",
+   "병역이행안내 → 복무제도 → 예술체육요원"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-10",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "민원 처리 결과 확인",
+  "step": "낸 민원이 어떻게 처리됐는지 본다",
+  "answer": "민원처리결과조회",
+  "answer_label": "민원처리결과조회",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [],
+  "far": [
+   "ENGLISH",
+   "병무청 - Military Manpower Administration."
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)",
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 310
+ },
+ {
+  "id": "mma-11",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "예비군 훈련 보류",
+  "step": "예비군 보류를 신청한다",
+  "answer": "병역이행안내 → 예비군편성 / 병력동원 → 예비군 보류(해소)신청(국방부)",
+  "answer_label": "예비군 보류(해소)신청(국방부)",
+  "answer_parents": [
+   "병역이행안내",
+   "예비군편성 / 병력동원"
+  ],
+  "visible": false,
+  "way": [
+   "예비군편성 / 병력동원",
+   "병역이행안내"
+  ],
+  "near": [
+   "병역이행안내 → 예비군편성 / 병력동원 → 예비군 편성",
+   "병역이행안내 → 예비군편성",
+   "동원예비군"
+  ],
+  "far": [
+   "병역이행안내 → 예비군편성 / 병력동원 → 병력동원소집",
+   "병역이행안내 → 예비군편성 / 병력동원 → 병력동원훈련소집"
+  ],
+  "why": [],
+  "candidates": 310
+ },
+ {
+  "id": "mma-12",
+  "site": "mma",
+  "name": "병무청",
+  "url": "https://www.mma.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "군 적금 가입",
+  "step": "장병내일준비적금에 가입한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "병역이행안내 → 병역판정검사 → 검사과정 및 지참물",
+   "병역이행안내 → 병역감면 → 제도 개요"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 310
+ },
+ {
+  "id": "nhis-01",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강검진 대상 확인",
+  "step": "올해 내가 검진 대상인지 조회한다",
+  "answer": "건강모아 열기 → 나의 건강 → 검진대상 조회",
+  "answer_label": "검진대상 조회",
+  "answer_parents": [
+   "건강모아 열기",
+   "나의 건강"
+  ],
+  "visible": false,
+  "way": [
+   "나의 건강",
+   "건강모아 열기"
+  ],
+  "near": [
+   "건강모아 → 검진대상 조회",
+   "건강모아 → 학생 건강검진 → 학생 검진대상조회",
+   "건강검진 대상조회"
+  ],
+  "far": [
+   "건강모아 열기 → 나의 건강 → 건강검진 로드맵",
+   "건강모아 열기 → 나의 건강 → 건강검진 실시안내"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-02",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강검진 결과 확인",
+  "step": "건강검진 결과를 본다",
+  "answer": "건강모아 열기 → 나의 건강 → 건강검진 결과조회",
+  "answer_label": "건강검진 결과조회",
+  "answer_parents": [
+   "건강모아 열기",
+   "나의 건강"
+  ],
+  "visible": false,
+  "way": [
+   "나의 건강",
+   "건강모아 열기"
+  ],
+  "near": [
+   "건강모아 → 건강검진 결과조회",
+   "건강모아 → 학생 건강검진 → 학생 건강검진결과 조회",
+   "건강모아 → 영유아 건강검진 → 영유아 건강검진 결과조회"
+  ],
+  "far": [
+   "건강모아 열기 → 나의 건강 → 건강검진 로드맵",
+   "건강모아 열기 → 나의 건강 → 건강검진 실시안내"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-03",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강검진 확인서 제출",
+  "step": "직장에 낼 검진 실시확인서를 뗀다",
+  "answer": "건강모아 열기 → 나의 건강 → 건강검진 실시확인서(직장제출용)",
+  "answer_label": "건강검진 실시확인서(직장제출용)",
+  "answer_parents": [
+   "건강모아 열기",
+   "나의 건강"
+  ],
+  "visible": false,
+  "way": [
+   "나의 건강",
+   "건강모아 열기"
+  ],
+  "near": [
+   "건강모아 → 건강검진 실시확인서(직장제출용)",
+   "건강모아 열기 → 나의 건강 → 채용 건강검진 대체 통보서(직장제출용)",
+   "건강모아 → 채용 건강검진 대체 통보서(직장제출용)"
+  ],
+  "far": [
+   "건강모아 열기 → 나의 건강 → 건강검진 로드맵",
+   "건강모아 열기 → 나의 건강 → 건강검진 실시안내"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-04",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "영유아 건강검진 결과 확인",
+  "step": "아이의 검진 결과를 본다",
+  "answer": "건강모아 → 영유아 건강검진 → 영유아 건강검진 결과조회",
+  "answer_label": "영유아 건강검진 결과조회",
+  "answer_parents": [
+   "건강모아",
+   "영유아 건강검진"
+  ],
+  "visible": false,
+  "way": [
+   "영유아 건강검진",
+   "영유아건강검진",
+   "건강모아"
+  ],
+  "near": [
+   "건강모아 열기 → 나의 건강 → 건강검진 결과조회",
+   "건강모아 → 건강검진 결과조회",
+   "건강모아 → 학생 건강검진 → 학생 건강검진결과 조회"
+  ],
+  "far": [
+   "건강모아 → 영유아 건강검진 → 영유아 검진대상 조회",
+   "건강모아 → 영유아 건강검진 → 문진표/발달선별검사지 작성"
+  ],
+  "why": [],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-05",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "영유아 건강검진 준비",
+  "step": "문진표를 미리 작성한다",
+  "answer": "건강모아 → 영유아 건강검진 → 문진표/발달선별검사지 작성",
+  "answer_label": "문진표/발달선별검사지 작성",
+  "answer_parents": [
+   "건강모아",
+   "영유아 건강검진"
+  ],
+  "visible": false,
+  "way": [
+   "영유아 건강검진",
+   "영유아건강검진",
+   "건강모아"
+  ],
+  "near": [
+   "건강모아 → 영유아 건강검진 → 영유아 건강검진 결과조회",
+   "건강모아 열기 → 자녀 건강 → 학생 건강검진",
+   "건강모아 → 건강검진 실시안내 → 일반건강검진"
+  ],
+  "far": [
+   "건강모아 → 영유아 건강검진 → 영유아 검진대상 조회",
+   "건강모아 → 건강정보 수신"
+  ],
+  "why": [],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-06",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강보험 상담",
+  "step": "개인 상담을 신청한다",
+  "answer": "국민소통·참여 → 온라인 상담문의 → 개인 상담",
+  "answer_label": "개인 상담",
+  "answer_parents": [
+   "국민소통·참여",
+   "온라인 상담문의"
+  ],
+  "visible": false,
+  "way": [
+   "온라인 상담문의",
+   "국민소통·참여"
+  ],
+  "near": [
+   "공단소개 열기 → 조직안내 → 건강보험연구원",
+   "공단소개 → 건강보험연구원",
+   "인기검색어 → 건강보험료동일"
+  ],
+  "far": [
+   "국민소통·참여 → 온라인 상담문의 → 일반 상담",
+   "국민소통·참여 → 온라인 상담문의 → 칭찬해요/속상해요"
+  ],
+  "why": [],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-07",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "약 정보 확인",
+  "step": "먹는 약의 정보를 검색한다",
+  "answer": "건강모아 → 의약품정보 → 의약품정보검색",
+  "answer_label": "의약품정보검색",
+  "answer_parents": [
+   "건강모아",
+   "의약품정보"
+  ],
+  "visible": false,
+  "way": [
+   "의약품정보",
+   "건강모아"
+  ],
+  "near": [
+   "건강모아 열기 → 질병정보 및 진료내역 → 진료 및 투약정보",
+   "건강모아 → 금연정보 → 금연의약품",
+   "건강모아 → 진료 및 투약정보"
+  ],
+  "far": [
+   "건강모아 → 의약품정보 → 안전사용을 위한 주의사항",
+   "인기검색어 → 자격득실확인서동일"
+  ],
+  "why": [],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-08",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강보험 자격득실확인서 발급",
+  "step": "자격득실확인서를 뗀다",
+  "answer": "자격득실 확인서",
+  "answer_label": "자격득실 확인서",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [
+   "인기검색어 → 자격득실확인서동일",
+   "인기검색어 → 자격확인서하락1",
+   "공단소개 열기 → 조직안내 → 건강보험연구원"
+  ],
+  "far": [
+   "1일간 보지않기",
+   "슬라이드 재생"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-09",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강보험료 납부확인서 발급",
+  "step": "보험료 납부확인서를 뗀다",
+  "answer": "보험료 납부확인서",
+  "answer_label": "보험료 납부확인서",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [
+   "보험료 납부",
+   "인기검색어 → 납부확인서동일",
+   "인기검색어 → 건강보험료동일"
+  ],
+  "far": [
+   "1일간 보지않기",
+   "슬라이드 재생"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-10",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강보험 환급금 신청",
+  "step": "환급금을 조회하고 신청한다",
+  "answer": "환급금 조회/신청",
+  "answer_label": "환급금 조회/신청",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [
+   "공단소개 열기 → 조직안내 → 건강보험연구원",
+   "공단소개 → 건강보험연구원",
+   "인기검색어 → 건강보험료동일"
+  ],
+  "far": [
+   "1일간 보지않기",
+   "슬라이드 재생"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-11",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "건강보험료 납부",
+  "step": "보험료를 낸다",
+  "answer": "보험료 납부",
+  "answer_label": "보험료 납부",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [
+   "보험료 납부확인서",
+   "인기검색어 → 건강보험료동일",
+   "공단소개 열기 → 조직안내 → 건강보험연구원"
+  ],
+  "far": [
+   "1일간 보지않기",
+   "슬라이드 재생"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nhis-12",
+  "site": "nhis",
+  "name": "국민건강보험",
+  "url": "https://www.nhis.or.kr/nhis/index.do",
+  "collected": "2026-12-01",
+  "task": "국민연금 가입증명서 발급",
+  "step": "국민연금 가입증명서를 뗀다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "국민소통·참여 → 국민제안",
+   "건강모아 열기 → 질병정보 및 진료내역 → 경증질환 대형병원 의료이용현황"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 698
+ },
+ {
+  "id": "nps-01",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "국민연금 가입증명서 발급",
+  "step": "개인 전자민원에서 증명서를 발급한다",
+  "answer": "전자민원 → 개인 → 증명서 발급",
+  "answer_label": "증명서 발급",
+  "answer_parents": [
+   "전자민원",
+   "개인"
+  ],
+  "visible": false,
+  "way": [
+   "개인",
+   "#전자민원",
+   "전자민원"
+  ],
+  "near": [
+   "어떤 도움이 필요하세요? → #증명서 발급",
+   "어떤 도움이 필요하세요? → 가입증명서 발급하기",
+   "개인 전자민원 목록 → 가입증명서"
+  ],
+  "far": [
+   "전자민원 → 개인 → 전체",
+   "전자민원 → 개인 → 조회"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 331
+ },
+ {
+  "id": "nps-02",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "국민연금 가입내역 조회",
+  "step": "개인 전자민원에서 조회 메뉴로 들어간다",
+  "answer": "전자민원 → 개인 → 조회",
+  "answer_label": "조회",
+  "answer_parents": [
+   "전자민원",
+   "개인"
+  ],
+  "visible": false,
+  "way": [
+   "개인",
+   "#전자민원",
+   "전자민원"
+  ],
+  "near": [
+   "어떤 도움이 필요하세요? → 가입내역 조회",
+   "어떤 도움이 필요하세요? → #가입내역",
+   "국민연금"
+  ],
+  "far": [
+   "전자민원 → 개인 → 전체",
+   "전자민원 → 개인 → 증명서 발급"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-03",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "국민연금 신고·신청",
+  "step": "개인 전자민원에서 신고·신청으로 들어간다",
+  "answer": "전자민원 → 개인 → 신고 · 신청",
+  "answer_label": "신고 · 신청",
+  "answer_parents": [
+   "전자민원",
+   "개인"
+  ],
+  "visible": false,
+  "way": [
+   "개인",
+   "#전자민원",
+   "전자민원"
+  ],
+  "near": [
+   "국민연금",
+   "국민참여 → 상담센터 → 자주찾는 질문(FAQ) → 국민연금 제도",
+   "국민참여 → 상담센터 → 자주찾는 질문(FAQ) → 국민연금 지급"
+  ],
+  "far": [
+   "전자민원 → 개인 → 전체",
+   "전자민원 → 개인 → 조회"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-04",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "연금보험료 납부",
+  "step": "인터넷으로 보험료를 낸다",
+  "answer": "전자민원 → 개인 → 인터넷 납부서비스",
+  "answer_label": "인터넷 납부서비스",
+  "answer_parents": [
+   "전자민원",
+   "개인"
+  ],
+  "visible": false,
+  "way": [
+   "개인",
+   "#전자민원",
+   "전자민원"
+  ],
+  "near": [
+   "어떤 도움이 필요하세요? → 국민연금 보험료 납부",
+   "연금정보 → 알기쉬운 국민연금 → 보험료 납부 → 연금보험료",
+   "연금정보 → 알기쉬운 국민연금 → 보험료 납부"
+  ],
+  "far": [
+   "전자민원 → 개인 → 전체",
+   "전자민원 → 개인 → 조회"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-05",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "예상 연금액 확인",
+  "step": "내 국민연금을 알아본다",
+  "answer": "자주 찾는 서비스 → 내 국민연금 알아보기",
+  "answer_label": "내 국민연금 알아보기",
+  "answer_parents": [
+   "자주 찾는 서비스"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 국민연금 알아보기 더보기",
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 국민연금 알아보기 이전슬라이드",
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 국민연금 알아보기 다음슬라이드"
+  ],
+  "far": [
+   "자주 찾는 서비스 → 지사찾기",
+   "자주 찾는 서비스 → 서식찾기"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-06",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "지사 방문",
+  "step": "가까운 지사를 찾는다",
+  "answer": "자주 찾는 서비스 → 지사찾기",
+  "answer_label": "지사찾기",
+  "answer_parents": [
+   "자주 찾는 서비스"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "국민연금 현황을 자세히 알려드려요 → 공단소개 공단소개 더보기 → 지사찾기",
+   "공단소개 → 조직 → 지사",
+   "자주 찾는 서비스 → 서식찾기"
+  ],
+  "far": [
+   "자주 찾는 서비스 → 내 국민연금 알아보기",
+   "자주 찾는 서비스 → 4대보험료 계산기"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 331
+ },
+ {
+  "id": "nps-07",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "서식 내려받기",
+  "step": "필요한 서식을 찾는다",
+  "answer": "자주 찾는 서비스 → 서식찾기",
+  "answer_label": "서식찾기",
+  "answer_parents": [
+   "자주 찾는 서비스"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "연금정보 → 자료실 → 서식자료",
+   "국민연금 현황을 자세히 알려드려요 → 공단소개 공단소개 더보기 → 지사찾기",
+   "자주 찾는 서비스 → 지사찾기"
+  ],
+  "far": [
+   "자주 찾는 서비스 → 내 국민연금 알아보기",
+   "자주 찾는 서비스 → 4대보험료 계산기"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-08",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "국민연금 상담",
+  "step": "상담을 신청한다",
+  "answer": "국민참여 → 상담센터 → 상담신청",
+  "answer_label": "상담신청",
+  "answer_parents": [
+   "국민참여",
+   "상담센터"
+  ],
+  "visible": false,
+  "way": [
+   "상담센터",
+   "국민참여"
+  ],
+  "near": [
+   "국민연금",
+   "국민참여 → 상담센터 → 자주찾는 질문(FAQ) → 국민연금 제도",
+   "국민참여 → 상담센터 → 자주찾는 질문(FAQ) → 국민연금 지급"
+  ],
+  "far": [
+   "국민참여 → 상담센터 → 자주찾는 질문(FAQ)",
+   "국민참여 → 상담센터 → 서비스헌장"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-09",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "노령연금 청구 알아보기",
+  "step": "노령연금 안내를 본다",
+  "answer": "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 노령연금",
+  "answer_label": "노령연금",
+  "answer_parents": [
+   "연금정보",
+   "알기쉬운 국민연금",
+   "연금 종류 및 청구"
+  ],
+  "visible": false,
+  "way": [
+   "연금 종류 및 청구",
+   "연금종류 및 청구",
+   "알기쉬운 국민연금",
+   "연금정보"
+  ],
+  "near": [
+   "자주 찾는 서비스 → 내 국민연금 알아보기",
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 국민연금 알아보기 더보기",
+   "어떤 도움이 필요하세요? → 나의 예상연금액 알아보기"
+  ],
+  "far": [
+   "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 연금급여",
+   "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 분할연금"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-10",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "반환일시금 청구 알아보기",
+  "step": "반환일시금 안내를 본다",
+  "answer": "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 반환일시금",
+  "answer_label": "반환일시금",
+  "answer_parents": [
+   "연금정보",
+   "알기쉬운 국민연금",
+   "연금 종류 및 청구"
+  ],
+  "visible": false,
+  "way": [
+   "연금 종류 및 청구",
+   "연금종류 및 청구",
+   "알기쉬운 국민연금",
+   "연금정보"
+  ],
+  "near": [
+   "연금정보 → 알기쉬운 국민연금 → 보험료 납부 → 반환일시금 반납",
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 반환일시금 반납",
+   "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 사망일시금"
+  ],
+  "far": [
+   "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 연금급여",
+   "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 노령연금"
+  ],
+  "why": [],
+  "candidates": 331
+ },
+ {
+  "id": "nps-11",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "추후납부 알아보기",
+  "step": "추후납부 안내를 본다",
+  "answer": "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 추후납부",
+  "answer_label": "추후납부",
+  "answer_parents": [
+   "국민연금 현황을 자세히 알려드려요",
+   "국민연금 알아보기 국민연금 알아보기 더보기"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "어떤 도움이 필요하세요? → #추후납부",
+   "연금정보 → 알기쉬운 국민연금 → 보험료 납부 → 연금보험료의 추후납부(추납)",
+   "자주 찾는 서비스 → 내 국민연금 알아보기"
+  ],
+  "far": [
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 국민연금 알아보기 더보기",
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 국민연금 알아보기 이전슬라이드"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 331
+ },
+ {
+  "id": "nps-12",
+  "site": "nps",
+  "name": "국민연금",
+  "url": "https://www.nps.or.kr/main.do",
+  "collected": "2026-12-07",
+  "task": "건강보험 자격득실확인서 발급",
+  "step": "건강보험 자격득실확인서를 뗀다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "국민연금 현황을 자세히 알려드려요 → 국민연금 알아보기 국민연금 알아보기 더보기 → 연금보험료",
+   "연금정보 → 알기쉬운 국민연금 → 연금 종류 및 청구 → 반환일시금"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 331
+ },
+ {
+  "id": "passport-01",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 온라인 재발급",
+  "step": "온라인 재발급의 기본사항을 확인한다",
+  "answer": "여권신청·발급 → 온라인 재발급 → 기본사항 안내",
+  "answer_label": "기본사항 안내",
+  "answer_parents": [
+   "여권신청·발급",
+   "온라인 재발급"
+  ],
+  "visible": false,
+  "way": [
+   "온라인 재발급",
+   "여권신청·발급"
+  ],
+  "near": [
+   "여권신청·발급 → 최초 발급 → 기본사항 안내",
+   "여권신청·발급 → 긴급여권 → 기본사항 안내",
+   "여권신청·발급 → 여행증명서 → 기본사항 안내"
+  ],
+  "far": [
+   "여권신청·발급 → 온라인 재발급 → 온라인용 사진파일 안내",
+   "여권신청·발급 → 온라인 재발급 → 자주 묻는 질문"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 136
+ },
+ {
+  "id": "passport-02",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 첫 발급(성인)",
+  "step": "18세 이상 최초 발급 안내를 본다",
+  "answer": "여권신청·발급 → 최초 발급 → 18세 이상",
+  "answer_label": "18세 이상",
+  "answer_parents": [
+   "여권신청·발급",
+   "최초 발급"
+  ],
+  "visible": false,
+  "way": [
+   "최초 발급",
+   "여권신청·발급"
+  ],
+  "near": [
+   "여권신청·발급 → 최초 발급 → 18세 미만",
+   "자주묻는 질문 → #여권발급",
+   "여권발급 수수료"
+  ],
+  "far": [
+   "여권신청·발급 → 최초 발급 → 기본사항 안내",
+   "여권기본사항 → 여권 사진 → 온라인 여권 사진 검증"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-03",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 첫 발급(미성년자)",
+  "step": "미성년자 최초 발급 안내를 본다",
+  "answer": "여권신청·발급 → 최초 발급 → 18세 미만",
+  "answer_label": "18세 미만",
+  "answer_parents": [
+   "여권신청·발급",
+   "최초 발급"
+  ],
+  "visible": false,
+  "way": [
+   "최초 발급",
+   "여권신청·발급"
+  ],
+  "near": [
+   "자주묻는 질문 → #18세 미만 미성년자의 여권",
+   "여권신청·발급 → 최초 발급 → 18세 이상",
+   "자주묻는 질문 → #여권발급"
+  ],
+  "far": [
+   "여권신청·발급 → 최초 발급 → 기본사항 안내",
+   "자주묻는 질문 → #차세대 전자여권"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-04",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 재발급",
+  "step": "유효기간이 끝나서 다시 발급받는다",
+  "answer": "여권신청·발급 → 재발급 → 유효기간 만료에 따른 재발급",
+  "answer_label": "유효기간 만료에 따른 재발급",
+  "answer_parents": [
+   "여권신청·발급",
+   "재발급"
+  ],
+  "visible": false,
+  "way": [
+   "재발급",
+   "여권신청·발급"
+  ],
+  "near": [
+   "자주묻는 질문 → #여권발급",
+   "여권신청·발급 → 재발급 → 여권 훼손 · 분실에 따른 재발급",
+   "여권신청·발급 → 온라인 재발급"
+  ],
+  "far": [
+   "여권신청·발급 → 재발급 → 여권 수록 정보의 정정·변경에 따른 재발급",
+   "여권신청·발급 → 최초 발급 → 기본사항 안내"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-05",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "분실 여권 재발급",
+  "step": "여권을 잃어버려 다시 발급받는다",
+  "answer": "여권신청·발급 → 재발급 → 여권 훼손 · 분실에 따른 재발급",
+  "answer_label": "여권 훼손 · 분실에 따른 재발급",
+  "answer_parents": [
+   "여권신청·발급",
+   "재발급"
+  ],
+  "visible": false,
+  "way": [
+   "재발급",
+   "여권신청·발급"
+  ],
+  "near": [
+   "여권신청·발급 → 재발급 → 유효기간 만료에 따른 재발급",
+   "여권신청·발급 → 재발급 → 여권 수록 정보의 정정·변경에 따른 재발급",
+   "자주묻는 질문 → #여권발급"
+  ],
+  "far": [
+   "여권신청·발급 → 최초 발급 → 18세 이상",
+   "자주묻는 질문 → 전체 → 8번 슬라이드 보기"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-06",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 사진 확인",
+  "step": "찍은 사진이 규격에 맞는지 온라인으로 검증한다",
+  "answer": "여권기본사항 → 여권 사진 → 온라인 여권 사진 검증",
+  "answer_label": "온라인 여권 사진 검증",
+  "answer_parents": [
+   "여권기본사항",
+   "여권 사진"
+  ],
+  "visible": false,
+  "way": [
+   "여권 사진",
+   "여권기본사항"
+  ],
+  "near": [
+   "여권기본사항 → 여권 사진 → 온라인 여권 사진 크기 조정",
+   "공지 → 공지 온라인 여권사진 검증 서비스 개편 안내",
+   "자주묻는 질문 → #여권사진 규정"
+  ],
+  "far": [
+   "여권신청·발급 → 접수기관 안내 → 국내 대행기관",
+   "여권기본사항 → 기재사항 변경제도"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-07",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 수수료 확인",
+  "step": "발급 수수료를 확인한다",
+  "answer": "여권기본사항 → 수수료 안내",
+  "answer_label": "수수료 안내",
+  "answer_parents": [
+   "여권기본사항"
+  ],
+  "visible": false,
+  "way": [
+   "여권기본사항"
+  ],
+  "near": [
+   "여권발급 수수료",
+   "여권과 소개 → 업무 안내",
+   "이용안내"
+  ],
+  "far": [
+   "여권기본사항 → 여권 사진",
+   "여권기본사항 → 로마자 성명 표기 규정"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-08",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 접수처 찾기",
+  "step": "국내에서 접수할 수 있는 기관을 찾는다",
+  "answer": "여권신청·발급 → 접수기관 안내 → 국내 대행기관",
+  "answer_label": "국내 대행기관",
+  "answer_parents": [
+   "여권신청·발급",
+   "접수기관 안내"
+  ],
+  "visible": false,
+  "way": [
+   "접수기관 안내",
+   "여권신청·발급"
+  ],
+  "near": [
+   "국내 접수처 258곳",
+   "내 주변 여권민원실 찾기"
+  ],
+  "far": [
+   "여권신청·발급 → 접수기관 안내 → 재외공관",
+   "자주묻는 질문 → #온라인여권 간편서비스"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-09",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "긴급여권 발급",
+  "step": "긴급여권의 기본사항을 확인한다",
+  "answer": "여권신청·발급 → 긴급여권 → 기본사항 안내",
+  "answer_label": "기본사항 안내",
+  "answer_parents": [
+   "여권신청·발급",
+   "긴급여권"
+  ],
+  "visible": false,
+  "way": [
+   "긴급여권",
+   "여권신청·발급"
+  ],
+  "near": [
+   "여권신청·발급 → 최초 발급 → 기본사항 안내",
+   "여권신청·발급 → 온라인 재발급 → 기본사항 안내",
+   "여권신청·발급 → 여행증명서 → 기본사항 안내"
+  ],
+  "far": [
+   "여권신청·발급 → 긴급여권 → 48시간내 발급여권(전자여권)",
+   "여권신청·발급 → 긴급여권 → 긴급여권 국가별 인정현황"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 136
+ },
+ {
+  "id": "passport-10",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "영문 이름 정하기",
+  "step": "추천 로마자 성명을 검색한다",
+  "answer": "여권기본사항 → 로마자 성명 표기 규정 → 추천 로마자 성명 검색",
+  "answer_label": "추천 로마자 성명 검색",
+  "answer_parents": [
+   "여권기본사항",
+   "로마자 성명 표기 규정"
+  ],
+  "visible": false,
+  "way": [
+   "로마자 성명 표기 규정",
+   "여권기본사항"
+  ],
+  "near": [
+   "자주묻는 질문 → #로마자성명 표기",
+   "로마자성명규정",
+   "여권기본사항 → 로마자 성명 표기 규정 → 로마자성명 표기 제도"
+  ],
+  "far": [
+   "여권기본사항 → 로마자 성명 표기 규정 → 로마자성명 표기의 기본방법",
+   "여권기본사항 → 로마자 성명 표기 규정 → 로마자성명 표기의 변경 허용 요건"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-11",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "여권 우편 수령",
+  "step": "개별 우편배송서비스를 알아본다",
+  "answer": "여권기본사항 → 여권 우편배송서비스 → 개별 우편배송서비스",
+  "answer_label": "개별 우편배송서비스",
+  "answer_parents": [
+   "여권기본사항",
+   "여권 우편배송서비스"
+  ],
+  "visible": false,
+  "way": [
+   "여권 우편배송서비스",
+   "여권기본사항"
+  ],
+  "near": [
+   "여권기본사항 → 여권 우편배송서비스 → 묶음 우편배송서비스",
+   "보도자료 → 보도 여권 묶음 우편배송서비스 7월1일부터 시범 시행",
+   "여권기본사항 → 문자알림서비스"
+  ],
+  "far": [
+   "여권신청·발급 → 긴급여권 → 무사증 입국가능 국가/지역",
+   "여권신청·발급 → 접수기관 안내"
+  ],
+  "why": [],
+  "candidates": 136
+ },
+ {
+  "id": "passport-12",
+  "site": "passport",
+  "name": "여권안내",
+  "url": "https://www.passport.go.kr/home/kor/main.do",
+  "collected": "2026-12-01",
+  "task": "비자 신청",
+  "step": "미국 비자를 신청한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "여권신청·발급 → 최초 발급 → 기본사항 안내",
+   "알림·공시·자료 → 해외출입국정보 → 국가별 입국허가 요건"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 136
+ },
+ {
+  "id": "qnet-01",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "국가기술자격 원서접수",
+  "step": "원서접수를 신청한다",
+  "answer": "국가자격시험 → 원서접수 → 원서접수 신청",
+  "answer_label": "원서접수 신청",
+  "answer_parents": [
+   "국가자격시험",
+   "원서접수"
+  ],
+  "visible": false,
+  "way": [
+   "원서접수",
+   "국가자격시험"
+  ],
+  "near": [
+   "마이페이지 → 원서접수관리 → 원서접수 신청",
+   "국가자격시험 → 원서접수 → 원서접수 안내",
+   "국가자격시험 → 원서접수 → 원서접수 현황"
+  ],
+  "far": [
+   "국가자격시험 → 원서접수 → 장애유형별 편의제공안내",
+   "국가자격시험 → 필기시험안내 → 필기시험 접수안내"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-02",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "합격 여부 확인",
+  "step": "합격자 발표를 조회한다",
+  "answer": "국가자격시험 → 합격자/답안발표 → 합격자발표 조회",
+  "answer_label": "합격자발표 조회",
+  "answer_parents": [
+   "국가자격시험",
+   "합격자/답안발표"
+  ],
+  "visible": false,
+  "way": [
+   "합격자/답안발표",
+   "국가자격시험"
+  ],
+  "near": [
+   "국가자격시험 → 합격자/답안발표 → 응시서류 불합격자발표"
+  ],
+  "far": [
+   "국가자격시험 → 합격자/답안발표 → 가답안/확정답안",
+   "국가자격시험 → 합격자/답안발표 → 가답안 의견제시"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-03",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "시험 일정 확인",
+  "step": "올해 국가기술자격 시험 일정을 본다",
+  "answer": "국가자격시험 → 시험일정 → 연간국가기술자격 시험일정",
+  "answer_label": "연간국가기술자격 시험일정",
+  "answer_parents": [
+   "국가자격시험",
+   "시험일정"
+  ],
+  "visible": false,
+  "way": [
+   "시험일정",
+   "국가자격시험"
+  ],
+  "near": [
+   "국가자격시험 → 시험일정 → 월간시험일정",
+   "자격정보 → 국가자격 → 국가기술자격 제도정보",
+   "자격정보 → 국가자격 → 국가기술자격 면제정보"
+  ],
+  "far": [
+   "국가자격시험 → 시험일정 → 연간전문자격 시행일정",
+   "전문자격시험 → 기술지도사"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-04",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "자격증 발급",
+  "step": "자격증 발급을 신청한다",
+  "answer": "자격증·확인서 → 자격증발급 → 자격증발급 신청",
+  "answer_label": "자격증발급 신청",
+  "answer_parents": [
+   "자격증·확인서",
+   "자격증발급"
+  ],
+  "visible": false,
+  "way": [
+   "자격증발급",
+   "자격증·확인서"
+  ],
+  "near": [
+   "자격증·확인서 → 자격증발급안내",
+   "자격증·확인서 → 자격증발급 → 자격증발급 신청내역조회",
+   "마이페이지 → 발급조회현황 → 자격증발급신청 내역조회"
+  ],
+  "far": [
+   "국가자격시험 → 합격자/답안발표 → 전문자격2차시험 의견제시",
+   "국가자격시험 → 실기시험안내 → 수험자 지참준비물"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-05",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "자격 확인서 발급",
+  "step": "확인서 발급을 신청한다",
+  "answer": "자격증·확인서 → 확인서발급 → 확인서발급 신청",
+  "answer_label": "확인서발급 신청",
+  "answer_parents": [
+   "자격증·확인서",
+   "확인서발급"
+  ],
+  "visible": false,
+  "way": [
+   "확인서발급",
+   "자격증·확인서"
+  ],
+  "near": [
+   "자격증·확인서 → 확인서발급 → 확인서발급 신청내역조회",
+   "자격증·확인서 → 확인서발급 → 확인서발급 안내",
+   "마이페이지 → 발급조회현황 → 확인서발급 내역"
+  ],
+  "far": [
+   "자격증·확인서 → 자격증발급안내 → 신규/인정/재발급/상장형",
+   "국가자격시험 → 합격자/답안발표 → 가답안/확정답안"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-06",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "자격증 진위 확인",
+  "step": "자격증이 진짜인지 확인한다",
+  "answer": "자격증·확인서 → 자격증/확인서진위확인 → 자격증 진위확인",
+  "answer_label": "자격증 진위확인",
+  "answer_parents": [
+   "자격증·확인서",
+   "자격증/확인서진위확인"
+  ],
+  "visible": false,
+  "way": [
+   "자격증/확인서진위확인",
+   "자격증·확인서"
+  ],
+  "near": [
+   "자격증·확인서 → 자격증/확인서진위확인 → 확인서 진위확인",
+   "자격증·확인서 → 자격증/확인서진위확인 → 단체 진위확인",
+   "자격증·확인서 → 자격증발급"
+  ],
+  "far": [
+   "자격정보 → 국가자격대여근절캠페인",
+   "국가자격시험 → 실기시험안내 → 실기시험 접수안내"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-07",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "원서접수 환불",
+  "step": "시험 뒤 환불을 신청한다",
+  "answer": "마이페이지 → 원서접수관리 → 사후환불 신청",
+  "answer_label": "사후환불 신청",
+  "answer_parents": [
+   "마이페이지",
+   "원서접수관리"
+  ],
+  "visible": false,
+  "way": [
+   "원서접수관리",
+   "마이페이지"
+  ],
+  "near": [
+   "국가자격시험 → 원서접수",
+   "국가자격시험 → 원서접수 → 원서접수 안내",
+   "국가자격시험 → 원서접수 → 원서접수 신청"
+  ],
+  "far": [
+   "마이페이지 → 원서접수관리 → 원서접수 내역",
+   "마이페이지 → 원서접수관리 → 원서접수 신청"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-08",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "가답안 확인",
+  "step": "가답안을 확인한다",
+  "answer": "국가자격시험 → 합격자/답안발표 → 가답안/확정답안",
+  "answer_label": "가답안/확정답안",
+  "answer_parents": [
+   "국가자격시험",
+   "합격자/답안발표"
+  ],
+  "visible": false,
+  "way": [
+   "합격자/답안발표",
+   "국가자격시험"
+  ],
+  "near": [
+   "국가자격시험 → 합격자/답안발표 → 가답안 의견제시"
+  ],
+  "far": [
+   "국가자격시험 → 합격자/답안발표 → 합격자발표 조회",
+   "국가자격시험 → 합격자/답안발표 → 응시서류 불합격자발표"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-09",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "필기시험 수수료 확인",
+  "step": "필기시험 수수료를 본다",
+  "answer": "국가자격시험 → 필기시험안내 → 필기시험 수수료",
+  "answer_label": "필기시험 수수료",
+  "answer_parents": [
+   "국가자격시험",
+   "필기시험안내"
+  ],
+  "visible": false,
+  "way": [
+   "필기시험안내",
+   "국가자격시험"
+  ],
+  "near": [
+   "국가자격시험 → 실기시험안내 → 실기시험 수수료",
+   "국가자격시험 → 필기시험안내 → 필기시험 접수안내",
+   "국가자격시험 → 실기시험안내 → 필기시험 면제기간"
+  ],
+  "far": [
+   "국가자격시험 → 필기시험안내 → 필기관할구역 안내",
+   "국가자격시험 → 필기시험안내 → 외국서류제출"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-10",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "원서접수 내역 확인",
+  "step": "내가 접수한 내역을 본다",
+  "answer": "마이페이지 → 원서접수관리 → 원서접수 내역",
+  "answer_label": "원서접수 내역",
+  "answer_parents": [
+   "마이페이지",
+   "원서접수관리"
+  ],
+  "visible": false,
+  "way": [
+   "원서접수관리",
+   "마이페이지"
+  ],
+  "near": [
+   "국가자격시험 → 원서접수",
+   "국가자격시험 → 원서접수 → 원서접수 안내",
+   "국가자격시험 → 원서접수 → 원서접수 신청"
+  ],
+  "far": [
+   "마이페이지 → 원서접수관리 → 원서접수 신청",
+   "마이페이지 → 원서접수관리 → 시험결과 확인"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-11",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "접수 사진 변경",
+  "step": "원서 사진을 바꾼다",
+  "answer": "마이페이지 → 원서접수관리 → 사진변경 신청/결과",
+  "answer_label": "사진변경 신청/결과",
+  "answer_parents": [
+   "마이페이지",
+   "원서접수관리"
+  ],
+  "visible": false,
+  "way": [
+   "원서접수관리",
+   "마이페이지"
+  ],
+  "near": [
+   "전문자격시험 → 검수사"
+  ],
+  "far": [
+   "마이페이지 → 원서접수관리 → 원서접수 내역",
+   "마이페이지 → 원서접수관리 → 원서접수 신청"
+  ],
+  "why": [],
+  "candidates": 242
+ },
+ {
+  "id": "qnet-12",
+  "site": "qnet",
+  "name": "큐넷",
+  "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+  "collected": "2026-12-07",
+  "task": "운전면허 필기 접수",
+  "step": "운전면허 필기시험을 접수한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "국가자격시험 → 필기시험안내 → 필기시험 접수안내",
+   "국가자격시험 → 필기시험안내",
+   "국가자격시험 → 필기시험안내 → 필기시험 수수료"
+  ],
+  "far": [
+   "마이페이지 → 원서접수관리 → 원서접수 내역",
+   "자격정보 → 국가자격 → 국가기술자격 제도정보"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 242
+ },
+ {
+  "id": "work24-01",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "구직 등록",
+  "step": "구직신청을 한다",
+  "answer": "고용24 로고 → 채용정보 → 구직(이력서) 관리 → 구직신청",
+  "answer_label": "구직신청",
+  "answer_parents": [
+   "고용24 로고",
+   "채용정보",
+   "구직(이력서) 관리"
+  ],
+  "visible": false,
+  "way": [
+   "구직(이력서) 관리",
+   "채용정보"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 5 구직신청",
+   "구직촉진수당 신청",
+   "고용24 로고 → 직업 능력 개발 → 국민내일배움카드 → 발급 신청"
+  ],
+  "far": [
+   "고용24 로고 → 채용정보 → 구직(이력서) 관리 → 이력서/자기소개서 관리",
+   "고용24 로고 → 채용정보 → 구직(이력서) 관리 → 알선/입사지원 내역"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-02",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "실업급여 신청",
+  "step": "수급자격 신청서를 인터넷으로 낸다",
+  "answer": "고용24 로고 → 실업급여 → 수급자격 → 수급자격 신청서 인터넷 제출",
+  "answer_label": "수급자격 신청서 인터넷 제출",
+  "answer_parents": [
+   "고용24 로고",
+   "실업급여",
+   "수급자격"
+  ],
+  "visible": false,
+  "way": [
+   "수급자격",
+   "실업급여"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 2 실업급여",
+   "고용24 로고 → 실업급여 → 실업인정 → 개별연장급여 신청",
+   "고용24 로고 → 출산휴가·육아휴직 → 육아휴직 → 육아휴직급여 신청"
+  ],
+  "far": [
+   "고용24 로고 → 실업급여 → 수급자격 → 수급자격 신청자 온라인 교육",
+   "고용24 로고 → 실업급여 → 수급자격 → 수급자격증 기재사항 변경 신고"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-03",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "실업인정 신청",
+  "step": "실업인정을 인터넷으로 신청한다",
+  "answer": "고용24 로고 → 실업급여 → 실업인정 → 실업인정 인터넷 신청",
+  "answer_label": "실업인정 인터넷 신청",
+  "answer_parents": [
+   "고용24 로고",
+   "실업급여",
+   "실업인정"
+  ],
+  "visible": false,
+  "way": [
+   "실업인정",
+   "실업급여"
+  ],
+  "near": [
+   "고용24 로고 → 실업급여 → 실업인정 → 실업인정 특례 신청",
+   "고용24 로고 → 실업급여 → 실업인정 → 실업인정 마일리지",
+   "취업특강(1차 실업 인정교육 포함)"
+  ],
+  "far": [
+   "고용24 로고 → 실업급여 → 실업인정 → 온라인 취업드림수첩 조회",
+   "고용24 로고 → 실업급여 → 실업인정 → 온라인 취업특강(1차 실업인정 교육 포함)"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-04",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "실업급여 신청",
+  "step": "수급자격 신청자 온라인 교육을 듣는다",
+  "answer": "고용24 로고 → 실업급여 → 수급자격 → 수급자격 신청자 온라인 교육",
+  "answer_label": "수급자격 신청자 온라인 교육",
+  "answer_parents": [
+   "고용24 로고",
+   "실업급여",
+   "수급자격"
+  ],
+  "visible": false,
+  "way": [
+   "수급자격",
+   "실업급여"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 2 실업급여",
+   "고용24 로고 → 실업급여 → 실업인정 → 개별연장급여 신청",
+   "고용24 로고 → 출산휴가·육아휴직 → 육아휴직 → 육아휴직급여 신청"
+  ],
+  "far": [
+   "고용24 로고 → 실업급여 → 수급자격 → 수급자격 신청서 인터넷 제출",
+   "고용24 로고 → 실업급여 → 수급자격 → 수급자격증 기재사항 변경 신고"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-05",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "국민내일배움카드 발급",
+  "step": "카드 발급을 신청한다",
+  "answer": "고용24 로고 → 직업 능력 개발 → 국민내일배움카드 → 발급 신청",
+  "answer_label": "발급 신청",
+  "answer_parents": [
+   "고용24 로고",
+   "직업 능력 개발",
+   "국민내일배움카드"
+  ],
+  "visible": false,
+  "way": [
+   "국민내일배움카드",
+   "직업 능력 개발"
+  ],
+  "near": [
+   "고용24 로고 → 직업 능력 개발 → 훈련 찾기·신청 → 국민내일배움카드 훈련과정",
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 9 내일배움카드",
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 1 내일배움카드"
+  ],
+  "far": [
+   "고용24 로고 → 직업 능력 개발 → 국민내일배움카드 → 지원대상 및 휴직기간변경",
+   "고용24 로고 → 직업 능력 개발 → 국민내일배움카드 → 계좌한도 추가지원 안내"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-06",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "육아휴직급여 신청",
+  "step": "육아휴직급여를 신청한다",
+  "answer": "고용24 로고 → 출산휴가·육아휴직 → 육아휴직 → 육아휴직급여 신청",
+  "answer_label": "육아휴직급여 신청",
+  "answer_parents": [
+   "고용24 로고",
+   "출산휴가·육아휴직",
+   "육아휴직"
+  ],
+  "visible": false,
+  "way": [
+   "육아휴직",
+   "출산휴가·육아휴직"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 7 육아휴직",
+   "실업·육아휴직",
+   "고용24 로고 → 출산휴가·육아휴직 → 육아휴직 → 육아휴직 급여 사후지급금 확인 요청"
+  ],
+  "far": [
+   "고용24 로고 → 출산휴가·육아휴직 → 육아휴직 → 육아기 근로시간 단축 급여 신청",
+   "고용24 로고 → 출산휴가·육아휴직 → 육아휴직 → 육아휴직/육아기 근로시간 단축 사용현황"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-07",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "국민취업지원제도 참여",
+  "step": "취업지원을 신청한다",
+  "answer": "고용24 로고 → 취업지원 → 국민취업지원제도 → 취업지원신청",
+  "answer_label": "취업지원신청",
+  "answer_parents": [
+   "고용24 로고",
+   "취업지원",
+   "국민취업지원제도"
+  ],
+  "visible": false,
+  "way": [
+   "국민취업지원제도",
+   "취업지원"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 5 국민취업지원제도",
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 6 국민취업지원제도",
+   "국민취업지원제도 신청"
+  ],
+  "far": [
+   "고용24 로고 → 취업지원 → 국민취업지원제도 → 국취이야기",
+   "고용24 로고 → 취업지원 → 국민취업지원제도 → Ⅰ유형 구직촉진수당 신청"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-08",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "구직촉진수당 신청",
+  "step": "1유형 구직촉진수당을 신청한다",
+  "answer": "고용24 로고 → 취업지원 → 국민취업지원제도 → Ⅰ유형 구직촉진수당 신청",
+  "answer_label": "Ⅰ유형 구직촉진수당 신청",
+  "answer_parents": [
+   "고용24 로고",
+   "취업지원",
+   "국민취업지원제도"
+  ],
+  "visible": false,
+  "way": [
+   "국민취업지원제도",
+   "취업지원"
+  ],
+  "near": [
+   "구직촉진수당 신청",
+   "고용24 로고 → 실업급여 → 취업촉진수당",
+   "고용24 로고 → 취업지원 → 국민취업지원제도 → 취업성공수당 신청"
+  ],
+  "far": [
+   "고용24 로고 → 취업지원 → 국민취업지원제도 → 국취이야기",
+   "고용24 로고 → 취업지원 → 국민취업지원제도 → 취업지원신청"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-09",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "조기재취업수당 청구",
+  "step": "조기재취업수당을 청구한다",
+  "answer": "고용24 로고 → 실업급여 → 취업촉진수당 → 조기재취업수당 청구",
+  "answer_label": "조기재취업수당 청구",
+  "answer_parents": [
+   "고용24 로고",
+   "실업급여",
+   "취업촉진수당"
+  ],
+  "visible": false,
+  "way": [
+   "취업촉진수당",
+   "실업급여"
+  ],
+  "near": [
+   "고용24 로고 → 취업지원 → 국민취업지원제도 → 취업성공수당 신청"
+  ],
+  "far": [
+   "고용24 로고 → 실업급여 → 취업촉진수당 → 이주비 청구",
+   "고용24 로고 → 실업급여 → 취업촉진수당 → 광역구직활동비 청구"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-10",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "경력증명서 발급",
+  "step": "통합경력증명서를 발급받는다",
+  "answer": "고용24 로고 → 취업지원 → 통합경력증명 → 통합경력증명서 발급",
+  "answer_label": "통합경력증명서 발급",
+  "answer_parents": [
+   "고용24 로고",
+   "취업지원",
+   "통합경력증명"
+  ],
+  "visible": true,
+  "way": [
+   "통합경력증명",
+   "취업지원"
+  ],
+  "near": [
+   "증명서 발급",
+   "고용24 로고 → 취업지원 → 통합경력증명 → 통합경력증명 소개",
+   "고용24 로고 → 취업지원 → 통합경력증명 → 증명서 진위확인"
+  ],
+  "far": [
+   "고용24 로고 → 취업지원 → 청년 취업역량강화 → 우리학교 취업지원실",
+   "고용24 로고 → 실업급여 → 실업인정 → 실업인정 특례 신청"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-11",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "직업훈련 찾기",
+  "step": "훈련 과정을 통합검색한다",
+  "answer": "고용24 로고 → 직업 능력 개발 → 훈련 찾기·신청 → 훈련 통합검색",
+  "answer_label": "훈련 통합검색",
+  "answer_parents": [
+   "고용24 로고",
+   "직업 능력 개발",
+   "훈련 찾기·신청"
+  ],
+  "visible": false,
+  "way": [
+   "훈련 찾기·신청",
+   "직업 능력 개발",
+   "훈련찾기·신청"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 통합 검색",
+   "고용24 로고 → 직업 능력 개발 → 국민내일배움카드 → 직업훈련이력",
+   "고용24 로고 → 취업지원 → 청년 취업역량강화 → 취업지원 프로그램 통합검색"
+  ],
+  "far": [
+   "고용24 로고 → 직업 능력 개발 → 훈련 찾기·신청 → 국민내일배움카드 훈련과정",
+   "고용24 로고 → 직업 능력 개발 → 훈련 찾기·신청 → K-디지털 훈련"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-12",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "취업 사실 신고",
+  "step": "실업급여를 받다가 취업한 사실을 신고한다",
+  "answer": "고용24 로고 → 실업급여 → 실업인정 → 취업사실 신고",
+  "answer_label": "취업사실 신고",
+  "answer_parents": [
+   "고용24 로고",
+   "실업급여",
+   "실업인정"
+  ],
+  "visible": false,
+  "way": [
+   "실업인정",
+   "실업급여"
+  ],
+  "near": [
+   "검색 → 고용24 통합검색으로 당신에게 꼭 맞는 정보 찾기 → 2 실업급여"
+  ],
+  "far": [
+   "고용24 로고 → 실업급여 → 실업인정 → 온라인 취업드림수첩 조회",
+   "고용24 로고 → 실업급여 → 실업인정 → 실업인정 인터넷 신청"
+  ],
+  "why": [],
+  "candidates": 263
+ },
+ {
+  "id": "work24-13",
+  "site": "work24",
+  "name": "고용24",
+  "url": "https://www.work24.go.kr/cm/main.do",
+  "collected": "2026-12-01",
+  "task": "퇴직금 청구",
+  "step": "퇴직금을 청구한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "고용24 로고 → 채용정보 → 일자리 찾기 → AI 일자리추천",
+   "고용24 로고 → 취업지원 → 통합경력증명 → 증명서 진위확인"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 263
+ },
+ {
+  "id": "youthcenter-01",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "청년정책 찾기",
+  "step": "청년정책을 통합검색한다",
+  "answer": "전체메뉴 → 청년정책 → 청년정책 통합검색",
+  "answer_label": "청년정책 통합검색",
+  "answer_parents": [
+   "전체메뉴",
+   "청년정책"
+  ],
+  "visible": false,
+  "way": [
+   "청년정책"
+  ],
+  "near": [
+   "청년정책 열기 → 청년정책 통합검색",
+   "최신소식, 검색 순위 → 청년소식 → 모아보는 청년소식 → 청년정책채널",
+   "전체메뉴 → 청년정책 → 청년정책 개요"
+  ],
+  "far": [
+   "전체메뉴 → 청년정책 → 국·내외 일경험",
+   "전체메뉴 → 청년정책 → 청년정책 기본계획"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-02",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "청년 심층상담",
+  "step": "심층상담을 신청한다",
+  "answer": "전체메뉴 → 청년상담실 → 심층상담",
+  "answer_label": "심층상담",
+  "answer_parents": [
+   "전체메뉴",
+   "청년상담실"
+  ],
+  "visible": false,
+  "way": [
+   "청년상담실"
+  ],
+  "near": [
+   "청년상담실 열기 → 심층상담",
+   "상담실",
+   "청년을 위한 고민상담소 → 심층 상담 분야별 전문가 온라인 상담"
+  ],
+  "far": [
+   "전체메뉴 → 청년상담실 → 청년상담실 소개",
+   "전체메뉴 → 청년상담실 → 찾아가는상담"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-03",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "찾아가는 상담",
+  "step": "찾아가는 상담을 신청한다",
+  "answer": "전체메뉴 → 청년상담실 → 찾아가는상담",
+  "answer_label": "찾아가는상담",
+  "answer_parents": [
+   "전체메뉴",
+   "청년상담실"
+  ],
+  "visible": false,
+  "way": [
+   "청년상담실"
+  ],
+  "near": [
+   "청년상담실 열기 → 찾아가는상담",
+   "청년을 위한 고민상담소 → 찾아가는 상담 단체 및 1:1 맞춤형 방문 상담",
+   "상담실"
+  ],
+  "far": [
+   "전체메뉴 → 청년상담실 → 청년상담실 소개",
+   "전체메뉴 → 청년상담실 → 심층상담"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-04",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "청년센터 찾기",
+  "step": "가까운 청년센터를 찾는다",
+  "answer": "전체메뉴 → 청년센터·DB → 청년센터",
+  "answer_label": "청년센터",
+  "answer_parents": [
+   "전체메뉴",
+   "청년센터·DB"
+  ],
+  "visible": false,
+  "way": [
+   "청년센터·DB"
+  ],
+  "near": [
+   "청년센터·DB 열기 → 청년센터",
+   "청년센터·DB 열기",
+   "청년센터·전국플랫폼"
+  ],
+  "far": [
+   "전체메뉴 → 청년센터·DB → 전국 청년 플랫폼",
+   "전체메뉴 → 청년센터·DB → 청년인재DB"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-05",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "청년 정책 제안",
+  "step": "청년신문고에 의견을 올린다",
+  "answer": "전체메뉴 → 청년신문고·투표 → 청년신문고",
+  "answer_label": "청년신문고",
+  "answer_parents": [
+   "전체메뉴",
+   "청년신문고·투표"
+  ],
+  "visible": false,
+  "way": [
+   "청년신문고·투표"
+  ],
+  "near": [
+   "청년신문고·투표 열기 → 청년신문고",
+   "전체메뉴 → 청년정책",
+   "청년신문고·투표 열기"
+  ],
+  "far": [
+   "전체메뉴 → 청년신문고·투표 → 온라인 투표",
+   "전체메뉴 → 화면크기 → 조금 크게"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-06",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "온라인 투표 참여",
+  "step": "온라인 투표에 참여한다",
+  "answer": "전체메뉴 → 청년신문고·투표 → 온라인 투표",
+  "answer_label": "온라인 투표",
+  "answer_parents": [
+   "전체메뉴",
+   "청년신문고·투표"
+  ],
+  "visible": false,
+  "way": [
+   "청년신문고·투표"
+  ],
+  "near": [
+   "청년신문고·투표 열기 → 온라인 투표"
+  ],
+  "far": [
+   "전체메뉴 → 청년신문고·투표 → 청년신문고",
+   "전체메뉴 → 청년정책 → 청년정책 개요"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-07",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "일경험 프로그램 찾기",
+  "step": "국내외 일경험을 본다",
+  "answer": "전체메뉴 → 청년정책 → 국·내외 일경험",
+  "answer_label": "국·내외 일경험",
+  "answer_parents": [
+   "전체메뉴",
+   "청년정책"
+  ],
+  "visible": false,
+  "way": [
+   "청년정책"
+  ],
+  "near": [
+   "청년정책 열기 → 국·내외 일경험",
+   "최신소식, 검색 순위 → 청년소식 → 모아보는 청년소식 → 청년참여 프로그램",
+   "전체메뉴 → 청년소식 → 청년참여 프로그램"
+  ],
+  "far": [
+   "전체메뉴 → 청년정책 → 청년정책 개요",
+   "전체메뉴 → 청년정책 → 청년정책 통합검색"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-08",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "공지 확인",
+  "step": "온통청년 공지사항을 본다",
+  "answer": "전체메뉴 → 소개 → 공지사항",
+  "answer_label": "공지사항",
+  "answer_parents": [
+   "전체메뉴",
+   "소개"
+  ],
+  "visible": false,
+  "way": [
+   "소개"
+  ],
+  "near": [
+   "최신소식, 검색 순위 → 최신소식 → 공지사항",
+   "소개 열기 → 공지사항",
+   "최신소식, 검색 순위 → 최신소식 → 더보기 공지사항 더보기"
+  ],
+  "far": [
+   "전체메뉴 → 소개 → 온통청년 소개",
+   "최신소식, 검색 순위 → 청년소식 → 모아보는 청년소식 → 청년인터뷰"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-09",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "청년인재 등록",
+  "step": "청년인재DB로 들어간다",
+  "answer": "전체메뉴 → 청년센터·DB → 청년인재DB",
+  "answer_label": "청년인재DB",
+  "answer_parents": [
+   "전체메뉴",
+   "청년센터·DB"
+  ],
+  "visible": false,
+  "way": [
+   "청년센터·DB"
+  ],
+  "near": [
+   "청년센터·DB 열기 → 새창 열림 → 청년인재DB",
+   "최신소식, 검색 순위 → 청년소식 → 모아보는 청년소식 → 청년인터뷰",
+   "전체메뉴 → 청년소식 → 청년인터뷰"
+  ],
+  "far": [
+   "전체메뉴 → 청년센터·DB → 청년센터",
+   "전체메뉴 → 청년센터·DB → 전국 청년 플랫폼"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "youthcenter-10",
+  "site": "youthcenter",
+  "name": "온라인청년센터",
+  "url": "https://www.youthcenter.go.kr/",
+  "collected": "2026-12-01",
+  "task": "국가장학금 신청",
+  "step": "국가장학금 신청서를 작성한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "전체메뉴 → 화면크기 → 조금 크게",
+   "최신소식, 검색 순위 → 최신소식 → [완료] 챗봇 서비스 일시 이용 불가 안내"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 164
+ },
+ {
+  "id": "bokjiro-01",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "복지급여 신청",
+  "step": "복지급여를 온라인으로 신청한다",
+  "answer": "서비스 신청 → 복지서비스 신청 → 복지급여 신청",
+  "answer_label": "복지급여 신청",
+  "answer_parents": [
+   "서비스 신청",
+   "복지서비스 신청"
+  ],
+  "visible": false,
+  "way": [
+   "서비스 신청",
+   "복지서비스 신청",
+   "서비스신청"
+  ],
+  "near": [
+   "- 지급된 복지급여",
+   "서비스 신청 → 민원서비스 신청 → 복지민원 신청",
+   "서비스 신청 → 복지서비스 신청 → 복지서비스 신청서식"
+  ],
+  "far": [
+   "서비스 신청 → 복지서비스 신청 → 화면 따라하기",
+   "- 나의 복지자격 정보"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-02",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "복지 민원 신청",
+  "step": "복지민원을 신청한다",
+  "answer": "서비스 신청 → 민원서비스 신청 → 복지민원 신청",
+  "answer_label": "복지민원 신청",
+  "answer_parents": [
+   "서비스 신청",
+   "민원서비스 신청"
+  ],
+  "visible": false,
+  "way": [
+   "서비스 신청",
+   "민원서비스 신청",
+   "서비스신청"
+  ],
+  "near": [
+   "서비스 신청 → 복지서비스 신청 → 복지급여 신청",
+   "서비스 신청 → 복지서비스 신청",
+   "서비스 신청 → 복지서비스 신청 → 복지서비스 신청서식"
+  ],
+  "far": [
+   "서비스 신청 → 민원서비스 신청 → 화면 따라하기",
+   "소식 · 자료 → 보훈증명서 10종, 30일부터 무인민원발급기서 '무료' 발급"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-03",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "복지 증명서 발급",
+  "step": "증명서를 발급받는다",
+  "answer": "서비스 신청 → 증명서발급·진위확인 → 증명서발급",
+  "answer_label": "증명서발급",
+  "answer_parents": [
+   "서비스 신청",
+   "증명서발급·진위확인"
+  ],
+  "visible": false,
+  "way": [
+   "서비스 신청",
+   "증명서발급·진위확인",
+   "서비스신청"
+  ],
+  "near": [
+   "- 증명서 발급내역",
+   "서비스 신청 → 증명서발급·진위확인 → 증명서 진위 확인",
+   "미성년 자녀 장애인증명서 온라인 신청·발급 안내"
+  ],
+  "far": [
+   "서비스 신청 → 증명서발급·진위확인 → 장애인등록증 진위 확인",
+   "복지서비스 → 모의계산 → 장애(아동)수당"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-04",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "기초연금 모의계산",
+  "step": "기초연금을 받을 수 있는지 계산해 본다",
+  "answer": "복지서비스 → 모의계산 → 기초연금",
+  "answer_label": "기초연금",
+  "answer_parents": [
+   "복지서비스",
+   "모의계산"
+  ],
+  "visible": false,
+  "way": [
+   "모의계산",
+   "복지서비스"
+  ],
+  "near": [
+   "복지서비스 → 모의계산 → 장애인연금"
+  ],
+  "far": [
+   "복지서비스 → 모의계산 → 초·중·고 교육비지원",
+   "복지서비스 → 모의계산 → 장애(아동)수당"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-05",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "한부모가족 지원 모의계산",
+  "step": "한부모가족 지원 대상인지 계산해 본다",
+  "answer": "복지서비스 → 모의계산 → 한부모 가족지원",
+  "answer_label": "한부모 가족지원",
+  "answer_parents": [
+   "복지서비스",
+   "모의계산"
+  ],
+  "visible": false,
+  "way": [
+   "모의계산",
+   "복지서비스"
+  ],
+  "near": [
+   "지원"
+  ],
+  "far": [
+   "복지서비스 → 모의계산 → 기초연금",
+   "복지서비스 → 모의계산 → 초·중·고 교육비지원"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-06",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "부정수급 신고",
+  "step": "부정수급을 신고한다",
+  "answer": "복지신고 → 부정수급 신고 → 부정수급 신고하기",
+  "answer_label": "부정수급 신고하기",
+  "answer_parents": [
+   "복지신고",
+   "부정수급 신고"
+  ],
+  "visible": false,
+  "way": [
+   "복지신고",
+   "부정수급 신고",
+   "부정수급신고"
+  ],
+  "near": [
+   "복지신고 → 부정수급 신고 → 부정수급 신고안내",
+   "복지신고 → 부정수급 신고 → 부정수급 신고내역"
+  ],
+  "far": [
+   "복지서비스 → 전자바우처 서비스 안내",
+   "작게"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-07",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "복지서비스 찾기",
+  "step": "받을 수 있는 복지서비스 목록을 본다",
+  "answer": "복지서비스 → 서비스 찾기 → 서비스 목록",
+  "answer_label": "서비스 목록",
+  "answer_parents": [
+   "복지서비스",
+   "서비스 찾기"
+  ],
+  "visible": false,
+  "way": [
+   "서비스 찾기",
+   "복지서비스"
+  ],
+  "near": [
+   "복지서비스 → 서비스 찾기 → 사회서비스 목록",
+   "서비스 신청 → 복지서비스 신청",
+   "서비스 신청 → 복지서비스 신청 → 복지서비스 신청서식"
+  ],
+  "far": [
+   "복지서비스 → 서비스 찾기 → 시설 목록 찾기",
+   "맞춤형급여안내 (복지멤버십)"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-08",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "복지멤버십 가입",
+  "step": "복지멤버십 이용 방법을 확인한다",
+  "answer": "복지서비스 → 맞춤형급여안내 (복지멤버십) → 이용 방법",
+  "answer_label": "이용 방법",
+  "answer_parents": [
+   "복지서비스",
+   "맞춤형급여안내 (복지멤버십)"
+  ],
+  "visible": false,
+  "way": [
+   "맞춤형급여안내 (복지멤버십)",
+   "복지서비스"
+  ],
+  "near": [],
+  "far": [
+   "복지서비스 → 맞춤형급여안내 (복지멤버십) → 제도 안내",
+   "복지서비스 → 맞춤형급여안내 (복지멤버십) → 안내 대상 사업"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-09",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "이웃 위기 알림",
+  "step": "어려운 이웃을 알린다",
+  "answer": "복지위기알림 → 이웃알림",
+  "answer_label": "이웃알림",
+  "answer_parents": [
+   "복지위기알림"
+  ],
+  "visible": false,
+  "way": [
+   "복지위기알림"
+  ],
+  "near": [
+   "복지위기알림 → 복지위기알림 가이드",
+   "복지위기알림 → 본인알림",
+   "복지위기알림 → 알림이력"
+  ],
+  "far": [
+   "복지위기알림 → 함께도움",
+   "복지위기알림 → 복지서비스"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-10",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "신청서식 내려받기",
+  "step": "복지서비스 신청서식을 찾는다",
+  "answer": "서비스 신청 → 복지서비스 신청 → 복지서비스 신청서식",
+  "answer_label": "복지서비스 신청서식",
+  "answer_parents": [
+   "서비스 신청",
+   "복지서비스 신청"
+  ],
+  "visible": false,
+  "way": [
+   "서비스 신청",
+   "복지서비스 신청",
+   "서비스신청"
+  ],
+  "near": [
+   "서비스 신청 → 복지서비스",
+   "복지지도 → 복지서비스",
+   "복지위기알림 → 복지서비스"
+  ],
+  "far": [
+   "서비스 신청 → 복지서비스 신청 → 복지급여 신청",
+   "서비스 신청 → 복지서비스 신청 → 화면 따라하기"
+  ],
+  "why": [],
+  "candidates": 151
+ },
+ {
+  "id": "bokjiro-11",
+  "site": "bokjiro",
+  "name": "복지로",
+  "url": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+  "collected": "2026-12-01",
+  "task": "실업급여 신청",
+  "step": "실업급여를 신청한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [
+   "서비스 신청 → 복지서비스 신청 → 복지급여 신청"
+  ],
+  "far": [
+   "복지신고 → 부정수급 신고 → 부정수급 신고내역",
+   "복지행정 안내도우미"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)",
+   "비슷한 메뉴가 있음: 서비스 신청 → 복지서비스 신청 → 복지급여 신청"
+  ],
+  "candidates": 151
+ },
+ {
+  "id": "academyinfo-01",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "대학 취업률 확인",
+  "step": "취업률 지표를 본다",
+  "answer": "주요지표 더보기 → 취업률",
+  "answer_label": "취업률",
+  "answer_parents": [
+   "주요지표 더보기"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "쉽고 편리하게 원하는 대학정보를 찾아보세요! → 취업률",
+   "쉽고 편리하게 원하는 대학정보를 찾아보세요! → 1취업률",
+   "쉽고 편리하게 원하는 대학정보를 찾아보세요! → 3취업률"
+  ],
+  "far": [
+   "주요지표 더보기 → 더보기",
+   "주요지표 더보기 → 신입생 경쟁률"
+  ],
+  "why": [
+   "같은 이름의 메뉴가 다른 곳에도 있음(둘 다 정답인지 확인)"
+  ],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-02",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "대학 장학금 수준 확인",
+  "step": "학생 1인당 장학금 지표를 본다",
+  "answer": "주요지표 더보기 → 학생 1인당 연간 장학금",
+  "answer_label": "학생 1인당 연간 장학금",
+  "answer_parents": [
+   "주요지표 더보기"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "주요지표 더보기 → 학생 1인당 교육비",
+   "주요지표 더보기 → 학생 1인당 도서 자료 수",
+   "주요지표 더보기 → 전임교원 1인당 학생 수"
+  ],
+  "far": [
+   "주요지표 더보기 → 더보기",
+   "주요지표 더보기 → 신입생 경쟁률"
+  ],
+  "why": [],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-03",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "기숙사 수용률 확인",
+  "step": "기숙사 수용률 지표를 본다",
+  "answer": "주요지표 더보기 → 기숙사 수용률",
+  "answer_label": "기숙사 수용률",
+  "answer_parents": [
+   "주요지표 더보기"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [
+   "쉽고 편리하게 원하는 대학정보를 찾아보세요! → 기숙사비"
+  ],
+  "far": [
+   "주요지표 더보기 → 더보기",
+   "주요지표 더보기 → 신입생 경쟁률"
+  ],
+  "why": [],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-04",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "학과 정보 찾기",
+  "step": "학과정보 메뉴로 들어간다",
+  "answer": "학과정보",
+  "answer_label": "학과정보",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [
+   "학과찾기",
+   "공시정보",
+   "쉽고 편리하게 원하는 대학정보를 찾아보세요! → 8간호학과"
+  ],
+  "far": [
+   "대학알리미",
+   "게시판"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)"
+  ],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-05",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "대학 비교",
+  "step": "관심 대학을 비교한다",
+  "answer": "관심/비교",
+  "answer_label": "관심/비교",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [
+   "대학운영",
+   "대학찾기",
+   "대학알리미"
+  ],
+  "far": [
+   "공시정보",
+   "학과정보"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)"
+  ],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-06",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "입학 경쟁률 확인",
+  "step": "신입생 경쟁률 지표를 본다",
+  "answer": "주요지표 더보기 → 신입생 경쟁률",
+  "answer_label": "신입생 경쟁률",
+  "answer_parents": [
+   "주요지표 더보기"
+  ],
+  "visible": true,
+  "way": [],
+  "near": [],
+  "far": [
+   "주요지표 더보기 → 더보기",
+   "주요지표 더보기 → 취업률"
+  ],
+  "why": [
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-07",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "공시 용어 확인",
+  "step": "공시 용어 뜻을 찾아본다",
+  "answer": "용어",
+  "answer_label": "용어",
+  "answer_parents": [],
+  "visible": true,
+  "way": [],
+  "near": [],
+  "far": [
+   "대학알리미",
+   "공시정보"
+  ],
+  "why": [
+   "상위 메뉴 없이 수집됨(위치 확인)",
+   "헷갈릴 만한 오답을 못 찾음"
+  ],
+  "candidates": 106
+ },
+ {
+  "id": "academyinfo-08",
+  "site": "academyinfo",
+  "name": "대학알리미",
+  "url": "https://www.academyinfo.go.kr/index.do",
+  "collected": "2026-12-07",
+  "task": "대학 원서 접수",
+  "step": "대학 입학 원서를 접수한다",
+  "answer": "(정답 없음)",
+  "answer_label": null,
+  "answer_parents": [],
+  "visible": null,
+  "way": [],
+  "near": [],
+  "far": [
+   "쉽고 편리하게 원하는 대학정보를 찾아보세요! → 8간호학과",
+   "어디가포털"
+  ],
+  "why": [
+   "첫 화면에 정답이 없다고 본 사례(정말 없는지 확인)"
+  ],
+  "candidates": 106
+ }
+]

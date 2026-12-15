@@ -1,0 +1,3718 @@
+{
+ "id": "mma",
+ "name": "병무청",
+ "url": "https://www.mma.go.kr/index.do",
+ "final": "https://www.mma.go.kr/index.do",
+ "title": "병무청",
+ "collected": "2026-12-07",
+ "candidates": [
+  {
+   "label": "콘텐츠로 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "대메뉴로 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "ENGLISH",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병무청 - Military Manpower Administration.",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "병역이행안내",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "개요(총괄)",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역이행일정안내",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역면탈 예방 및 단속",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인신체검사",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역기피자 등 병무사범예방.단속",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역준비역 편입",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사 대상자",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검사과정 및 지참물",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "과목·질환별 구비서류",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정신체검사 규칙(국방부령)",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역처분기준",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신체등급 판정기준",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신체등급판정 심의위원회 등 운영",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "우선병역판정검사",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사 일자연기",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사없이 신청에 의한 전시근로역,병역면제",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "질병·심신장애 및 학력에 의한 병역처분 변경원 출원",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재병역판정검사",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영판정검사",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영판정검사란?",
+   "parents": [
+    "병역이행안내",
+    "입영판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영판정검사 일자‧장소 변경 및 연기",
+   "parents": [
+    "병역이행안내",
+    "입영판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영판정검사 신청",
+   "parents": [
+    "병역이행안내",
+    "입영판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재학생(입영연기,입영원)",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재학생 입영연기",
+   "parents": [
+    "병역이행안내",
+    "재학생(입영연기,입영원)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학적 변동자 처리",
+   "parents": [
+    "병역이행안내",
+    "재학생(입영연기,입영원)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재학생 입영원 출원",
+   "parents": [
+    "병역이행안내",
+    "재학생(입영연기,입영원)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재학생 입영원 취소 및 변경",
+   "parents": [
+    "병역이행안내",
+    "재학생(입영연기,입영원)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "슈퍼힘찬이",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "슈퍼힘찬이 프로젝트란",
+   "parents": [
+    "병역이행안내",
+    "슈퍼힘찬이"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복무제도",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현역병,상근예비역",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무요원",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예술체육요원",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전문연구,산업기능요원",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승선근무예비역",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "특수병과사관후보생,공중 보건의사등",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대체복무요원",
+   "parents": [
+    "병역이행안내",
+    "복무제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역의무자 여비",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국외여행,국외체재",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "허가 절차 안내",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국외이주 목적 외 허가",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국외이주 허가",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국외여행허가 취소",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미귀국자 제재등",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영주권자등 입영희망 신청 제도",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복수국적과 병역의무",
+   "parents": [
+    "병역이행안내",
+    "국외여행,국외체재"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비군편성 / 병력동원",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비군 편성",
+   "parents": [
+    "병역이행안내",
+    "예비군편성 / 병력동원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비군 보류(해소)신청(국방부)",
+   "parents": [
+    "병역이행안내",
+    "예비군편성 / 병력동원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병력동원소집",
+   "parents": [
+    "병역이행안내",
+    "예비군편성 / 병력동원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병력동원훈련소집",
+   "parents": [
+    "병역이행안내",
+    "예비군편성 / 병력동원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "parents": [
+    "병역이행안내",
+    "예비군편성 / 병력동원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역감면",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도 개요",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "생계유지 곤란사유 병역감면",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수형사유 전시근로역 편입",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고아사유 등 전시근로역 편입",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "귀화자사유 전시근로역 편입",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전 공상자 가족의 보충역 편입 및 복무기간",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "성전환자 전시근로역 편입",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군사분계선 이북지역 이주사유 병역면제",
+   "parents": [
+    "병역이행안내",
+    "병역감면"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적증명서 등 발급 안내",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적별도관리제도",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적별도관리제도란",
+   "parents": [
+    "병역이행안내",
+    "병적별도관리제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적별도관리 신고(대중문화예술인 및 체육선수)",
+   "parents": [
+    "병역이행안내",
+    "병적별도관리제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무청 지정병원",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "찾아가는길",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사장 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영부대 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군사교육소집부대 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "동원 표준훈련장 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "육군 전문특기병 전형평가장소 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무 연수센터 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무요원 교육 집결지 가는 길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대체복무요원 소집장소 가는 길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나라사랑 가게",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나라사랑 가게란?",
+   "parents": [
+    "병역이행안내",
+    "나라사랑 가게"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나라사랑 가게 조회",
+   "parents": [
+    "병역이행안내",
+    "나라사랑 가게"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나라사랑 가게 신청 안내",
+   "parents": [
+    "병역이행안내",
+    "나라사랑 가게"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군번찾기 (민원신청)안내",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군지원(입영신청)안내",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "안내 및 신청(지원)",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영일자 본인선택 안내",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현역/상근 민원신청",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모집병 지원 안내",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지원서 작성/수정/취소",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모집안내서비스",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "군지원(입영신청)안내",
+    "모집안내서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이달의 모집계획",
+   "parents": [
+    "군지원(입영신청)안내",
+    "모집안내서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안내 및 지원절차",
+   "parents": [
+    "군지원(입영신청)안내",
+    "모집안내서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군지원(입영신청)담당자/주소",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경인지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "충북지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전북지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제주지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인천병무지청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경기북부병무지청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원영동병무지청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청)담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문 모음(FAQ)",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "각 군 공통FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "육군FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해군FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해병대FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공군FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취업맞춤특기병FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장교부사관등 지원",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "군지원(입영신청)안내",
+    "장교부사관등 지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모집 누리집 안내",
+   "parents": [
+    "군지원(입영신청)안내",
+    "장교부사관등 지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영 대상자가 알아야할 사항",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영시 유의사항",
+   "parents": [
+    "군지원(입영신청)안내",
+    "입영 대상자가 알아야할 사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현역병 선발취소 및 입영일자 연기신청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "입영 대상자가 알아야할 사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영하기 전 건강관리",
+   "parents": [
+    "군지원(입영신청)안내",
+    "입영 대상자가 알아야할 사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취업맞춤특기병통합안내",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민참여마당(집단지성)",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "국민생각함",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책참여",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책토론",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "정책참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "설문조사",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "정책참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전자공청회",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "정책참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민제안마당",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제안신청",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "국민제안마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공개제안",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "국민제안마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의제안",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "국민제안마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무분야 정상화 과제 국민제안",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "국민제안마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안내",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "국민제안마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규제혁신",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규제혁신건의",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "규제혁신"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규제개혁 과제정보",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "규제혁신"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "적극행정",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도 소개",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민참여 적극행정",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민참여 소극행정",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "적극행정 자료실(전부처)",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "적극행정 자료실(병무청)",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "적극행정 우수공무원",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "칭찬합시다",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자유게시판",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "누리집 개선및 신고",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "누리집 오류신고",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "누리집 개선및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안전신문고",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무소식",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도·설명자료",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "병무소식",
+    "보도·설명자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "설명자료",
+   "parents": [
+    "병무소식",
+    "보도·설명자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포토뉴스",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주요 국정성과",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주요 국정성과 목록",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "달라지는 제도",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지방청 소식",
+   "parents": [
+    "병무소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "병무소식",
+    "지방청 소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무청소개",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "병무청 소개",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무행정 개요",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연혁",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미션·비전 체계",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책목표",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상징",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "브랜드 소개",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무청 공무원의 행동강령",
+   "parents": [
+    "병무청소개",
+    "병무청 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청·차장 소개",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인사말",
+   "parents": [
+    "병무청소개",
+    "청·차장 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청장약력",
+   "parents": [
+    "병무청소개",
+    "청·차장 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청장일정",
+   "parents": [
+    "병무청소개",
+    "청·차장 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "차장약력",
+   "parents": [
+    "병무청소개",
+    "청·차장 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역대 병무청장 소개",
+   "parents": [
+    "병무청소개",
+    "청·차장 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직 및 직원안내",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직안내",
+   "parents": [
+    "병무청소개",
+    "조직 및 직원안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "직원안내",
+   "parents": [
+    "병무청소개",
+    "조직 및 직원안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사이버홍보관",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보관 메인",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사진으로 본 병무사",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무역사기록전시관",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청춘예찬(기관사보)",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보영상",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역이야기 공모전",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역명문가 명예의 전당",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무요원 스토리",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응원메시지 보내기",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "e-book코너",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민원신청 맛보기",
+   "parents": [
+    "병무청소개",
+    "사이버홍보관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는길",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "층별안내",
+   "parents": [
+    "병무청소개",
+    "찾아오시는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지방청 안내",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관련누리집",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙행정기관",
+   "parents": [
+    "병무청소개",
+    "관련누리집"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "배너모음",
+   "parents": [
+    "병무청소개",
+    "관련누리집"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장병소식,병영생활",
+   "parents": [
+    "병무청소개",
+    "관련누리집"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무가족사랑방",
+   "parents": [
+    "병무청소개",
+    "관련누리집"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터안내",
+   "parents": [
+    "병무청소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소속기관 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무민원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공개/개방",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역진로설계",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역기피자 등 병무사범 예방·단속",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사과정 및 지참물",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사 없이 신청에 의한 전시근로역,병역면제",
+   "parents": [
+    "병역이행안내",
+    "병역판정검사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비군편성",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적증명서 등 발급안내",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대체복무요원 소집장소 가는길",
+   "parents": [
+    "병역이행안내",
+    "찾아가는길"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나라사랑 가게조회",
+   "parents": [
+    "병역이행안내",
+    "나라사랑 가게"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군번찾기(민원신청) 안내",
+   "parents": [
+    "병역이행안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군지원(입영신청) 안내",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안내 및 신청(지원)",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영일자 본인선택 안내",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현역/상근 민원신청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모집병 지원 안내",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지원서 작성/수정/취소",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군지원 서비스(민원/조회)",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군지원(입영신청) 담당자/주소",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산/울산지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대구/경북지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경인지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광주/전남지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대전/충남지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "충북지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전북지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제주지방병무청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인천병무지청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경기북부병무지청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원영동병무지청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "군지원(입영신청) 담당자/주소"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "각 군 공통 FAQ",
+   "parents": [
+    "군지원(입영신청)안내",
+    "자주하는 질문 모음(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영 대상자가 알아야 할 사항",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영시 유의사항",
+   "parents": [
+    "군지원(입영신청)안내",
+    "입영 대상자가 알아야 할 사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현역병 선발취소 및 입영일자 연기신청",
+   "parents": [
+    "군지원(입영신청)안내",
+    "입영 대상자가 알아야 할 사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영하기 전 건강관리",
+   "parents": [
+    "군지원(입영신청)안내",
+    "입영 대상자가 알아야 할 사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취업맞춤특기병 통합안내",
+   "parents": [
+    "군지원(입영신청)안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규제혁신건의",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "국민제안마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "적극행정 자료실(전 부처)",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "적극행정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "누리집 개선 및 신고",
+   "parents": [
+    "국민참여마당(집단지성)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "누리집 오류신고",
+   "parents": [
+    "국민참여마당(집단지성)",
+    "누리집 개선 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대표성과",
+   "parents": [
+    "병무소식",
+    "주요 국정성과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체성과",
+   "parents": [
+    "병무소식",
+    "주요 국정성과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경인지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "충북지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전북지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제주지방병무청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인천병무지청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경기북부병무지청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원영동병무지청",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무연수센터",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙병역판정검사소",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무민원상담소",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대체역심사위원회",
+   "parents": [
+    "소속기관 바로가기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무민원 바로가기",
+   "parents": [
+    "병무민원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공개/개방 바로가기",
+   "parents": [
+    "공개/개방"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역진로설계 바로가기",
+   "parents": [
+    "병역진로설계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "병무민원 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공개/개방 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열린청장실 청장에게 바란다 안녕하세요 병무청장 홍소영입니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병무민원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "나만의 누리집(민원)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "민원신청",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "민원서식",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "민원처리결과조회",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "채팅로봇 (Ara)",
+   "parents": [
+    "민원상담"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역진로설계",
+   "parents": [
+    "민원상담"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "앱 인증서",
+   "parents": [
+    "민원상담"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북 새 창으로 이동",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램 새 창으로 이동",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "블로그 새 창으로 이동",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브 새 창으로 이동",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사진으로본병무사",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병무역사기록전시관",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "청춘예찬(기관사보)",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역이야기 공모전",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "응원메시지 보내기",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역사항공개·열람",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역면탈 신고 및 제보",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "아라",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이전 슬라이드로 넘어가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "다음 슬라이드로 넘어가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "슬라이드 재생",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새 창으로 이동",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사장 휴무 안내 휴무일 : '26.12.14.(월),21.(월) / 병역판정검사 ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역판정검사",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "현역병입영",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "모집병",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "동원예비군",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역감면",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "산업지원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "대체역",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국외여행/체재",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역명문가",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "블로그",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [
+    "소통채널"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "『2027년 대체복무요원 소집일자 본인선택」 안내",
+   "parents": [
+    "공지사항",
+    "2026-12-03"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2027년도 상근예비역 권역별 소요 공개",
+   "parents": [
+    "공지사항",
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병무청 일반임기제 7급(복무지도관) 경력경쟁채용 서류전형 합격자 및 면접시험 안내",
+   "parents": [
+    "공지사항",
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "제5기 공정병역 국민모니터단 모집",
+   "parents": [
+    "공지사항",
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "'26년 현역병입영 본인선택원 추가 접수('26.12.2.(수) 14시 접수 시작) 안내",
+   "parents": [
+    "공지사항",
+    "2026-11-30"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공고/공지 더보기",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "달라지는 제도",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 하반기부터 달라지는 병역제도",
+   "parents": [
+    "달라지는 제도",
+    "2026-06-30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 상반기부터 달라지는 병역제도",
+   "parents": [
+    "달라지는 제도",
+    "2025-12-31"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2024년 하반기부터 달라지는 병역제도",
+   "parents": [
+    "달라지는 제도",
+    "2024-07-01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2024년 상반기부터 달라지는 병역제도",
+   "parents": [
+    "달라지는 제도",
+    "2024-01-01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2023년 하반기부터 달라지는 병역제도",
+   "parents": [
+    "달라지는 제도",
+    "2023-06-30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "아이들의 꿈을 키우는 김석현 사회복무요원, 사회복무대상 수상",
+   "parents": [
+    "보도자료",
+    "2026-12-03"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무청,「제5기 공정병역 국민모니터단」공개 모집",
+   "parents": [
+    "보도자료",
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무청, 12월 14일·21일 병역판정검사 휴무",
+   "parents": [
+    "보도자료",
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무청, 한국생명존중희망재단과 협력으로 청년 병역의무자 정신건강 지원",
+   "parents": [
+    "보도자료",
+    "2026-11-27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역처분은 공정하게, 부정한 병멱면탈은 끝까지 확인합니다",
+   "parents": [
+    "보도자료",
+    "2026-11-27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책브리핑",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "주요 국정성과",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전화걸기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "찾아가는 민원서비스",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무포털",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역일터포털",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적별도관리",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역사항공개(고위공직자 등)",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청춘디딤돌 병역진로설계",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입영문화제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무역사기록전시관",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역명문가 명예의전당",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역이야기 공모전",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응원메시지 보내기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보공표",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신고 및 제보",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "배너모음",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이전 배너",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "배너 정지 버튼",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "다음 배너",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "홍보관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "업무포털",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "사전정보공표 (공개/개방)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "관계기관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "소속기관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "누리집 안내지도",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "프로그램 내려받기",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "블로그",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "저작권 정책",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병무민원 헌장",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "누리집 오류신고",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병역명문가 명예의전당",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무역사기록전시관",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현역병 입영문화제",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역이야기 공모전",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응원메시지 보내기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "민원포털",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공개/개방포털",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무포털",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "산업지원 병역일터",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병적별도관리",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보공표",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병역사항공개(고위공직자 등)",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비공개대상정보 세부기준",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대한민국 국방부",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비군 홈페이지",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대한민국육군",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대한민국해군",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대한민국공군",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대한민국해병대",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "육군 신병부대배치조회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해군 신병부대배치조회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공군 신병부대배치조회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해병대 신병부대배치조회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산·울산지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대구·경북지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경인지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광주·전남지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대전·충남지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "충북지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전북지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제주지방병무청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인천병무지청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경기북부병무지청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원영동병무지청",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복무연수센터",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙병역판정검사소",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병무민원상담소",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대체역심사위원회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대한민국 정책브리핑",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "야간·휴일에도 정신응급 환자 치료…정신질환 집중치료병상 1115개로 확대 정신질환이 처음 ",
+   "parents": [
+    "대한민국 정책브리핑"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "내년 복지예산 153조 원 규모…출산·양육 부담↓ 취약계층 지원 확대 내년 7월 개편 시행",
+   "parents": [
+    "대한민국 정책브리핑"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책브리핑 뉴스 더보기",
+   "parents": [
+    "대한민국 정책브리핑"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  }
+ ]
+}

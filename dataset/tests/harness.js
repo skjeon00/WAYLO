@@ -23,6 +23,7 @@ async function launch() {
   const target = await browser.waitForTarget((t) => t.type() === 'service_worker' && t.url().endsWith('background.js'), { timeout: 15000 });
   const worker = await target.worker();
   const extId = new URL(target.url()).host;
+  await worker.evaluate(() => chrome.storage.local.set({ waylo_cfg: { llm: false } }));   // AI 분석은 기본 켜짐이라, 테스트에서는 꺼 두고 필요한 테스트만 켠다
   const api = {
     browser, extId,
     setState: (s) => worker.evaluate((v) => chrome.storage.local.set({ waylo_state: v }), s),

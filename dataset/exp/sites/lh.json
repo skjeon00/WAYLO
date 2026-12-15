@@ -1,0 +1,3029 @@
+{
+ "id": "lh",
+ "name": "LH청약플러스",
+ "url": "https://apply.lh.or.kr",
+ "final": "https://apply.lh.or.kr/lhapply/main.do",
+ "title": "LH청약플러스",
+ "collected": "2026-12-01",
+ "candidates": [
+  {
+   "label": "본문으로 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(https://www.wa.or.kr/)",
+   "parents": [
+    "웹접근성모드 안내",
+    "웹접근성 및 표준 준수 지침"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(http://validator.w3.org/)",
+   "parents": [
+    "웹접근성모드 안내",
+    "웹접근성 및 표준 준수 지침"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(https://jigsaw.w3.org/css-validator/)",
+   "parents": [
+    "웹접근성모드 안내",
+    "웹접근성 및 표준 준수 지침"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "웹접근성 활성화 전환",
+   "parents": [
+    "웹접근성모드 안내"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "웹접근성 비활성화 전환",
+   "parents": [
+    "웹접근성모드 안내"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "닫기",
+   "parents": [
+    "웹접근성모드 안내"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "메인페이지로 이동",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "뒤로가기",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "임대주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대가이드",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "임대주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "임대주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "임대주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택검색",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "임대주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "임대주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "분양주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양가이드",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "분양주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "분양주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "분양주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "분양주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약자격확인",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "분양주택"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "토지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양/임대가이드",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "토지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "토지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "토지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대표자선임계",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "토지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보증서 유효성 사전검증",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "토지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "상가"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양/임대가이드",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "상가"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "상가"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "상가"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대표자선임계",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "상가"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매입공고",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매입절차",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도연습하기",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도신청",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도신청내역",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도진행상태(기축)",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도진행상태(신축)",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "주택매도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약결과 확인",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청 내역조회",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨/낙찰 결과조회",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서류제출대상자 명단",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨/낙찰자 명단",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "알려드려요",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "알려드려요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입주안내",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "알려드려요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입주계획",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "알려드려요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "알려드려요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "FAQ",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "알려드려요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약캘린더",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "알려드려요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소보장(전세피해)",
+   "parents": [
+    "LH청약플러스",
+    "청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소보장 공고",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(신청 전)셀프 검증하기(대상 및 신청방법 확인)",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소지원금/선지급금 신청하기",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소지원금/선지급금 신청내역 조회",
+   "parents": [
+    "LH청약플러스",
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모집공고문",
+   "parents": [
+    "LH청약플러스",
+    "사전청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인터넷 청약",
+   "parents": [
+    "LH청약플러스",
+    "사전청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청내역",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "인터넷 청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨자 서비스",
+   "parents": [
+    "LH청약플러스",
+    "사전청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨 조회",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨자 연락처 변경",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨 포기 신청",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "선호도 조사",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 진위확인",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "본청약 일정(변경) 안내문",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "LH청약플러스",
+    "사전청약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "FAQ",
+   "parents": [
+    "LH청약플러스",
+    "사전청약",
+    "공지사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부동산맵",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공급계획",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "선착순(수의)계약",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양전환임대주택",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대상가",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공사진행현황",
+   "parents": [
+    "LH청약플러스",
+    "부동산맵"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객서비스",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 정보",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관심공고 알리미",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청내역 및 결과조회",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "계약정보조회",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보변경",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비입주자 순위",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전세임대 지원 진행내역",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유스타트 지원 진행내역",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인서류제출",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대출추천서 신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전환보증금 신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대료 자동이체 신청/해지",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대료 청구서 고지방식 변경",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "LH입주민안내서비스 신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택 해약신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "환불계좌 등록 및 조회",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공간옵션 및 선택품목 결정",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비입주자 동호수 추첨신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인지세 환급신청",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "설문조사",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택브랜드",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "설문조사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국공립어린이집",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "설문조사"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 관리",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "증명서 관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급내역조회",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "증명서 관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 진위확인",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "증명서 관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증센터",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서발급 안내",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "공동인증센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서 복사",
+   "parents": [
+    "LH청약플러스",
+    "고객서비스",
+    "공동인증센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관심공고 알리미",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원격지원 서비스",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "웹접근성 안내",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "LH홈페이지",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "점자뷰어",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "점자음성",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색버튼",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택 > 분양/임대공고문",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택 > 분양/임대공고문",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지 > 분양/임대공고문",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가 > 분양/임대공고문",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사이트맵 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "메인페이지로 이동",
+   "parents": [
+    "LH청약플러스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관심공고 알리미",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원격지원 서비스",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "웹접근성 안내",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "LH홈페이지",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "점자뷰어",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "점자음성",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "청약",
+    "임대주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대가이드",
+   "parents": [
+    "청약",
+    "임대주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "청약",
+    "임대주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "청약",
+    "임대주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택검색",
+   "parents": [
+    "청약",
+    "임대주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "parents": [
+    "청약",
+    "임대주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "청약",
+    "분양주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양가이드",
+   "parents": [
+    "청약",
+    "분양주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "청약",
+    "분양주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "청약",
+    "분양주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약 당첨자 주택형 배정 결과 조회",
+   "parents": [
+    "청약",
+    "분양주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약자격확인",
+   "parents": [
+    "청약",
+    "분양주택"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "청약",
+    "토지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양/임대가이드",
+   "parents": [
+    "청약",
+    "토지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "청약",
+    "토지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "청약",
+    "토지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대표자선임계",
+   "parents": [
+    "청약",
+    "토지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보증서 유효성 사전검증",
+   "parents": [
+    "청약",
+    "토지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공고문",
+   "parents": [
+    "청약",
+    "상가"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양/임대가이드",
+   "parents": [
+    "청약",
+    "상가"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약연습하기",
+   "parents": [
+    "청약",
+    "상가"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청",
+   "parents": [
+    "청약",
+    "상가"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대표자선임계",
+   "parents": [
+    "청약",
+    "상가"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매입공고",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매입절차",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도연습하기",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도신청",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도신청내역",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도진행상태(기축)",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도진행상태(신축)",
+   "parents": [
+    "청약",
+    "주택매도"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약결과 확인",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청 내역조회",
+   "parents": [
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨/낙찰 결과조회",
+   "parents": [
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서류제출대상자 명단",
+   "parents": [
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨/낙찰자 명단",
+   "parents": [
+    "청약",
+    "청약결과 확인"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "알려드려요",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "청약",
+    "알려드려요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입주안내",
+   "parents": [
+    "청약",
+    "알려드려요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입주계획",
+   "parents": [
+    "청약",
+    "알려드려요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "청약",
+    "알려드려요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "FAQ",
+   "parents": [
+    "청약",
+    "알려드려요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약캘린더",
+   "parents": [
+    "청약",
+    "알려드려요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소보장(전세피해)",
+   "parents": [
+    "청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소보장 공고",
+   "parents": [
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(신청 전)셀프 검증하기(대상 및 신청방법 확인)",
+   "parents": [
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소지원금/선지급금 신청하기",
+   "parents": [
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최소지원금/선지급금 신청내역 조회",
+   "parents": [
+    "청약",
+    "최소보장(전세피해)"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모집공고문",
+   "parents": [
+    "사전청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인터넷 청약",
+   "parents": [
+    "사전청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청내역",
+   "parents": [
+    "사전청약",
+    "인터넷 청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨자 서비스",
+   "parents": [
+    "사전청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨 조회",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨자 연락처 변경",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당첨 포기 신청",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "선호도 조사",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 진위확인",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "본청약 일정(변경) 안내문",
+   "parents": [
+    "사전청약",
+    "당첨자 서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "사전청약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "FAQ",
+   "parents": [
+    "사전청약",
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부동산맵",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공급계획",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "부동산맵",
+    "공급계획"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "선착순(수의)계약",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양전환임대주택",
+   "parents": [
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대상가",
+   "parents": [
+    "부동산맵",
+    "선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공사진행현황",
+   "parents": [
+    "부동산맵"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객서비스",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 정보",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관심공고 알리미",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약신청내역 및 결과조회",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "계약정보조회",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보변경",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비입주자 순위",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전세임대 지원 진행내역",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유스타트 지원 진행내역",
+   "parents": [
+    "고객서비스",
+    "나의 정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 신청",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인서류제출",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대출추천서 신청",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전환보증금 신청",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대료 자동이체 신청/해지",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대료 청구서 고지방식 변경",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "LH입주민안내서비스 신청",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택 해약신청",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "환불계좌 등록 및 조회",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공간옵션 및 선택품목 결정",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예비입주자 동호수 추첨신청",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인지세 환급신청",
+   "parents": [
+    "고객서비스",
+    "온라인 신청"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "설문조사",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택브랜드",
+   "parents": [
+    "고객서비스",
+    "설문조사"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국공립어린이집",
+   "parents": [
+    "고객서비스",
+    "설문조사"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 관리",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [
+    "고객서비스",
+    "증명서 관리"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급내역조회",
+   "parents": [
+    "고객서비스",
+    "증명서 관리"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 진위확인",
+   "parents": [
+    "고객서비스",
+    "증명서 관리"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증센터",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서발급 안내",
+   "parents": [
+    "고객서비스",
+    "공동인증센터"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서 복사",
+   "parents": [
+    "고객서비스",
+    "공동인증센터"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연장하기",
+   "parents": [
+    "자동로그아웃안내"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그아웃",
+   "parents": [
+    "자동로그아웃안내"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "닫기",
+   "parents": [
+    "자동로그아웃안내"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "MY",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "메인페이지로 이동",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "점자뷰어",
+   "parents": [
+    "콜센터 1600-1004"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "점자음성",
+   "parents": [
+    "콜센터 1600-1004"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "퀵메뉴 접기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "증명서발급",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "예비입주자 순위 조회",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색버튼",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택 > 분양/임대공고문",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택 > 분양/임대공고문",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "토지 > 분양/임대공고문",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상가 > 분양/임대공고문",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "선착순(수의)계약 선착순(수의)계약",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [
+    "선착순(수의)계약 선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [
+    "선착순(수의)계약 선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [
+    "선착순(수의)계약 선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [
+    "선착순(수의)계약 선착순(수의)계약"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "부동산맵 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고객서비스 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "토지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상가",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "주택매도",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "최소보장 (전세피해)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전체일정보기",
+   "parents": [
+    "오늘의 청약 일정"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택 33건",
+   "parents": [
+    "접수"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택 0건",
+   "parents": [
+    "접수"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "토지 2건",
+   "parents": [
+    "접수"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상가 10건",
+   "parents": [
+    "접수"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약0건",
+   "parents": [
+    "접수"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임대주택 5건",
+   "parents": [
+    "당첨/낙찰자 발표"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "분양주택 1건",
+   "parents": [
+    "당첨/낙찰자 발표"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "토지 1건",
+   "parents": [
+    "당첨/낙찰자 발표"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상가 1건",
+   "parents": [
+    "당첨/낙찰자 발표"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사전청약0건",
+   "parents": [
+    "당첨/낙찰자 발표"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이전달",
+   "parents": [
+    "2026.12"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "다음달",
+   "parents": [
+    "2026.12"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청약일정 달력 더보기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보 처리방침",
+   "parents": [
+    "콜센터 1600-1004"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보 처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  }
+ ]
+}

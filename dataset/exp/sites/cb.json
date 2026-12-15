@@ -1,0 +1,1614 @@
+{
+ "id": "cb",
+ "name": "학점은행",
+ "url": "https://www.cb.or.kr",
+ "final": "https://www.cb.or.kr/creditbank/base/nMain.do",
+ "title": "메인 | 학점은행",
+ "collected": "2026-12-01",
+ "candidates": [
+  {
+   "label": "메인본문으로 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "하단정보로 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가평생교육진흥원 학점은행",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색 바로 가기",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "ENG",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주메뉴 보기",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "회원가입",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사이트맵",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "ENGLISH",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "글씨 작게",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "글씨 보통",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "글씨 크게",
+   "parents": [
+    "국가평생교육진흥원 학점은행"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 소개",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제란",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 신청절차",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정 대상",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도이용 주의사항",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도활용 안내",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연혁",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관련법규정",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현황통계",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교육훈련기관 평가인정",
+   "parents": [
+    "주메뉴",
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "표준교육과정",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "표준교육과정 조회",
+   "parents": [
+    "주메뉴",
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교육훈련기관 조회",
+   "parents": [
+    "주메뉴",
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개설 예정과목",
+   "parents": [
+    "주메뉴",
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일시중단 학습과정",
+   "parents": [
+    "주메뉴",
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정 신청",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신청안내",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제출서류 안내",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습자등록",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위 및 전공변경 신청",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위연계 신청",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재심신청",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습자등록 및 학점인정취소 신청",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전공교양호환과목학습구분 변경신청",
+   "parents": [
+    "주메뉴",
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위 신청",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학위신청 안내",
+   "parents": [
+    "주메뉴",
+    "학위 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위수여 요건",
+   "parents": [
+    "주메뉴",
+    "학위 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위신청 및 취소",
+   "parents": [
+    "주메뉴",
+    "학위 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 신청",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 증명서 발급",
+   "parents": [
+    "주메뉴",
+    "증명서 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 종류",
+   "parents": [
+    "주메뉴",
+    "증명서 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 원본대조",
+   "parents": [
+    "주메뉴",
+    "증명서 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위증 우편신청",
+   "parents": [
+    "주메뉴",
+    "증명서 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국기관 제출용 증명서 발급신청",
+   "parents": [
+    "주메뉴",
+    "증명서 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습지원",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 학습설계",
+   "parents": [
+    "주메뉴",
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 일반상담",
+   "parents": [
+    "주메뉴",
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전화상담",
+   "parents": [
+    "주메뉴",
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정 표준DB",
+   "parents": [
+    "주메뉴",
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "알림마당",
+   "parents": [
+    "주메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "주메뉴",
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "주메뉴",
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "슬기로운 학점생활",
+   "parents": [
+    "주메뉴",
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문",
+   "parents": [
+    "주메뉴",
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신문고",
+   "parents": [
+    "주메뉴",
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학적부조회",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그아웃",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행소개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습자등록",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정신청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위 신청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 소개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제란",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 신청절차",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정 대상",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도이용 주의사항",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도활용 안내",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연혁",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관련법규정",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현황통계",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교육훈련기관 평가인정",
+   "parents": [
+    "학점은행제 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "표준교육과정",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "표준교육과정 조회",
+   "parents": [
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교육훈련기관 조회",
+   "parents": [
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개설 예정과목",
+   "parents": [
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일시중단 학습과정",
+   "parents": [
+    "표준교육과정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정 신청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신청안내",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제출서류 안내",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습자등록",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위 및 전공변경 신청",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위연계 신청",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재심신청",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습자등록 및 학점인정취소 신청",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전공교양호환과목학습구분 변경신청",
+   "parents": [
+    "학점인정 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위신청 안내",
+   "parents": [
+    "학위 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위수여 요건",
+   "parents": [
+    "학위 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학위신청 및 취소",
+   "parents": [
+    "학위 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학습지원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 일반상담",
+   "parents": [
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전화상담",
+   "parents": [
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학점인정 표준DB",
+   "parents": [
+    "학습지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "알림마당",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "슬기로운 학점생활",
+   "parents": [
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문",
+   "parents": [
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신문고",
+   "parents": [
+    "알림마당"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보 수정",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 접수현황",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학적사실 확인 신청",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 상담현황",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "방문상담 대장",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원탈퇴",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연간 접수계획",
+   "parents": [
+    "학점은행 메인페이지",
+    "세부일정은 연간/분기별 접수계획을 참고하시기 바랍니다."
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신청현황 및 제출현황 조회",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학위신청 및 신청 취소",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학위신청 확인",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Prev",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Next",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Stop",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학습자 관련",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2027년도 학점은행제 학습자등록 및 각종 신청·접수 계획 공고",
+   "parents": [
+    "학점은행 메인페이지",
+    "학습자 관련",
+    "2026.11.20"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[안내] 학점은행제 관련 사설 학습플래너 이용주의 안내",
+   "parents": [
+    "학점은행 메인페이지",
+    "학습자 관련",
+    "2026.10.01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 4분기 학습자등록·학점인정신청 접수계획",
+   "parents": [
+    "학점은행 메인페이지",
+    "학습자 관련",
+    "2026.09.21"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[안내] 학점은행제 정보시스템 서비스 일시 중단 안내",
+   "parents": [
+    "학점은행 메인페이지",
+    "학습자 관련",
+    "2026.09.18"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[공지] 학위증 발송 지연 및 학위증명서 발급 안내",
+   "parents": [
+    "학점은행 메인페이지",
+    "학습자 관련",
+    "2026.09.15"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학습자 관련 더보기",
+   "parents": [
+    "학점은행 메인페이지",
+    "학습자 관련"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기관 관련",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 학점은행제 원격수업기반 평가인정 신청 관련 유의사항(시스템 이용제한 등) 안내",
+   "parents": [
+    "학점은행 메인페이지",
+    "기관 관련",
+    "2026.06.19"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 학점은행제 원격수업기반 평가인정 온라인 신청 안내서",
+   "parents": [
+    "학점은행 메인페이지",
+    "기관 관련",
+    "2026.06.12"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 학점은행제 출석수업기반 평가인정 온라인 신청 안내서",
+   "parents": [
+    "학점은행 메인페이지",
+    "기관 관련",
+    "2026.05.27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 학점은행제 평가인정 설명회 발표자료 및 Q&A",
+   "parents": [
+    "학점은행 메인페이지",
+    "기관 관련",
+    "2026.05.15"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 학점은행제 학습과정 평가인정 신청편람 파일 수정",
+   "parents": [
+    "학점은행 메인페이지",
+    "기관 관련",
+    "2026.05.13"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기관 관련 더보기",
+   "parents": [
+    "학점은행 메인페이지",
+    "기관 관련"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고시·규정 개정",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[고시] 제28차 자격 학점인정 기준",
+   "parents": [
+    "학점은행 메인페이지",
+    "고시·규정 개정",
+    "2025.12.15"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[고시] 제30차 표준교육과정 및 제32차 교수요목",
+   "parents": [
+    "학점은행 메인페이지",
+    "고시·규정 개정",
+    "2025.11.13"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[고시] 제27차 자격 학점인정 기준",
+   "parents": [
+    "학점은행 메인페이지",
+    "고시·규정 개정",
+    "2024.12.16"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[고시] 제29차 표준교육과정 및 제31차 교수요목",
+   "parents": [
+    "학점은행 메인페이지",
+    "고시·규정 개정",
+    "2024.05.24"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[고시] 제26차 자격 학점인정 기준",
+   "parents": [
+    "학점은행 메인페이지",
+    "고시·규정 개정",
+    "2023.12.15"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고시·규정 개정 더보기",
+   "parents": [
+    "학점은행 메인페이지",
+    "고시·규정 개정"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 증명서 발급",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "교육비 납입증명서 발급",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "군교육훈련 학점인정서 발급",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 원본 대조",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학위증 우편신청",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학위수여 예정증명서 신청",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "회원가입",
+   "parents": [
+    "학점은행 메인페이지",
+    "로그인"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "아이디/비밀번호 찾기",
+   "parents": [
+    "학점은행 메인페이지",
+    "로그인"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 상담",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학습설계 상담",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "바로가기",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 안내영상",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 매뉴얼영상",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 길라잡이",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 제도활용",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학점은행제 알리미",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "프로그램 설치안내",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "팝업창 닫기",
+   "parents": [
+    "학점은행 메인페이지",
+    "개인정보 수집이용 동의"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취소",
+   "parents": [
+    "학점은행 메인페이지"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체 메뉴",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전공 검색",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "영상가이드",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신청양식",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "챗봇 상담",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "교·강사 정보 확인",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정보주체 권리행사",
+   "parents": [
+    "Quick Menu"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "구성 및 연락처",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "시도교육청",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "오시는 길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이동",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창 열림",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  }
+ ]
+}

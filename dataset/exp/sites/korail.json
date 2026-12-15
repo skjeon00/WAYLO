@@ -1,0 +1,2572 @@
+{
+ "id": "korail",
+ "name": "코레일",
+ "url": "https://www.korail.com/ticket/main",
+ "final": "https://www.korail.com/ticket/main",
+ "title": "코레일 승차권예매",
+ "collected": "2026-12-07",
+ "candidates": [
+  {
+   "label": "본문 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "홈페이지 로그인이 안되시는 분은 인터넷 기록을 삭제 후 재접속해 주시기 바랍니다.",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일시정지",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "팝업 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "한국철도",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권예매",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기차여행",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "HOME",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "장바구니",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기업전용",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Language",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "한국어",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "English(영어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "日本語(일본어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "中文(简体)(중문-간체)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "中文(繁體)(중문-번체)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Tiếng Việt(베트남어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "ภาษาไทย(태국어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Indonesia(인니어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Français(프랑스어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Deutsch(독일어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Монгол(몽골어)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "팝업열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "팝업닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "코레일 승차권예매 메인페이지로 이동",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 확인",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예매",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 예매",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인 상품",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "단체승차권",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정기승차권",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예약승차권 조회 · 취소",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용내역/영수증 조회",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "반환",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 반환",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역구입 승차권 환불 신청",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전화반환접수 안내",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현금결제 승차권 계좌이체 환불 신청",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비회원서비스",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 확인",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용내역/영수증 조회",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지연료 계좌반환",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외부플랫폼 영수증 출력",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주찾는 질문(FAQ)",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 구매/환불/분실",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정기승차권 구매/환불/분실",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장바구니/전달하기",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차지연/운행중지",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인쿠폰 이용방법",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부가운임 기준",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기념입장권",
+   "parents": [
+    "코레일 로고",
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인제도 안내",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차운임/시간표",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광명역 공항버스 예매",
+   "parents": [
+    "코레일 로고",
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도역·열차",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "철도역 안내",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역 안내",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "노선안내",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역 편의 시설",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회의실",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "도심공항터미널",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 제휴할인",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차 안내",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차 좌석배치도",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "열차 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차 편의시설",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "열차 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차이용에티켓",
+   "parents": [
+    "코레일 로고",
+    "철도역·열차",
+    "열차 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객서비스",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객의 소리 접수/조회",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "고객센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도고객센터",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "고객센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스아이디어제안",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "고객센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유실물 찾기",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유실물신고안내",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "유실물 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차서비스",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교통약자 배려서비스",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전철이용안내/지연증명",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전철이용안내",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "전철이용안내/지연증명"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "간편지연증명서 발급",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "전철이용안내/지연증명"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "레일플러스 교통카드",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도범죄신고",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도범죄신고안내",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "철도범죄신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "암표·매크로제보",
+   "parents": [
+    "코레일 로고",
+    "고객서비스",
+    "철도범죄신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광고안내",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도시민안전신고센터",
+   "parents": [
+    "코레일 로고",
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "소개",
+   "parents": [
+    "코레일 로고",
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원 소개",
+   "parents": [
+    "코레일 로고",
+    "철도회원",
+    "소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원 제휴소개",
+   "parents": [
+    "코레일 로고",
+    "철도회원",
+    "소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "KTX 마일리지＆회원쿠폰",
+   "parents": [
+    "코레일 로고",
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원 가입신청",
+   "parents": [
+    "코레일 로고",
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예약보관금 반환접수",
+   "parents": [
+    "코레일 로고",
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "러브포인트 기부",
+   "parents": [
+    "코레일 로고",
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Language",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "한국어",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "English(영어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "日本語(일본어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "中文(简体)(중문-간체)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "中文(繁體)(중문-번체)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Tiếng Việt(베트남어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "ภาษาไทย(태국어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Indonesia(인니어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Français(프랑스어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Deutsch(독일어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "Монгол(몽골어)",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "전체 메뉴 열기",
+   "parents": [
+    "코레일 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "KORAIL",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체메뉴닫기",
+   "parents": [
+    "KORAIL"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "승차권",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 확인",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예매",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 예매",
+   "parents": [
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인 상품",
+   "parents": [
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "단체승차권",
+   "parents": [
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정기승차권",
+   "parents": [
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예약승차권 조회 · 취소",
+   "parents": [
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용내역/영수증 조회",
+   "parents": [
+    "승차권",
+    "예매"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "반환",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 반환",
+   "parents": [
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역구입 승차권 환불 신청",
+   "parents": [
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전화반환접수 안내",
+   "parents": [
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현금결제 승차권 계좌이체 환불 신청",
+   "parents": [
+    "승차권",
+    "반환"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비회원서비스",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 확인",
+   "parents": [
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용내역/영수증 조회",
+   "parents": [
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지연료 계좌반환",
+   "parents": [
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외부플랫폼 영수증 출력",
+   "parents": [
+    "승차권",
+    "비회원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주찾는 질문(FAQ)",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 구매/환불/분실",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정기승차권 구매/환불/분실",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장바구니/전달하기",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차지연/운행중지",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인쿠폰 이용방법",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부가운임 기준",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기념입장권",
+   "parents": [
+    "승차권",
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인제도 안내",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차운임/시간표",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광명역 공항버스 예매",
+   "parents": [
+    "승차권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도역·열차",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도역 안내",
+   "parents": [
+    "철도역·열차"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역 안내",
+   "parents": [
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "노선안내",
+   "parents": [
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역 편의 시설",
+   "parents": [
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회의실",
+   "parents": [
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "도심공항터미널",
+   "parents": [
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 제휴할인",
+   "parents": [
+    "철도역·열차",
+    "철도역 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차 안내",
+   "parents": [
+    "철도역·열차"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차 좌석배치도",
+   "parents": [
+    "철도역·열차",
+    "열차 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차 편의시설",
+   "parents": [
+    "철도역·열차",
+    "열차 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차이용에티켓",
+   "parents": [
+    "철도역·열차",
+    "열차 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객서비스",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객의 소리 접수/조회",
+   "parents": [
+    "고객서비스",
+    "고객센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도고객센터",
+   "parents": [
+    "고객서비스",
+    "고객센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스아이디어제안",
+   "parents": [
+    "고객서비스",
+    "고객센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유실물 찾기",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유실물신고안내",
+   "parents": [
+    "고객서비스",
+    "유실물 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차서비스",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교통약자 배려서비스",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전철이용안내/지연증명",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전철이용안내",
+   "parents": [
+    "고객서비스",
+    "전철이용안내/지연증명"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "간편지연증명서 발급",
+   "parents": [
+    "고객서비스",
+    "전철이용안내/지연증명"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "레일플러스 교통카드",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도범죄신고",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도범죄신고안내",
+   "parents": [
+    "고객서비스",
+    "철도범죄신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "암표·매크로제보",
+   "parents": [
+    "고객서비스",
+    "철도범죄신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광고안내",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도시민안전신고센터",
+   "parents": [
+    "고객서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소개",
+   "parents": [
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원 소개",
+   "parents": [
+    "철도회원",
+    "소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원 제휴소개",
+   "parents": [
+    "철도회원",
+    "소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "KTX 마일리지＆회원쿠폰",
+   "parents": [
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "철도회원 가입신청",
+   "parents": [
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예약보관금 반환접수",
+   "parents": [
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "러브포인트 기부",
+   "parents": [
+    "철도회원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "마이코레일",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 정보",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 확인",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "예약승차권 조회/취소",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 구입이력",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "SR 승차권 구입이력",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용내역/영수증 조회",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "결제수단별 발권내역",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현금영수증 자진발급내역 조회",
+   "parents": [
+    "마이페이지",
+    "승차권 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기차여행정보",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여행상품 예약내역",
+   "parents": [
+    "마이페이지",
+    "기차여행정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여행상품 1:1문의",
+   "parents": [
+    "마이페이지",
+    "기차여행정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 관심상품",
+   "parents": [
+    "마이페이지",
+    "기차여행정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자유여행패스 이용내역",
+   "parents": [
+    "마이페이지",
+    "기차여행정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "단체(2~1개월전) 접수내역",
+   "parents": [
+    "마이페이지",
+    "기차여행정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원 실적 조회",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "마일리지",
+   "parents": [
+    "마이페이지",
+    "회원 실적 조회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "할인쿠폰",
+   "parents": [
+    "마이페이지",
+    "회원 실적 조회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일반열차 이용실적",
+   "parents": [
+    "마이페이지",
+    "회원 실적 조회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "결제관리",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "간편구매 정보등록",
+   "parents": [
+    "마이페이지",
+    "결제관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "간편현금결제 설정",
+   "parents": [
+    "마이페이지",
+    "결제관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차운행중지 및 지연배상",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차지연배상신청",
+   "parents": [
+    "마이페이지",
+    "열차운행중지 및 지연배상"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "열차운행중지배상 신청",
+   "parents": [
+    "마이페이지",
+    "열차운행중지 및 지연배상"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원정보관리",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의정보수정",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비밀번호 변경",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이메일/휴대폰인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "다자녀 행복 인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "맘편한KTX 인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "맞춤형 우대예약 인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기차누리 인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유공자 명절사전예매대상 인증",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원탈퇴",
+   "parents": [
+    "마이페이지",
+    "회원정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장바구니",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "Previous",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "열기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Next",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 예매",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 확인",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "예약승차권 조회/취소",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자주찾는 질문(FAQ)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 환불 위약금",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "열차 내 물품 휴대 기준",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "예약보관금 반환접수",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합회원 전환(SR회원)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "출발역 선택",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "도착역 선택",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "출발일 선택",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "인원 선택",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "열차 조회하기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "힘내라 청춘",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "청소년 드림",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "영업할인 공통안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "4인동반석",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "N카드(KTX,새마을)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 특가",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공공할인",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "다자녀 행복",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "맘편한 코레일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 이용안내",
+   "parents": [
+    "종합이용 가이드"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "광명역 도심공항터미널",
+   "parents": [
+    "종합이용 가이드"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "할인제도",
+   "parents": [
+    "종합이용 가이드"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유실물",
+   "parents": [
+    "종합이용 가이드"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "승차권 제휴할인",
+   "parents": [
+    "종합이용 가이드"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "열차운임/ 시간표",
+   "parents": [
+    "종합이용 가이드"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "`26.12.08. 승차권 예매 시스템 점검 알림 2026-12-07",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(Npay 머니) 12월 결제 프로모션 알림 2026-11-30",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(카카오페이머니) 12월 결제 프로모션 알림 2026-11-30",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(토스페이원클릭) 12월 결제 프로모션 알림 2026-11-30",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "ITX-청춘 백양리역 임시정차 알림 2026-11-30",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "장시간 지연 열차 안내 2026-11-29",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "위로 가기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "코레일 유튜브 (새창으로 열림)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "코레일 페이스북 (새창으로 열림)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "코레일 인스타 (새창으로 열림)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "코레일 블로그 (새창으로 열림)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "코레일 트위터 (새창으로 열림)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여객운송약관 및 부속약관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이메일무단수집거부",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "저작권정책",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지원 브라우저 안내",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "관련 사이트",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "코레일 홈페이지",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "물류정보",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "윤리경영",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "이사회 커뮤니티",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "조달·입찰",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "철도박물관",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "ISMS 인증 마크",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "창닫기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  }
+ ]
+}

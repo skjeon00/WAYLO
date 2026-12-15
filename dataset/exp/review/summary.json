@@ -1,0 +1,39 @@
+{
+ "rows": 200,
+ "result": {
+  "맞음": 150,
+  "정답 없음": 16,
+  "정답 여러 개": 31,
+  "틀림": 3
+ },
+ "changed": [
+  "cb-03",
+  "cb-08",
+  "cb-09",
+  "historyexam-09",
+  "hometax-02",
+  "hometax-10",
+  "khug-06",
+  "kinfa-01",
+  "kinfa-04",
+  "kinfa-05",
+  "kinfa-06",
+  "kinfa-09",
+  "kinfa-10",
+  "lh-05",
+  "lh-12",
+  "mma-06",
+  "mma-09",
+  "nhis-01",
+  "nhis-02",
+  "nhis-03",
+  "nps-06",
+  "qnet-01",
+  "academyinfo-01"
+ ],
+ "not_applied": [
+  "nhis-12 틀림의 실제 정답을 후보에서 못 찾음: 관련 사이트 → 국민연금공단"
+ ],
+ "gold": 183,
+ "nogold": 17
+}

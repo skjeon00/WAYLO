@@ -1,0 +1,1502 @@
+{
+ "id": "passport",
+ "name": "여권안내",
+ "url": "https://www.passport.go.kr",
+ "final": "https://www.passport.go.kr/home/kor/main.do",
+ "title": "외교부 여권안내 홈페이지",
+ "collected": "2026-12-01",
+ "candidates": [
+  {
+   "label": "본문 바로가기",
+   "parents": [
+    "바로가기 메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "parents": [
+    "바로가기 메뉴"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "외교부 여권안내 로고",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "검색",
+   "parents": [
+    "외교부 여권안내 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "크게",
+   "parents": [
+    "외교부 여권안내 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "작게",
+   "parents": [
+    "외교부 여권안내 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "초기화",
+   "parents": [
+    "외교부 여권안내 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 아이콘",
+   "parents": [
+    "외교부 여권안내 로고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "사이트맵",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "여권신청·발급",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "최초 발급",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기본사항 안내",
+   "parents": [
+    "여권신청·발급",
+    "최초 발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "18세 이상",
+   "parents": [
+    "여권신청·발급",
+    "최초 발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "18세 미만",
+   "parents": [
+    "여권신청·발급",
+    "최초 발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재발급",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유효기간 만료에 따른 재발급",
+   "parents": [
+    "여권신청·발급",
+    "재발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권 수록 정보의 정정·변경에 따른 재발급",
+   "parents": [
+    "여권신청·발급",
+    "재발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권 훼손 · 분실에 따른 재발급",
+   "parents": [
+    "여권신청·발급",
+    "재발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 재발급",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기본사항 안내",
+   "parents": [
+    "여권신청·발급",
+    "온라인 재발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인용 사진파일 안내",
+   "parents": [
+    "여권신청·발급",
+    "온라인 재발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주 묻는 질문",
+   "parents": [
+    "여권신청·발급",
+    "온라인 재발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "긴급여권",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기본사항 안내",
+   "parents": [
+    "여권신청·발급",
+    "긴급여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "48시간내 발급여권(전자여권)",
+   "parents": [
+    "여권신청·발급",
+    "긴급여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "긴급여권 국가별 인정현황",
+   "parents": [
+    "여권신청·발급",
+    "긴급여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "parents": [
+    "여권신청·발급",
+    "긴급여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주 묻는 질문",
+   "parents": [
+    "여권신청·발급",
+    "긴급여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여행증명서",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기본사항 안내",
+   "parents": [
+    "여권신청·발급",
+    "여행증명서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여행증명서 국가별 인정 현황",
+   "parents": [
+    "여권신청·발급",
+    "여행증명서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "무사증 입국가능 국가/지역",
+   "parents": [
+    "여권신청·발급",
+    "여행증명서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관용·외교관 여권",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권 분실·습득",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "접수기관 안내",
+   "parents": [
+    "여권신청·발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국내 대행기관",
+   "parents": [
+    "여권신청·발급",
+    "접수기관 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재외공관",
+   "parents": [
+    "여권신청·발급",
+    "접수기관 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권기본사항",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권 사진",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 여권 사진 검증",
+   "parents": [
+    "여권기본사항",
+    "여권 사진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 여권 사진 크기 조정",
+   "parents": [
+    "여권기본사항",
+    "여권 사진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로마자 성명 표기 규정",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로마자성명 표기 제도",
+   "parents": [
+    "여권기본사항",
+    "로마자 성명 표기 규정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로마자성명 표기의 기본방법",
+   "parents": [
+    "여권기본사항",
+    "로마자 성명 표기 규정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "추천 로마자 성명 검색",
+   "parents": [
+    "여권기본사항",
+    "로마자 성명 표기 규정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로마자성명 표기의 변경 허용 요건",
+   "parents": [
+    "여권기본사항",
+    "로마자 성명 표기 규정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주 묻는 질문",
+   "parents": [
+    "여권기본사항",
+    "로마자 성명 표기 규정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수수료 안내",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신청서식 모음",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기재사항 변경제도",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권 우편배송서비스",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개별 우편배송서비스",
+   "parents": [
+    "여권기본사항",
+    "여권 우편배송서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "묶음 우편배송서비스",
+   "parents": [
+    "여권기본사항",
+    "여권 우편배송서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "문자알림서비스",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권사용안내",
+   "parents": [
+    "여권기본사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사실증명·조회",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "차세대 전자여권",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전자여권이란?",
+   "parents": [
+    "차세대 전자여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "차세대 전자여권 안내",
+   "parents": [
+    "차세대 전자여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 체험관",
+   "parents": [
+    "차세대 전자여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보자료",
+   "parents": [
+    "차세대 전자여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권의 역사이야기",
+   "parents": [
+    "차세대 전자여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주묻는 질문",
+   "parents": [
+    "차세대 전자여권"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "알림·공시·자료",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "알림사항",
+   "parents": [
+    "알림·공시·자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "알림·공시·자료",
+    "알림사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "알림·공시·자료",
+    "알림사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주묻는 질문",
+   "parents": [
+    "알림·공시·자료",
+    "알림사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보자료",
+   "parents": [
+    "알림·공시·자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "카드뉴스",
+   "parents": [
+    "알림·공시·자료",
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "발행물",
+   "parents": [
+    "알림·공시·자료",
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보영상",
+   "parents": [
+    "알림·공시·자료",
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법령·지침",
+   "parents": [
+    "알림·공시·자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권법령정보",
+   "parents": [
+    "알림·공시·자료",
+    "법령·지침"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공시",
+   "parents": [
+    "알림·공시·자료",
+    "법령·지침"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해외출입국정보",
+   "parents": [
+    "알림·공시·자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해외 안전 정보",
+   "parents": [
+    "알림·공시·자료",
+    "해외출입국정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가별 입국허가 요건",
+   "parents": [
+    "알림·공시·자료",
+    "해외출입국정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가별 입출국 유의 사항",
+   "parents": [
+    "알림·공시·자료",
+    "해외출입국정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여권과 소개",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "업무 안내",
+   "parents": [
+    "여권과 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [
+    "여권과 소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색",
+   "parents": [
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인 이용안내",
+   "parents": [
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [
+    "이용안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모바일 주 메뉴 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "여권 묶음 우편배송서비스 10월 6일 전면 시행 대표 수령인이 최대 5권의 여권 일괄 수령",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "미성년자 여권 재발급, 부모가 온라인으로 신청 6월 12일부터 아이 여권도 부모가 온라인으",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권 유효기간 만료일 국민비서 알림 개시 2024년 11월 20일부터 여권 유효기간 만료일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "KB스타뱅킹 앱에서도 여권 재발급 신청 가능 디지털서비스 개방에 따라 2024년 6월 17",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "분실 여권 더 쉽고 빠르게 찾는다. 한 달 이상 걸리던 습득여권 처리 업무가 빠르면 이틀 ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "1번 슬라이드 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "2번 슬라이드 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "3번 슬라이드 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "4번 슬라이드 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "5번 슬라이드 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "여권발급 수수료",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신청서 및 민원서식",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권사진규격",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "로마자성명규정",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권법령정보",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권분실·습득",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "최초여권발급 최초여권발급 대상과 접수처, 비용, 구비서류를 안내해 드립니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "재발급 재발급 대상과 접수처, 비용, 구비서류를 안내해드립니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권사실증명·조회 여권발급사실에 대한 증명, 조회 서비스 안내입니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자세히보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 체험관",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "보도자료",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "+ 전체보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지 여권발급수수료 2천원 인상 안내(2026.3.1.(일) 시행)",
+   "parents": [
+    "공지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지 여권 종류 코드가 변경됩니다.",
+   "parents": [
+    "공지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지 시각장애인을 위한 여권발급신청서 음성안내 서비스 시행 안내",
+   "parents": [
+    "공지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지 온라인 여권사진 검증 서비스 개편 안내",
+   "parents": [
+    "공지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지 여권 유효기간 만료 사전알림서비스 피싱 관련 안내사항",
+   "parents": [
+    "공지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보도 여권 이제 한꺼번에 받으세요!",
+   "parents": [
+    "보도자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도 공공외교대사, 인천 검단구 여권기관 방문... 지방 민생외교 강화",
+   "parents": [
+    "보도자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도 여권 묶음 우편배송서비스 7월1일부터 시범 시행",
+   "parents": [
+    "보도자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도 미성년자 여권 재발급, 부모가 온라인으로 신청",
+   "parents": [
+    "보도자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도 기존 유효여권 안 가져가도 새 여권 신청 가능",
+   "parents": [
+    "보도자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Previous",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전체",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#차세대 전자여권",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#여권발급",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#여권사진 규정",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#로마자성명 표기",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#여권관련 기본사항",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#여권분실",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#병역의무자의 여권",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#18세 미만 미성년자의 여권",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#온라인여권 간편서비스",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#전자여권",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#여권 사실증명",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Next",
+   "parents": [
+    "자주묻는 질문"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Previous",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "#전자여권 여권이란? 자세히보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#여권 사실증명 여권발급기록증명서(여권사본증명서, 여권신청발급서류 등) 대리신청이 가능한가",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#온라인여권 간편서비스 온라인으로 여권 재발급 신청이 가능한가요? 자세히보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#18세 미만 미성년자의 여권 한국인 배우자와 공동친권을 가진 외국인 친권자가 18세 미만",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#병역의무자의 여권 국외여행허가서 및 전역예정증명서 등의 첨부서류를 반드시 제출해야하나요?",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#여권발급 여권의 유효기간이 6개월 남았다는 알림톡을 받았습니다. 여권을 반드시 재발급 해",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#여권사진 규정 포토샵 등 사진 편집 프로그램으로 상의에 색상을 입히거나, 배경색을 제거하",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "#로마자성명 표기 배우자의 로마자 성 추가∙변경 시 필요한 서류는 무엇인가요? 자세히보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Next",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "1번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "2번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "3번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "4번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "5번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "6번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "7번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "8번 슬라이드 보기",
+   "parents": [
+    "자주묻는 질문",
+    "전체"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "국내 접수처 258곳",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "재외공관 188곳",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "내 주변 여권민원실 찾기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지도로 보는 지역별 여권 민원실 ※ 접수처 정보(여권업무시간 및 주소)는 상시 변경될 수 ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "쉽고 빠른 내분실여권 찾기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권신청이 더 빨라지고 내 개인정보가 더 안전하게 보호되는 공공 마이데이터 도입",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "여권과 업무소개",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "관련사이트 바로가기",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "외교부",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외교부 해외안전여행",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영사안전콜센터",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정부24",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재외동포 365민원포털",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "위로",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  }
+ ]
+}

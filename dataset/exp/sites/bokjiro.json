@@ -1,0 +1,1560 @@
+{
+ "id": "bokjiro",
+ "name": "복지로",
+ "url": "https://www.bokjiro.go.kr",
+ "final": "https://www.bokjiro.go.kr/ssis-tbu/index.do",
+ "title": "대한민국 대표 복지포털 '복지로'",
+ "collected": "2026-12-01",
+ "candidates": [
+  {
+   "label": "복지행정 안내도우미",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "본문 바로가기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서 내보내기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지원",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "작게",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "크게",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지로 바로가기",
+   "parents": [
+    "복지로 로고"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지지갑",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "맞춤형급여안내 (복지멤버십)",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "로그아웃",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시간 연장",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 나의 복지지갑",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 나의 복지자격 정보",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 서비스 신청 현황",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 지급된 복지급여",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 증명서 발급내역",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 시설 이용 내역",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "- 시설 개인정보활용동의",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그아웃",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도 안내",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "받을 가능성이 있는 서비스",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지소식",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지로 소개",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사이트맵",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색하기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "미성년 자녀 장애인증명서 온라인 신청·발급 안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이전 공지사항",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "다음 공지사항",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항 더보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "에너지바우처",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인기검색어 정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "검색순위 펼치기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이전. 이동 시 일간 인기 검색어",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "다음. 이동 시 월간 인기 검색어",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색어 삭제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색 Data Lab",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지 안내도우미",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "메뉴설정",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지지갑",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모의계산",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스신청",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서발급",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부정수급신고",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "급여계좌변경",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증명관리",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지시설",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신청서식",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이전",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지지도",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지신고",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "맞춤형급여안내 (복지멤버십)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "다음 버튼",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "맞춤형급여안내(복지멤버십) 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지지갑 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스 전체보기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스신청 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자세히 보기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "English",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "中文",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "日本語",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Tiếng Việt",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "ខ្មែរ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "ภาษาไทย",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Tagalog",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Монгол хэл",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "평가",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "업무별 누리집",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보건복지부",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국사회보장정보원",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보건복지상담센터",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Youtube",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Facebook",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Naver",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "웹와치 웹 접근성 사이트 바로가기_새창",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지로소개",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "뉴스레터",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사이트맵",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "민간복지 등록·수정",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "시스템 오류 등록 게시판",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새로고침",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "챗봇",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상단이동",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "하단이동",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 찾기",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 목록",
+   "parents": [
+    "복지서비스",
+    "서비스 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회서비스 목록",
+   "parents": [
+    "복지서비스",
+    "서비스 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시설 목록 찾기",
+   "parents": [
+    "복지서비스",
+    "서비스 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모의계산",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기초연금",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "초·중·고 교육비지원",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애(아동)수당",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민기초 생활보장",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인연금",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "한부모 가족지원",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "산모신생아 건강관리",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "아이돌봄 서비스",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년월세지원",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자산형성지원",
+   "parents": [
+    "복지서비스",
+    "모의계산"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "맞춤형급여안내 (복지멤버십)",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제도 안내",
+   "parents": [
+    "복지서비스",
+    "맞춤형급여안내 (복지멤버십)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용 방법",
+   "parents": [
+    "복지서비스",
+    "맞춤형급여안내 (복지멤버십)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안내 대상 사업",
+   "parents": [
+    "복지서비스",
+    "맞춤형급여안내 (복지멤버십)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전자바우처 서비스 안내",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가바우처",
+   "parents": [
+    "복지서비스",
+    "전자바우처 서비스 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업안내",
+   "parents": [
+    "복지서비스",
+    "전자바우처 서비스 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업현황",
+   "parents": [
+    "복지서비스",
+    "전자바우처 서비스 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민행복카드",
+   "parents": [
+    "복지서비스",
+    "전자바우처 서비스 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "바우처 판매점",
+   "parents": [
+    "복지서비스",
+    "전자바우처 서비스 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제공기관 참여 및 평가",
+   "parents": [
+    "복지서비스",
+    "전자바우처 서비스 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 신청",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지지도",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지신고",
+   "parents": [
+    "복지서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 신청",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스 신청",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지급여 신청",
+   "parents": [
+    "서비스 신청",
+    "복지서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "화면 따라하기",
+   "parents": [
+    "서비스 신청",
+    "복지서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스 신청서식",
+   "parents": [
+    "서비스 신청",
+    "복지서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민원서비스 신청",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지민원 신청",
+   "parents": [
+    "서비스 신청",
+    "민원서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "화면 따라하기",
+   "parents": [
+    "서비스 신청",
+    "민원서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서발급·진위확인",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서발급",
+   "parents": [
+    "서비스 신청",
+    "증명서발급·진위확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 진위 확인",
+   "parents": [
+    "서비스 신청",
+    "증명서발급·진위확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인등록증 진위 확인",
+   "parents": [
+    "서비스 신청",
+    "증명서발급·진위확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회서비스 신청",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시설 이용 신청",
+   "parents": [
+    "서비스 신청",
+    "사회서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지지도",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지신고",
+   "parents": [
+    "서비스 신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지지도",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [
+    "복지지도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 신청",
+   "parents": [
+    "복지지도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림",
+   "parents": [
+    "복지지도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지신고",
+   "parents": [
+    "복지지도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림 가이드",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "본인알림",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이웃알림",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "알림이력",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "함께도움",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 신청",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지지도",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지신고",
+   "parents": [
+    "복지위기알림"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지신고",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "부정수급 신고",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부정수급 신고안내",
+   "parents": [
+    "복지신고",
+    "부정수급 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부정수급 신고하기",
+   "parents": [
+    "복지신고",
+    "부정수급 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부정수급 신고내역",
+   "parents": [
+    "복지신고",
+    "부정수급 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지정책 제안",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신고제도 제안",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 신청",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지지도",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지위기알림",
+   "parents": [
+    "복지신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2027학년도 1학기 국가장학금 신청 시작 11.24(화)부터 1.7(목) 18시까지 신청",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "이전",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "메인배너 롤링 정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "1번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "2번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "3번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "4번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "5번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "6번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "7번 째 메인베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "소식 · 자료 더보기",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "학교 넘어 온 동네가 아이 돌본다…경북도, 초등돌봄 확대",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "전주시 '천원의 아침밥' 국비 확보…내년 4만1천여명 지원",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "서울시, 장기안심주택 7천호 모집…중장년·예비 신혼부부 지원",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "내년 노인일자리 역대 최대 118만개…내일부터 참여자 모집",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "GLP-1 비만치료제, 처방 대상·부작용 확인해야…안전사용 안내",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "보훈증명서 10종, 30일부터 무인민원발급기서 '무료' 발급",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "수능 시험지 5년 보관 추진…'부정행위 끝까지 추적'",
+   "parents": [
+    "소식 · 자료"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "[새창]",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "서브배너 롤링 정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "1번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "2번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "3번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "4번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "5번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "6번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "7번 째 서브베너 컨텐츠",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "복지로소개",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "h2"
+  }
+ ]
+}

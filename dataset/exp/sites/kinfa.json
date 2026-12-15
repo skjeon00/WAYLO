@@ -1,0 +1,2725 @@
+{
+ "id": "kinfa",
+ "name": "서민금융진흥원",
+ "url": "https://www.kinfa.or.kr",
+ "final": "https://www.kinfa.or.kr/main.do",
+ "title": "서민금융진흥원",
+ "collected": "2026-12-01",
+ "candidates": [
+  {
+   "label": "본문 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Open KINFA English Site",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "홈페이지",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "디지털센터",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 잇다",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육포털",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융상품",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "금융서비스",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [
+    "금융서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객상담",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "소통참여",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "알림·홍보",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "협업사업",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기관소개",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "한 눈에 보는 서민금융",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 전체보기",
+   "parents": [
+    "한 눈에 보는 서민금융"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책서민금융 이용혜택",
+   "parents": [
+    "한 눈에 보는 서민금융"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "생활안정자금",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론일반",
+   "parents": [
+    "생활안정자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론유스",
+   "parents": [
+    "생활안정자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론카드",
+   "parents": [
+    "생활안정자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년 미래이음 대출",
+   "parents": [
+    "생활안정자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융취약계층 생계자금",
+   "parents": [
+    "생활안정자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신용회복위원회 소액금융 보증",
+   "parents": [
+    "생활안정자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고금리대안자금(소액대출)",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론특례",
+   "parents": [
+    "고금리대안자금(소액대출)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "불법사금융예방대출",
+   "parents": [
+    "고금리대안자금(소액대출)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "창업·운영자금",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소상공인 특례 햇살론카드",
+   "parents": [
+    "창업·운영자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론119",
+   "parents": [
+    "창업·운영자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소금융 운영자금",
+   "parents": [
+    "창업·운영자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간사업수행기관 창업·운영자금",
+   "parents": [
+    "창업·운영자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전통시장 소액대출",
+   "parents": [
+    "창업·운영자금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자산형성",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년미래적금",
+   "parents": [
+    "자산형성"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년도약계좌",
+   "parents": [
+    "자산형성"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년희망적금",
+   "parents": [
+    "자산형성"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소드림적금",
+   "parents": [
+    "자산형성"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소액보험",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가등 위탁 사업",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남동행론(보증)",
+   "parents": [
+    "국가등 위탁 사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남동행론(직접대출)",
+   "parents": [
+    "국가등 위탁 사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육 안내",
+   "parents": [
+    "금융교육"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육포털 바로가기",
+   "parents": [
+    "금융교육"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융종합플랫폼",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 잇다 안내",
+   "parents": [
+    "서민금융종합플랫폼"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 잇다 바로가기",
+   "parents": [
+    "서민금융종합플랫폼"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 안내",
+   "parents": [
+    "복합지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 바로가기",
+   "parents": [
+    "복합지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "휴면예금",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "휴면예금 안내",
+   "parents": [
+    "휴면예금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "컨설팅",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신용·부채관리 컨설팅",
+   "parents": [
+    "컨설팅"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자영업 컨설팅",
+   "parents": [
+    "컨설팅"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년 모두를 위한 재무상담",
+   "parents": [
+    "컨설팅"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취업지원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고용보조금 및 취업성공수당",
+   "parents": [
+    "취업지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취업지원금 안내",
+   "parents": [
+    "취업지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 한눈에",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대출상품 한눈에",
+   "parents": [
+    "서민금융 한눈에"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자산형성상품 한눈에",
+   "parents": [
+    "서민금융 한눈에"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회연대금융 한눈에",
+   "parents": [
+    "서민금융 한눈에"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 한눈에",
+   "parents": [
+    "서민금융 한눈에"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신용·자산관리",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책서민금융 성실상환 정보 공유",
+   "parents": [
+    "신용·자산관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융통합지원센터",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "센터 소개",
+   "parents": [
+    "서민금융통합지원센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전국센터찾기",
+   "parents": [
+    "서민금융통합지원센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전국미소지점찾기",
+   "parents": [
+    "서민금융통합지원센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융콜센터1397",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "콜센터 소개",
+   "parents": [
+    "서민금융콜센터1397"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이동상담",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "문의합니다",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문",
+   "parents": [
+    "문의합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "1:1문의",
+   "parents": [
+    "문의합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "칭찬합니다",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 상담 우수사례",
+   "parents": [
+    "칭찬합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제안합니다",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대국민 공모전",
+   "parents": [
+    "제안합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민제안",
+   "parents": [
+    "제안합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신고합니다",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상임감사 HOT-LINE",
+   "parents": [
+    "신고합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "불법대부광고·추심·대부 등 전화번호 신고",
+   "parents": [
+    "신고합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전화번호 이용중지 이의신청",
+   "parents": [
+    "신고합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "클린신고센터",
+   "parents": [
+    "신고합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 사칭 등 웹사이트(URL) 신고",
+   "parents": [
+    "신고합니다"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "새소식",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "새소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "새소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용 안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용 정보",
+   "parents": [
+    "채용 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융소비자보호",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원 고객헌장",
+   "parents": [
+    "금융소비자보호"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객응대서비스 이행표준",
+   "parents": [
+    "금융소비자보호"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "핵심서비스 이행표준",
+   "parents": [
+    "금융소비자보호"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인채무자보호법",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채권추심 및 채무자권리 안내",
+   "parents": [
+    "개인채무자보호법"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채무조정제도 안내",
+   "parents": [
+    "개인채무자보호법"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보자료",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영상물",
+   "parents": [
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "발간자료",
+   "parents": [
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "카드뉴스",
+   "parents": [
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "‘사람 살리는 금융’ 캠페인",
+   "parents": [
+    "홍보자료"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회공헌활동",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "추진전략",
+   "parents": [
+    "사회공헌활동"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분야별 사회공헌활동",
+   "parents": [
+    "사회공헌활동"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연도별 사회공헌활동",
+   "parents": [
+    "사회공헌활동"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영세자영업자 상생지원 홍보(인정가게)",
+   "parents": [
+    "사회공헌활동"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기부 안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실(양식함)",
+   "parents": [
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소금융 사업수행기관",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소금융 기업 및 은행 재단",
+   "parents": [
+    "미소금융 사업수행기관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소금융 지역법인",
+   "parents": [
+    "미소금융 사업수행기관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회연대금융",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회연대금융이란",
+   "parents": [
+    "사회연대금융"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서금원 사회연대금융 사업",
+   "parents": [
+    "사회연대금융"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회연대금융 중개기관",
+   "parents": [
+    "사회연대금융"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회연대금융 우수사례",
+   "parents": [
+    "사회연대금융"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신용카드사회공헌재단",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신용카드 영세가맹점주 금리우대 특전",
+   "parents": [
+    "신용카드사회공헌재단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "협약사업",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "협약기관 및 사업 소개",
+   "parents": [
+    "협약사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "진흥원소개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "설립목적",
+   "parents": [
+    "진흥원소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연혁",
+   "parents": [
+    "진흥원소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영전략",
+   "parents": [
+    "진흥원소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상징·캐릭터",
+   "parents": [
+    "진흥원소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원장소개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원장 인사말",
+   "parents": [
+    "원장소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역대원장",
+   "parents": [
+    "원장소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임원소개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "ESG경영",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인권·윤리경영",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인권경영",
+   "parents": [
+    "인권·윤리경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "윤리경영",
+   "parents": [
+    "인권·윤리경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "양성평등 임원 목표제",
+   "parents": [
+    "인권·윤리경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업실명제",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보공표",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영공시",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공공데이터 개방",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인증서",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소액생계비대출",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론 유스",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론카드",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "챗봇상담",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "1:1 채팅상담",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Previous",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Next",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "신규출시 금융생활 체험형 게임 '머니포용' 출시 머니포용(Money for 'Young')",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신상품 '소상공인 특례 햇살론 카드' 출시 건강한 신용생활 지원을 위한 '소상공인 특례 햇",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "1397 서민금융콜센터",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "'서민금융 잇다' 앱 다운로드",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 전체보기",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론 일반",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론 유스",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론 특례",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전국 센터 찾기",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인증 센터",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자주하는 질문",
+   "parents": [
+    "자주 찾는 메뉴"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "채용공고",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "'금융은 국민 삶 지키는 사회안전망'... 서민금융진흥원, '사람 살리는 금융' 캠페인 1",
+   "parents": [
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "금융 문턱 낮추고, 청년 기회 넓히고...서민금융진흥원, 정부혁신 박람회서 국민 체감형 3",
+   "parents": [
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원, 금융을 넘어 일상회복으로...'2026년 복합지원 우수 상담사례 공모전' ",
+   "parents": [
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원 대전충청지역본부, 홍성군 취약계층 대상 '불법사금융 피해 예방 캠페인' 실시",
+   "parents": [
+    "2026-12-01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원·신용회복위원회, 도심 속 시민 참여형 행사로 복합지원 알렸다",
+   "parents": [
+    "2026-11-20"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원, '인공지능 보안 및 윤리 강령' 선포",
+   "parents": [
+    "2026-11-20"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 서민금융 잇다 비금융서비스 이용자 만족도 조사",
+   "parents": [
+    "2026-11-19"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[센터개소] 서민금융통합지원센터 신규 개소(대전서구, 남양주) 안내('26.11.16.~)",
+   "parents": [
+    "2026-11-11"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2027년도 미소금융 사업수행기관 선정 공고",
+   "parents": [
+    "2026-11-02"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[공지] 서민금융진흥원 2027년도 서민금융교육 위촉강사 선발 안내(~11.23)",
+   "parents": [
+    "2026-11-02"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 하반기 불법대부광고 전화번호 신고 이벤트 우수 신고자 발표",
+   "parents": [
+    "2026-10-27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 10~11월 청년미래적금 가입신청 및 계좌개설 일정 안내",
+   "parents": [
+    "2026-10-06"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 제4차 기간제(민생지킴대출) 직원 채용공고",
+   "parents": [
+    "2026-10-29"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 서민금융진흥원 하반기 금융전문직 채용 공고",
+   "parents": [
+    "2026-10-26"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 제3차 기간제(육아휴직대체) 직원 채용공고",
+   "parents": [
+    "2026-09-30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원 감사 모집 재공고",
+   "parents": [
+    "2026-09-16"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 서민금융진흥원 체험형 청년인턴 채용공고",
+   "parents": [
+    "2026-07-08"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 제2차 기간제(육아휴직대체) 직원 채용공고",
+   "parents": [
+    "2026-07-08"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정지",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Previous",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "새희망. 새도약. 새출발기금, 소상공인 자영업자, 원금 감면, 금리 인하, 거치 및 분할상",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융통합지원센터 신규 개소(2026.11.16) 안내. 센터명 : 대전서구서민금융통합지",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "불법사금융 예방을 위한 대국민 신고 이벤트. 참여기간 : 2026. 11. 9(월) ~ 1",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "빚으로 답답할 때 1375 사람을 살리는 금융 신용회복위원회. 빚으로 지친 일상(13)을 ",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026.11.2 서울강서서민금융통합지원센터 사무실 개소 안내. 서울강서서민금융통합지원센터",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연이율 60% 초과 대출은 원금과 이자 모두 무효!, 불법대부계약 피해상담: 금융감독원(1",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Next",
+   "parents": [
+    "알림존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "금융상품 안내"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "생활 안정자금",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고금리 대안자금",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "창업·운영 자금",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "저축 및 보험",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가등 위탁 사업",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론일반 제도권 금융기관 이용이 어려운 고객의 생계비 지원 상품",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론유스 대학생‧청년의 금융애로를 해소하기 위한 상품",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론카드 신용카드 발급이 어려운 고객을 위한 카드 보증 상품",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "청년 미래이음 대출 제도권 금융기관 이용이 어려운 사회 진입 청년 지원 상품",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "금융취약계층 생계자금 금융취약계층 등을 위한 자금 지원 상품",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신용회복위원회 소액금융 보증 신용회복지원 확정자들을 위한 채무조정 성실상환자 전용 상품",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론특례 대부업 등 고금리 이용 방지 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "불법사금융예방대출 대부업 조차 이용이 어려운 고객의 생계비를 위한 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소상공인 특례햇살론카드 개인사업자의 재기 지원을 위한 카드 보증 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "햇살론119 은행 채무조정을 이용 중인 개인사업자를 위한 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소금융 사업수행기관창업‧운영자금 창업을 위한 무담보 무보증 자영업자를 위한 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간사업수행기관창업‧운영자금 민간사업수행기관을 통한 저금리 지원 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전통시장 소액대출 전통시장 및 상인회 소속 영세상인을 위한 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년미래적금 청년의 자산형성을 지원하는자유적립식 적금 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미소드림적금 미소금융‧채무조정 성실상환자대상 자유적립식 적금 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소액보험 한부모가구, 사업수행기관 대출이용자 등을 위한 보험 지원",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남동행론(보증) 경남도민에게 소액 생계자금을 지원하는 은행 위탁보증 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경남동행론(직접대출) 경남도민에게 소액 생계자금을 직접 대출해주는 상품",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육 건강한 금융생활을 위한 첫 걸음",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육 안내",
+   "parents": [
+    "금융교육 건강한 금융생활을 위한 첫 걸음"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "금융교육포털 바로가기",
+   "parents": [
+    "금융교육 건강한 금융생활을 위한 첫 걸음"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융종합플랫폼 나에게 딱 맞는 대출과 복합지원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 잇다 안내",
+   "parents": [
+    "서민금융종합플랫폼 나에게 딱 맞는 대출과 복합지원"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 잇다 바로가기",
+   "parents": [
+    "서민금융종합플랫폼 나에게 딱 맞는 대출과 복합지원"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 고용·복지·채무조정 한번에 알아보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 안내",
+   "parents": [
+    "복합지원 고용·복지·채무조정 한번에 알아보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 바로가기",
+   "parents": [
+    "복합지원 고용·복지·채무조정 한번에 알아보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "휴면예금 나도 모르게 잠들어 있는 내 돈 찾기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "휴면예금 안내",
+   "parents": [
+    "휴면예금 나도 모르게 잠들어 있는 내 돈 찾기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "컨설팅 전문 컨설턴트의 재무상담 및 경영진단",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신용·부채관리 컨설팅",
+   "parents": [
+    "컨설팅 전문 컨설턴트의 재무상담 및 경영진단"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자영업 컨설팅",
+   "parents": [
+    "컨설팅 전문 컨설턴트의 재무상담 및 경영진단"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "청년 모두를 위한 재무상담",
+   "parents": [
+    "컨설팅 전문 컨설턴트의 재무상담 및 경영진단"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "취업지원 맞춤형 취업상담 및 구직지원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고용보조금 및 취업성공수당",
+   "parents": [
+    "취업지원 맞춤형 취업상담 및 구직지원"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "취업지원금 안내",
+   "parents": [
+    "취업지원 맞춤형 취업상담 및 구직지원"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "대출상품 한눈에",
+   "parents": [
+    "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자산형성상품 한눈에",
+   "parents": [
+    "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사회연대금융 한눈에",
+   "parents": [
+    "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "복합지원 한눈에",
+   "parents": [
+    "서민금융 한눈에 정부, 금융기관 등의 금융정보를 한눈에"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신용·자산관리 마이데이터를 활용한 신용·자산관리 서비스",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신용·자산관리",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정책서민금융 성실상환 정보 공유",
+   "parents": [
+    "신용·자산관리 마이데이터를 활용한 신용·자산관리 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "게시물 더보기",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정지",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Previous",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "돌아온 청년미래적금! 2026년 10~11월 2차 가입신청 및 계좌개설 일정",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[공모전] 2026년 햇살론 위탁보증 우수 심사사례 공모 (9.21.~10.30.)",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[신용회복위원회] 채무상담 대표번호 ☎1375 안내드립니다.",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "행정안전부에서 진행하는 국민비서 구삐 이벤트에 참여하시고 상품권 받아가세요 (~10/30일",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Next",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "게시물 더보기",
+   "parents": [
+    "유튜브"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정지",
+   "parents": [
+    "유튜브"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Previous",
+   "parents": [
+    "유튜브"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다시 일어설 수 있는 기회, 사람 살리는 금융이 함께 합니다.",
+   "parents": [
+    "유튜브"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "피자 기부 해쪄요",
+   "parents": [
+    "유튜브"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Next",
+   "parents": [
+    "유튜브"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "불법대부행위 등 전화 신고",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "클린 신고센터",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상임감사 HOT LINE",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융 잇다 시작하기",
+   "parents": [
+    "더욱 편리한 복합지원 연계를 위해 준비 중이에요"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "오늘 그만보기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "확인하기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "1:1 상담",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "상담챗봇",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "TOP 버튼",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "페이스북",
+   "parents": [
+    "서민금융진흥원"
+   ],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [
+    "서민금융진흥원"
+   ],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [
+    "서민금융진흥원"
+   ],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "네이버 블로그",
+   "parents": [
+    "서민금융진흥원"
+   ],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "TOP 버튼",
+   "parents": [
+    "서민금융진흥원"
+   ],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "금융ㆍ복지서비스 포털모음",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "새창에서 열림",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관련기관 홈페이지",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "페이스북",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "네이버 블로그",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(04527)",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국디지털접근성진흥원 홈페이지 바로가기_새창",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신용정보 활용체제",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "탭하여 음소거 해제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "동영상 재생",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "재생 컨트롤 숨기기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "피자 기부 해쪄요",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "thumbnail-image",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Close",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공유",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음에서 보기:",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "탭하여 음소거 해제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "동영상 재생",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "AI",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "재생 컨트롤 숨기기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다시 일어설 수 있는 기회, 사람 살리는 금융이 함께 합니다. #서민금융진흥원 #숏폼영상제",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "thumbnail-image",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Close",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공유",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음에서 보기:",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "탭하여 음소거 해제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "동영상 재생",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "AI",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "재생 컨트롤 숨기기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다시 일어설 수 있는 기회, 사람 살리는 금융이 함께 합니다. #서민금융진흥원 #숏폼영상제",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "thumbnail-image",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Close",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공유",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음에서 보기:",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "탭하여 음소거 해제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "동영상 재생",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "재생 컨트롤 숨기기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "피자 기부 해쪄요",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "thumbnail-image",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Close",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공유",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음에서 보기:",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "탭하여 음소거 해제",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "동영상 재생",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "AI",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "재생 컨트롤 숨기기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다시 일어설 수 있는 기회, 사람 살리는 금융이 함께 합니다. #서민금융진흥원 #숏폼영상제",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서민금융진흥원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "thumbnail-image",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "Close",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공유",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음에서 보기:",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  }
+ ]
+}

@@ -1,0 +1,2700 @@
+{
+ "id": "qnet",
+ "name": "큐넷",
+ "url": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+ "final": "https://www.q-net.or.kr/man001.do?gSite=Q&gId=",
+ "title": "Q-net 자격의모든것",
+ "collected": "2026-12-07",
+ "candidates": [
+  {
+   "label": "자세히보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "큐넷 로고",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "MENU",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "Q-Net",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "CQ-Net",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격시험",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수",
+   "parents": [
+    "국가자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수 안내",
+   "parents": [
+    "국가자격시험",
+    "원서접수"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수 신청",
+   "parents": [
+    "국가자격시험",
+    "원서접수"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수 현황",
+   "parents": [
+    "국가자격시험",
+    "원서접수"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애유형별 편의제공안내",
+   "parents": [
+    "국가자격시험",
+    "원서접수"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "합격자/답안발표",
+   "parents": [
+    "국가자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "합격자발표 조회",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시서류 불합격자발표",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가답안/확정답안",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가답안 의견제시",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전문자격2차시험 의견제시",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전문자격 답안지 열람신청",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기술사 답안지 열람신청",
+   "parents": [
+    "국가자격시험",
+    "합격자/답안발표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시험일정",
+   "parents": [
+    "국가자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "월간시험일정",
+   "parents": [
+    "국가자격시험",
+    "시험일정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연간국가기술자격 시험일정",
+   "parents": [
+    "국가자격시험",
+    "시험일정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연간전문자격 시행일정",
+   "parents": [
+    "국가자격시험",
+    "시험일정"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "필기시험안내",
+   "parents": [
+    "국가자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "필기시험 접수안내",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "필기시험 수수료",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "필기관할구역 안내",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국서류제출",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관련학과 지정신청",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격별 안내",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격 인정범위",
+   "parents": [
+    "국가자격시험",
+    "필기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실기시험안내",
+   "parents": [
+    "국가자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "필기시험 면제기간",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실기시험 접수안내",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실기시험 선택분야",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실기시험 수수료",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수험자 지참준비물",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실기시험 일정변경기준",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실기일정 및 타지사이동사유",
+   "parents": [
+    "국가자격시험",
+    "실기시험안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전문자격시험",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가맹거래사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "감정사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "감정평가사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검량사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검수사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경매사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경비지도사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영지도사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공인노무사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공인중개사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관광통역안내사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관세사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국내여행안내사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기술지도사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "농산물품질관리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가유산수리기능자",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가유산수리기술자",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "물류관리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "박물관 및 미술관 준학예사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "변리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회복지사1급",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "산업보건지도사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "산업안전지도사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "세무사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소방시설관리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소방안전교육사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "손해평가사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수산물품질관리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정수시설운영관리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주택관리사보",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청소년상담사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청소년지도사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "한국어교육능력검정시험",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "행정사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "호텔경영사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "호텔관리사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "호텔서비스사",
+   "parents": [
+    "전문자격시험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격정보",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 제도정보",
+   "parents": [
+    "자격정보",
+    "국가자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 면제정보",
+   "parents": [
+    "자격정보",
+    "국가자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격 종목별 상세정보",
+   "parents": [
+    "자격정보",
+    "국가자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비상대비 자원관리종목",
+   "parents": [
+    "자격정보",
+    "국가자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격종목 변천일람표",
+   "parents": [
+    "자격정보",
+    "국가자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간자격",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간자격 상세정보",
+   "parents": [
+    "자격정보",
+    "민간자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간자격 등록제도",
+   "parents": [
+    "자격정보",
+    "민간자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간자격 국가공인제도",
+   "parents": [
+    "자격정보",
+    "민간자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국자격",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가별 자격제도 운영현황",
+   "parents": [
+    "자격정보",
+    "외국자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 정부인정제란",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 인정요건",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 신규·변경·폐지신청 절차",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 정부인정현황(종합)",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 신규·변경·폐지 현황",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 검정실시규정 및 운영사례",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 정부인정제 관련 자료실",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 정부인정제 관련문의",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업자격 신청접수 게시판",
+   "parents": [
+    "자격정보",
+    "기업자격 정부인정제란"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격검정통계",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "총괄현황",
+   "parents": [
+    "자격정보",
+    "자격검정통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 통계연보",
+   "parents": [
+    "자격정보",
+    "자격검정통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수험자동향",
+   "parents": [
+    "자격정보",
+    "자격검정통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역별 자격취득 현황",
+   "parents": [
+    "자격정보",
+    "자격검정통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가통계포털 서비스",
+   "parents": [
+    "자격정보",
+    "자격검정통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격통계 만족도 조사",
+   "parents": [
+    "자격정보",
+    "자격검정통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격대여근절캠페인",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "불법대여 신고",
+   "parents": [
+    "자격정보",
+    "국가자격대여근절캠페인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "과정평가형자격",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격 취득자 교육훈련",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 정보연계 서비스 안내",
+   "parents": [
+    "자격정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증·확인서",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자격증발급안내",
+   "parents": [
+    "자격증·확인서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증발급/발급문의",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신규/인정/재발급/상장형",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기능사보 기능사자격부여",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "면허발급 대상종목",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격취득자 주의사항",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보수교육갱신등록폐지",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "폐지종목 자격발급",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증발급",
+   "parents": [
+    "자격증·확인서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증발급 신청",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증발급 신청내역조회",
+   "parents": [
+    "자격증·확인서",
+    "자격증발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인서발급",
+   "parents": [
+    "자격증·확인서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인서발급 안내",
+   "parents": [
+    "자격증·확인서",
+    "확인서발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인서발급 신청",
+   "parents": [
+    "자격증·확인서",
+    "확인서발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인서발급 신청내역조회",
+   "parents": [
+    "자격증·확인서",
+    "확인서발급"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격취득조회",
+   "parents": [
+    "자격증·확인서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증취득조회",
+   "parents": [
+    "자격증·확인서",
+    "자격취득조회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증/확인서진위확인",
+   "parents": [
+    "자격증·확인서"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증 진위확인",
+   "parents": [
+    "자격증·확인서",
+    "자격증/확인서진위확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인서 진위확인",
+   "parents": [
+    "자격증·확인서",
+    "자격증/확인서진위확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "단체 진위확인",
+   "parents": [
+    "자격증·확인서",
+    "자격증/확인서진위확인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수관리",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수 내역",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원서접수 신청",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시험결과 확인",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사진변경 신청/결과",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사후환불 신청",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "코로나19 관련 중단시험 접수자 대상 환불 신청",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기사 1회 필답 재시험 대상자 보상 신청",
+   "parents": [
+    "마이페이지",
+    "원서접수관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격 자가진단",
+   "parents": [
+    "마이페이지",
+    "응시자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시가능 종목확인",
+   "parents": [
+    "마이페이지",
+    "응시자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격서류 제출확인(기술자격)",
+   "parents": [
+    "마이페이지",
+    "응시자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격서류 제출확인(전문자격)",
+   "parents": [
+    "마이페이지",
+    "응시자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격서류 온라인 제출",
+   "parents": [
+    "마이페이지",
+    "응시자격"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증취득조회",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "발급조회현황",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "확인서발급 내역",
+   "parents": [
+    "마이페이지",
+    "발급조회현황"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증발급신청 내역조회",
+   "parents": [
+    "마이페이지",
+    "발급조회현황"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "면제정보보기",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시험면제",
+   "parents": [
+    "마이페이지",
+    "면제정보보기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "과목면제",
+   "parents": [
+    "마이페이지",
+    "면제정보보기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보관리",
+   "parents": [
+    "마이페이지"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보수정",
+   "parents": [
+    "마이페이지",
+    "개인정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학력/경력수정",
+   "parents": [
+    "마이페이지",
+    "개인정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원탈퇴",
+   "parents": [
+    "마이페이지",
+    "개인정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관심자격 등록/수정",
+   "parents": [
+    "마이페이지",
+    "개인정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서등록",
+   "parents": [
+    "마이페이지",
+    "개인정보관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객지원",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법령개정",
+   "parents": [
+    "고객지원",
+    "공지사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시행",
+   "parents": [
+    "고객지원",
+    "공지사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "출제",
+   "parents": [
+    "고객지원",
+    "공지사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스개선",
+   "parents": [
+    "고객지원",
+    "공지사항"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수험자가이드",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객참여",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "각종서식",
+   "parents": [
+    "고객지원",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "출제기준",
+   "parents": [
+    "고객지원",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기출문제(기술사)",
+   "parents": [
+    "고객지원",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공개문제",
+   "parents": [
+    "고객지원",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "관련법령",
+   "parents": [
+    "고객지원",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격 동향지(Q-letter)",
+   "parents": [
+    "고객지원",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "환불안내",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기술자격 환불안내",
+   "parents": [
+    "고객지원",
+    "환불안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전문자격 환불안내",
+   "parents": [
+    "고객지원",
+    "환불안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가치드림방",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객맞춤 정보방",
+   "parents": [
+    "고객지원",
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공공데이터 개방",
+   "parents": [
+    "고객지원",
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격정보오픈 API 서비스",
+   "parents": [
+    "고객지원",
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "AI 활용 부정행위 제보센터",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격증 불법대여 신고",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원격지원",
+   "parents": [
+    "고객지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인메뉴",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "아이디찾기 / 비밀번호 재설정",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원가입",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "실명인증",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인도움말",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "CBT 체험하기",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증서등록",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비밀번호 변경 안내",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [
+    "개인메뉴"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "회원가입",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고객참여",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "AI 활용 부정행위 제보센터",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기술자격 수험자가이드",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원격지원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "SITE MAP",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "메뉴 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "원서접수하기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "시험 결과 보기 시험결과는 60일간 확인 가능 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자격증 신청 국가기술자격 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2027년도 국가기술자격검정 시행계획 공고",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 응시자격서류 제출 유의사항 안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신종 부정행위 예방을 위한 시험관리 강화 안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격검정 인정신분증 범위 조정 안내(적용시작 2026.10.27.~)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격법 시행규칙 개정에 따라 2027년부터 변경되는 자격종목 안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기상기후기사 출제기준 변경 안내(2027.1.1~2031.12.31.)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 시험문제 저작권 관련 사항 안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "시험일정",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "응시자격 자가진단",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "확인서신청",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "수험자준비물",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "환불정보",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "진행중인 원서접수 한눈에 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상시 시행계획 공지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2027년 제 25회 사회복지사 1급 필기 접수 :2026. 12. 07~2026. 12.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "법령개정",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "시행",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "출제",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서비스개선",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[예시문제]스마트공장기능사 새글",
+   "parents": [
+    "2026.12.03"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가기술자격 세부직무분야별 전문위원 신청서 등 양",
+   "parents": [
+    "2026.11.18"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "잠수종목 신체검사서 및 서약서 서식",
+   "parents": [
+    "2026.10.27"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(국가기술자격) 응시자격 서류심사 접수신청서 및 경",
+   "parents": [
+    "2026.04.20"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "수험상이자(종목, 과목면제, 일정, 지역, 장소) 확인",
+   "parents": [
+    "2026.01.14"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사실확인서",
+   "parents": [
+    "2025.11.19"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격검정용 신분확인증명서 및 임시신분증발급신",
+   "parents": [
+    "2025.08.06"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "큐넷 가이드북 큐넷 사이트를 쉽고 편리하게 이용하세요.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "CBT 체험하기 CBT를 볼 수 있도록 하는 가상 체험 서비스입니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "동영상 실기 체험 타입별로 동영상 실기를 체험할 수 있습니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격시험장 주차 안내 시험 당일, 차가져가도 될가요? 지도에서 한눈에 확인하세요 공영주",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "청년들에게 국가기술자격 응시료를 지원합니다. 미래를 준비하는 청년을 응원합니다. 2026년",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "나의 자격증, 수료증, 경력증명서를 한 장에 지금 직무능력은행에서 확인해 보세요. 주관기관",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "시험중스마트 안경등 전자통신기기 사용금지 스마트안경 등 전자통신기기 소지(착용)사용확인시 ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가자격,훈련 디지털배지를 발급받으세요! 내가 가지고 있는 자격을 배지로 보여주세요! 모바",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Go to slide 1",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "Go to slide 2",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "Go to slide 3",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "Go to slide 4",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "Go to slide 5",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "span"
+  },
+  {
+   "label": "배너 롤링 정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "배너 롤링 시작",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "CBQ 과정평가형자격 산업현장 중심의 교육평가로 더 커지는 능력! 현장 중심형 인재 육성을",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지역본부 지사 안내 평생을 함께하는 고용파트너, 산업인력공단 지부지사 위치를 확인하세요.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "팝업 닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "큐넷 로고",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "웹 접근성 품질인증 마크 획득",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "관련사이트",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "공단홈페이지",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "JobplusTV",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "WORLD JOB 해외취업 및 연수",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "마이스터넷",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "과정평가형.일학습병행자격 외부평가시스템",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "외국인고용허가제",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "NCS 국가직무능력표준",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "HRD4U",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "HRD_Net 직업능력지식포털",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "출제위원 인력풀 사이트",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이동",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가전문자격 홈페이지",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "가맹거래사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "감정사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "감정평가사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "검량사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "검수사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "경매사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "경비지도사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "경영지도사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공인노무사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공인중개사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "관광통역안내사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "관세사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국가유산수리기능자",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국가유산수리기술자",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국내여행안내사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "기술지도사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "농산물품질관리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "물류관리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "박물관 및 미술관 준학예사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "변리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "사회복지사 1급",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "산업보건지도사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "산업안전지도사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "세무사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "소방시설관리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "소방안전교육사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "손해평가사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "수산물품질관리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "정수시설운영관리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "주택관리사보",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "청소년상담사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "청소년지도사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "한국어교육능력검정시험",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "행정사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "호텔경영사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "호텔관리사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "호텔서비스사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  }
+ ]
+}

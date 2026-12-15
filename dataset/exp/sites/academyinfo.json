@@ -1,0 +1,988 @@
+{
+ "id": "academyinfo",
+ "name": "대학알리미",
+ "url": "https://www.academyinfo.go.kr",
+ "final": "https://www.academyinfo.go.kr/index.do",
+ "title": "대학알리미",
+ "collected": "2026-12-07",
+ "candidates": [
+  {
+   "label": "본문 바로가기",
+   "parents": [
+    "대학알리미"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대학알리미",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "KOR",
+   "parents": [
+    "대학알리미"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "ENG",
+   "parents": [
+    "대학알리미"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "CHN",
+   "parents": [
+    "대학알리미"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공시정보",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학과정보",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "게시판",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "관심/비교",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "용어",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "검색가이드",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "검색",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "10경희대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "1취업률",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2연세대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "3경상국립대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "4서울대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "5성균관대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "6충남대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "7경북대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "8간호학과",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "9고려대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "1경상국립대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2충남대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "3취업률",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "4건국대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "6구미대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "7강원대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "8연세대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "9한양대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "10단국대학교",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색가이드",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "취업률",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "진학현황",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "편입학",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기숙사비",
+   "parents": [
+    "쉽고 편리하게 원하는 대학정보를 찾아보세요!"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학생",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "교원·연구",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "교육여건",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "대학운영",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "산학협력",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "예·결산",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신입생 경쟁률",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "취업률",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전임교원 1인당 학생 수",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "학생 1인당 교육비",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "학생 1인당 도서 자료 수",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "학생 1인당 연간 장학금",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "기숙사 수용률",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "외국인 학생 수",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "평균 등록금",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전임교원 강의 담당 비율",
+   "parents": [
+    "주요지표 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "바로가기",
+   "parents": [
+    "우리 대학 경쟁력"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "바로가기",
+   "parents": [
+    "대학주요정보 한눈에 보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "바로가기",
+   "parents": [
+    "대학 학과 찾기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "대학알리미 공시대상교 지역별 학교의 공시대상 현황을 살펴보세요.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공시 데이터 다운로드 연도별·항목별 공시정보를 다운 받을 수 있습니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사립대학 재정·회계지표 대학 별 재정·회계지표를 한눈에 볼 수 있습니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "대학캐스트",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[동원과학기술대학교]동원과학기술대학교, EASTART UNION 대학연합 창업동아리 프로그",
+   "parents": [
+    "대학캐스트"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[동원과학기술대학교]동원과학기술대학교 창업동아리, 울주군 주민 대상 스포츠테이핑 봉사 20",
+   "parents": [
+    "대학캐스트"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[한림성심대학교]한림성심대학교, 나눔과 봉사의 가치 되새긴 제24회 사회복지사 선서식 개최",
+   "parents": [
+    "대학캐스트"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[동원과학기술대학교]동원과학기술대학교 신산업특화사업단, 2026 NI2.0 AID 해커톤 ",
+   "parents": [
+    "대학캐스트"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[보도자료] 2026년 10월 대학정보공시 분석 결과 발표 2026.10.29",
+   "parents": [
+    "자료실"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학교별 교육편제단위의 교육과정_대학원대학(2026.9.28.기준) 2026.09.28",
+   "parents": [
+    "자료실"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학교별 교육편제단위의 교육과정_대학원(2026.9.28.기준) 2026.09.28",
+   "parents": [
+    "자료실"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학교별 교육편제단위의 교육과정_전문대학(2026.9.28.기준) 2026.09.28",
+   "parents": [
+    "자료실"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 10월 공시 오픈 안내 2026.10.29",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 8월 공시 오픈 안내 2026.08.27",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 6월 공시 오픈 안내 2026.06.29",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 대학정보공시 지침 개선 수요조사 안내 2026.05.11",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "본문 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이전",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "재생/정지",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "지방교육재정알리미",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가연구안전관리본부",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "어디가포털",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국가평생교육진흥원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학교안전공개중앙회",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국대학교육협의회",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국전문대학교육협의회",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국교육개발원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국교육학술정보원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유치원알리미",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "학교알리미",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "교육부",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국교육시설안전원",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국사학진흥재단",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국연구재단",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "한국장학재단",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "YouTube",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "facebook",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Instagram",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보 처리방침",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공공데이터이용정책",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "오시는길",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사이트맵",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신고센터",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "수요자의견접수",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "설문조사",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공시지침",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "업무담당자 로그인",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Close",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "대학찾기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "학과찾기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "검색",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "상세검색",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "엑셀 다운로드",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "통폐합 대학 정보",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "카테고리별 보기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "시기별 보기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "전체",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수시",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "별도",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "4월공시",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "6월공시",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "8월공시",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "10월공시",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  }
+ ]
+}

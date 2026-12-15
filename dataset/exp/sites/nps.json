@@ -1,0 +1,3736 @@
+{
+ "id": "nps",
+ "name": "국민연금",
+ "url": "https://www.nps.or.kr/main.do",
+ "final": "https://www.nps.or.kr/main.do",
+ "title": "NPS 국민연금공단 - 국민을 든든하게 연금을 튼튼하게",
+ "collected": "2026-12-07",
+ "candidates": [
+  {
+   "label": "본문 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "주메뉴 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "푸터 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "NPS 국민연금 National Persion Service",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서식찾기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사업장(EDI)",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "Language",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "English",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "中文",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Thailand",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Indonesia",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Vietnam",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "화면크기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "가작게",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "가보통",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "가조금크게",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "가크게",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "가가장 크게",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "초기화",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "메뉴",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전자민원",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "마이페이지",
+   "parents": [
+    "전자민원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인",
+   "parents": [
+    "전자민원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체",
+   "parents": [
+    "전자민원",
+    "개인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조회",
+   "parents": [
+    "전자민원",
+    "개인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증명서 발급",
+   "parents": [
+    "전자민원",
+    "개인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신고 · 신청",
+   "parents": [
+    "전자민원",
+    "개인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가입지원 · 신고센터",
+   "parents": [
+    "전자민원",
+    "개인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인터넷 납부서비스",
+   "parents": [
+    "전자민원",
+    "개인"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업장(EDI)",
+   "parents": [
+    "전자민원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민참여",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상담센터",
+   "parents": [
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상담신청",
+   "parents": [
+    "국민참여",
+    "상담센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주찾는 질문(FAQ)",
+   "parents": [
+    "국민참여",
+    "상담센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스헌장",
+   "parents": [
+    "국민참여",
+    "상담센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제안센터",
+   "parents": [
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민제안",
+   "parents": [
+    "국민참여",
+    "제안센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민의 소리 반영함",
+   "parents": [
+    "국민참여",
+    "제안센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안전제안",
+   "parents": [
+    "국민참여",
+    "제안센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규제개선 제안",
+   "parents": [
+    "국민참여",
+    "제안센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "NPS기업성장응답센터",
+   "parents": [
+    "국민참여",
+    "제안센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "IT신기술 제안",
+   "parents": [
+    "국민참여",
+    "제안센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신고센터",
+   "parents": [
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소통센터",
+   "parents": [
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "칭찬해요/속상해요",
+   "parents": [
+    "국민참여",
+    "소통센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 자문단",
+   "parents": [
+    "국민참여",
+    "소통센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "권리구제",
+   "parents": [
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심사청구 신청",
+   "parents": [
+    "국민참여",
+    "권리구제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재심사청구 신청",
+   "parents": [
+    "국민참여",
+    "권리구제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심사청구 취하(취소)신청",
+   "parents": [
+    "국민참여",
+    "권리구제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심사청구 진행상태 조회",
+   "parents": [
+    "국민참여",
+    "권리구제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개청구",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청구하기",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청구내역 및 결과 조회",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 행정심판",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보목록",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비공개 대상정보",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객수요분석",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "NPS 위원회정보",
+   "parents": [
+    "정보공개",
+    "정보공개청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보공표",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "표준항목",
+   "parents": [
+    "정보공개",
+    "사전정보공표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고유항목",
+   "parents": [
+    "정보공개",
+    "사전정보공표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객의견수렴",
+   "parents": [
+    "정보공개",
+    "사전정보공표"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공공데이터 개방",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업실명제",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공시송달",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금소식",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새소식",
+   "parents": [
+    "연금소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "연금소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용정보",
+   "parents": [
+    "연금소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용안내",
+   "parents": [
+    "연금소식",
+    "채용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용공고",
+   "parents": [
+    "연금소식",
+    "채용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "준법감시담당자 모집",
+   "parents": [
+    "연금소식",
+    "채용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입찰정보",
+   "parents": [
+    "연금소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입찰공고",
+   "parents": [
+    "연금소식",
+    "입찰정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입찰참고자료",
+   "parents": [
+    "연금소식",
+    "입찰정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법령 · 사규",
+   "parents": [
+    "연금소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법령 정보",
+   "parents": [
+    "연금소식",
+    "법령 · 사규"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사규(제규정) 정보",
+   "parents": [
+    "연금소식",
+    "법령 · 사규"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법무 자료",
+   "parents": [
+    "연금소식",
+    "법령 · 사규"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사옥정보",
+   "parents": [
+    "연금소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사옥임대",
+   "parents": [
+    "연금소식",
+    "사옥정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시설개방",
+   "parents": [
+    "연금소식",
+    "사옥정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금정보",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "알기쉬운 국민연금",
+   "parents": [
+    "연금정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 제도",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가입 및 신고",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보험료 납부",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금 종류 및 청구",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "권리구제 제도 안내",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 용어사전",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보센터",
+   "parents": [
+    "연금정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "캠페인",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소식지",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "카드뉴스",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영상뉴스",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보대사",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단견학",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보자료",
+   "parents": [
+    "연금정보",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 통계",
+   "parents": [
+    "연금정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가입자 현황",
+   "parents": [
+    "연금정보",
+    "국민연금 통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "급여지급 현황",
+   "parents": [
+    "연금정보",
+    "국민연금 통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기금운용 현황",
+   "parents": [
+    "연금정보",
+    "국민연금 통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통계자료",
+   "parents": [
+    "연금정보",
+    "국민연금 통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "세계 속 연금제도",
+   "parents": [
+    "연금정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "교류협력",
+   "parents": [
+    "연금정보",
+    "세계 속 연금제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회보장협정 개요",
+   "parents": [
+    "연금정보",
+    "세계 속 연금제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회보장협정",
+   "parents": [
+    "연금정보",
+    "세계 속 연금제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회보장협정 관련 사이트",
+   "parents": [
+    "연금정보",
+    "세계 속 연금제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "세계의 연금제도",
+   "parents": [
+    "연금정보",
+    "세계 속 연금제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "연금정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서식자료",
+   "parents": [
+    "연금정보",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "발간물",
+   "parents": [
+    "연금정보",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연구원 발간자료",
+   "parents": [
+    "연금정보",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기타자료",
+   "parents": [
+    "연금정보",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단소개",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이사장",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인사말",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사회",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역대 이사장",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영진",
+   "parents": [
+    "공단소개",
+    "조직"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직현황",
+   "parents": [
+    "공단소개",
+    "조직"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지사",
+   "parents": [
+    "공단소개",
+    "조직"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연혁 및 CI",
+   "parents": [
+    "공단소개",
+    "조직"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가치체계",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미션",
+   "parents": [
+    "공단소개",
+    "가치체계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비전",
+   "parents": [
+    "공단소개",
+    "가치체계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "핵심가치",
+   "parents": [
+    "공단소개",
+    "가치체계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영방침",
+   "parents": [
+    "공단소개",
+    "가치체계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주요사업",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금제도",
+   "parents": [
+    "공단소개",
+    "주요사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "복지서비스",
+   "parents": [
+    "공단소개",
+    "주요사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기금운용",
+   "parents": [
+    "공단소개",
+    "주요사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영공시",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개요",
+   "parents": [
+    "공단소개",
+    "경영공시"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재정경제부 통합공시",
+   "parents": [
+    "공단소개",
+    "경영공시"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자율공시",
+   "parents": [
+    "공단소개",
+    "경영공시"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체메뉴",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 제도",
+   "parents": [
+    "국민참여",
+    "상담센터",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기금 운용",
+   "parents": [
+    "국민참여",
+    "상담센터",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "생애주기",
+   "parents": [
+    "국민참여",
+    "상담센터",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 지급",
+   "parents": [
+    "국민참여",
+    "상담센터",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기타",
+   "parents": [
+    "국민참여",
+    "상담센터",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금개혁",
+   "parents": [
+    "국민참여",
+    "상담센터",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [
+    "국민참여",
+    "제안센터",
+    "국민의 소리 반영함"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주요개선 사례",
+   "parents": [
+    "국민참여",
+    "제안센터",
+    "국민의 소리 반영함"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "칭찬해요",
+   "parents": [
+    "국민참여",
+    "소통센터",
+    "칭찬해요/속상해요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "속상해요",
+   "parents": [
+    "국민참여",
+    "소통센터",
+    "칭찬해요/속상해요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금이란",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "국민연금 제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금의 도입과 발전",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "국민연금 제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금의 특징",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "국민연금 제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가입유형",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업장",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업장가입자",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역가입자",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임의가입자",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "임의계속가입자",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국인가입자",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "가입 및 신고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금보험료",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "보험료 납부"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "반납금 및 추납보험료 납부방법",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "보험료 납부"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "반환일시금 반납",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "보험료 납부"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금보험료의 추후납부(추납)",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "보험료 납부"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금급여",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "노령연금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분할연금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애연금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유족연금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유족연금 차액 보상금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "반환일시금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사망일시금",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국인에 대한 급여",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금 · 일시금에 대한 과세",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "연금 종류 및 청구"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심사청구",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "권리구제 제도 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재심사청구",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "권리구제 제도 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(재)심사청구 결정사례",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "권리구제 제도 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 심사위원회",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "권리구제 제도 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "FAQ",
+   "parents": [
+    "연금정보",
+    "알기쉬운 국민연금",
+    "권리구제 제도 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연혁",
+   "parents": [
+    "공단소개",
+    "조직"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "CI",
+   "parents": [
+    "공단소개",
+    "조직",
+    "연혁 및 CI"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "관련사이트",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국민연금 EDI",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기금운용본부",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙노후준비 지원센터",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금수급자",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금연구원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지속가능경영",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애심사",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인활동지원",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기초연금",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "4대사회보험정보연계센터",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공적연금 연계",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "두루누리사회보험",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청풍리조트",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 빅데이터 포털",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인을 해주세요",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "input"
+  },
+  {
+   "label": "로그인",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 EDI(사업장) 로그인",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "저소득 지역가입자 보험료 지원제도 노후를 위한 국민연금, 국가가 보험료 부담을 덜어드립니다",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "점심시간 휴무제 시행 안내 12:00~13:00(고객상담실 미운영) · 시행일: 2026.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공단 사칭 불법 스팸 메일 주의 안내 최근 공단 안내 메일을 사칭한 불법 스팸 메일이 지속",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "청년의 출발, 국민연금이 함께 합니다. 국가가 지원하는 생애 첫 연금보험료 한번, 평생 연",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "치매안심재산관리서비스 치매 등으로 재산관리에 어려움을 겪고 계신 어르신들을 위해 국민연금공",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "팝업존 자동움직임 멈춤",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "팝업존 이전 배너",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "팝업존 다음 배너",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "배너존 배너 모아보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새소식",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "홍보센터",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "채용공고",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[설문] 2026년 홈페이지 만족도 조사 실시 안내 2026-11-19",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 「점심시간 휴무제」 실시 안내 2026-10-15",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "「치매안심 재산관리서비스」 사업 안내 2026-09-08",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새소식 더보기",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[보도자료] 국민연금, 전주 진출 자산운용사와 금융생태계 발전 방안 논의 2026-12-0",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[보도자료] ‘해외에 있는 우리 국민까지’ 연금수급권 강화를 위해 발로 뛰는 국민연금 20",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[보도자료] ‘상생결제 확산 유공’ 중소벤처기업부 장관 표창 수상 2026-11-30",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료 더보기",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[콕콕 연금포커스] 12월 2부 국민연금공단 소식, 핵심만 콕콕! 전달 드립니다! 2025",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 노령연금 감액제도를 개선합니다! 2025-12-29",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부양의무를 외면했던 유족, 사망관련급여 수급이 제한됩니다. 2025-12-16",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보자료 더보기",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2027년도 노후준비 민간 전문강사 선발 모집 안내 2026-09-28",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금공단 연금이사 초빙 공고 2026-09-30",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년도 하반기 일반직 신입직원 공개채용 공고 2026-09-04",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용공고 더보기",
+   "parents": [
+    "소식ㆍ정보"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "내 국민연금 알아보기",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서식찾기",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "4대보험료 계산기",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "알기쉬운 국민연금",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "웹팩스 수신조회",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 통계",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "채팅상담",
+   "parents": [
+    "자주 찾는 서비스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사업장",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "예상연금액 조회",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입증명서",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금/일시금 청구",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보험료 납부내역 조회",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금산정용 가입내역",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금 지급내역 증명서",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "수급자 계좌번호 변경",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "추납보험료 납부 신청",
+   "parents": [
+    "개인 전자민원 목록"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "검색어 삭제",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "검색",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "input"
+  },
+  {
+   "label": "#나의연금액",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "#전자민원",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "#가입내역",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "#추후납부",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "#통계",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "#납부내역",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "#증명서 발급",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "가입자용 가이드북",
+   "parents": [
+    "어떤 도움이 필요하세요?",
+    "홈페이지에서 자주 이용하는 메뉴들을 모아봤습니다!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수급자용 가이드북",
+   "parents": [
+    "어떤 도움이 필요하세요?",
+    "홈페이지에서 자주 이용하는 메뉴들을 모아봤습니다!"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "qna 이전 배너",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "실시간 채팅상담",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "문의 글 작성",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 주요사업",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "알기쉬운 국민연금",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금/일시금 청구",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금수급자 계좌번호 변경",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "예상연금액 간단계산해보기",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "나의 예상연금액 알아보기",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입증명서 발급하기",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입내역 조회",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 보험료 납부",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "반납금/추납보험료 납부",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "qna 다음 배너",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "전자책",
+   "parents": [
+    "어떤 도움이 필요하세요?",
+    "국민연금100문 100답"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "바로가기",
+   "parents": [
+    "어떤 도움이 필요하세요?",
+    "자주찾는 질문(FAQ)"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "장애인 & 복지 서비스 더보기",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "장애심사사업 안내",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "장애인 활동지원",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기초수급자 근로능력평가",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기초연금",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온에어",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "블로그",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(새창)온에어",
+   "parents": [
+    "어떤 도움이 필요하세요?"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기금",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "현황"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입자",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "현황"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "수급자",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "현황"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기금현황 더보기",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "현황"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입자현황 더보기",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "현황"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "수급자현황 더보기",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "현황"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단소개 더보기",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공단소개 이전슬라이드",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "비전 및 전략",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입 및 급여 통계",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "기금운용통계",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전국연금 지급통계",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금수급자 기네스",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연혁 및 CI",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "조직 및 인원",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "경영공시",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공단소개 다음슬라이드",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "공단소개 공단소개 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "국민연금 알아보기 더보기",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 알아보기 이전슬라이드",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "두루누리",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금종류 및 청구",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "연금보험료",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "반환일시금 반납",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "추후납부",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 제도",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "가입유형",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사업장가입자",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지역가입자",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 알아보기 다음슬라이드",
+   "parents": [
+    "국민연금 현황을 자세히 알려드려요",
+    "국민연금 알아보기 국민연금 알아보기 더보기"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "카드뉴스 이전 배너",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "카드뉴스 자동움직임 멈춤",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "카드뉴스 다음 배너",
+   "parents": [
+    "카드뉴스"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "새창열림",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 TV 이전 배너",
+   "parents": [
+    "국민연금 TV"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "국민연금 TV 자동움직임 멈춤",
+   "parents": [
+    "국민연금 TV"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "국민연금 TV 다음 배너",
+   "parents": [
+    "국민연금 TV"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "유튜브 동영상(새창열림)",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [
+    "팝업존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "배너존 이전 배너",
+   "parents": [
+    "팝업존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "배너존 자동움직임 멈춤",
+   "parents": [
+    "팝업존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "배너존 다음 배너",
+   "parents": [
+    "팝업존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "배너존 배너 모아보기",
+   "parents": [
+    "팝업존"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "신청하기",
+   "parents": [
+    "공단 견학 프로그램"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "뉴스레터",
+   "parents": [
+    "국민연금 소식지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "웹진",
+   "parents": [
+    "국민연금 소식지"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [
+    "내 곁에 국민연금 APP 다운로드",
+    "Android"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [
+    "내 곁에 국민연금 APP 다운로드",
+    "iOS"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단 사칭 불법 스팸 메일 주의 안내 최근 공단 안내 메일을 사칭한 불법 스팸 메일이지속적",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청년의 출발,국민연금이 함께 합니다. 국가가 지원하는 생애 첫 연금보험료 한번,평생 연금이",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "치매안심재산관리서비스 치매 등으로 재산관리에어려움을 겪고 계신 어르신들을 위해국민연금공단이",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "배너 모아보기 창닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "모달창닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "취소",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "확인",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보변경",
+   "parents": [
+    "웹진 '내 곁에 국민연금'"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "해지신청",
+   "parents": [
+    "웹진 '내 곁에 국민연금'"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신규신청",
+   "parents": [
+    "웹진 '내 곁에 국민연금'"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "063) 713-5414",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "직원",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "직원용 이메일",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "위원회",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "비상임이사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심사위원회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애정도심사위원회",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "업무별 홈페이지",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "국민연금 EDI",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기금운용본부",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙노후준비지원센터",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금수급자",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금연구원",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지속가능경영",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애심사",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인활동지원",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기초연금",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "4대보험정보연계",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공적연금 연계",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "두루누리사회보험",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청풍리조트",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 빅데이터 포털",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "1355 고객센터 상담 안내",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "영상수어상담",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "홈페이지 개선의견",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인증서 모바일로 내보내기",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "블로그",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "onAir",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "홈페이지 이용안내",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보보호 관리체계 국제표준인증 ISO2770",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정보보호인증ISO27001",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "웹접근성품질마크",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고객상담실",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "취소",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "확인",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전자민원처리 상세내역 조회 창닫기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "돌아가기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인하러 가기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "추가 인증하러 가기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "개인 로그인",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업장 로그인",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인안내 창닫기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "서비스 이동",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그아웃",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "로그인 연장",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "간편인증",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융인증",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공동인증",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "SNS 목록 접힘",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "블로그",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "On Air",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단사이트",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 EDI",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기금운용본부",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙노후준비 지원센터",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연금수급자",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금연구원",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지속가능경영",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애심사",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인활동지원",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기초연금",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "4대사회보험정보연계센터",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공적연금 연계",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "두루누리사회보험",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청풍리조트",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금 빅데이터 포털",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "챗봇상담",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "TOP",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  }
+ ]
+}

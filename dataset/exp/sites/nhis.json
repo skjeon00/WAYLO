@@ -1,0 +1,8006 @@
+{
+ "id": "nhis",
+ "name": "국민건강보험",
+ "url": "https://www.nhis.or.kr",
+ "final": "https://www.nhis.or.kr/nhis/index.do",
+ "title": "국민건강보험",
+ "collected": "2026-12-01",
+ "candidates": [
+  {
+   "label": "본문 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "1일간 보지않기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "팝업닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이전",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "슬라이드 재생",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "슬라이드 멈춤",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "다음",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "상단배너 모두 보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "닫기",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "팝업 닫기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "지원 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "이용안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "누리집안내지도",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "뷰어다운로드",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "소리 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "소리 확대",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "소리 축소",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "음성 켜기",
+   "parents": [
+    "음성 끄기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "음성 끄기",
+   "parents": [
+    "음성 켜기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "화면크기 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "화면 확대",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "화면 축소",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "Language 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "English",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "中文",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "日本",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Tiếng Việt",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "h-well 국민건강보험",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "통합검색",
+   "parents": [
+    "h-well 국민건강보험"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "회원가입",
+   "parents": [
+    "h-well 국민건강보험"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "로그인",
+   "parents": [
+    "h-well 국민건강보험"
+   ],
+   "region": "menu",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "전체메뉴",
+   "parents": [
+    "h-well 국민건강보험"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "민원서비스 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "서비스찾기 선택됨",
+   "parents": [
+    "민원서비스 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "모의계산",
+   "parents": [
+    "민원서비스 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "서비스찾기",
+   "parents": [
+    "민원서비스 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강모아 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "나의 건강 선택됨",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "자녀 건강",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "부모 건강",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "질병정보 및 진료내역",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강 기록",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강 예측",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "기관 찾기",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "만성질환관리",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "대사증후군 건강관리",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강생활실천지원금제",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "아동치과주치의",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "금연치료지원사업",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강100세운동교실",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "장애인 주치의",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강 프로그램",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강 자료실",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강 새소식",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "비급여 정보 포털(새창)",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 건강",
+   "parents": [
+    "건강모아 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 로드맵",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 실시안내",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진대상 조회",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 결과조회",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진정보 목록",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간검진 입력/비교",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진신청",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 실시확인서(직장제출용)",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 내역서 출력(운전면허적성검사용)",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용 건강검진 대체 통보서(직장제출용)",
+   "parents": [
+    "건강모아 열기",
+    "나의 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영유아 건강검진",
+   "parents": [
+    "건강모아 열기",
+    "자녀 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학생 건강검진",
+   "parents": [
+    "건강모아 열기",
+    "자녀 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 진료 및 투약정보",
+   "parents": [
+    "건강모아 열기",
+    "자녀 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 건강수첩",
+   "parents": [
+    "건강모아 열기",
+    "자녀 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 의료영상촬영현황",
+   "parents": [
+    "건강모아 열기",
+    "자녀 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강정보 제공",
+   "parents": [
+    "건강모아 열기",
+    "부모 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강정보 수신",
+   "parents": [
+    "건강모아 열기",
+    "부모 건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외래진료 이용현황",
+   "parents": [
+    "건강모아 열기",
+    "질병정보 및 진료내역"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "진료 및 투약정보",
+   "parents": [
+    "건강모아 열기",
+    "질병정보 및 진료내역"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의료영상촬영현황",
+   "parents": [
+    "건강모아 열기",
+    "질병정보 및 진료내역"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상위 5개 방문의료기관",
+   "parents": [
+    "건강모아 열기",
+    "질병정보 및 진료내역"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경증질환 대형병원 의료이용현황",
+   "parents": [
+    "건강모아 열기",
+    "질병정보 및 진료내역"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "종합건강정보",
+   "parents": [
+    "건강모아 열기",
+    "건강 기록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 다이어리",
+   "parents": [
+    "건강모아 열기",
+    "건강 기록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강기록(Life-log)",
+   "parents": [
+    "건강모아 열기",
+    "건강 기록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강목표 실천 현황",
+   "parents": [
+    "건강모아 열기",
+    "건강 기록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강예측",
+   "parents": [
+    "건강모아 열기",
+    "건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "구강건강 예측",
+   "parents": [
+    "건강모아 열기",
+    "건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "생활습관 설문",
+   "parents": [
+    "건강모아 열기",
+    "건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진정보/생활습관 설문 결과",
+   "parents": [
+    "건강모아 열기",
+    "건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병(의)원/검진기관 찾기",
+   "parents": [
+    "건강모아 열기",
+    "기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병(의)원/검진기관 평가정보",
+   "parents": [
+    "건강모아 열기",
+    "기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일차의료 만성질환관리",
+   "parents": [
+    "건강모아 열기",
+    "만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "만성질환 건강지원사업",
+   "parents": [
+    "건강모아 열기",
+    "만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역사회 일차의료 혁신 시범사업",
+   "parents": [
+    "건강모아 열기",
+    "만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업소개",
+   "parents": [
+    "건강모아 열기",
+    "대사증후군 건강관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 관리",
+   "parents": [
+    "건강모아 열기",
+    "대사증후군 건강관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 처방 메시지",
+   "parents": [
+    "건강모아 열기",
+    "대사증후군 건강관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 검진결과별 현황",
+   "parents": [
+    "건강모아 열기",
+    "대사증후군 건강관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 건강생활",
+   "parents": [
+    "건강모아 열기",
+    "건강생활실천지원금제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "출석 체크",
+   "parents": [
+    "건강모아 열기",
+    "건강생활실천지원금제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업소개",
+   "parents": [
+    "건강모아 열기",
+    "건강생활실천지원금제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대상자 확인 및 참여신청",
+   "parents": [
+    "건강모아 열기",
+    "건강생활실천지원금제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포인트 조회 및 전환",
+   "parents": [
+    "건강모아 열기",
+    "건강생활실천지원금제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "종료신청",
+   "parents": [
+    "건강모아 열기",
+    "건강생활실천지원금제"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "시범사업 소개",
+   "parents": [
+    "건강모아 열기",
+    "아동치과주치의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보호자관계확인",
+   "parents": [
+    "건강모아 열기",
+    "아동치과주치의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스이용종합(문진표 작성)",
+   "parents": [
+    "건강모아 열기",
+    "아동치과주치의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신청내역 조회",
+   "parents": [
+    "건강모아 열기",
+    "아동치과주치의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업소개",
+   "parents": [
+    "건강모아 열기",
+    "금연치료지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금연정보",
+   "parents": [
+    "건강모아 열기",
+    "금연치료지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강100세운동교실 안내",
+   "parents": [
+    "건강모아 열기",
+    "건강100세운동교실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강100세운동교실 참여이력 조회",
+   "parents": [
+    "건강모아 열기",
+    "건강100세운동교실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강주치의",
+   "parents": [
+    "건강모아 열기",
+    "장애인 주치의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "치과주치의",
+   "parents": [
+    "건강모아 열기",
+    "장애인 주치의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "합리적 의료이용지원",
+   "parents": [
+    "건강모아 열기",
+    "건강 프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강상담",
+   "parents": [
+    "건강모아 열기",
+    "건강 프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터",
+   "parents": [
+    "건강모아 열기",
+    "건강 프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역별 건강관리프로그램",
+   "parents": [
+    "건강모아 열기",
+    "건강 프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정신건강",
+   "parents": [
+    "건강모아 열기",
+    "건강 프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "진료지원서비스",
+   "parents": [
+    "건강모아 열기",
+    "건강 프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의약품정보",
+   "parents": [
+    "건강모아 열기",
+    "건강 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자가 건강진단",
+   "parents": [
+    "건강모아 열기",
+    "건강 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강전자도서",
+   "parents": [
+    "건강모아 열기",
+    "건강 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진청구 공지사항",
+   "parents": [
+    "건강모아 열기",
+    "건강 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강정보 관련 링크",
+   "parents": [
+    "건강모아 열기",
+    "건강 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전문가칼럼",
+   "parents": [
+    "건강모아 열기",
+    "건강 새소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강웹툰",
+   "parents": [
+    "건강모아 열기",
+    "건강 새소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강뉴스",
+   "parents": [
+    "건강모아 열기",
+    "건강 새소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강동영상",
+   "parents": [
+    "건강모아 열기",
+    "건강 새소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책·제도 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "건강보험 제도안내 선택됨",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "노인장기요양보험(새창)",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책방향",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "법령/업무기준 정보",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "법령정보 건강Law(새창)",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연구·통계",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강보험 제도안내",
+   "parents": [
+    "정책·제도 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "필수의료 중심의 건강보험 보장성 확대",
+   "parents": [
+    "정책·제도 열기",
+    "정책방향"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제2차 국민건강보험 종합계획",
+   "parents": [
+    "정책·제도 열기",
+    "정책방향"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역사회 통합돌봄",
+   "parents": [
+    "정책·제도 열기",
+    "정책방향"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소득중심의 보험료 부과",
+   "parents": [
+    "정책·제도 열기",
+    "정책방향"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "내부규정자료실",
+   "parents": [
+    "정책·제도 열기",
+    "법령/업무기준 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규정 제·개정 예고",
+   "parents": [
+    "정책·제도 열기",
+    "법령/업무기준 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "요양급여기준",
+   "parents": [
+    "정책·제도 열기",
+    "법령/업무기준 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장기요양급여기준(새창)",
+   "parents": [
+    "정책·제도 열기",
+    "법령/업무기준 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소송/법률고문 현황",
+   "parents": [
+    "정책·제도 열기",
+    "법령/업무기준 정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연구자료실",
+   "parents": [
+    "정책·제도 열기",
+    "연구·통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통계연보",
+   "parents": [
+    "정책·제도 열기",
+    "연구·통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기타통계",
+   "parents": [
+    "정책·제도 열기",
+    "연구·통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서식자료실",
+   "parents": [
+    "정책·제도 열기",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장기요양 서식자료실(새창)",
+   "parents": [
+    "정책·제도 열기",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일반자료실",
+   "parents": [
+    "정책·제도 열기",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "용어사전·용어설명",
+   "parents": [
+    "정책·제도 열기",
+    "자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "정보공개제도 선택됨",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "경영공시(새창)",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보공개",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공공데이터 제공",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "고액·상습 체납자 공개 등",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공시송달",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "정보목록",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공공자원개방",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "정보공개제도",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개제도안내",
+   "parents": [
+    "정보공개 열기",
+    "정보공개제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개청구",
+   "parents": [
+    "정보공개 열기",
+    "정보공개제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비공개대상 세부기준",
+   "parents": [
+    "정보공개 열기",
+    "정보공개제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개청구 신청내역 확인",
+   "parents": [
+    "정보공개 열기",
+    "정보공개제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민생활정보",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일반행정 관련정보",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국회관련정보",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대외수감결과",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자체감사결과 모범사례",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자금운용정보",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업실명제",
+   "parents": [
+    "정보공개 열기",
+    "사전정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고액·상습 체납자 공개",
+   "parents": [
+    "정보공개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "불법개설기관 부당이득징수금 체납자 공개",
+   "parents": [
+    "정보공개 열기",
+    "고액·상습 체납자 공개 등"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "거짓청구 요양기관 명단공표",
+   "parents": [
+    "정보공개 열기",
+    "고액·상습 체납자 공개 등"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민소통·참여 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "상담문의 선택됨",
+   "parents": [
+    "국민소통·참여 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국민참여",
+   "parents": [
+    "국민소통·참여 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "신고센터",
+   "parents": [
+    "국민소통·참여 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "권리구제제도",
+   "parents": [
+    "국민소통·참여 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "뉴스·소식",
+   "parents": [
+    "국민소통·참여 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "상담문의",
+   "parents": [
+    "국민소통·참여 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "온라인 상담문의",
+   "parents": [
+    "국민소통·참여 열기",
+    "상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주 묻는 질문",
+   "parents": [
+    "국민소통·참여 열기",
+    "상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터(1577-1000) 안내",
+   "parents": [
+    "국민소통·참여 열기",
+    "상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민제안",
+   "parents": [
+    "국민소통·참여 열기",
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재정지킴이 제안",
+   "parents": [
+    "국민소통·참여 열기",
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험모니터단 커뮤니티",
+   "parents": [
+    "국민소통·참여 열기",
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "IT 기술제안",
+   "parents": [
+    "국민소통·참여 열기",
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보건의료인력지원전문기관",
+   "parents": [
+    "국민소통·참여 열기",
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업성장응답센터",
+   "parents": [
+    "국민소통·참여 열기",
+    "국민참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재정지킴이 신고센터",
+   "parents": [
+    "국민소통·참여 열기",
+    "신고센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비위행위 신고센터",
+   "parents": [
+    "국민소통·참여 열기",
+    "신고센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이의신청(심사청구) 안내",
+   "parents": [
+    "국민소통·참여 열기",
+    "권리구제제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이의신청(심사청구) 신청",
+   "parents": [
+    "국민소통·참여 열기",
+    "권리구제제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이의신청(심사청구) 내역조회",
+   "parents": [
+    "국민소통·참여 열기",
+    "권리구제제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "권리구제 자료실",
+   "parents": [
+    "국민소통·참여 열기",
+    "권리구제제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포토뉴스",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도설명자료",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "담배소송",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입찰공고",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미활용 특허 공유·이전",
+   "parents": [
+    "국민소통·참여 열기",
+    "뉴스·소식"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단소개 열기",
+   "parents": [],
+   "region": "menu",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "공단소개 선택됨",
+   "parents": [
+    "공단소개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "조직안내",
+   "parents": [
+    "공단소개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "홍보센터",
+   "parents": [
+    "공단소개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "경영철학",
+   "parents": [
+    "공단소개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "사회공헌",
+   "parents": [
+    "공단소개 열기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공단소개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사장",
+   "parents": [
+    "공단소개 열기",
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비전 및 전략",
+   "parents": [
+    "공단소개 열기",
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "CI/캐릭터",
+   "parents": [
+    "공단소개 열기",
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사회",
+   "parents": [
+    "공단소개 열기",
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직도",
+   "parents": [
+    "공단소개 열기",
+    "조직안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "오시는길",
+   "parents": [
+    "공단소개 열기",
+    "조직안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기(연락처)",
+   "parents": [
+    "공단소개 열기",
+    "조직안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험연구원",
+   "parents": [
+    "공단소개 열기",
+    "조직안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국인민원센터",
+   "parents": [
+    "공단소개 열기",
+    "조직안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포스터/리플릿",
+   "parents": [
+    "공단소개 열기",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보책자",
+   "parents": [
+    "공단소개 열기",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보동영상",
+   "parents": [
+    "공단소개 열기",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험 특강 프로그램",
+   "parents": [
+    "공단소개 열기",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "글로벌협력사업",
+   "parents": [
+    "공단소개 열기",
+    "홍보센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "윤리·인권경영",
+   "parents": [
+    "공단소개 열기",
+    "경영철학"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "ESG경영",
+   "parents": [
+    "공단소개 열기",
+    "경영철학"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객만족경영",
+   "parents": [
+    "공단소개 열기",
+    "경영철학"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안전보건경영",
+   "parents": [
+    "공단소개 열기",
+    "경영철학"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "하늘반창고소개",
+   "parents": [
+    "공단소개 열기",
+    "사회공헌"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "봉사단 발자취",
+   "parents": [
+    "공단소개 열기",
+    "사회공헌"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "봉사단 및 기금 현황",
+   "parents": [
+    "공단소개 열기",
+    "사회공헌"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회공헌 활동",
+   "parents": [
+    "공단소개 열기",
+    "사회공헌"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회공헌백서",
+   "parents": [
+    "공단소개 열기",
+    "사회공헌"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인증서 안내",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "Language닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "로그인을 해주세요.",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민원서비스 선택됨",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강모아",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책·제도",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민소통·참여",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스찾기",
+   "parents": [
+    "민원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모의계산",
+   "parents": [
+    "민원서비스"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나의 건강",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강검진 로드맵",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 실시안내",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "일반건강검진",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "암검진",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의료급여생애 전환기검진",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영유아건강검진",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학생건강검진",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학교 밖 청소년 건강검진",
+   "parents": [
+    "건강모아",
+    "건강검진 실시안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진대상 조회",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 결과조회",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진정보 목록",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "검진정보 목록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "검진정보 목록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "나의 건강현황",
+   "parents": [
+    "건강모아",
+    "검진정보 목록"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "민간검진 입력/비교",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진신청",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "검진신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "검진신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전년도미수검자 추가신청",
+   "parents": [
+    "건강모아",
+    "검진신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 제외신청",
+   "parents": [
+    "건강모아",
+    "검진신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "문진표/평가도구 작성",
+   "parents": [
+    "건강모아",
+    "검진신청"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 실시확인서(직장제출용)",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 내역서 출력(운전면허적성검사용)",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용 건강검진 대체 통보서(직장제출용)",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 건강",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "영유아 건강검진",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "영유아 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "영유아 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "영유아 검진대상 조회",
+   "parents": [
+    "건강모아",
+    "영유아 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영유아 건강검진 결과조회",
+   "parents": [
+    "건강모아",
+    "영유아 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "문진표/발달선별검사지 작성",
+   "parents": [
+    "건강모아",
+    "영유아 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학생 건강검진",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "학생 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "학생 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "학생 검진대상조회",
+   "parents": [
+    "건강모아",
+    "학생 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학생 건강검진결과 조회",
+   "parents": [
+    "건강모아",
+    "학생 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "학생 문진표 작성",
+   "parents": [
+    "건강모아",
+    "학생 건강검진"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 진료 및 투약정보",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 건강수첩",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자녀 의료영상촬영현황",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부모 건강",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강정보 제공",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강정보 수신",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "질병정보 및 진료내역",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "외래진료 이용현황",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "진료 및 투약정보",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의료영상촬영현황",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상위 5개 방문의료기관",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경증질환 대형병원 의료이용현황",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 기록",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "종합건강정보",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 다이어리",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "건강 다이어리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "건강 다이어리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강목표",
+   "parents": [
+    "건강모아",
+    "건강 다이어리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강실천보고서",
+   "parents": [
+    "건강모아",
+    "건강 다이어리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강기록(Life-log)",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강목표 실천 현황",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 예측",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강예측",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강나이 알아보기",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "뇌졸중 예측",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당뇨병 예측",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "만성신장질환 예측",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심근경색 예측",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "심뇌혈관 예측",
+   "parents": [
+    "건강모아",
+    "건강예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "구강건강 예측",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "구강건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "구강건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "성인 구강예측",
+   "parents": [
+    "건강모아",
+    "구강건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소아 구강예측",
+   "parents": [
+    "건강모아",
+    "구강건강 예측"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "생활습관 설문",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진정보/생활습관 설문 결과",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "측정혈압",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공복혈당수치",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "혈중지질수치",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비만",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "흡연",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "음주",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "운동",
+   "parents": [
+    "건강모아",
+    "검진정보/생활습관 설문 결과"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기관 찾기",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "병(의)원/검진기관 찾기",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "병(의)원 찾기",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진기관 찾기",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "특성별 기관찾기",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 찾기"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "병(의)원/검진기관 평가정보",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 평가정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 평가정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "병(의)원 평가정보",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 평가정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진기관 평가정보",
+   "parents": [
+    "건강모아",
+    "병(의)원/검진기관 평가정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "만성질환관리",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "일차의료 만성질환관리",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "일차의료 만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "일차의료 만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "사업소개",
+   "parents": [
+    "건강모아",
+    "일차의료 만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "환자 교육교재 자료실",
+   "parents": [
+    "건강모아",
+    "일차의료 만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일차의료만성질환 조회",
+   "parents": [
+    "건강모아",
+    "일차의료 만성질환관리"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "만성질환 건강지원사업",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "만성질환 건강지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "만성질환 건강지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강지원사업",
+   "parents": [
+    "건강모아",
+    "만성질환 건강지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자가관리수준진단",
+   "parents": [
+    "건강모아",
+    "만성질환 건강지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고혈압질환관리",
+   "parents": [
+    "건강모아",
+    "만성질환 건강지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "당뇨병질환관리",
+   "parents": [
+    "건강모아",
+    "만성질환 건강지원사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역사회 일차의료 혁신 시범사업",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "지역사회 일차의료 혁신 시범사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "지역사회 일차의료 혁신 시범사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "시범사업 소개",
+   "parents": [
+    "건강모아",
+    "지역사회 일차의료 혁신 시범사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 건강관리",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "사업소개",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 관리",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 처방 메시지",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대사증후군 검진결과별 현황",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강생활실천지원금제",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "나의 건강생활",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "출석 체크",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대상자 확인 및 참여신청",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포인트 조회 및 전환",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "종료신청",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "아동치과주치의",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "시범사업 소개",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보호자관계확인",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스이용종합(문진표 작성)",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신청내역 조회",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금연치료지원사업",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "금연정보",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "금연성공",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금연의약품",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금연보조제",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가 금연지원사업 안내",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금연치료 프로그램 Q&A",
+   "parents": [
+    "건강모아",
+    "금연정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강100세운동교실",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강100세운동교실 안내",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강100세운동교실 참여이력 조회",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장애인 주치의",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강주치의",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "치과주치의",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 프로그램",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "합리적 의료이용지원",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "합리적 의료이용지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "합리적 의료이용지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "올바른 의료이용 지원",
+   "parents": [
+    "건강모아",
+    "합리적 의료이용지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현명한 의료이용선택 지원",
+   "parents": [
+    "건강모아",
+    "합리적 의료이용지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "올바른 약물이용 지원",
+   "parents": [
+    "건강모아",
+    "합리적 의료이용지원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강상담",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강증진센터 이용안내",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터 현황",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터 측정결과",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터 운동결과",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터 영양상담",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강증진센터 자료실",
+   "parents": [
+    "건강모아",
+    "건강증진센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역별 건강관리프로그램",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "지역별 건강관리프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "지역별 건강관리프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "병(의)원 건강강좌",
+   "parents": [
+    "건강모아",
+    "지역별 건강관리프로그램"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정신건강",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "정신건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "정신건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "정신건강, 우울증 바로알기",
+   "parents": [
+    "건강모아",
+    "정신건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정신건강 심리상담 바우처사업 소개",
+   "parents": [
+    "건강모아",
+    "정신건강"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "진료지원서비스",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 자료실",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "의약품정보",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "의약품정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "의약품정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "의약품정보검색",
+   "parents": [
+    "건강모아",
+    "의약품정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안전사용을 위한 주의사항",
+   "parents": [
+    "건강모아",
+    "의약품정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자가 건강진단",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "증상평가",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "질환평가",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "생활 속 자가 건강관리란?",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증상별 자가 건강관리 방법",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "증상별 자가 건강관리 동영상",
+   "parents": [
+    "건강모아",
+    "자가 건강진단"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강전자도서",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검진청구 공지사항",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강정보 관련 링크",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강 새소식",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전문가칼럼",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강웹툰",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강뉴스",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강동영상",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비급여 정보 포털(새창)",
+   "parents": [
+    "건강모아"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험 제도안내",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "노인장기요양보험(새창)",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정책방향",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "필수의료 중심의 건강보험 보장성 확대",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "정책·제도",
+    "필수의료 중심의 건강보험 보장성 확대"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "정책·제도",
+    "필수의료 중심의 건강보험 보장성 확대"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "필수의료 기반 강화",
+   "parents": [
+    "정책·제도",
+    "필수의료 중심의 건강보험 보장성 확대"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제2차 국민건강보험 종합계획",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "정책·제도",
+    "제2차 국민건강보험 종합계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "정책·제도",
+    "제2차 국민건강보험 종합계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "필수의료 공급 및 정당한 보상",
+   "parents": [
+    "정책·제도",
+    "제2차 국민건강보험 종합계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의료격차 축소 및 건강한 삶 보장",
+   "parents": [
+    "정책·제도",
+    "제2차 국민건강보험 종합계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험의 재정적 지속가능성 제고",
+   "parents": [
+    "정책·제도",
+    "제2차 국민건강보험 종합계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안정적 공급체계 및 선순환 구조 마련",
+   "parents": [
+    "정책·제도",
+    "제2차 국민건강보험 종합계획"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역사회 통합돌봄",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소득중심의 보험료 부과",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법령/업무기준 정보",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "내부규정자료실",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "규정 제·개정 예고",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "요양급여기준",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "관련규정",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "요양급여비용",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "요양급여 적용기준 조회",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "요양급여적용기준(약제)",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의료급여관련기준",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "약가협상",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국약가 검색 가이드라인",
+   "parents": [
+    "정책·제도",
+    "요양급여기준"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장기요양급여기준(새창)",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "소송/법률고문 현황",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "법령정보 건강Law(새창)",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "연구·통계",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "연구자료실",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통계연보",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강보험 통계연보",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장기요양보험 통계연보",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의료급여 통계연보",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 통계연보",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "주요수술 통계연보",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지역별 의료이용 통계연보",
+   "parents": [
+    "정책·제도",
+    "통계연보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기타통계",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "정책·제도",
+    "기타통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "정책·제도",
+    "기타통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "일반통계",
+   "parents": [
+    "정책·제도",
+    "기타통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현금흐름 기준 수입/지출 현황",
+   "parents": [
+    "정책·제도",
+    "기타통계"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자료실",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "서식자료실",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "장기요양 서식자료실(새창)",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일반자료실",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "용어사전·용어설명",
+   "parents": [
+    "정책·제도"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개제도",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "정보공개제도안내",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개청구",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비공개대상 세부기준",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개청구 신청내역 확인",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영공시(새창)",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보공개",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국민생활정보",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일반행정 관련정보",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국회관련정보",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대외수감결과",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자체감사결과 모범사례",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자금운용정보",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "정보공개",
+    "자금운용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "정보공개",
+    "자금운용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "자금운용정책",
+   "parents": [
+    "정보공개",
+    "자금운용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자금운용현황",
+   "parents": [
+    "정보공개",
+    "자금운용정보"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사업실명제",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공공데이터 제공",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고액·상습 체납자 공개 등",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "고액·상습 체납자 공개",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "불법개설기관 부당이득징수금 체납자 공개",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "거짓청구 요양기관 명단공표",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공시송달",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정보목록",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공공자원개방",
+   "parents": [
+    "정보공개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "상담문의",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "온라인 상담문의",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "온라인 상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "온라인 상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "개인 상담",
+   "parents": [
+    "국민소통·참여",
+    "온라인 상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일반 상담",
+   "parents": [
+    "국민소통·참여",
+    "온라인 상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "칭찬해요/속상해요",
+   "parents": [
+    "국민소통·참여",
+    "온라인 상담문의"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자주 묻는 질문",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객센터(1577-1000) 안내",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민참여",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국민제안",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "국민제안"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "국민제안"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국민제안 참여",
+   "parents": [
+    "국민소통·참여",
+    "국민제안"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "제안목록",
+   "parents": [
+    "국민소통·참여",
+    "국민제안"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "우수제안사례",
+   "parents": [
+    "국민소통·참여",
+    "국민제안"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재정지킴이 제안",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험모니터단 커뮤니티",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "모니터단 소개",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모니터단 모니터링 실시안내·결과",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모니터단 제안등록",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모니터단 나의 제안 확인",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "모니터단 회원정보변경",
+   "parents": [
+    "국민소통·참여",
+    "건강보험모니터단 커뮤니티"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "IT 기술제안",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보건의료인력지원전문기관",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "보건의료인력지원전문기관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "보건의료인력지원전문기관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "보건의료인력 지원사업",
+   "parents": [
+    "국민소통·참여",
+    "보건의료인력지원전문기관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보건의료인력실태조사 통계 공개",
+   "parents": [
+    "국민소통·참여",
+    "보건의료인력지원전문기관"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업성장응답센터",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "기업성장응답센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "기업성장응답센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "기업성장응답센터 소개",
+   "parents": [
+    "국민소통·참여",
+    "기업성장응답센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "기업민원보호 서비스 헌장",
+   "parents": [
+    "국민소통·참여",
+    "기업성장응답센터"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "신고센터",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "재정지킴이 신고센터",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비위행위 신고센터",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "권리구제제도",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이의신청(심사청구) 안내",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "이의신청(심사청구) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "이의신청(심사청구) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "자세히 알아보기",
+   "parents": [
+    "국민소통·참여",
+    "이의신청(심사청구) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대상여부 확인",
+   "parents": [
+    "국민소통·참여",
+    "이의신청(심사청구) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "적법요건",
+   "parents": [
+    "국민소통·참여",
+    "이의신청(심사청구) 안내"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이의신청(심사청구) 신청",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이의신청(심사청구) 내역조회",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "권리구제 자료실",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "권리구제 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "권리구제 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "결정사례",
+   "parents": [
+    "국민소통·참여",
+    "권리구제 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "위원회 개최일정",
+   "parents": [
+    "국민소통·참여",
+    "권리구제 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "(위원전용) 위원회 검토자료",
+   "parents": [
+    "국민소통·참여",
+    "권리구제 자료실"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "뉴스·소식",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포토뉴스",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도자료",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보도설명자료",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "담배소송",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "입찰공고",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "입찰공고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "입찰공고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "거래희망업체 등록신청",
+   "parents": [
+    "국민소통·참여",
+    "입찰공고"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "채용",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "채용"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "채용"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "인재상",
+   "parents": [
+    "국민소통·참여",
+    "채용"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "JOB ALIO",
+   "parents": [
+    "국민소통·참여",
+    "채용"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "미활용 특허 공유·이전",
+   "parents": [
+    "국민소통·참여"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "국민소통·참여",
+    "미활용 특허 공유·이전"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "국민소통·참여",
+    "미활용 특허 공유·이전"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "미활용 특허 공유·이전 제도 안내",
+   "parents": [
+    "국민소통·참여",
+    "미활용 특허 공유·이전"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항",
+   "parents": [
+    "국민소통·참여",
+    "미활용 특허 공유·이전"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사장",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이사장 인사말",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "현장/갤러리",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인터뷰/메시지",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "역대 이사장",
+   "parents": [
+    "공단소개",
+    "이사장"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비전 및 전략",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "CI/캐릭터",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사회",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "이사회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "이사회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이사회 구성 및 운영",
+   "parents": [
+    "공단소개",
+    "이사회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사회 개최사항",
+   "parents": [
+    "공단소개",
+    "이사회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비상임이사 직무수행",
+   "parents": [
+    "공단소개",
+    "이사회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "이사회 커뮤니티",
+   "parents": [
+    "공단소개",
+    "이사회"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "조직안내",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "조직도",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "오시는길",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기(연락처)",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험연구원",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "건강보험연구원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "건강보험연구원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강보험연구원 소개",
+   "parents": [
+    "공단소개",
+    "건강보험연구원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "간행물",
+   "parents": [
+    "공단소개",
+    "건강보험연구원"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "외국인민원센터",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보센터",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "포스터/리플릿",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보책자",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "홍보동영상",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험 특강 프로그램",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "글로벌협력사업",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "글로벌협력사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "글로벌협력사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "국제연수과정",
+   "parents": [
+    "공단소개",
+    "글로벌협력사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "UHC 개발협력사업",
+   "parents": [
+    "공단소개",
+    "글로벌협력사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "글로벌협력사업 갤러리",
+   "parents": [
+    "공단소개",
+    "글로벌협력사업"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경영철학",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "윤리·인권경영",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "윤리·인권경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "윤리·인권경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "윤리·인권경영 소개",
+   "parents": [
+    "공단소개",
+    "윤리·인권경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "윤리·인권경영 행동기준",
+   "parents": [
+    "공단소개",
+    "윤리·인권경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "윤리·인권경영 활동소식ㆍ자료실",
+   "parents": [
+    "공단소개",
+    "윤리·인권경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부패행위자 처벌 현황공개",
+   "parents": [
+    "공단소개",
+    "윤리·인권경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "ESG경영",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "ESG경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "ESG경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "ESG경영 추진체계",
+   "parents": [
+    "공단소개",
+    "ESG경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "ESG경영 추진성과",
+   "parents": [
+    "공단소개",
+    "ESG경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "지속가능경영보고서",
+   "parents": [
+    "공단소개",
+    "ESG경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객만족경영",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "이전화면",
+   "parents": [
+    "공단소개",
+    "고객만족경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "전체메뉴 닫기",
+   "parents": [
+    "공단소개",
+    "고객만족경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "고객만족경영 소개",
+   "parents": [
+    "공단소개",
+    "고객만족경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고객서비스 헌장",
+   "parents": [
+    "공단소개",
+    "고객만족경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서비스 이행표준",
+   "parents": [
+    "공단소개",
+    "고객만족경영"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안전보건경영",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회공헌",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "하늘반창고소개",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "봉사단 발자취",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "봉사단 및 기금 현황",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회공헌 활동",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회공헌백서",
+   "parents": [
+    "공단소개"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "검색",
+   "parents": [
+    "검색어를 입력해주세요"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격득실확인서동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "피부양자동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "건강보험료동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "건강검진동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "완납증명서동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "환급금동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "납부확인서동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "대납상승1",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "자격확인서하락1",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "자동이체동일",
+   "parents": [
+    "인기검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "li"
+  },
+  {
+   "label": "최근검색어 전체 삭제",
+   "parents": [
+    "최근검색어"
+   ],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "레이어닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "서울지방고용노동청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울강남지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울동부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울서부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울남부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울북부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서울관악지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중부지방고용노동청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "인천북부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부천지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "의정부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고양지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "경기지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "성남지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안양지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안산지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "평택지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "강원지청?강릉지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "원주지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "태백지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영월출장소",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산지방고용노동청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산동부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "부산북부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "창원지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "울산지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "양산지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "진주지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "통영지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대구지방고용노동청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대구서부지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "포항지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "구미지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "영주지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "안동지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "광주지방고용노동청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전주지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전주지청익산지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "군산지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "목포지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "여수지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "대전지방고용노동청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "청주지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "천안지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "충주지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보령지청",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "서산출장소",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "중앙노동위원회",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "최저임금위원회",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "산업재해보상보험재심사위원회",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고용보험심사위원회",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "레이어 닫기",
+   "parents": [],
+   "region": "menu",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "개인로그인",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "사업장로그인",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "올해 건강검진 대상자인가요?",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "못 받으신 환급금이 있나요?",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인 선택된 탭",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "사업장",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "li"
+  },
+  {
+   "label": "건강검진 대상조회",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "환급금 조회/신청",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자격득실 확인서",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보험료 납부확인서",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보험료 납부",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "서식 자료실",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "새창열림",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "나에게 맞는 상황을 선택해주세요",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "피부양자 자격취득 직장가입자에게 주로 생계를 의존하는 대상자를 피부양자로 취득 신고할 수 ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "재난적의료비 지원사업 과도한 의료비 지출로 경제적 어려움을 겪는 국민들에게 건강보험이 보장",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험료 소득 정산제도 소득(사업, 근로, 이자, 배당, 연금, 기타소득)에 대하여 보험",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "본인부담상한제 건강보험 본인일부부담금 총액이 본인부담상한액을 초과하는 경우 초과액을 공단에",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "본인일부부담금 산정특례 제도 진료비 본인부담이 높고 장기간 치료가 요구되는 중증질환으로 진",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "초기화",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "적용",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "건강보험료 소득 정산제도",
+   "parents": [
+    "2024-12-18"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "본인부담상한제",
+   "parents": [
+    "2024-12-18"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "본인일부부담금 산정특례 제도",
+   "parents": [
+    "2024-12-18"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "피부양자 자격취득",
+   "parents": [
+    "2024-12-18"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "재난적의료비 지원사업",
+   "parents": [
+    "2024-12-20"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "자격득실확인서 - 동일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "피부양자 - 동일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험료 - 동일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "건강검진 - 동일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "완납증명서 - 동일",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "상담/문의",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민제안",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "칭찬해요/속상해요",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "재정지킴이",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "공지사항 선택됨",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "보도자료",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "보도설명자료",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "입찰공고",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "채용",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "공지사항 더보기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "2027년 요양병원 퇴원환자지원 기본교육 사이버 연수원 운영 안내(1차수)",
+   "parents": [
+    "공지사항",
+    "2026.12.01"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[요양비] 중증 소아·청소년 재가치료기기 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "parents": [
+    "공지사항",
+    "2026.11.27"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[요양비] 양압기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "parents": [
+    "공지사항",
+    "2026.11.27"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[요양비] 인공호흡기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "parents": [
+    "공지사항",
+    "2026.11.27"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "[요양비] 기침유발기 치료서비스 준요양기관 등록 및 운영 기준 등에 관한 공고",
+   "parents": [
+    "공지사항",
+    "2026.11.27"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "공지사항"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "오늘부터 136만 명 희귀·중증난치질환자와 4.7만 명 중증당뇨병환자 의료비 확 낮아진다",
+   "parents": [
+    "보도자료",
+    "2026.11.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단·건강보험심사평가원 「2025 의료급여통계」 공동 발간",
+   "parents": [
+    "보도자료",
+    "2026.11.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단·건강보험심사평가원, 「2025년 건강보험통계연보」 공동 발간",
+   "parents": [
+    "보도자료",
+    "2026.11.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단, 국민아이디어로 건강보험 서비스 혁신",
+   "parents": [
+    "보도자료",
+    "2026.11.27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단, 건강보험 직장가입 허위취득자 가산금 4배 상향 … 신고 포상금 최대 30",
+   "parents": [
+    "보도자료",
+    "2026.11.27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "보도자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "공단의 불법개설기관 송치율 관리 기준을 설명드립니다",
+   "parents": [
+    "보도설명자료",
+    "2026.11.19"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건보공단은 제반 법령과 절차를 준수하여 불법개설 의심기관을 선별·조사하고 있습니다",
+   "parents": [
+    "보도설명자료",
+    "2026.11.16"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "분리과세 금융소득에 대한 건강보험료 부과방안 검토는 사실이 아닙니다",
+   "parents": [
+    "보도설명자료",
+    "2026.10.27"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험료 소득정산 확대 기준 개선은 확정되지 않았습니다",
+   "parents": [
+    "보도설명자료",
+    "2026.10.20"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단 이사장의 근태 관련 설명드립니다",
+   "parents": [
+    "보도설명자료",
+    "2026.10.20"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "보도설명자료"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[입찰공고] 2027년 우편물 제작, 발송용 소모품 구매",
+   "parents": [
+    "입찰공고",
+    "2026.12.01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[사전규격공개] 2027년 본부 제1사옥 터보 냉동기 유지관리 용역_특정인 수의계약",
+   "parents": [
+    "입찰공고",
+    "2026.12.01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[사전규격공개] 2027년 본부 제1사옥 냉각탑 유지관리 용역_특정인 수의계약",
+   "parents": [
+    "입찰공고",
+    "2026.12.01"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[사전규격공개] 2027년도 본부 복사용지(A4) 구매",
+   "parents": [
+    "입찰공고",
+    "2026.11.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "[입찰공고] 2027년도 임신,출산직원 지원물품",
+   "parents": [
+    "입찰공고",
+    "2026.11.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "입찰공고"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 하반기 국민건강보험공단 업무지원직 채용 서류심사 결과 발표",
+   "parents": [
+    "채용",
+    "2026.11.26"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년도 제3차 국민건강보험공단 전문인력 채용 서류심사 결과 발표",
+   "parents": [
+    "채용",
+    "2026.11.20"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 하반기 국민건강보험공단 업무지원직 채용 공고",
+   "parents": [
+    "채용",
+    "2026.11.02"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년도 하반기 신규직원 채용 필기시험 결과 발표",
+   "parents": [
+    "채용",
+    "2026.10.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "2026년 3분기 신규채용직원의 친인척 재직현황",
+   "parents": [
+    "채용",
+    "2026.10.30"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "더보기",
+   "parents": [
+    "채용"
+   ],
+   "region": "body",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험을 새롭게! 미래세대의 생각을 더하다. 「건강보험을 RE:BOOM 하라!」브랜드 아",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "국민중심 모바일 안내고지 서비스 제공을 위한 이용 환경조사 2026.10.26.(월) ~ ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "조직도·임원",
+   "parents": [
+    "위치 및 조직도"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "지사찾기",
+   "parents": [
+    "위치 및 조직도"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "외국인 민원센터",
+   "parents": [
+    "위치 및 조직도"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "검진기관 찾기",
+   "parents": [
+    "위치 및 조직도"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "병(의)원 찾기",
+   "parents": [
+    "위치 및 조직도"
+   ],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "경영공시 경영 투명성 확보 및 국민의 알권리 충족을 위하여 중요 경영정보 공개 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "경영철학 건강사회 실현과 건강보험 지속가능성을 보장하기 위해 윤리/인권, ESG 경영 등 ",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정보공개청구 공단이 보유·관리하고 있는 정보 중 국민이 필요한 정보를 공개 청구 바로가기",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사전정보목록 공단이 보유·관리하고 있는 정보 중 국민생활에 영향을 미치는 정보 등을 사전에",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이동",
+   "parents": [],
+   "region": "body",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "유튜브 선택됨",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "블로그",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브 [건보자판기] 소득은 달라졌는데 건강보험료는 그대로? 🤔 건강보험료 소득 정산제도",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브 두 사람의 일상에 통합돌봄이 찾아왔습니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브 내 삶을 지켜줄 6대 암검진ㅣ국가암검진, 왜 받아야 할까? #국가건강검진",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브 국보인 당신께, 딱 맞는 금연치료 지원을! #금연치료 지원사업",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "사이버 홍보관 건강보험 정책과 정보를 쉽게 알려드립니다.",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "원주시 공공데이터 협업 설문",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "제도안내",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "자주묻는질문",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "고객상담",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "보안프로그램",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "TOP",
+   "parents": [],
+   "region": "body",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "분야별 업무사이트",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "노인장기요양보험",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "사회보험통합징수포털",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "요양기관정보마당",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험 EDI서비스",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강관리포털시스템",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가건강검진교육연수원",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험 빅데이터 플랫폼",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단 인재개발원",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단 전문도서관",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험공단 공단가족",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "비급여 정보 포털",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "레이어닫기",
+   "parents": [
+    "분야별 업무사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "관련 사이트",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "button"
+  },
+  {
+   "label": "서울요양원",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "일산병원",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "행정정보공동이용시스템",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민연금공단",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "근로복지공단",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보건복지부",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민권익위원회",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "금융결제원 통합납부서비스",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "건강보험심사평가원",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "정부24",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "전자가족관계등록시스템",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보건복지상담센터",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "보건복지데이터포털",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "한국사회보장정보원",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고용보험",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "고용산재보험 토탈서비스",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "한국보건의료연구원",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "한국의료분쟁조정중재원",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "하이코리아",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민건강보험 동우회",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "4대사회보험 정보연계센터",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국민재난안전포털",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "국가트라우마센터",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "한국도로교통공단",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "레이어닫기",
+   "parents": [
+    "관련 사이트"
+   ],
+   "region": "footer",
+   "visible": false,
+   "tag": "button"
+  },
+  {
+   "label": "앱 체험하기",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용안내",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "찾아오시는 길",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "네이버 블로그",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "페이스북",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "카카오스토리",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "유튜브",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "인스타그램",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "이용약관",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "영상정보처리기기 운영방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보처리방침",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "온라인도우미",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "소식지 신청/해지",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "PC버전 보기",
+   "parents": [],
+   "region": "footer",
+   "visible": false,
+   "tag": "a"
+  },
+  {
+   "label": "평생건강 With You",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "개인정보보호 우수 웹·시스템",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "정보보호 및 개인정보보호 관리체계(ISMS-P) 인증서 보기",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  },
+  {
+   "label": "(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크",
+   "parents": [],
+   "region": "footer",
+   "visible": true,
+   "tag": "a"
+  }
+ ]
+}
