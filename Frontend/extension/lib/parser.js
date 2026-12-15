@@ -1,7 +1,7 @@
 // 안내문 텍스트 -> 단계 목록. 규칙 기반이라 LLM 호출이 없다.
 // 브라우저(사이드패널)와 Node(테스트) 양쪽에서 쓴다.
 (function (root) {
-  const BULLET = /^\s*(?:STEP\s*\d+\s*[.:)]?|\d{1,2}\s*[.)]|\(\d{1,2}\)|[①-⑳]|[가-하]\s*[.)]|[-•·▶▷◦*○●■□])\s*/i;
+  const BULLET = /^\s*(?:STEP\s*\d+\s*[.:)]?|\d{1,2}\s*[.)]|\(\d{1,2}\)|[①-⑳]|[가-하]\s*[.)]|[-•·▶▷◦*○●■□◾▮▪◆◇☞※☑✔])\s*/i;
   const SEP = /\s*(?:->|=>|[>→▶▷›»⇒])\s*/;
   const CLICK = /(클릭|선택|누르|눌러|누름|이동|들어가|로그인|로그온)/;
   const NAV = /(접속|방문)/;
@@ -54,8 +54,21 @@
     return [];
   }
 
+  // 안내문에 적힌 신청 사이트 주소. "https://"가 없는 주소(apply.example.net)도 찾고, 여러 개면 '신청' 가까이에 적힌 것을 고른다.
+  function siteUrl(text) {
+    const re = /(https?:\/\/)?((?:[a-z0-9-]+\.)+(?:go\.kr|or\.kr|ac\.kr|co\.kr|re\.kr|kr|net|com|org|io))(\/[^\s)>\]」'"]*)?/gi;
+    let best = null, m;
+    while ((m = re.exec(text))) {
+      if (/@$/.test(text.slice(Math.max(0, m.index - 1), m.index))) continue;   // 이메일 주소
+      const around = text.slice(Math.max(0, m.index - 30), m.index + m[0].length + 6);
+      const score = (/신청|접수/.test(around) ? 2 : 0) + (/신청\s*(?:방법|사이트|페이지)|온라인\s*신청/.test(around) ? 2 : 0) + (m[1] ? 0.5 : 0) - (/사용처|온라인몰|문의/.test(around) ? 2 : 0);
+      if (!best || score > best.score) best = { score, url: (m[1] || 'https://') + m[2] + (m[3] || '').replace(/[.,;]+$/, '') };
+    }
+    return best ? best.url : null;
+  }
+
   function parse(text) {
-    const url = (text.match(/https?:\/\/[^\s)>\]]+/) || [])[0] || null;
+    const url = siteUrl(text);
     const lines = text.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
     const steps = [];
     for (const line of lines) {
@@ -83,11 +96,13 @@
     ['who', /^(?:[가-힣]{1,6}\s*)?(?:대상|자격|요건|조건)(?:자)?\s*[:：]\s*(.+)$/],
     ['docs', /^(?:[가-힣]{1,6}\s*)?(?:서류|준비물)\s*[:：]\s*(.+)$/],
     ['contact', /^(?:문의|문의처|담당)\s*[:：]\s*(.+)$/],
+    // "(지원 기간) 2026년 11월 9일 ~ 12월 11일" 처럼 괄호로 적는 서식
+    ['period', /^\((?:[가-힣]{1,6}\s*)?(?:기간|기한|마감일?)\)\s*[:：]?\s*(.+)$/],
   ];
 
-  function dates(str) {
+  function dates(str, defaultYear) {
     const out = [];
-    let year = null;
+    let year = defaultYear || null;   // 안내문에 연도가 없으면("11월 2일 ~ 12월 1일") 올해로 본다
     const re = /(?:(\d{4})\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*(?:일|\.)?/g;
     let m;
     while ((m = re.exec(str))) {
@@ -124,7 +139,7 @@
     }
     if (r.who) r.conditions = conditions(r.who);
     if (r.period) {
-      const ds = dates(r.period);
+      const ds = dates(r.period, (today ? new Date(today) : new Date()).getFullYear());
       if (ds.length) {
         r.start = ds[0].getTime();
         r.end = ds[ds.length - 1].getTime();
@@ -166,21 +181,30 @@
   const isSub = (a, b) => { let i = 0; for (const x of b) if (i < a.length && key(a[i]) === key(x)) i++; return i === a.length; };
 
   function detailSteps(lines, path) {
+    lines = lines.filter((l) => !/^\s*</.test(l) && !(/^\s*-\s/.test(l) && !/클릭|버튼|누르|눌러/.test(l)));
     const text = lines.map((l) => l.replace(/\s*>\s*(?=버튼|\(|을|를|$)/g, ' ').replace(MARK, ' ').replace(/\s+,/g, ',').replace(/,(?=\S)/g, ', ').replace(/\s{2,}/g, ' ')).join('\n');
     const seen = new Set(path.map(key).concat(['로그인']));
     const out = [];
     for (const st of parse(text).steps) {
       if (st.kind === 'click') {
-        st.target = st.target.replace(/^[※*＊\s]+/, '').replace(/^.*(?:은|는|에서)\s+(?=\S+$)/, '').replace(/^및\s+/, '');
+        st.target = st.target.replace(/^[※*＊\s"'“”‘’\[\]]+|["'“”‘’\[\]]+$/g, '').replace(/^.*(?:은|는|에서)\s+(?=\S+$)/, '').replace(/^및\s+/, '');
         if (!st.target || seen.has(key(st.target))) continue;
         if (hangulRatio(st.target) < 0.7 && !/^[A-Za-z ]+$/.test(st.target)) { st.kind = 'manual'; st.target = ''; }
+        // 버튼 그림이 글자로 잘못 읽힌 것("를웰 버든", "6왜")과 "…완료" 같은 상태 설명은 누를 곳이 아니다
+        else if (/버[든는]|[ㄱ-ㅎㅏ-ㅣ]|\d[가-힣]|[가-힣]\d/.test(st.target) || /완료$/.test(st.target) || /^(?:반드시|또는|그리고|단)$/.test(st.target)) { st.kind = 'manual'; st.target = ''; }
         // 메뉴나 버튼 이름으로 보기 어려운 긴 구절은 누를 곳이 아니라 직접 할 일로 둔다
         if (/(?:여부|방법|정보|기간)$/.test(st.target) && !/클릭|버튼|누르|눌러/.test(st.text)) { st.kind = 'manual'; st.target = ''; }   // 항목을 고르는 일: 누를 메뉴가 아니다
         else if (st.target.length > 16 || st.target.split(/\s+/).length > 3 || /(?:된|하는|한|할|인|을|를)\s/.test(st.target)) { st.kind = 'manual'; st.target = ''; }
       }
       if (st.kind === 'click') {
         if (out.length && out[out.length - 1].kind === 'click' && key(out[out.length - 1].target) === key(st.target)) continue;
-      } else if (/접속/.test(st.text) || (out.length && (out[out.length - 1].text === st.text || out[out.length - 1].text.slice(0, 8) === st.text.slice(0, 8)))) continue;
+      }
+      if (st.kind !== 'click') {
+        if (/[ㄱ-ㅎㅏ-ㅣ]\s*[ㄱ-ㅎㅏ-ㅣ\]]/.test(st.text) || hangulRatio(st.text) < 0.6 || st.text.replace(/\s/g, '').length < 5) continue;
+        st.text = st.text.replace(/\S{0,4}\s*(?=\(그림 속\))/, '').replace(/\[?[가-힣A-Za-z0-9]{0,6}(?:\d[가-힣]|[가-힣]\d|버[든는])[가-힣A-Za-z0-9]*\s*(?:버튼|버[든는])?(?=\s*(?:을|를)?\s*(?:클릭|눌러))/, '(그림 속) 버튼').replace(/하단의\s+\S{1,3}\s+클릭/, '하단의 (그림 속) 버튼 클릭').replace(/\[\S{1,4}\s+버튼/, '(그림 속) 버튼');
+      }
+      if (st.kind !== 'click') st.text = st.text.replace(/(?:^|\s)\S{1,4}\s+(?=\(그림 속\))/, ' ').replace(/버튼(?=클릭)/, '버튼 ').trim();
+      if (st.kind === 'click') { /* 위에서 처리 */ } else if (/접속/.test(st.text) || (out.length && (out[out.length - 1].text === st.text || out[out.length - 1].text.slice(0, 8) === st.text.slice(0, 8)))) continue;
       out.push({ kind: st.kind, target: st.target, text: st.text, caution: st.caution });
     }
     return out;
@@ -190,7 +214,7 @@
     const pages = text.split('\f');
     const procs = [];
     let cur = null;
-    const TITLE = /^<[^>]{2,20}>\s*(?:[-~–]|$)/;
+    const TITLE = /^<[^>]{2,24}>/;
     pages.forEach((pg, pi) => {
       const raw = pg.split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
       const lines = [];
@@ -260,7 +284,7 @@
     });
   }
 
-  const api = { parse, clean, info, procedures, cleanOcr };
+  const api = { parse, clean, info, procedures, cleanOcr, siteUrl };
   root.Waylo = Object.assign(root.Waylo || {}, { parser: api });
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

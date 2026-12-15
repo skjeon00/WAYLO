@@ -4,76 +4,162 @@
 <meta charset="utf-8">
 <title>Waylo</title>
 <style>
-  :root { --blue:#1d64d8; --ink:#1f2328; --mute:#6b7280; --line:#e2e6ee; --bg:#f6f8fb; --warn:#b42318; --warnbg:#fdf0ee; }
+  /* 길 도트 디자인: 남색 글자, 파란 강조 하나, 옅은 점 격자 바탕. 버튼은 알약 모양 */
+  :root { --blue:#3f5bd8; --blue2:#2f47b5; --pale:#dde5f6; --dot:#a9b4d0; --ink:#161d3a; --mute:#48524e; --line:#e1e5ea; --bg:#f5f7fb; --warn:#8f1d14; --warnbg:#fdecea; --ok:#2e9e6b; }
   * { box-sizing: border-box; }
-  body { margin:0; font:14px/1.5 system-ui,'Malgun Gothic',sans-serif; color:var(--ink); background:var(--bg); }
-  header { display:flex; align-items:center; gap:10px; padding:10px 16px; background:#fff; border-bottom:1px solid var(--line); }
-  header b { font-weight:800; font-size:18px; color:var(--blue); margin-right:auto; }
-  header label { font-size:12px; color:var(--mute); display:flex; align-items:center; gap:4px; }
-  header select { font:inherit; font-size:12px; padding:2px 4px; border:1px solid var(--line); border-radius:6px; background:#fff; }
-  main { padding:16px; }
-  textarea { width:100%; height:220px; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; resize:vertical; }
-  button { font:inherit; font-weight:600; padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; }
-  button.primary { background:var(--blue); border-color:var(--blue); color:#fff; }
-  button.small { padding:4px 10px; font-size:12px; }
+  body { margin:0; font:14px/1.55 'Pretendard','Gothic A1','Malgun Gothic',system-ui,sans-serif; color:var(--ink);
+    background:var(--bg) radial-gradient(#d5dbea 1.2px, transparent 1.3px) 0 0 / 24px 24px; }
+  header { display:flex; align-items:center; gap:9px; padding:16px 20px 12px; }
+  header .mark { display:inline-flex; gap:3px; align-items:center; }
+  header .mark i { width:6px; height:6px; border-radius:50%; background:var(--blue); }
+  header .mark i:last-child { width:9px; height:9px; }
+  header b { font-weight:800; font-size:16px; letter-spacing:1.5px; margin-right:auto; }
+  header select { font:inherit; font-size:12px; padding:4px 8px; border:1px solid #cfd6e2; border-radius:999px; background:#fff; color:var(--ink); }
+  main { padding:8px 20px 20px; }
+  textarea { width:100%; padding:10px; border:1px solid var(--line); border-radius:14px; font:inherit; resize:vertical; }
+  button { font:inherit; font-weight:700; min-height:40px; padding:8px 16px; border-radius:999px; border:1px solid #cfd6e2; background:#fff; color:var(--ink); cursor:pointer; }
+  button.primary { background:var(--ink); border-color:var(--ink); color:#fff; }
+  button.small { min-height:32px; padding:4px 12px; font-size:12px; }
+  button:focus-visible, textarea:focus-visible, select:focus-visible, input:focus-visible { outline:3px solid rgba(63,91,216,.45); outline-offset:2px; }
   .row { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
   .hint { color:var(--mute); font-size:12px; margin:8px 0 0; }
   ol, ul { list-style:none; padding:0; margin:0 0 12px; }
-  #steps li { display:flex; gap:10px; align-items:flex-start; padding:10px; margin-bottom:6px; background:#fff; border:1px solid var(--line); border-radius:8px; }
-  #steps li.cur { border-color:var(--blue); box-shadow:0 0 0 2px rgba(29,100,216,.15); }
-  #steps li.done { opacity:.55; }
-  .num { flex:none; width:24px; height:24px; border-radius:50%; background:#dbe6f8; color:var(--blue); font-weight:700; text-align:center; line-height:24px; font-size:12px; }
-  li.cur .num { background:var(--blue); color:#fff; }
-  #procs { margin-top:12px; display:flex; flex-direction:column; gap:6px; }
-  #procs[hidden] { display:none; }
-  button.proc { display:flex; flex-direction:column; align-items:flex-start; gap:2px; text-align:left; width:100%; padding:8px 10px; }
-  button.proc .hint { margin:0; }
-  .num { cursor:pointer; }
+  .lab2 { display:flex; justify-content:space-between; align-items:baseline; font-size:12px; font-weight:700; color:var(--mute); letter-spacing:1px; margin:18px 0 10px; }
+  .lab2 span { font-weight:400; letter-spacing:0; font-variant-numeric:tabular-nums; }
+  /* 전체 단계: 점과 선으로 이어진 세로 줄. 지난 구간은 실선, 남은 구간은 점선 */
+  #steps li { position:relative; display:flex; gap:14px; align-items:flex-start; padding:0 0 16px; cursor:pointer; }
+  #steps li::before { content:''; position:absolute; left:11px; top:26px; bottom:2px; width:2px; background:repeating-linear-gradient(#b9c3d6 0 3px, transparent 3px 7px); }
+  #steps li.done::before { background:var(--blue); }
+  #steps li:last-child::before { display:none; }
+  #steps li input { cursor:text; }
+  .num { position:relative; flex:none; width:24px; height:24px; border-radius:50%; background:var(--pale); color:var(--blue); font-weight:800; text-align:center; line-height:24px; font-size:12px; cursor:pointer; font-variant-numeric:tabular-nums; }
+  li.done .num { background:var(--blue); color:#fff; }
+  li.cur .num { background:#fff; color:var(--blue); line-height:18px; border:3px solid var(--blue); box-shadow:0 0 0 4px rgba(63,91,216,.18); }
   .num:hover, .num:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
-  .body { flex:1; min-width:0; }
-  .body input { width:100%; border:0; border-bottom:1px dashed var(--line); font:inherit; font-weight:600; padding:0 0 2px; background:transparent; }
+  .body { flex:1; min-width:0; padding-top:1px; }
+  .body input { width:100%; border:0; border-bottom:1px dashed transparent; font:inherit; font-size:15px; font-weight:500; color:var(--ink); padding:0 0 2px; background:transparent; }
+  .body input:hover, .body input:focus { border-bottom-color:#b9c3d6; }
+  li.cur .body input, li.cur .body b { font-weight:800; }
+  li.done .body input, li.done .body b { color:#5b6679; font-weight:400; }
+  .body b { font-size:15px; }
   .src { color:var(--mute); font-size:12px; overflow-wrap:anywhere; }
-  .tag { font-size:11px; padding:1px 6px; border-radius:10px; background:#fde8e8; color:var(--warn); margin-left:4px; }
-  .card { padding:10px 12px; border-radius:8px; background:#fff; border:1px solid var(--line); margin-bottom:12px; }
+  .tag { font-size:11px; font-weight:700; padding:1px 7px; border-radius:10px; background:var(--warnbg); color:var(--warn); margin-left:4px; }
+  .card { padding:14px 16px; border-radius:18px; background:#fff; border:1px solid var(--line); margin-bottom:12px; }
   .card h3 { margin:0 0 6px; font-size:13px; }
-  .card summary { cursor:pointer; font-weight:700; font-size:13px; }
-  dl { display:grid; grid-template-columns:auto 1fr; gap:2px 10px; margin:8px 0 0; font-size:13px; }
+  .card summary { cursor:pointer; font-weight:700; font-size:14px; }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:6px 12px; margin:10px 0 0; font-size:13px; }
   dt { color:var(--mute); white-space:nowrap; }
   dd { margin:0; overflow-wrap:anywhere; }
-  .badge { display:inline-block; font-size:11px; font-weight:700; padding:1px 8px; border-radius:10px; background:#dbe6f8; color:var(--blue); margin-left:6px; }
-  .badge.over { background:#fde8e8; color:var(--warn); }
+  dd a { color:var(--blue2); }
+  .badge { display:inline-block; font-size:11px; font-weight:700; padding:2px 9px; border-radius:10px; background:var(--pale); color:var(--blue2); margin-left:6px; }
+  .badge.over { background:var(--warnbg); color:var(--warn); }
   #conds label { display:flex; gap:8px; align-items:flex-start; padding:3px 0; }
-  #status { min-height:44px; }
+  /* 지금 할 일: 화면에서 가장 큰 카드 */
+  #now { padding:20px; border-radius:24px; box-shadow:0 14px 40px rgba(22,29,58,.08); }
+  #nowtop { display:flex; justify-content:space-between; align-items:center; }
+  #nowkick { font-size:12px; font-weight:700; color:var(--blue2); letter-spacing:1.2px; }
+  #navpos { font-size:12px; color:var(--mute); font-variant-numeric:tabular-nums; }
+  #nowtitle { margin:8px 0 0; font-size:20px; font-weight:800; line-height:1.35; letter-spacing:-.4px; overflow-wrap:anywhere; }
+  #status { min-height:44px; margin-top:12px; padding-top:12px; border-top:1px solid var(--line); font-size:13px; color:#343d4f; }
   #status .opts { display:flex; flex-direction:column; gap:6px; margin-top:8px; }
-  #status .opts button { text-align:left; }
+  #status .opts button { text-align:left; border-radius:14px; font-weight:500; }
+  #nowbtns { display:flex; gap:8px; margin-top:14px; }
+  #nowbtns #prev { width:50px; height:50px; padding:0; flex:none; font-size:0; }
+  #nowbtns #prev::before { content:''; display:inline-block; width:9px; height:9px; margin-left:4px; border-left:2.5px solid var(--ink); border-bottom:2.5px solid var(--ink); transform:rotate(45deg); }
+  #nowbtns #next { flex:1; height:50px; font-size:16px; }
   #off { background:var(--warnbg); border-color:#f3c5bf; }
-  #progress { height:6px; background:#dbe6f8; border-radius:3px; margin-bottom:12px; overflow:hidden; }
-  #progress div { height:100%; background:var(--blue); width:0; transition:width .2s; }
-  #history li { display:flex; gap:8px; align-items:center; padding:8px 10px; margin-bottom:6px; background:var(--bg); border:1px solid var(--line); border-radius:8px; }
+  #progress { display:none; }
+  /* 길 그림: 구불구불한 점선 위에 단계 번호가 놓이고, 지나온 만큼 파란 실선이 된다 */
+  #route { display:block; width:100%; height:auto; margin:0 0 14px; overflow:visible; }
+  #route .n { cursor:pointer; }
+  #route text { font:800 12px system-ui,sans-serif; text-anchor:middle; fill:var(--blue); pointer-events:none; }
+  #route .n.cur circle { animation:wayloring 1.6s ease-out infinite; }
+  @keyframes wayloring { 0% { filter:drop-shadow(0 0 0 rgba(63,91,216,.55)); } 100% { filter:drop-shadow(0 0 7px rgba(63,91,216,0)); } }
+  #guidefoot { display:flex; gap:8px; margin-top:6px; }
+  #guidefoot button { flex:1; font-weight:500; font-size:13px; color:var(--mute); padding:8px 6px; white-space:nowrap; }
+  #procs { margin-top:12px; display:flex; flex-direction:column; gap:6px; }
+  #procs[hidden] { display:none; }
+  button.proc { display:flex; flex-direction:column; align-items:flex-start; gap:2px; text-align:left; width:100%; padding:12px 16px; border-radius:16px; }
+  button.proc .hint { margin:0; font-weight:400; }
+  #history li { display:flex; gap:8px; align-items:center; padding:10px 0; border-top:1px solid var(--line); }
   #history .t { flex:1; min-width:0; }
   #history .t b { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  /* 첫 화면: 길 찾기처럼 "출발(지금 화면) -> 도착(하려는 일)"을 정한다. 도착 칸에 질문을 쓰거나 안내문을 넣는다 */
+  #input { min-height:calc(100vh - 70px); }
+  #hero { display:block; width:100%; max-width:340px; height:auto; margin:0 0 6px; }
+  #hometitle { font-size:20px; font-weight:800; line-height:1.35; letter-spacing:-.4px; margin:8px 0 6px; }
+  #homesub { margin:0 0 16px; color:#343d4f; font-size:13px; }
+  #askbox { background:#fff; border:1px solid var(--line); border-radius:22px; padding:18px 18px 16px; box-shadow:0 10px 30px rgba(22,29,58,.06); }
+  .leg { display:grid; grid-template-columns:18px 1fr; column-gap:12px; align-items:start; }
+  .leg .dot { width:12px; height:12px; margin:4px 3px 0; border-radius:50%; border:3px solid var(--dot); background:#fff; }
+  .leg.to .dot { border-color:var(--blue); background:var(--blue); box-shadow:0 0 0 4px rgba(63,91,216,.18); }
+  .leg .lab { font-size:11px; font-weight:700; color:var(--mute); letter-spacing:1px; }
+  .leg .val { font-size:14px; color:var(--ink); }
+  .trail { width:0; height:18px; margin:2px 0 2px 8px; border-left:2.5px dotted var(--dot); }
+  #askbox textarea { display:block; width:100%; height:auto; min-height:46px; max-height:240px; field-sizing:content; margin-top:4px; padding:11px 14px;
+    border:1px solid #cfd6e2; border-radius:14px; background:var(--bg); resize:none; font-size:15px; }
+  #askbox textarea:focus { border-color:var(--blue); background:#fff; }
+  #askrow { display:flex; gap:8px; margin:14px 0 0; }
+  #askrow #pick { display:flex; align-items:center; gap:6px; font-weight:500; font-size:13px; white-space:nowrap; height:50px; }
+  #askrow #pick svg { flex:none; }
+  #askrow #analyze { flex:1; height:50px; font-size:16px; display:flex; align-items:center; justify-content:center; gap:8px; white-space:nowrap; }
+  #chips { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 0; align-items:center; }
+  #chips .lab { font-size:12px; color:var(--mute); margin-right:2px; }
+  #chips button { min-height:32px; padding:4px 12px; font-size:12px; font-weight:500; background:#fff; }
+  #chips button:hover { border-color:var(--blue); color:var(--blue2); }
+  #how { display:flex; gap:0; margin:20px 0 6px; padding:0; list-style:none; counter-reset:how; }
+  #how li { flex:1; position:relative; padding:24px 4px 0; text-align:center; font-size:11px; color:var(--mute); counter-increment:how; }
+  #how li::before { content:counter(how); position:absolute; top:0; left:50%; width:20px; height:20px; margin-left:-10px; border-radius:50%; background:var(--pale); color:var(--blue); font-weight:800; font-size:11px; line-height:20px; z-index:1; }
+  #how li + li::after { content:''; position:absolute; top:9px; right:50%; width:100%; border-top:2.5px dotted var(--dot); }
+  button.linkbtn { min-height:0; border:0; background:none; padding:0; color:var(--blue2); font-size:12px; font-weight:400; text-decoration:underline; border-radius:4px; }
+  /* 찾는 중·읽는 중: 얼마나 걸릴지 모르므로 좌우로 흐르는 막대 */
+  #loading { height:4px; margin:14px 12px 0; border-radius:2px; background:var(--pale); overflow:hidden; }
+  #loading div { width:35%; height:100%; border-radius:2px; background:var(--blue); animation:wayloload 1.2s ease-in-out infinite; }
+  @keyframes wayloload { 0% { transform:translateX(-100%); } 100% { transform:translateX(290%); } }
+  @media (prefers-reduced-motion: reduce) { #loading div { animation:none; width:100%; opacity:.5; } #route .n.cur circle { animation:none; } }
+  #err { text-align:center; margin:8px 0 0; font-size:13px; }
+  #foundbox { margin-top:12px; font-size:13px; }
+  #foundbox pre { white-space:pre-wrap; font:inherit; margin:6px 0; max-height:180px; overflow:auto; }
   [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <header>
-  <b>Waylo</b>
-  <label><input type="checkbox" id="voice"><span data-i18n="voice"></span></label>
+  <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+  <b>WAYLO</b>
   <select id="lang" aria-label="Language"></select>
 </header>
 <main>
   <section id="input">
-    <p data-i18n="intro"></p>
-    <div class="row" style="margin:0 0 10px">
-      <button id="pick" data-i18n="pick"></button>
-      <input type="file" id="pdf" accept="application/pdf,.pdf,.txt" hidden>
-      <span class="hint" id="pdfname" style="margin:0;align-self:center"></span>
+    <svg id="hero" viewBox="0 0 352 84" aria-hidden="true">
+      <path d="M22 60 C 70 60, 78 24, 126 24 S 190 62, 236 62 S 284 34, 300 30" fill="none" stroke="#a9b4d0" stroke-width="3.2" stroke-dasharray="0.1 9" stroke-linecap="round"/>
+      <circle cx="22" cy="60" r="7" fill="#f5f7fb" stroke="#a9b4d0" stroke-width="3.5"/>
+      <g font-family="system-ui,sans-serif" font-size="12" font-weight="800" text-anchor="middle">
+        <circle cx="126" cy="24" r="11" fill="#dde5f6"/><text x="126" y="28.5" fill="#3f5bd8">1</text>
+        <circle cx="236" cy="62" r="11" fill="#dde5f6"/><text x="236" y="66.5" fill="#3f5bd8">2</text>
+      </g>
+      <rect x="292" y="8" width="48" height="30" rx="8" fill="none" stroke="#3f5bd8" stroke-width="3.2"/>
+      <path d="M312 16 v14 l3.8 -3.8 l3 6.4 l2.6 -1.2 l-3 -6.4 h5 z" fill="#3f5bd8"/>
+    </svg>
+    <h1 id="hometitle" data-i18n="homeTitle"></h1>
+    <p id="homesub" data-i18n="homeSub"></p>
+    <div id="askbox">
+      <div class="leg"><span class="dot"></span><div><div class="lab" data-i18n="legFrom"></div><div class="val" data-i18n="legFromVal"></div></div></div>
+      <div class="trail"></div>
+      <div class="leg to"><span class="dot"></span><div><div class="lab" data-i18n="legTo"></div>
+        <textarea id="notice" rows="1" data-i18n-placeholder="placeholder"></textarea></div></div>
+      <div id="askrow">
+        <button id="pick" type="button"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z M9.5 1.5V5H13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-i18n="pick"></span></button>
+        <input type="file" id="pdf" accept="application/pdf,.pdf,.txt" hidden>
+        <button class="primary" id="analyze" type="button"><span data-i18n="start"></span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
     </div>
-    <textarea id="notice" data-i18n-placeholder="placeholder"></textarea>
-    <div class="row">
-      <button class="primary" id="analyze" data-i18n="start"></button>
-      <button id="sample" data-i18n="sample"></button>
-    </div>
+    <div id="loading" role="progressbar" aria-label="Loading" hidden><div></div></div>
+    <p class="hint" id="pdfname" style="min-height:0"></p>
+    <div id="chips" hidden><span class="lab" data-i18n="chipsTitle"></span></div>
+    <ol id="how"><li data-i18n="how1"></li><li data-i18n="how2"></li><li data-i18n="how3"></li></ol>
+    <p class="hint"><span data-i18n="homeHint"></span> <button id="sample" type="button" class="linkbtn" data-i18n="sample"></button></p>
+    <div id="foundbox" class="card" hidden></div>
     <p class="hint" data-i18n="privacy"></p>
 
     <div id="procs" hidden></div>
@@ -84,42 +170,52 @@
       <button class="small" id="histclear" data-i18n="histClear"></button>
     </details>
 
-    <details id="share" style="margin:14px 0">
-      <summary class="hint" style="cursor:pointer">개선에 참여하기 (선택)</summary>
+
+    <details id="llmbox" hidden>
+      <summary class="hint" style="cursor:pointer">AI로 안내문 읽기 (켜져 있음 · 끌 수 있어요)</summary>
       <label style="display:flex;gap:8px;align-items:flex-start;margin:8px 0">
-        <input type="checkbox" id="shareOn">
-        <span>익명 기록 보내기<br><span class="hint" style="margin:0">보내는 것: 안내문의 목표 문구, 내가 누른 메뉴 이름, 사이트 주소, 단계·점수.<br>보내지 않는 것: 화면 내용, 입력값, 안내문 전체.</span></span>
+        <input type="checkbox" id="llmOn">
+        <span>안내문 분석에 AI 쓰기<br><span class="hint" style="margin:0">보내는 것: 넣은 안내문(글자 또는 그림 PDF). Waylo 서버를 거쳐 Anthropic Claude가 읽습니다. 공개된 안내문만 넣으세요.<br>보내지 않는 것: 사이트 화면, 메뉴, 입력한 내용. 화면에서 누를 곳을 찾는 일은 이 브라우저 안에서 합니다.<br>실패하거나 꺼져 있으면 기본 분석을 씁니다. 문서가 길면 1분쯤 걸립니다.</span></span>
       </label>
-      <input id="shareServer" placeholder="수집 서버 주소 (예: http://1.2.3.4)" style="width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;font:inherit">
-      <input id="shareKey" placeholder="참여 키 (팀에서 받은 값)" style="width:100%;padding:6px;margin-top:6px;border:1px solid var(--line);border-radius:6px;font:inherit">
     </details>
   </section>
 
   <section id="guide" hidden>
-    <details class="card" id="summary" open>
-      <summary><span data-i18n="sumTitle"></span><span class="badge" id="deadline" hidden></span></summary>
-      <dl id="sumlist"></dl>
-    </details>
+    <svg id="route" viewBox="0 0 352 92" role="img"></svg>
+    <div id="progress"><div></div></div>
+    <div class="card" id="off" hidden></div>
+    <div class="card" id="now">
+      <div id="nowtop"><span id="nowkick"></span><span id="navpos"></span></div>
+      <h1 id="nowtitle"></h1>
+      <div id="status"></div>
+      <div id="nowbtns">
+        <button id="prev" data-i18n="prev"></button>
+        <button class="primary" id="next"></button>
+      </div>
+    </div>
     <div class="card" id="condbox" hidden>
       <h3 data-i18n="condTitle"></h3>
       <div id="conds"></div>
       <p class="hint" id="condmsg"></p>
     </div>
-    <div id="progress"><div></div></div>
-    <div class="card" id="off" hidden></div>
-    <div class="card" id="status"></div>
+    <div class="lab2"><b data-i18n="allSteps"></b><span id="donecount"></span></div>
     <ol id="steps"></ol>
-    <div class="row">
-      <button id="prev" data-i18n="prev"></button>
-      <button class="primary" id="next"></button>
+    <details class="card" id="summary">
+      <summary><span data-i18n="sumTitle"></span><span class="badge" id="deadline" hidden></span></summary>
+      <dl id="sumlist"></dl>
+    </details>
+    <p class="hint" data-i18n="editHint"></p>
+    <div id="guidefoot">
+      <button id="finishfoot" data-i18n="finishNow"></button>
       <button id="reset" data-i18n="reset"></button>
       <button id="export" data-i18n="export"></button>
     </div>
-    <p class="hint" data-i18n="editHint"></p>
   </section>
 </main>
 <script src="lib/i18n.js"></script>
 <script src="lib/parser.js"></script>
+<script src="config.js"></script>
+<script src="lib/llm.js"></script>
 <script src="pdftext.js"></script>
 <script src="sidepanel.js"></script>
 </body>
