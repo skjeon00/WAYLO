@@ -9,10 +9,11 @@ import os
 from datetime import datetime, timezone
 from typing import List, Optional
 
-from fastapi import FastAPI, Header, HTTPException
+from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+from . import analyze as analyzer
 from . import db
 
 INGEST_KEY = os.environ.get('WAYLO_INGEST_KEY', '')
@@ -77,6 +78,57 @@ def ingest(batch: Batch, x_waylo_key: str = Header(default='')):
     finally:
         con.close()
     return {'stored': len(events)}
+
+
+class Notice(BaseModel):
+    text: Optional[str] = Field(default=None, max_length=130_000)
+    pdf: Optional[str] = Field(default=None, max_length=14_500_000)   # base64
+    paths: List[List[str]] = Field(default_factory=list, max_length=60)
+
+
+@app.post('/v1/analyze')
+def analyze(notice: Notice, request: Request):
+    """안내문을 절차와 단계로 나눈다. 키 없이 부를 수 있으므로 크기와 횟수로 막는다."""
+    ip = request.client.host if request.client else '?'
+    try:
+        return analyzer.analyze(notice.text, notice.pdf, notice.paths, ip)
+    except analyzer.Refused as e:
+        raise HTTPException(e.status, e.why)
+
+
+class Question(BaseModel):
+    q: str = ''
+
+
+@app.post('/v1/find')
+def find(body: Question, request: Request):
+    """질문 한 줄로 신청 방법을 찾아 안내문 글로 돌려준다 (확장이 그 글을 /v1/analyze 로 다시 보낸다)."""
+    try:
+        return analyzer.find(body.q, request.client.host if request.client else '?')
+    except analyzer.Refused as e:
+        raise HTTPException(e.status, e.why)
+
+
+class PickCand(BaseModel):
+    label: str = Field(default='', max_length=80)
+    parents: List[str] = Field(default_factory=list, max_length=4)
+
+
+class PickBody(BaseModel):
+    step: str = Field(default='', max_length=300)
+    goal: str = Field(default='', max_length=300)
+    prev: List[str] = Field(default_factory=list, max_length=8)
+    host: str = Field(default='', max_length=120)
+    cands: List[PickCand] = Field(default_factory=list, max_length=250)
+
+
+@app.post('/v1/pick')
+def pick(body: PickBody, request: Request):
+    """확장이 확신하지 못할 때: 단계 문구와 화면의 버튼·메뉴 이름을 받아 누를 항목의 번호를 고른다. 입력값·본문은 받지 않는다."""
+    try:
+        return analyzer.pick(body.step, body.goal, body.prev, body.host, [c.model_dump() for c in body.cands], request.client.host if request.client else '?')
+    except analyzer.Refused as e:
+        raise HTTPException(e.status, e.why)
 
 
 def _admin(key):
