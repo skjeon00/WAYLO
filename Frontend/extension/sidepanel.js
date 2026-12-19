@@ -40,6 +40,25 @@ function el(tag, props, ...kids) {
   return n;
 }
 
+// 그림 기호: sidepanel.html 맨 위에 모아 둔 <symbol>을 불러 쓴다
+function icon(name) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg'), use = document.createElementNS(NS, 'use');
+  svg.setAttribute('class', 'ic');
+  svg.setAttribute('aria-hidden', 'true');
+  use.setAttribute('href', '#i-' + name);
+  svg.append(use);
+  return svg;
+}
+const pad2 = (n) => String(n).padStart(2, '0');
+// 받침에 따라 조사를 고른다 (을/를). 한글이 아니면 숫자·영문 끝소리로 어림한다.
+function josa(word, withFinal, without) {
+  const c = String(word || '').replace(/[^\p{L}\p{N}]+$/u, '').slice(-1);
+  const k = c.charCodeAt(0);
+  if (k >= 0xac00 && k <= 0xd7a3) return (k - 0xac00) % 28 ? withFinal : without;
+  return /[136780lmnr]/i.test(c) ? withFinal : without;
+}
+
 // ---------- 다국어 (FR-16) ----------
 function applyLang() {
   I.setLang(ui.lang);
@@ -76,43 +95,93 @@ function finishNow() {
   save(next);
 }
 
+// 맨 위 큰 카드의 모양을 정한다. mode: click(파랑) | manual(남색) | ask(후보 고르기) | off(길 벗어남)
+function setCard(mode, kick, title, ic) {
+  $('nowcard').className = mode;
+  $('nowkick').textContent = kick;
+  $('nowtitle').textContent = title;
+  $('nowtitle').classList.toggle('long', title.length > 24);
+  $('nowicon').replaceChildren(icon(ic));
+  $('mode').textContent = T({ click: 'modeGuide', manual: 'modeManual', ask: 'modeAsk', off: 'modeOff' }[mode]);
+}
+
+// 로그인이 끝나기를 기다리는 중인가: 가장 최근에 보고한 화면(맨 위 프레임)을 따른다
+function loginWait() {
+  const top = [...reports.values()].filter((r) => r.isTop && r.step === state.current).sort((a, b) => b.at - a.at)[0];
+  return !!top && top.tier === 'login' && !state.done;
+}
+
 function renderStatus() {
-  const box = $('status');
+  const sub = $('nowsub'), box = $('status');
+  sub.textContent = '';
   box.textContent = '';
-  const n = state.current + 1;
-  if (state.done) { box.textContent = T('stDone'); return; }
+  if (state.done) return;
   const step = state.steps[state.current];
-  // 결과를 받는 화면에 이미 와 있으면, 남은 단계를 하나씩 넘기지 않고 바로 마칠 수 있게 한다
-  if (state.current < state.steps.length - 1 && [...reports.values()].some((r) => r.step === state.current && r.arrived)) {
-    box.append(el('div', { id: 'arrived', style: 'margin:0 0 10px;padding:10px 12px;border-radius:12px;background:#eef2fd' }, el('b', { textContent: T('arrived') }), el('div', { className: 'hint', style: 'margin:2px 0 8px', textContent: T('arrived2') }),
-      el('button', { id: 'finishnow', className: 'primary small', textContent: T('finishNow'), onclick: finishNow })));
-  }
-  if (step.kind !== 'click') {
-    box.append(T('stManual', { text: step.text }), el('br'), T('stManual2', { next: T(state.current >= state.steps.length - 1 ? 'finish' : 'next') }));
+  const isClick = step.kind === 'click';
+  const wait = loginWait();
+  $('next').replaceChildren(T(wait ? 'loginDone' : isClick ? 'next' : 'nextManual'), icon('check'));
+  if (wait) {   // 로그인 전: 다음 단계는 안내하지 않는다
+    setCard('manual', T('kickManual'), T('headLogin'), 'lock');
+    sub.append(T('loginSub'));
+    box.append(el('div', { id: 'loginwait', className: 'soft' }, icon('lock'), el('span', { textContent: T('manualNote') })));
+    box.hidden = $('next').hidden = $('nowbtns').hidden = false;
+    $('loc').hidden = true;
     return;
   }
-  if (notice) box.append(el('div', { className: 'hint', style: 'margin:0 0 6px', textContent: notice }));
-  const best = bestReport();
-  if (!best) { box.append(T('stWait')); return; }
-  const p = best.picks[0];
-  if (best.tier === 'high') {
-    box.append(T(p.opener ? 'stOpen' : 'stHigh', { label: p.label, pct: pct(p.score) }));
-  } else if (best.tier === 'mid') {
-    box.append(el('b', { textContent: T('askTitle', { target: step.target }) }));
-    const opts = el('div', { className: 'opts' });
-    best.picks.forEach((x) => {
-      opts.append(el('button', { className: 'ask', textContent: `${x.label}  (${pct(x.score)})`, onclick: () => answer(x.label, x.host || best.host) }));
-    });
-    opts.append(el('button', { className: 'asknone', textContent: T('askNone'), onclick: () => rejectAll(best.picks.map((x) => x.label)) }));
-    box.append(opts);
-  } else if (best.tier === 'hidden') {
-    box.append(T('stHidden', { label: p.label }));
-  } else {
-    box.append(T('stNone', { target: step.target }));
+  let mode = isClick ? 'click' : 'manual', kick = T(isClick ? 'kickClick' : 'kickManual'), ic = isClick ? 'scan' : 'lock';
+  let title = isClick ? T('headClick', { target: step.target, eul: josa(step.target, '을', '를') }) : step.text;
+  // 결과를 받는 화면에 이미 와 있으면, 남은 단계를 하나씩 넘기지 않고 바로 마칠 수 있게 한다
+  if (state.current < state.steps.length - 1 && [...reports.values()].some((r) => r.step === state.current && r.arrived)) {
+    box.append(el('div', { id: 'arrived', className: 'soft' }, el('b', { textContent: T('arrived') }), el('div', { className: 'hint', style: 'margin:2px 0 8px', textContent: T('arrived2') }),
+      el('button', { id: 'finishnow', className: 'primary small', textContent: T('finishNow'), onclick: finishNow })));
   }
-  // 못 찾았을 때 AI가 준 설명(왜 이 화면에 없는지, 어디서 하면 되는지)
-  const noted = [...reports.values()].find((r) => r.step === state.current && r.note);
-  if (noted) box.append(el('div', { id: 'ainote', className: 'hint', style: 'margin:8px 0 0;padding:8px 10px;border-radius:10px;background:#f4f1e6', textContent: T('aiNote', { note: noted.note }) }));
+  if (!isClick) {
+    sub.append(T('stManual2'));
+    box.append(el('div', { className: 'soft' }, icon('lock'), el('span', { textContent: T('manualNote') })));
+  } else {
+    if (notice) sub.append(el('div', { className: 'said', textContent: notice }));
+    const best = bestReport();
+    const p = best && best.picks[0];
+    if (!best) {
+      sub.append(T('stWait'));
+    } else if (best.tier === 'high') {
+      sub.append(T(p.opener ? 'stOpen' : 'stHigh', { label: p.label, pct: pct(p.score) }));
+    } else if (best.tier === 'mid') {
+      mode = 'ask';
+      title = T('headAsk');
+      sub.append(T('askSub', { n: best.picks.length }));
+      const opts = el('div', { className: 'opts' });
+      best.picks.forEach((x, i) => {
+        opts.append(el('button', { className: 'ask', type: 'button', onclick: () => answer(x.label, x.host || best.host) },
+          el('span', { className: 'n', textContent: i + 1 }),
+          el('span', { className: 't' }, el('small', { textContent: T('askPct', { pct: pct(x.score) }) }), el('b', { textContent: x.label })),
+          icon('chev')));
+      });
+      opts.append(el('p', { className: 'hint', style: 'margin:0', textContent: T('askPickHint') }));
+      opts.append(el('button', { className: 'asknone', type: 'button', onclick: () => rejectAll(best.picks.map((x) => x.label)) }, T('askNone'), icon('help')));
+      box.append(opts);
+    } else if (best.tier === 'hidden') {
+      sub.append(T('stHidden', { label: p.label }));
+    } else {
+      sub.append(T('stNone', { target: step.target }));
+    }
+    // 못 찾았을 때 AI가 준 설명(왜 이 화면에 없는지, 어디서 하면 되는지)
+    const noted = [...reports.values()].find((r) => r.step === state.current && r.note);
+    if (noted) box.append(el('div', { id: 'ainote', className: 'soft', textContent: T('aiNote', { note: noted.note }) }));
+  }
+  const off = !!state.off;
+  if (off) {
+    mode = 'off'; kick = T('kickOff'); ic = 'refresh'; title = T('headOff');
+    sub.textContent = T('offSub', { clicked: state.off.clicked || '?' });
+  }
+  setCard(mode, kick, title, ic);
+  // 길에서 벗어났으면 다시 찾기만, 후보를 고르는 중이면 후보만 보인다
+  box.hidden = off;
+  const said = isClick && step.text && norm(step.text) !== norm(step.target);
+  $('loc').hidden = off || mode === 'ask' || !said;
+  $('loctext').textContent = said ? step.text : '';
+  $('next').hidden = off || mode === 'ask';
+  $('nowbtns').hidden = off;
 }
 
 function patchStep(fn) {
@@ -142,35 +211,34 @@ function rejectAll(labels) {
 // ---------- 길 벗어남 알림과 다시 길 찾기 (FR-10, FR-11) ----------
 function renderOff() {
   const box = $('off');
-  const off = state.off && !state.done ? state.off : null;
+  const off = state.off && !state.done && !loginWait() ? state.off : null;
   box.hidden = !off;
   if (!off) return;
   box.textContent = '';
-  box.append(el('b', { textContent: T('offTitle', { clicked: off.clicked || '?' }) }));
+  const step = state.steps[state.current];
+  box.append(el('div', { className: 'was' }, el('span', { className: 'lab', textContent: T('offWas') }), el('b', { textContent: step.kind === 'click' ? step.target : step.text })));
   const cur = [...reports.values()].filter((r) => r.step === state.current);
   const found = cur.some((r) => r.tier !== 'none' && r.tier !== 'manual');
   const resumes = cur.map((r) => r.resume).filter((x) => x != null);
   const resume = resumes.length ? Math.min(...resumes) : null;
   const msg = found ? T('offHere') : resume != null ? T('offStep', { n: resume + 1, target: state.steps[resume].target }) : T('offLost');
-  box.append(el('div', { id: 'offmsg', style: 'margin-top:4px', textContent: msg }));
-  const row = el('div', { className: 'row' });
+  box.append(el('div', { id: 'offmsg', textContent: msg }));
   if (found || resume != null) {
-    row.append(el('button', { id: 'reroute', className: 'primary small', textContent: T('reroute'), onclick: () => {
+    box.append(el('button', { id: 'reroute', className: 'primary big', type: 'button', onclick: () => {
       const to = found ? state.current : resume;
       logEvent('reroute', { from: state.current, to });
       const next = { ...state, current: to };
       delete next.off;
       reports.clear();
       save(next);
-    } }));
+    } }, T('reroute'), icon('refresh')));
   } else {
-    row.append(el('button', { id: 'goback', className: 'primary small', textContent: T('back'), onclick: async () => {
+    box.append(el('button', { id: 'goback', className: 'primary big', type: 'button', onclick: async () => {
       const [tab] = await chrome.tabs.query({ active: true, lastFocusedWindow: true });
       if (tab) chrome.tabs.goBack(tab.id).catch(() => {});
-    } }));
+    } }, T('back'), icon('left')));
   }
-  row.append(el('button', { id: 'offdismiss', className: 'small', textContent: T('dismiss'), onclick: () => { const next = { ...state }; delete next.off; save(next); } }));
-  box.append(row);
+  box.append(el('button', { id: 'offdismiss', className: 'big', type: 'button', textContent: T('dismiss'), onclick: () => { const next = { ...state }; delete next.off; save(next); } }));
 }
 
 // ---------- 안내문 요약 (FR-14)과 내 조건 확인 (FR-09) ----------
@@ -215,43 +283,66 @@ function renderSummary() {
   });
   const left = conds.filter((_, i) => !checks[i]).length;
   $('condmsg').textContent = left ? T('condLeft', { n: left }) : T('condAll');
+  // 접혀 있어도 남은 조건 수가 보이게 제목 옆에 적는다
+  $('condbadge').className = 'badge' + (left ? ' over' : ' ok');
+  $('condbadge').textContent = left ? T('condBadgeLeft', { n: left }) : T('condBadgeAll');
+  // 요약과 조건 카드는 아래에 있으므로, 놓치면 안 되는 것(마감, 안 본 조건)만 목적지 아래에 작게 알린다
+  const alerts = $('alerts');
+  alerts.textContent = '';
+  const alertChip = (cls, text, boxId) => alerts.append(el('button', { type: 'button', className: 'badge ' + cls, onclick: () => { $(boxId).open = true; $(boxId).scrollIntoView({ block: 'start', behavior: 'smooth' }); } }, text, icon('chev')));
+  if (d) alertChip(d.state === 'over' ? 'over' : '', badge.textContent, 'summary');
+  if (left) alertChip('over', T('condBadgeLeft', { n: left }), 'condbox');
+  alerts.hidden = !alerts.children.length;
 }
 
-// ---------- 길 그림: 구불구불한 점선 위에 단계 번호를 놓는다. 지나온 구간은 파란 실선, 지금 단계는 테두리가 있는 큰 점 ----------
-function renderRoute() {
-  const svg = $('route'), NS = 'http://www.w3.org/2000/svg';
-  const mk = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
-  const n = state.steps.length, cur = state.done ? n : state.current;
-  svg.textContent = '';
-  svg.setAttribute('aria-label', T('routeLabel', { n, k: Math.min(cur + 1, n) }));
-  const small = n > 8;                                  // 단계가 많으면 번호 없는 작은 점으로 그린다 (지금 단계만 번호)
-  const gap = (316 - 12) / (n + 1);
-  const pts = [[12, 62]];
-  for (let i = 0; i < n; i++) pts.push([12 + gap * (i + 1), i % 2 ? 64 : 28]);
-  pts.push([320, n % 2 ? 50 : 42]);
-  const d = (list) => list.map((p, i) => { if (!i) return `M${p[0]} ${p[1]}`; const q = list[i - 1], h = (p[0] - q[0]) / 2; return `C ${q[0] + h} ${q[1]}, ${p[0] - h} ${p[1]}, ${p[0]} ${p[1]}`; }).join(' ');
-  svg.append(mk('path', { d: d(pts), fill: 'none', stroke: '#a9b4d0', 'stroke-width': 3.2, 'stroke-dasharray': '0.1 8.5', 'stroke-linecap': 'round' }));
-  if (cur > 0) svg.append(mk('path', { d: d(pts.slice(0, Math.min(cur, n) + 1 + (state.done ? 1 : 0))), fill: 'none', stroke: '#3f5bd8', 'stroke-width': 3.2, 'stroke-linecap': 'round' }));
-  svg.append(mk('circle', { cx: 12, cy: 62, r: 6, fill: '#f5f7fb', stroke: cur > 0 ? '#3f5bd8' : '#a9b4d0', 'stroke-width': 3.2 }));
-  const goal = state.done || cur === n - 1 ? '#3f5bd8' : '#a9b4d0', gy = pts[n + 1][1];
-  svg.append(mk('rect', { x: 318, y: gy - 14, width: 32, height: 26, rx: 7, fill: state.done ? '#3f5bd8' : '#f5f7fb', stroke: goal, 'stroke-width': 3 }));
-  svg.append(state.done ? mk('path', { d: `M327 ${gy - 1} l5 5 l9 -10`, fill: 'none', stroke: '#fff', 'stroke-width': 3, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })
-    : mk('path', { d: `M330 ${gy - 8} v12 l3.2 -3.2 l2.6 5.4 l2.2 -1 l-2.6 -5.4 h4.2 z`, fill: goal }));
+// ---------- 남은 길: 단계마다 막대 한 칸. 지나온 칸은 먹색, 지금 칸은 파랑. 누르면 그 단계로 간다 ----------
+function renderSegs() {
+  const box = $('segs'), n = state.steps.length, cur = state.done ? n : state.current;
+  box.textContent = '';
+  box.className = n > 12 ? 'many' : '';
+  box.setAttribute('aria-label', T('routeLabel', { n, k: Math.min(cur + 1, n) }));
   state.steps.forEach((s, i) => {
-    const [x, y] = pts[i + 1], g = mk('g', { class: 'n' + (i === cur ? ' cur' : '') });
-    g.append(mk('title', {}, `${i + 1}. ${s.kind === 'click' ? s.target : T('manual')}`));
-    if (i < cur) {
-      g.append(mk('circle', { cx: x, cy: y, r: small ? 6 : 11, fill: '#3f5bd8' }));
-      if (!small) g.append(mk('path', { d: `M${x - 4.5} ${y + 0.5} l3 3 l6 -6.5`, fill: 'none', stroke: '#fff', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
-    } else if (i === cur) {
-      g.append(mk('circle', { cx: x, cy: y, r: 14, fill: '#fff', stroke: '#3f5bd8', 'stroke-width': 3 }), mk('text', { x, y: y + 4.5 }, i + 1));
-    } else {
-      g.append(mk('circle', { cx: x, cy: y, r: small ? 5 : 11, fill: '#dde5f6' }));
-      if (!small) g.append(mk('text', { x, y: y + 4.5 }, i + 1));
-    }
-    g.addEventListener('click', () => { if (i !== state.current || state.done) jump(i); });
-    svg.append(g);
+    const seg = el('i', { className: i < cur ? 'done' : i === cur ? 'cur' : '', title: `${i + 1}. ${s.kind === 'click' ? s.target : T('manual')}` });
+    seg.onclick = () => { if (i !== state.current || state.done) jump(i); };
+    box.append(seg);
   });
+}
+
+const stepName = (s) => (s.kind === 'click' ? s.target : s.text);
+const hostOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+function destTitle() {
+  if (state.info && state.info.title) return state.info.title;
+  if (state.found && state.found.q) return state.found.q;
+  const last = [...state.steps].reverse().find((s) => s.kind === 'click');
+  return last ? last.target : stepName(state.steps[state.steps.length - 1]);
+}
+
+// 맨 위 목적지, 그다음 단계, 주 버튼의 글자
+function renderHead() {
+  const n = state.steps.length, i = Math.min(state.current, n - 1), cs = state.steps[i];
+  $('desttitle').textContent = destTitle();
+  const site = hostOf(state.url) || tabInfo.host || '';
+  $('destsite').hidden = !site;
+  $('destsite').textContent = site;
+  $('nownum').textContent = pad2(i + 1);
+  $('next').replaceChildren(T(cs.kind === 'click' ? 'next' : 'nextManual'), icon('check'));
+  const ns = state.steps[i + 1];
+  $('nexttitle').textContent = ns ? stepName(ns) : T('nextEnd');
+  $('nextnum').textContent = ns ? pad2(i + 2) : '';
+  $('nexticon').replaceChildren(icon(!ns || i + 2 === n ? 'flag' : ns.kind === 'click' ? 'right' : 'lock'));
+}
+
+// 마친 화면: 따라온 단계를 다시 보여 주고, 신청 사이트를 열거나 새로 시작할 수 있게 한다
+function renderDone() {
+  const n = state.steps.length, title = state.info && state.info.title;
+  $('donechip').textContent = T('doneChip', { n });
+  $('donesub').textContent = title ? T('doneSubT', { title }) : T('doneSub');
+  const ul = $('donelist');
+  ul.textContent = '';
+  state.steps.forEach((s, i) => ul.append(el('li', { title: T('jump'), onclick: () => jump(i) }, icon('check'), el('span', { textContent: stepName(s) }))));
+  const ok = state.url && /^https?:\/\//.test(state.url);
+  $('doneopen').hidden = !ok;
+  if (ok) $('doneopen').href = state.url;
 }
 
 let shownStep = '';
@@ -259,13 +350,14 @@ function render() {
   const on = !!(state && state.active);
   $('input').hidden = on;
   $('guide').hidden = !on;
-  if (!on) { renderHistory(); return; }
+  if (!on) { $('mode').textContent = T('modeHome'); renderHistory(); showTab(); return; }
   const n = state.steps.length;
-  $('progress').firstElementChild.style.width = (100 * Math.min(state.current, n)) / n + '%';
-  renderRoute();
-  const cs = state.steps[Math.min(state.current, n - 1)];
-  $('nowkick').textContent = T(state.done ? 'kickDone' : cs.kind === 'click' ? 'kickClick' : 'kickManual');
-  $('nowtitle').textContent = state.done ? (state.info && state.info.title) || T('stDone') : cs.kind === 'click' ? cs.target : cs.text;
+  $('run').hidden = $('allbox').hidden = !!state.done;
+  $('donebox').hidden = !state.done;
+  $('finishfoot').hidden = !!state.done;
+  if (state.done) { $('mode').textContent = T('modeDone'); renderDone(); }
+  renderSegs();
+  renderHead();
   $('donecount').textContent = T('doneCount', { k: Math.min(state.current, n), n });
   renderSummary();
   renderOff();
@@ -299,15 +391,14 @@ function render() {
     li.append(num, body);
     ol.append(li);
   });
-  $('next').textContent = T(state.current >= n - 1 ? 'finish' : 'next');
   $('navpos').textContent = state.done ? '' : `${Math.min(state.current + 1, n)} / ${n}`;
   // 단계가 바뀌면 지금 단계가 보이도록 목록을 옮긴다 (글자를 고치는 중에는 화면을 움직이지 않는다)
   const mark = state.startedAt + '|' + state.current;
   if (mark !== shownStep) {
-    // 질문에서 나온 안내는 어디서 온 내용인지 보이도록 요약을 펼쳐 두고, 안내문에서 나온 안내는 접어 둔다
-    if (!shownStep.startsWith(state.startedAt + '|')) $('summary').open = !!state.found;
+    // 안내를 새로 시작하면 맨 위의 요약은 접어 둔다 (필요할 때 눌러서 펼친다)
+    if (!shownStep.startsWith(state.startedAt + '|')) $('summary').open = false;
     shownStep = mark;
-    // 지금 할 일은 맨 위의 길 그림과 큰 카드에 있으므로, 단계가 바뀌면 패널을 맨 위로 올린다
+    // 지금 할 일은 맨 위의 큰 카드에 있으므로, 단계가 바뀌면 패널을 맨 위로 올린다
     if (!(document.activeElement && document.activeElement.tagName === 'INPUT')) window.scrollTo(0, 0);
   }
 }
@@ -382,33 +473,96 @@ function renderHistory() {
 $('histclear').onclick = () => chrome.storage.local.remove(HIST, renderHistory);
 
 $('pick').onclick = () => $('pdf').click();
-$('pdf').onchange = async () => {
-  const file = $('pdf').files[0];
-  if (!file) return;
-  $('pdfname').textContent = file.name + T('reading');
+
+// 지금 보고 있는 탭의 이름 (첫 화면의 "현재 열려 있는 탭에서 시작"과 안내 화면의 사이트 이름표에 쓴다)
+let tabInfo = {};
+async function showTab() {
+  let info = null;
+  try {
+    const [tab] = await chrome.tabs.query({ active: true, lastFocusedWindow: true });
+    if (tab) info = await chrome.tabs.sendMessage(tab.id, { type: 'waylo_title' }, { frameId: 0 });
+  } catch (e) { /* 확장이 들어갈 수 없는 탭 */ }
+  tabInfo = info || {};
+  $('tabname').textContent = tabInfo.title || tabInfo.host || T('legFromVal');
+}
+chrome.tabs.onRemoved.addListener((id) => { for (const k of [...reports.keys()]) if (k.startsWith(id + ':')) reports.delete(k); if (state && state.active) { renderOff(); renderStatus(); } });
+chrome.tabs.onActivated.addListener(() => { showTab(); fitPage(); });
+chrome.tabs.onUpdated.addListener((id, info) => { if (info.status === 'complete') showTab(); if (info.status) fitPage(); });
+
+// ---------- 화면 맞춤: 사이드패널이 차지한 만큼 사이트를 축소해서, 패널을 열기 전과 같은 배치(PC 화면)로 보이게 한다 ----------
+// 패널이 열리면 사이트 폭이 줄어 모바일 배치로 바뀌거나 버튼이 접히는 사이트가 있다. 축소하면 사이트가 보는 폭은 그대로다.
+// 축소는 그 탭에만 걸고(per-tab), 패널이 닫히면 background가 원래대로 돌린다.
+let fitPort = null, fitTimer = 0;
+const fitTabs = new Set();
+function fitConnect() {
+  try {
+    fitPort = chrome.runtime.connect({ name: 'waylo_fit' });
+    fitPort.onDisconnect.addListener(() => { fitPort = null; setTimeout(fitConnect, 500); });   // background가 쉬다가 깨어나면 다시 잇는다
+    fitPort.postMessage({ tabs: [...fitTabs] });
+  } catch (e) { fitPort = null; }
+}
+async function fitPage() {
+  try {
+    if (await chrome.tabs.getCurrent()) return;   // 사이드패널이 아니라 탭으로 열린 경우(시험)에는 하지 않는다
+    const [tab] = await chrome.tabs.query({ active: true, lastFocusedWindow: true });
+    if (!tab || !tab.width) return;
+    const want = Math.max(0.5, Math.min(1, Math.round(100 * tab.width / (tab.width + window.innerWidth)) / 100));
+    const now = await chrome.tabs.getZoom(tab.id);
+    if (Math.abs(now - want) < 0.02) return;
+    await chrome.tabs.setZoomSettings(tab.id, { scope: 'per-tab' });
+    await chrome.tabs.setZoom(tab.id, want);
+    fitTabs.add(tab.id);
+    if (!fitPort) fitConnect(); else fitPort.postMessage({ tabs: [...fitTabs] });
+  } catch (e) { /* 확장이 손댈 수 없는 탭(chrome:// 등) */ }
+}
+window.addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitPage, 200); });
+setInterval(() => { if (fitPort) try { fitPort.postMessage({ ping: 1 }); } catch (e) { /* 다시 이어진다 */ } }, 20000);
+fitConnect();
+fitPage();
+// 안내문 파일을 받는다: PDF, 글 파일, 사진(여러 장 가능). 사진은 붙여 넣어도(Ctrl+V) 된다.
+const isPhoto = (f) => /^image\//.test(f.type) || /\.(png|jpe?g|webp|gif|bmp|heic|heif)$/i.test(f.name);
+async function takeFiles(files) {
+  const photos = files.filter(isPhoto);
+  const file = photos.length ? null : files[0];
+  if (!photos.length && !file) return;
+  const name = photos.length ? (photos.length > 1 ? T('photoN', { name: photos[0].name || T('photo'), n: Math.min(photos.length, Waylo.MAX_PHOTOS) }) : photos[0].name || T('photo')) : file.name;
+  $('pdfname').textContent = name + T('reading');
+  alertInline('');
   try {
     imgPdf = null;
-    let text = /\.txt$/i.test(file.name) ? await file.text() : await Waylo.pdfText(await file.arrayBuffer());
-    if (!text.replace(//g, '').trim()) {   // 글자가 없는 그림 PDF
+    // 사진은 쪽마다 한 장씩 든 PDF로 묶어, 글자가 없는 그림 PDF와 같은 길로 보낸다
+    const buf = photos.length ? await Waylo.photosToPdf(photos) : null;
+    let text = buf ? '' : /\.txt$/i.test(file.name) ? await file.text() : await Waylo.pdfText(await file.arrayBuffer());
+    if (!text.replace(//g, '').trim()) {   // 글자가 없는 그림 PDF, 또는 사진
       const c = await getCfg();
-      if (c.llm !== false) {   // AI 분석이 켜져 있으면(기본) PDF를 그대로 읽힌다 (시작을 누를 때 보낸다)
-        imgPdf = { name: file.name, buf: await file.arrayBuffer() };
+      if (c.llm !== false) {   // AI 분석이 켜져 있으면(기본) 그대로 읽힌다 (시작을 누를 때 보낸다)
+        imgPdf = { name, buf: buf || await file.arrayBuffer(), photo: !!buf };
         $('notice').value = '';
-        $('pdfname').textContent = file.name + T('llmImg');
-        $('pdf').value = '';
+        $('pdfname').textContent = name + T(buf ? 'llmPhoto' : 'llmImg');
         return;
       }
-      text = await Waylo.pdfOcr(await file.arrayBuffer(), (p, n) => { $('pdfname').textContent = file.name + T('ocr', { p, n }); });
+      text = await Waylo.pdfOcr(buf || await file.arrayBuffer(), (p, n) => { $('pdfname').textContent = name + T('ocr', { p, n }); }, !!buf);
     }
     if (!text.replace(//g, '').trim()) throw new Error('empty');
     $('notice').value = text;
-    $('pdfname').textContent = file.name;
+    $('pdfname').textContent = name;
   } catch (e) {
     $('pdfname').textContent = '';
-    alertInline(T(e.message === 'empty' ? 'errScan' : 'errPdf'));
+    alertInline(T(e.message === 'empty' ? 'errScan' : e.message === 'image' ? 'errPhoto' : 'errPdf'));
   }
+}
+$('pdf').onchange = async () => {
+  const files = [...$('pdf').files];
+  await takeFiles(files);
   $('pdf').value = '';
 };
+// 캡처한 그림을 안내문 칸에 붙여 넣으면 사진을 올린 것과 같다 (글자를 붙여 넣는 것은 그대로 둔다)
+$('notice').addEventListener('paste', (e) => {
+  const files = [...((e.clipboardData && e.clipboardData.files) || [])].filter(isPhoto);
+  if (!files.length || (e.clipboardData.getData('text') || '').trim()) return;
+  e.preventDefault();
+  takeFiles(files);
+});
 
 $('sample').onclick = () => { $('notice').value = SAMPLE; };
 
@@ -538,7 +692,7 @@ $('analyze').onclick = async () => {
       return;
     }
     if (!text.trim() && imgPdf) {   // AI로 못 읽은 그림 PDF: 그림 속 글자를 읽어 기존 방식으로
-      text = await Waylo.pdfOcr(imgPdf.buf.slice(0), (p, n) => { $('pdfname').textContent = imgPdf.name + T('ocr', { p, n }); });
+      text = await Waylo.pdfOcr(imgPdf.buf.slice(0), (p, n) => { $('pdfname').textContent = imgPdf.name + T('ocr', { p, n }); }, imgPdf.photo);
       $('pdfname').textContent = imgPdf.name;
       $('notice').value = text;
       imgPdf = null;
@@ -590,14 +744,22 @@ function alertInline(msg, neutral) {
   let p = $('err');
   if (!p) { p = document.createElement('p'); p.id = 'err'; $('loading').after(p); }
   $('loading').hidden = !(neutral && msg);   // 기다리는 동안(찾는 중·읽는 중)에만 로딩 막대를 보인다
-  p.style.color = neutral ? '#1d64d8' : '#b42318';
+  p.style.color = neutral ? '#2332b8' : '#b42318';
   p.textContent = msg;
 }
 
 $('prev').onclick = () => go(-1);
-$('next').onclick = () => go(1);
+$('next').onclick = () => {
+  if (!loginWait()) { go(1); return; }
+  // "로그인했어요": 단계는 그대로 두고 안내를 잇는다 (로그인했는데 화면에서 알아보지 못한 사이트)
+  logEvent('login_ok', { step: state.current });
+  reports.clear();
+  save({ ...state, loginOk: true });
+};
 $('finishfoot').onclick = finishNow;
-$('reset').onclick = () => { reports.clear(); notice = ''; save({ active: false }); };
+$('reset').onclick = $('donenew').onclick = () => { reports.clear(); notice = ''; save({ active: false }); };
+// 화면이 달라요: 전체 단계를 펼쳐서, 맞는 단계로 옮기거나 찾을 이름을 고칠 수 있게 한다
+$('diff').onclick = () => { $('allbox').open = true; $('allbox').scrollIntoView({ block: 'start', behavior: 'smooth' }); };
 $('export').onclick = () => {
   chrome.storage.local.get(LOG, (r) => {
     const blob = new Blob([JSON.stringify(r[LOG] || [], null, 2)], { type: 'application/json' });
@@ -610,7 +772,7 @@ $('export').onclick = () => {
 
 chrome.runtime.onMessage.addListener((msg, sender) => {
   if (msg.type !== 'waylo_report' || !sender.tab) return;
-  reports.set(sender.tab.id + ':' + sender.frameId, msg);
+  reports.set(sender.tab.id + ':' + sender.frameId, { ...msg, at: Date.now() });
   if (state && state.active) { renderOff(); renderStatus(); }
 });
 
@@ -628,15 +790,12 @@ chrome.storage.onChanged.addListener((changes, area) => {
   render();
 });
 
-// ---------- 설정: 언어 ----------
-Object.entries(I.langs).forEach(([code, name]) => $('lang').append(el('option', { value: code, textContent: name })));
+// ---------- 설정 ----------
 function saveUi() { chrome.storage.local.set({ [UI]: ui }); }
-$('lang').onchange = () => { ui = { ...ui, lang: $('lang').value }; saveUi(); applyLang(); render(); };
 
 chrome.storage.local.get([KEY, UI], (r) => {
   state = r[KEY] || null;
-  ui = { ...ui, ...(r[UI] || {}) };
-  $('lang').value = ui.lang;
+  ui = { ...ui, ...(r[UI] || {}), lang: 'ko' };
   applyLang();
   render();
 });
@@ -652,4 +811,4 @@ chrome.storage.local.get(CFG, (r) => {
 });
 
 // 지금 올라가 있는 확장이 최신인지 한눈에 보이게 버전을 제목 옆에 적는다
-document.querySelector('header b').append(el('span', { id: 'ver', style: 'font-size:11px;font-weight:400;color:#6b7280;margin-left:6px', textContent: 'v' + chrome.runtime.getManifest().version }));
+$('ver').textContent = 'Waylo v' + chrome.runtime.getManifest().version;

@@ -29,6 +29,15 @@ async function jump(url, from) {
   chrome.tabs.sendMessage(id, { type: 'waylo_goto', url }, { frameId: 0 }).catch(() => {});
 }
 
+// 아직 로그인 전인가: 로그인 칸이 프레임이나 새 창(간편인증 창)에 따로 있을 수 있어 모든 탭의 보고를 함께 본다.
+// 기다리는 프레임은 계속 다시 보고하므로, 오래된 보고(닫힌 로그인 창, 가려진 탭)는 믿지 않는다.
+const LOGIN_FRESH = 3000;
+function loginOf(t, step) {
+  const need = [...tabs.values()].some((x) => [...x.frames.values()].some((r) => r.step === step && r.login && r.login.need && Date.now() - r.at < LOGIN_FRESH));
+  const out = [...t.frames.values()].some((r) => r.step === step && r.login && r.login.out);
+  return { need: need && !out, out };
+}
+
 chrome.runtime.onMessage.addListener((msg, sender) => {
   if (msg.type === 'waylo_jump') { jump(msg.url, sender.tab ? sender.tab.id : null); return; }
   if (!sender.tab) return;
@@ -40,11 +49,11 @@ chrome.runtime.onMessage.addListener((msg, sender) => {
   if (msg.type === 'waylo_nav') { onNav(t); return; }
   if (msg.type !== 'waylo_report') return;
   if (msg.isTop && t.topDoc !== msg.docId) { t.topDoc = msg.docId; t.frames.clear(); }
-  t.frames.set(sender.frameId, msg);
+  t.frames.set(sender.frameId, { ...msg, at: Date.now() });
 
   const cur = [...t.frames.values()].filter((r) => r.step === msg.step);
   const best = Math.max(0, ...cur.map((r) => r.score));
-  chrome.tabs.sendMessage(id, { type: 'waylo_best', step: msg.step, best }).catch(() => {});
+  chrome.tabs.sendMessage(id, { type: 'waylo_best', step: msg.step, best, login: loginOf(t, msg.step) }).catch(() => {});
 
   clearTimeout(t.timer);
   t.timer = setTimeout(async () => {
@@ -81,4 +90,14 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
 });
 
 chrome.tabs.onRemoved.addListener((id) => tabs.delete(id));
+
+// 화면 맞춤: 사이드패널이 열려 있는 동안 축소해 둔 탭을, 패널이 닫히면(연결이 끊기면) 원래 배율로 돌린다.
+chrome.runtime.onConnect.addListener((port) => {
+  if (port.name !== 'waylo_fit') return;
+  let zoomed = [];
+  port.onMessage.addListener((msg) => { if (msg && msg.tabs) zoomed = msg.tabs; });
+  port.onDisconnect.addListener(() => {
+    for (const id of zoomed) chrome.tabs.setZoom(id, 0).then(() => chrome.tabs.setZoomSettings(id, { scope: 'per-origin' })).catch(() => {});
+  });
+});
 

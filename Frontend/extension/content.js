@@ -38,9 +38,13 @@
   host.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:2147483647;';
   const shadow = host.attachShadow({ mode: 'open' });
   shadow.innerHTML = `<style>
-    .box{position:fixed;border:3px solid #1d64d8;border-radius:6px;box-shadow:0 0 0 4px rgba(29,100,216,.22);box-sizing:border-box}
+    .box{position:fixed;border:4px solid #2739de;border-radius:16px;box-shadow:0 0 0 4px rgba(39,57,222,.16);box-sizing:border-box}
     .box.mid,.box.opener{border-style:dashed}
-    .tip{position:fixed;background:#1d64d8;color:#fff;font:600 13px/1.4 system-ui,'Malgun Gothic',sans-serif;padding:6px 10px;border-radius:6px;max-width:260px}
+    .tip{position:fixed;display:flex;align-items:center;gap:9px;background:#2739de;color:#fff;font:700 15px/1.35 Pretendard,'Noto Sans KR','Malgun Gothic',system-ui,sans-serif;padding:8px 14px 8px 8px;border-radius:12px;max-width:300px;box-sizing:border-box;word-break:keep-all}
+    .tip:not([data-n]){padding-left:14px}
+    .tip[data-n]::before{content:attr(data-n);flex:none;background:#dafb6b;color:#111627;font-weight:800;font-size:14px;line-height:1;padding:6px 7px;border-radius:8px;font-variant-numeric:tabular-nums}
+    .tip::after{content:'';position:absolute;left:calc(var(--cx,30px) - 8px);bottom:-7px;border:8px solid transparent;border-bottom:0;border-top-color:#2739de}
+    .tip.below::after{bottom:auto;top:-7px;border:8px solid transparent;border-top:0;border-bottom-color:#2739de}
   </style><div id="layer"></div>`;
   const layer = shadow.getElementById('layer');
   let nodes = [], raf = 0;
@@ -58,9 +62,20 @@
       box.style.top = r.top - 4 + 'px';
       box.style.width = r.width + 8 + 'px';
       box.style.height = r.height + 8 + 'px';
-      const below = r.bottom + 8 + 34 < window.innerHeight;
-      tip.style.left = Math.max(4, Math.min(r.left - 4, window.innerWidth - 270)) + 'px';
-      tip.style.top = (below ? r.bottom + 10 : Math.max(4, r.top - 42)) + 'px';
+      // 말풍선은 표시한 곳 바로 위에 붙인다. 위에 자리가 없으면 아래로 내린다
+      const h = tip.offsetHeight || 40;
+      let above = r.top - h - 18 >= 4;
+      if (above) {   // 위에 입력칸이 있으면(로그인 화면의 비밀번호 칸 등) 가리지 않게 아래로 내린다
+        const under = document.elementFromPoint(Math.max(4, r.left + 30), r.top - 14 - h / 2);
+        if (under && under.matches && under.matches('input,textarea,select')) above = false;
+      }
+      tip.classList.toggle('below', !above);
+      // 꼬리는 늘 표시한 곳의 가운데를 가리킨다. 화면 끝이라 말풍선이 옆으로 밀려도 꼬리는 따라간다
+      const w = tip.offsetWidth || 270, mid = r.left + r.width / 2;
+      const left = Math.max(4, Math.min(r.width < 90 ? mid - 30 : r.left + 8, window.innerWidth - w - 4));
+      tip.style.left = left + 'px';
+      tip.style.setProperty('--cx', Math.max(16, Math.min(w - 16, mid - left)) + 'px');
+      tip.style.top = (above ? r.top - h - 14 : Math.min(r.bottom + 14, window.innerHeight - h - 4)) + 'px';
     });
     raf = requestAnimationFrame(place);
   }
@@ -74,11 +89,17 @@
       const tip = document.createElement('div');
       tip.className = 'tip';
       const n = state.current + 1;
-      tip.textContent = it.field ? I.t('tipField', { n, label: it.label }) : it.entry ? I.t('tipEntry', { label: it.label }) : it.row ? I.t('tipRow', { n, title: it.title, label: it.label }) : it.opener
+      const full = it.field ? I.t('tipField', { n, label: it.label }) : it.entry ? I.t('tipEntry', { label: it.label }) : it.row ? I.t('tipRow', { n, title: it.title, label: it.label }) : it.opener
         ? I.t({ hover: 'tipOpenHover', click: 'tipOpenClick' }[openHow(it.el)] || 'tipOpen', { n, label: it.label })
         : tier === 'mid'
           ? I.t(it.ai ? 'tipCandAI' : 'tipCand', { n, r: it.rank + 1, label: it.label })
           : I.t(it.ai ? 'tipClickAI' : 'tipClick', { n, label: it.label });
+      // 화면에는 번호 딱지와 짧은 말만 보인다. 어느 이름을 가리키는지 적은 전체 문장은 data-full에 남긴다
+      const plain = !it.field && !it.entry && !it.row && !it.opener && tier !== 'mid';
+      const isBtn = it.el.matches && it.el.matches('button,input,[role=button]');
+      tip.dataset.full = full;
+      if (/^\d+단계/.test(full)) tip.dataset.n = String(n).padStart(2, '0');
+      tip.textContent = plain ? I.t(isBtn ? 'tipShortBtn' : 'tipShort') : full.replace(/^\d+단계[:.]?\s*/, '');
       layer.append(box, tip);
       return [box, tip];
     });
@@ -94,7 +115,7 @@
     return t.replace(/\s+/g, ' ').trim();
   }
 
-  function isVisible(el) {
+  function isVisible(el, coveredOk) {   // coveredOk: 안내창 같은 것에 덮여 있는 것도 보이는 것으로 친다
     const r = el.getBoundingClientRect();
     if (r.width <= 0 || r.height <= 0) return false;
     const cs = getComputedStyle(el);
@@ -111,6 +132,7 @@
       if (scrolls) continue;   // 스크롤하면 보이는 것은 숨은 것이 아니다
       if (r.bottom <= pr.top + 1 || r.top >= pr.bottom - 1 || r.right <= pr.left + 1 || r.left >= pr.right - 1) return false;   // 잘려서 안 보임
     }
+    if (coveredOk) return true;
     // 화면 안에 있는데 그 자리에 다른 것이 그려져 있으면(다른 요소에 덮였거나 잘림) 사용자는 볼 수도 누를 수도 없다
     const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
     if (cx >= 0 && cy >= 0 && cx < window.innerWidth && cy < window.innerHeight) {
@@ -227,6 +249,34 @@
     return c.find((b) => b.closest('header,[role=banner],#header,.header')) || c[0] || null;
   }
 
+  // ---------- 로그인이 끝날 때까지 기다리기 ----------
+  // 로그인 단계를 지났는데 아직 로그인 전이면, 로그인이 끝날 때까지 아무것도 가리키지 않는다(단계 건너뛰기·AI 질문·길 벗어남도 멈춘다).
+  // 로그인 전이라는 뚜렷한 표시(비밀번호 칸, 눈에 보이는 '로그인', 로그인 주소)가 있을 때만 기다린다. 비밀번호 칸은 있는지만 보고 값은 읽지 않는다.
+  const OUTRE = /^(?:.{0,8}\s)?(?:로그아웃|log\s*out|sign\s*out)(?:\s*버튼)?$/i;
+  const NEEDRE = /^(?:통합\s*)?(?:로그인|로그온|log\s*in|sign\s*in)(?:\s*하러\s*가기|하기)?(?:\s*[/·|]\s*회원\s*가입)?$/i;
+  let waiting = false;                                  // 지금 로그인을 기다리는 중인가
+  let remote = { step: -1, need: false, out: false };   // 다른 프레임·로그인 창까지 모아 본 결과 (background가 알려 준다)
+  let mine = { need: false, out: false };
+  const isLoginStep = (s) => !!s && (s.kind === 'click' ? /^(?:.{0,12}\s)?(?:로그인|로그온|log\s*in|sign\s*in)(?:하기|\s*버튼)?$/i.test(String(s.target || '').trim()) : /로그인(?:\s*하기|한다|합니다|하세요)?[.\s]*$/.test(String(s.text || '')));
+  const hasPassword = () => [...document.querySelectorAll('input[type=password]')].some((p) => isVisible(p, true));
+  const loginUrl = () => /(?:log[-_]?in|sign[-_]?in|log[-_]?on)(?!\w*(?:ok|success|complete))/i.test(location.pathname);
+  // 화면의 '로그아웃'들. 숨은 안내창(자동 로그아웃 알림 등)에 든 것은 로그인 전에도 늘 들어 있어서 세지 않는다
+  const logouts = (cands) => cands.filter((c) => OUTRE.test(c.label.trim()) && (!c.el.closest('dialog,[role=dialog],[role=alertdialog],[class*=modal],[class*=popup],[id*=session],[id*=popup]') || isVisible(c.el, true)));
+  function loginCheck(step, cands) {
+    const passed = state.steps.slice(0, state.current).some(isLoginStep);
+    if (state.loginOk || isLoginStep(step)) return { need: false, out: false };
+    const pw = hasPassword();
+    const outs = logouts(cands);
+    // 작은 프레임(광고·배너) 안의 '로그인' 링크는 이 사이트의 것이 아닐 수 있다
+    const wide = window.top === window || (window.innerWidth >= 600 && window.innerHeight >= 400);
+    const link = wide && cands.some((c) => NEEDRE.test(c.label.trim()) && isVisible(c.el, true));
+    const out = outs.some((c) => isVisible(c.el, true)) || (outs.length > 0 && !link && !pw);
+    // 좁은 화면에서는 '로그인'이 접힌 메뉴 안에 숨는다: '로그아웃'이 어디에도 없으면 숨은 '로그인'도 로그인 전이라는 표시로 본다
+    const folded = wide && !outs.length && cands.some((c) => NEEDRE.test(c.label.trim()));
+    // 안내문에 로그인 단계가 없었어도, 사이트가 로그인 화면으로 보냈으면 기다린다
+    return { need: !out && (passed ? pw || link || folded || (wide && loginUrl()) : pw && loginUrl()), out };
+  }
+
   // ---------- 모를 때 Claude에게 묻기 ----------
   // 자체 모델이 확신하지 못할 때(후보 여러 개이거나 못 찾음)만 Waylo 서버(/v1/pick)에 묻는다.
   // 보내는 것은 단계 문구와 화면의 버튼·메뉴 이름(상위 메뉴 포함)뿐이다. 입력값·본문은 보내지 않고, 이름·번호가 든 항목은 뺀다.
@@ -237,9 +287,28 @@
   let aiForce = false;
   try { chrome.storage.local.get('waylo_ai_force', (r) => { aiForce = !!(r && r.waylo_ai_force); }); } catch (e) { /* ignore */ }
   const aiKeyOf = (step) => location.hostname + location.pathname + location.search + '|' + state.current + '|' + M.norm(step.target);
-  const PRIVATE = /님\s*$|@|\d{5,}/;   // 사람 이름("홍길동님"), 메일 주소, 긴 번호가 든 항목은 보내지 않는다
+  // 사람 이름, 메일 주소, 전화·주민·학번 같은 번호가 든 항목은 서버로 보내지 않는다.
+  const PRIVATE_RE = /@|\d{5,}|\d{2,4}\s*[-.]\s*\d{3,4}\s*[-.]\s*\d{4}|[가-힣][*○Ｏ]{1,3}[가-힣]?(?![가-힣])/;
+  const NAME_RE = /([가-힣]{2,4})\s*님/g;
+  const NOT_NAME = /^(?:고객|회원|손님|사용자|이용자|가입자|신청자|민원인|선생|교수|학부모|부모|보호자|담당자|관리자|여러분|귀하|어르신|환자|수험자|응시자|납세자|국민|주민|구독자|방문자|당신)$/;
+  // 화면 어딘가에 "홍길동님"처럼 적힌 이름을 모아 둔다. 같은 이름이 "님" 없이 버튼에 나와도 걸러 낸다.
+  function pageNames() {
+    const names = new Set();
+    const text = String((document.body && document.body.innerText) || '').slice(0, 60000);
+    for (const m of text.matchAll(NAME_RE)) if (!NOT_NAME.test(m[1])) names.add(m[1]);
+    return [...names].slice(0, 20);
+  }
+  function privateTest(names) {
+    return (s) => {
+      s = String(s || '');
+      if (PRIVATE_RE.test(s)) return true;
+      for (const m of s.matchAll(NAME_RE)) if (!NOT_NAME.test(m[1])) return true;
+      return names.some((n) => s.includes(n));
+    };
+  }
   function aiList(step, cands) {
     const seen = new Set(), out = [];
+    const PRIVATE = { test: privateTest(pageNames()) };
     const add = (c) => {
       const label = c.label.trim();
       if (label.length < 2 || /^[\d\s.,:/-]+$/.test(label) || PRIVATE.test(label)) return;
@@ -269,7 +338,7 @@
     const at = state.current;
     clearTimeout(aiTimer);
     aiTimer = setTimeout(() => {   // 화면이 가라앉은 뒤에 묻는다
-      if (!state || !state.active || state.done || state.current !== at) return;
+      if (!state || !state.active || state.done || waiting || state.current !== at) return;
       const now = collect(), list = aiList(step, now);
       if (list.length < 2) return;
       const entry = { state: 'wait', n: now.length, tries: (m ? m.tries : 0) + 1 };
@@ -448,14 +517,19 @@
   // ---------- 판단 ----------
   function evaluate() {
     timer = null;
-    if (!state || !state.active || state.done) { tier = 'none'; myScore = 0; setShown([]); return; }
+    if (!state || !state.active || state.done) { waiting = false; tier = 'none'; myScore = 0; setShown([]); return; }
     if (modelState === 'idle') loadModel();
     if (modelState === 'loading') return;
     const step = state.steps[state.current];
+    let cands = collect();
+    mine = step ? loginCheck(step, cands) : { need: false, out: false };
+    const far = remote.step === state.current ? remote : { need: false, out: false };
+    waiting = !!step && !state.loginOk && !isLoginStep(step) && !mine.out && ((mine.need && !far.out) || far.need);
+    if (waiting) { tier = 'login'; myScore = 0; arrived = false; setShown([]); report([], null); return; }
     if (!step || step.kind !== 'click' || !step.target) {
       tier = 'manual'; myScore = 0;
       const hint = step ? entryHint() : [];
-      arrived = !!step && arrivedNow(collect());
+      arrived = !!step && arrivedNow(cands);
       setShown(hint);
       // 들어가기 버튼이 화면 아래에 있으면 한 번만 보이는 곳으로 옮긴다 (화면마다 한 번)
       const mark = state.current + '|' + location.pathname + location.search + '|' + (hint[0] ? hint[0].label : '');
@@ -466,12 +540,11 @@
       }
       report([], null); return;
     }
-    let cands = collect();
     // 이미 로그인한 상태면 '로그인' 단계는 건너뛴다. ('로그인 연장' 같은 엉뚱한 버튼을 가리키지 않도록)
     // 로그인했다는 표시: '로그아웃'이 화면이나 접힌 메뉴 어딘가에 있고, 눈에 보이는 '로그인'은 없다.
     // (로그인한 뒤에도 접힌 전체메뉴나 숨은 안내창에 '로그인', '로그인하러 가기'를 남겨 두는 사이트가 있어, 숨은 것은 세지 않는다)
-    const OUTRE = /^(?:.{0,8}\s)?(?:로그아웃|log\s*out|sign\s*out)(?:\s*버튼)?$/i, INRE = /^(?:통합\s*)?로그인(?:\s*하러\s*가기|하기)?$/;
-    if (M.norm(step.target) === M.norm('로그인') && window.top === window && cands.some((c) => OUTRE.test(c.label.trim())) && !cands.some((c) => INRE.test(c.label.trim()) && isVisible(c.el))) {   // 접힌 전체메뉴 안에 숨어 있는 '로그인'은 세지 않는다
+    const INRE = /^(?:통합\s*)?로그인(?:\s*하러\s*가기|하기)?$/;
+    if (M.norm(step.target) === M.norm('로그인') && window.top === window && logouts(cands).length && !cands.some((c) => INRE.test(c.label.trim()) && isVisible(c.el))) {   // 접힌 전체메뉴 안에 숨어 있는 '로그인'은 세지 않는다
       log('auto_skip', { step: state.current, target: step.target });
       setCurrent(state.current + 1);
       return;
@@ -615,7 +688,7 @@
   let arrived = false;
   function report(picks, ahead, resume) {
     const cur = state.steps[state.current], memo = cur && cur.target ? aiMemo.get(aiKeyOf(cur)) : null;
-    send({ type: 'waylo_report', note: (memo && memo.note) || '', arrived, docId, isTop: window.top === window, host: location.hostname, step: state.current, tier, score: myScore, picks, ahead, resume: resume == null ? null : resume, model: modelState });
+    send({ type: 'waylo_report', note: (memo && memo.note) || '', arrived, login: mine, docId, isTop: window.top === window, host: location.hostname, step: state.current, tier, score: myScore, picks, ahead, resume: resume == null ? null : resume, model: modelState });
   }
 
   function log(type, data) {
@@ -639,6 +712,7 @@
   // ---------- 이벤트 ----------
   document.addEventListener('click', (e) => {
     if (!state || !state.active || state.done) return;
+    if (waiting) { schedule(400); return; }   // 로그인하느라 누르는 것은 단계도 아니고 잘못 누른 것도 아니다
     // "직접 진행" 단계에서 입력을 마치고 다음 누르기 단계의 버튼을 누르면, 직접 단계를 끝난 것으로 보고 한 번에 따라간다.
     // 입력칸에 무엇을 썼는지는 보지 않는다. 다음 단계의 버튼이 화면에 보이고 확신 수준으로 맞을 때만 넘긴다.
     const curStep = state.steps[state.current];
@@ -678,6 +752,7 @@
     if (!c && shown.some((it) => it.opener && it.el.contains(t))) return;
     if (c) {
       const clicked = labelOf(c).slice(0, 40);
+      if (isLoginStep(curStep) && (/로그인|로그온|인증|log\s*in|sign\s*in/i.test(clicked) || hasPassword())) { schedule(400); return; }   // 다른 방법으로 로그인하는 중이다
       log('miss', { step: state.current, tier, target: state.steps[state.current].target, clicked });
       send({ type: 'waylo_miss', step: state.current, clicked });   // 이 뒤에 화면이 바뀌면 길을 벗어난 것 (FR-10)
     }
@@ -709,6 +784,7 @@
   });
 
   setInterval(() => {
+    if (waiting && !document.hidden) schedule(0);   // 로그인이 끝났는지 계속 본다. background는 최근에 온 보고만 믿는다
     if (location.href !== lastHref) {
       const moved = location.href.replace(/#$/, '') !== lastHref.replace(/#$/, '');
       lastHref = location.href;
@@ -732,13 +808,21 @@
     });
   }
 
-  chrome.runtime.onMessage.addListener((msg) => {
+  chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
+    if (msg.type === 'waylo_title') {   // 사이드패널이 지금 탭의 이름을 묻는다 (맨 위 프레임만 답한다)
+      if (window.top === window) sendResponse({ title: document.title.trim().slice(0, 60), host: location.hostname.replace(/^www\./, '') });
+      return;
+    }
     if (msg.type === 'waylo_goto') {   // 사이드패널에서 단계를 눌렀다: 그 단계의 화면으로 이동 (맨 위 프레임만)
       if (window.top === window && /^https?:\/\//.test(msg.url || '') && msg.url !== location.href) location.assign(msg.url);
       return;
     }
     if (msg.type !== 'waylo_best' || !state) return;
-    if (state.active && !state.done && msg.step === state.current && msg.best >= 0.3) remember(msg.step);
+    if (msg.login && (remote.step !== msg.step || remote.need !== msg.login.need || remote.out !== msg.login.out)) {
+      remote = { step: msg.step, need: msg.login.need, out: msg.login.out };
+      if (msg.step === state.current) schedule(0);
+    }
+    if (state.active && !state.done && !waiting && msg.step === state.current && msg.best >= 0.3) remember(msg.step);
     // 다른 프레임이 "확신" 수준으로 찾았을 때만 양보한다. 서로 애매하면 양쪽 후보를 모두 보여준다.
     suppressed = msg.step === state.current && msg.best >= 0.75 && msg.best > myScore + 0.05;
     elsewhere = msg.step === state.current && msg.best >= 0.3 && msg.best > myScore;
@@ -747,7 +831,7 @@
 
   chrome.storage.onChanged.addListener((changes, area) => {
     if (area !== 'local') return;
-    if (changes[UI]) { I.setLang((changes[UI].newValue || {}).lang); schedule(0); }
+    if (changes[UI]) { I.setLang('ko'); schedule(0); }
     if (changes[LEARNED]) { learned = changes[LEARNED].newValue || {}; schedule(0); }
     if (!changes[KEY]) return;
     state = changes[KEY].newValue || null;
@@ -759,7 +843,7 @@
 
   chrome.storage.local.get([KEY, UI, LEARNED], (r) => {
     state = r[KEY] || null;
-    I.setLang((r[UI] || {}).lang);
+    I.setLang('ko');
     learned = r[LEARNED] || {};
     if (state && state.active && !state.done) send({ type: 'waylo_nav' });   // 새 화면이 열렸음을 알린다
     schedule(0);

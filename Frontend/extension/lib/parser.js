@@ -67,11 +67,29 @@
     return best ? best.url : null;
   }
 
+  // "【 경로 : 고용24 - 마이페이지 바로가기 - 참여신청 - 운영대학: ○○ 검색 - 신청하기 】"처럼 한 줄에 적힌 메뉴 경로.
+  // 괄호 안이면 줄이 바뀌어도 닫는 괄호까지 한 경로로 본다.
+  const ROUTE = /【\s*경로\s*[:：]\s*([^】]*)】|\[\s*경로\s*[:：]\s*([^\]]*)\]|(?:^|\n)[^\n【\[]{0,12}경로\s*[:：]\s*([^\n]+)/g;
+  const ROUTE_SEP = /\s+[-–—]\s+|\s*(?:->|=>|[>→▶▷›»⇒])\s*/;
+  const SITE_NAME = /(?:홈페이지|누리집|사이트|포털|24|택스)$|^(?:복지로|큐넷|워크넷|나이스|국민연금|건강보험|한국장학재단|네이버)$/;
+  function routeSteps(body) {
+    const segs = body.replace(/\s+/g, ' ').split(ROUTE_SEP).map((x) => x.trim()).filter(Boolean);
+    if (segs.length < 2) return null;
+    return segs.map((seg, i) => {
+      if (i === 0 && SITE_NAME.test(seg)) return mk('manual', '', seg + ' 접속');
+      if (/[:：]/.test(seg) || /검색|입력|작성|첨부|업로드/.test(seg)) return mk('manual', '', seg);
+      const t = clean(seg.replace(/\s*바로\s*가기$/, ''));
+      return t ? mk('click', t, seg) : null;
+    }).filter(Boolean);
+  }
+
   function parse(text) {
     const url = siteUrl(text);
+    text = text.replace(ROUTE, (m, a, b, c) => (routeSteps(a || b || c || '') ? '\n\u0001' + (a || b || c).replace(/\s+/g, ' ') + '\n' : m));
     const lines = text.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
     const steps = [];
     for (const line of lines) {
+      if (line[0] === '\u0001') { steps.push(...routeSteps(line.slice(1))); continue; }
       const bulleted = BULLET.test(line);
       const body = line.replace(BULLET, '').replace(/https?:\/\/\S+/g, '').trim();
       if (!body) continue;
@@ -124,10 +142,12 @@
 
   function info(text, today) {
     const lines = text.split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
+    // "신청 방법", "확인 방법", "제출 서류" 같은 소제목: 안내문의 제목으로 삼지 않는다
+    const SECTION = /^[\[<【(]?\s*(?:\d+\s*[.)]\s*)?(?:(?:신청|확인|발급|접수|이용|제출|조회|참여|지원|준비)\s*)?(?:방법|절차|순서|기간|일정|대상|자격|서류|준비물|문의|문의처|유의\s*사항|안내\s*사항)\s*[\]>】)]?$/;
     const r = { title: null, period: null, who: null, docs: [], contact: null, conditions: [], start: null, end: null, deadline: null };
     for (const line of lines) {
       const body = line.replace(BULLET, '').trim();
-      if (!r.title && !BULLET.test(line) && !/[:：]/.test(line) && line.length <= 60 && !/^https?:/.test(line)) r.title = line;
+      if (!r.title && !BULLET.test(line) && !/[:：]/.test(line) && line.length <= 60 && !/^https?:/.test(line) && !SECTION.test(line)) r.title = line;
       for (const [key, re] of FIELD) {
         const m = body.match(re);
         if (!m) continue;

@@ -4,7 +4,7 @@
 // 서버를 껐다 켜서 주소가 바뀌면 pointer 파일 한 줄만 고치면 되고, 확장을 다시 나눠 줄 필요가 없다. 비밀 값은 넣지 않는다.
 (function (root) {
   root.Waylo = Object.assign(root.Waylo || {}, { config: {
-    server: 'http://43.201.36.156',
+    server: 'http://54.180.147.168',
     pointer: 'https://raw.githubusercontent.com/skjeon00/WAYLO/main/Frontend/server.json',
   } });
 })(typeof globalThis !== 'undefined' ? globalThis : this);

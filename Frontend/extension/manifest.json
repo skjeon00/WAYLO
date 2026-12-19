@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Waylo",
-  "version": "0.12.2",
+  "version": "0.14.0",
   "description": "신청 안내문을 넣으면, 지금 화면에서 눌러야 할 곳을 알려주는 웹 길잡이",
   "permissions": ["storage", "sidePanel"],
   "action": { "default_title": "Waylo 열기" },
