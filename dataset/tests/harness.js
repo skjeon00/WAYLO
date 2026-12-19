@@ -50,7 +50,7 @@ async function tips(page) {
       out.push(...await f.evaluate(() => {
         const h = document.querySelector('waylo-overlay');
         if (!h || h.style.display === 'none') return [];
-        return [...h.shadowRoot.querySelectorAll('.tip')].filter((t) => t.style.display !== 'none').map((t) => t.textContent);
+        return [...h.shadowRoot.querySelectorAll('.tip')].filter((t) => t.style.display !== 'none').map((t) => t.dataset.full || t.textContent);
       }));
     } catch (e) { /* 프레임이 사라짐 */ }
   }

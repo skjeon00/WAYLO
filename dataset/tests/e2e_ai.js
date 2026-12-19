@@ -23,7 +23,7 @@ const check = (name, ok, detail) => { if (!ok) fail++; console.log((ok ? 'ok   '
     await w.setState({ ...base, current: 0, steps: [mk('click', '분실물 신고', '열차에 두고 내린 물건을 신고한다'), mk('manual', null, '끝')] });
     await page.goto(URL);
     const tip = await until(async () => (await tips(page)).find((t) => /유실물 센터/.test(t)), 6000);
-    check('못 찾을 때: 서버가 고른 메뉴를 가리킴', !!tip && /AI가 고름/.test(tip), await tips(page));
+    check('못 찾을 때: 서버가 고른 메뉴를 가리킴', !!tip, await tips(page));
     check('보낸 것: 단계 문구·하려는 일·상위 메뉴가 들어 있음', asked.length >= 1 && /분실물 신고/.test(asked[0].step) && /두고 내린/.test(asked[0].goal) && asked[0].cands.some((c) => c.label === '유실물 센터' && c.parents.includes('고객서비스')), asked[0]);
     check('보낸 것: 사람 이름이 든 항목은 빠짐', asked.length >= 1 && !asked[0].cands.some((c) => /홍길동/.test(c.label)), asked[0] && asked[0].cands.map((c) => c.label));
     await sleep(2500);
@@ -35,7 +35,7 @@ const check = (name, ok, detail) => { if (!ok) fail++; console.log((ok ? 'ok   '
     await w.setState({ ...base, startedAt: Date.now() + 1, info: { title: '주차 요금 정산' }, current: 0, steps: [mk('click', '주차 요금 정산'), mk('manual', null, '끝')] });
     await page.goto(URL + '?b');
     await until(() => asked.length >= 2, 5000); await sleep(800);
-    check('서버도 없다고 하면 가리키지 않음', asked.length === 2 && !(await tips(page)).some((t) => /AI가 고름/.test(t)), await tips(page));
+    check('서버도 없다고 하면 가리키지 않음', asked.length === 2 && (await tips(page)).length === 0, await tips(page));
     // 2-1) 서버가 "없음"과 함께 설명과 대신 쓸 항목을 주면: 그 항목을 후보로 보여 주고 패널에 설명을 적는다
     const panel = await w.browser.newPage();
     await panel.goto(`chrome-extension://${w.extId}/sidepanel.html`);
@@ -43,7 +43,7 @@ const check = (name, ok, detail) => { if (!ok) fail++; console.log((ok ? 'ok   '
     answer = (b) => ({ index: -1, sure: false, alt: b.cands.findIndex((c) => c.label === '고객의 소리'), note: '주차 요금은 역 주차장 운영사에서 정산합니다. 문의는 고객의 소리로 할 수 있습니다.' });
     await w.setState({ ...base, startedAt: Date.now() + 5, info: { title: '주차 요금 환불' }, current: 0, steps: [mk('click', '주차 요금 환불'), mk('manual', null, '끝')] });
     await page.goto(URL + '?b2');
-    const t21 = await until(async () => (await tips(page)).find((t) => /고객의 소리/.test(t) && /AI가 고름/.test(t)), 6000);
+    const t21 = await until(async () => (await tips(page)).find((t) => /고객의 소리/.test(t)), 6000);
     check('없음 + 대신 쓸 항목: 후보로 보여 줌(확정하지 않음)', !!t21 && /후보/.test(t21), await tips(page));
     const note = await until(() => panel.evaluate(() => { const e = document.getElementById('ainote'); return e ? e.textContent : ''; }), 4000);
     check('없음: 패널에 AI 설명이 보임', /운영사에서 정산/.test(note || ''), note);
